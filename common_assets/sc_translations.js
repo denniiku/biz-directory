@@ -105264,14 +105264,16 @@ window.SC_TRANSLATIONS = {
     "ja": "Exo-Brain ＆ RAG"
   },
   "SISTAR Studio & Post": {
-    "ja": "SISTAR Studio ＆ ポストプロダクション"
+    "ja": "SISTAR Studio ＆ ポストプロダクション",
+    "ko": "SISTAR 스튜디오 & 포스트"
   },
   "Ms. Scarlet Mall • mall.sisTV QR • Robot Market": {
     "ja": "Ms. Scarlet Mall • mall.sisTV QR • ロボットマーケット",
     "ko": "Ms. Scarlet Mall • mall.sisTV QR • 로봇 마켓 (Robot Market)"
   },
   "SISTAR MedIX (Vet)": {
-    "ja": "SISTAR MedIX（獣医療）"
+    "ja": "SISTAR MedIX（獣医療）",
+    "ko": "SISTAR MedIX (수의학)"
   },
   "11. 🔹 ir-pitchdeck": {
     "ja": "11. 🔹 IRピッチデック",
@@ -105553,7 +105555,8 @@ window.SC_TRANSLATIONS = {
     "ja": "c.a.n. アプリ • Qubit ERP • Exo-Brain • [& I] • RAG"
   },
   "Edu • SISMii • Dx • Pharm": {
-    "ja": "教育（Edu） • SISMii • Dx • 製薬（Pharm）"
+    "ja": "教育（Edu） • SISMii • Dx • 製薬（Pharm）",
+    "ko": "교육 • SISMii • Dx • Pharm"
   },
   "ENGINE B • DIFY + SUPABASE PGVECTOR": {
     "ja": "エンジン B • DIFY + SUPABASE PGVECTOR"
@@ -105590,5 +105593,619 @@ window.SC_TRANSLATIONS = {
   },
   "*SC 엔터프라이즈 아키텍처: 더 퀀텀 오토노머스 OS — 국문판 (15페이지 슬라이드 덱 PDF) Qubit Algorithm™ 5대 양자 비즈니스 법칙(양자 요동, 중첩, 얽힘, 터널링, 양자화)과 Intelligence-Core 4대 무인 자율 실행 파이프라인(SENSE, THINK, GOVERN, CREATE) 및 5대 Cosmo Seed 엔진 융합 설계도.": {
     "ja": "*SC エンタープライズ・アーキテクチャ：The Quantum Autonomous OS — 韓国語版（15ページ スライドデックPDF） Qubit Algorithm™ 5大量子ビジネス法則（量子揺らぎ、重ね合わせ、量子もつれ、トンネリング、量子化）、Intelligence-Core 4大無人自律実行パイプライン（SENSE、THINK、GOVERN、CREATE）、および5大 Cosmo Seed™ エンジンの融合設計図。"
+  },
+  "*SC ENTERPRISE OPERATING MANUAL v2.0 (AI CENTERS ARCHITECTURE)": {
+    "ko": "*SC 엔터프라이즈 운영 매뉴얼 v2.0 (AI 센터 아키텍처)",
+    "ja": "*SC エンタープライズ・オペレーティング・マニュアル v2.0（AIセンター・アーキテクチャ）"
+  },
+  "PART I. THE *SC MANIFESTO & CORE ARCHITECTURE": {
+    "ko": "PART I. *SC 매니페스토 및 코어 아키텍처",
+    "ja": "第I部：*SC マニフェストおよびコア・アーキテクチャ"
+  },
+  "PART II. SYSTEM TOPOLOGY & MECE BOUNDARY MATRIX": {
+    "ko": "PART II. 시스템 토폴로지 및 MECE 경계 매트릭스",
+    "ja": "第II部：システム・トポロジーおよびMECE境界マトリクス"
+  },
+  "PART III. INDEPENDENT EXECUTIVE CONTROL MODULES (HEADS)": {
+    "ko": "PART III. 독립형 총괄 제어 모듈 (HEADS)",
+    "ja": "第III部：独立執行統制モジュール（HEADS）"
+  },
+  "PART IV. AI CENTER 1 — COMMAND CENTER & 8 FUNCTIONAL TEAM AIs": {
+    "ko": "PART IV. AI 센터 1 — 커맨드 센터 및 8대 기능별 팀 AI",
+    "ja": "PART IV. AIセンター1 — コマンドセンターおよび8つの機能別チームAI"
+  },
+  "PART V. AI CENTERS 2–9 — SPECIALIZED EXECUTION CENTERS": {
+    "ko": "PART V. AI 센터 2–9 — 전문 실행 센터군",
+    "ja": "PART V. AIセンター2〜9 — 特化型エグゼキューションセンター群"
+  },
+  "PART VI. OPERATING RHYTHM GOVERNANCE (DAILY / WEEKLY / MONTHLY)": {
+    "ko": "PART VI. 운영 리듬 거버넌스 (일간 / 주간 / 월간)",
+    "ja": "PART VI. オペレーティングリズム・ガバナンス（日次／週次／月次）"
+  },
+  "1. Mgnt Projects (ID: MOD_MGNT_PROJECTS)": {
+    "ko": "1. 경영 관리 프로젝트 (ID: MOD_MGNT_PROJECTS)",
+    "ja": "1. 経営・マネジメントプロジェクト (ID: MOD_MGNT_PROJECTS)"
+  },
+  "2. Money (ID: MOD_MONEY_CASHBOOK)": {
+    "ko": "2. 자금 및 출납 관리 (ID: MOD_MONEY_CASHBOOK)",
+    "ja": "2. 資金・出納管理 (ID: MOD_MONEY_CASHBOOK)"
+  },
+  "1. Command Center (ID: CMD_CENTER)": {
+    "ko": "1. 커맨드 센터 (ID: CMD_CENTER)",
+    "ja": "1. コマンドセンター (ID: CMD_CENTER)"
+  },
+  "2. Functional Execution Sub-Routes (Team AI)": {
+    "ko": "2. 기능별 실행 서브 라우트 (팀 AI)",
+    "ja": "2. 機能別実行サブルート（チームAI）"
+  },
+  "2. Analysis Center (ID: ANALYSIS_CENTER)": {
+    "ko": "2. 분석 센터 (ID: ANALYSIS_CENTER)",
+    "ja": "2. アナリシスセンター (ID: ANALYSIS_CENTER)"
+  },
+  "3. Media Center (ID: MEDIA_CENTER)": {
+    "ko": "3. 미디어 센터 (ID: MEDIA_CENTER)",
+    "ja": "3. メディアセンター (ID: MEDIA_CENTER)"
+  },
+  "4. Learning Center (ID: LEARN_CENTER)": {
+    "ko": "4. 학습 센터 (ID: LEARN_CENTER)",
+    "ja": "4. ラーニングセンター (ID: LEARN_CENTER)"
+  },
+  "5. Community Center (ID: COMM_CENTER)": {
+    "ko": "5. 커뮤니티 센터 (ID: COMM_CENTER)",
+    "ja": "5. コミュニティセンター (ID: COMM_CENTER)"
+  },
+  "6. Data Center (ID: DATA_CENTER)": {
+    "ko": "6. 데이터 센터 (ID: DATA_CENTER)",
+    "ja": "6. データセンター (ID: DATA_CENTER)"
+  },
+  "7. Web Work Center (ID: WEB_CENTER)": {
+    "ko": "7. 웹 워크 센터 (ID: WEB_CENTER)",
+    "ja": "7. ウェブワークセンター (ID: WEB_CENTER)"
+  },
+  "8. Risk Management Center (ID: RISK_CENTER)": {
+    "ko": "8. 리스크 관리 센터 (ID: RISK_CENTER)",
+    "ja": "8. リスクマネジメントセンター (ID: RISK_CENTER)"
+  },
+  "9. Automation Center (ID: AUTO_CENTER)": {
+    "ko": "9. 자동화 센터 (ID: AUTO_CENTER)",
+    "ja": "9. オートメーションセンター (ID: AUTO_CENTER)"
+  },
+  "🔹 Team AI: Sales & Operations (ID: TEAM_SALES_OPR)": {
+    "ko": "🔹 팀 AI: 영업 및 운영 (ID: TEAM_SALES_OPR)",
+    "ja": "🔹 チームAI: セールス＆オペレーション (ID: TEAM_SALES_OPR)"
+  },
+  "🔹 Team AI: Business Development (ID: TEAM_DVMP)": {
+    "ko": "🔹 팀 AI: 사업 개발 (ID: TEAM_DVMP)",
+    "ja": "🔹 チームAI: 事業開発 (ID: TEAM_DVMP)"
+  },
+  "🔹 Team AI: Marketing (ID: TEAM_MKT)": {
+    "ko": "🔹 팀 AI: 마케팅 (ID: TEAM_MKT)",
+    "ja": "🔹 チームAI: マーケティング (ID: TEAM_MKT)"
+  },
+  "🔹 Team AI: Supply Chain Management (ID: TEAM_SCM)": {
+    "ko": "🔹 팀 AI: 공급망 관리 (ID: TEAM_SCM)",
+    "ja": "🔹 チームAI: サプライチェーンマネジメント (ID: TEAM_SCM)"
+  },
+  "🔹 Team AI: Finance (ID: TEAM_FINANCE)": {
+    "ko": "🔹 팀 AI: 재무 (ID: TEAM_FINANCE)",
+    "ja": "🔹 チームAI: ファイナンス (ID: TEAM_FINANCE)"
+  },
+  "🔹 Team AI: Regulatory Affairs & Legal (ID: TEAM_RA)": {
+    "ko": "🔹 Team AI: 규제 및 법무(RA & Legal) (ID: TEAM_RA)",
+    "ja": "🔹 Team AI: 法務・薬事・コンプライアンス（ID: TEAM_RA）"
+  },
+  "🔹 Team AI: Information Technology (ID: TEAM_IT)": {
+    "ko": "🔹 Team AI: 정보기술(IT) (ID: TEAM_IT)",
+    "ja": "🔹 Team AI: 情報技術・インフラ（ID: TEAM_IT）"
+  },
+  "Organization: Sistar Company (*SC / Signal Star Universe) | Version: 2.0 (MECE AI-Native Upgrade) | Effective Date: December 2026": {
+    "ko": "조직: SISTAR Company (*SC / Signal Star Universe) | 버전: 2.0 (MECE AI-Native 고도화) | 발효일: 2026년 12월",
+    "ja": "組織名: Sistar Company（*SC / Signal Star Universe） | バージョン: 2.0（MECE準拠 AI-Native アップグレード） | 発効日: 2026年12月"
+  },
+  "“Beyond Linear Trade, Quantum Value Entanglement.”": {
+    "ko": "“선형적 무역을 넘어, 양자 가치 얽힘으로.”",
+    "ja": "「線形貿易の先へ、量子論的価値のもつれ合い（Quantum Value Entanglement）を拓く。」"
+  },
+  "At *SC, we do not build slow, linear corporations; we engineer hyper-automated digital galaxies. We compress thirty years of traditional business evolution into a decade of ultra-dense execution through an AI-native ecosystem.": {
+    "ko": "*SC는 둔중하고 선형적인 전통 기업을 지양하며, 초자동화된 디지털 은하계를 엔지니어링합니다. 당사는 AI-Native 생태계를 통해 전통 비즈니스가 30년에 걸쳐 밟아온 진화 과정을 10년의 초밀도 실행으로 압축합니다.",
+    "ja": "*SCが構築するのは、停滞した線形的な従来型企業ではありません。高度に自動化された「デジタル銀河群」のアーキテクチャ設計です。AI-Nativeエコシステムの社会実装を通じ、従来の事業変革における30年分の進化を、10年間の超高密度なエグゼキューションへと凝縮します。"
+  },
+  "To eliminate functional overlap across Dify RAG knowledge bases and AI intent routing, all corporate operations are strictly partitioned into 2 Executive Control Modules (Heads) and 9 AI Centers (comprising 1 Command Center with 8 Team AI sub-routes, plus 8 Specialized AI Centers).": {
+    "ko": "Dify RAG 지식 베이스 및 AI 인텐트 라우팅 전반의 기능적 중복을 배제하기 위해, 전사적 운영 체계는 2대 경영 통제 모듈(Heads) 및 9대 AI 센터(8개 Team AI 하위 라우트를 포괄하는 1개 커맨드 센터 및 8개 특화 AI 센터로 구성)로 엄격히 분할(MECE)됩니다.",
+    "ja": "Dify RAGナレッジベースおよびAI意図ルーティングにおける機能重複を完全に排除（MECE化）するため、全社的オペレーションは2つの統括モジュール（Executive Heads）と9つのAIセンター（8つのTeam AIサブルーティングを備えた1つのCommand Center、ならびに8つの専門AIセンター）へ厳格に機能分離されています。"
+  },
+  "Positioning: Top-level CEO governance cockpit sitting above all AI Centers.": {
+    "ko": "포지셔닝: 모든 AI 센터의 상위에서 전사를 통제하는 최고위 CEO 거버넌스 콕핏.",
+    "ja": "ポジショニング: 全AIセンターの最上位に配座する、最高経営責任者（CEO）専用ガバナンス・コックピット。"
+  },
+  "Positioning: Founder-centric, cash-basis liquidity ledger (“CEO's Business Checkbook”).": {
+    "ko": "포지셔닝: 창업자 중심의 현금주의 유동성 원장(“CEO 전용 비즈니스 수표장”).",
+    "ja": "ポジショニング: ファウンダー主導型・現金主義流動性台帳（「CEO ビジネス・チェックブック」）。"
+  },
+  "Mandate: Multi-department orchestration, company-wide OKR decomposition, cross-team bottleneck resolution, and executive status synthesis whenever a directive spans two or more Centers/Teams.": {
+    "ko": "책무: 단일 지시가 둘 이상의 센터/팀에 걸쳐 실행될 경우, 다부서 간 오케스트레이션, 전사적 OKR 분해 및 전개, 교차 기능팀 병목 현상 해소, 최고경영진 보고용 총괄 현황 통합 수행.",
+    "ja": "主務: 複数部署に跨るオーケストレーション、全社OKRの細分化・ブレークダウン、クロスファンクショナルなボトルネックの解消、および2つ以上のセンター/チームに跨る指揮命令における経営サマリー・意思決定統合。"
+  },
+  "Every AI Center and Team AI executes its assigned tasks across three synchronized time horizons:": {
+    "ko": "모든 AI 센터 및 Team AI는 세 가지의 동기화된 타임 호라이즌(Time Horizon)에 걸쳐 부여된 과업을 실행합니다:",
+    "ja": "すべてのAIセンターおよびTeam AIは、同期された3つの時間軸（タイムホライズン）に沿ってアサインされたタスクを実行します。"
+  },
+  "Vision & Mission: To ignite a single high-density insight (One Spark) and seamlessly scale it into interconnected global ventures (Infinite Galaxies) via the COSMO SEED™ framework—operating with minimal fixed overhead and maximum velocity.": {
+    "ko": "비전 및 미션: 단 하나의 고밀도 통찰(One Spark)을 점화하여, 최소한의 고정비와 극대화된 속도로 작동하는 COSMO SEED™ 프레임워크를 통해 상호 연결된 글로벌 벤처(Infinite Galaxies)로 매끄럽게 스케일업(Scale)함.",
+    "ja": "ビジョン＆ミッション: 単一の高密度な洞察（One Spark）を起点とし、COSMO SEED™フレームワークを通じて相互連環するグローバル・ベンチャー群（Infinite Galaxies）へとシームレスにスケールアウトさせる。最小の固定オーバーヘッドと極限の速度をもってこれを具現化する。"
+  },
+  "The Spaceship (SISTAR Vibe Working): Cloud-native, asynchronous operational infrastructure enabling borderless execution.": {
+    "ko": "우주선(The Spaceship / SISTAR Vibe Working): 국경 없는 실행을 지원하는 클라우드 네이티브 비동기식 운영 인프라.",
+    "ja": "The Spaceship（SISTAR Vibe Working）: 国境なきエグゼキューションを可能にする、クラウドネイティブかつ非同期型のオペレーショナル・インフラストラクチャ。"
+  },
+  "The Astronauts (SISTAR Challengers Int'l): Global, fractional, on-demand elite talent network replacing rigid headcount with task-based project alliances.": {
+    "ko": "우주비행사(The Astronauts / SISTAR Challengers Int'l): 경직된 정규 인력을 대체하여 태스크 기반의 프로젝트 연합 체제로 운영되는 글로벌 프랙셔널(Fractional) 온디맨드 엘리트 인재 네트워크.",
+    "ja": "The Astronauts（SISTAR Challengers Int'l）: 硬直的な正社員雇用モデルを排し、タスクドリブンなプロジェクト連衡へとリプレイスする、グローバル・フラクショナル（分散型）・オンデマンドの精鋭タレントネットワーク。"
+  },
+  "The Commander (Scarlet AI): Centralized AI orchestration layer routing intent, enforcing governance, and deploying automated workflows.": {
+    "ko": "사령관(The Commander / Scarlet AI): 인텐트를 라우팅하고, 거버넌스를 강제하며, 자동화된 워크플로우를 전개하는 중앙 집중형 AI 오케스트레이션 레이어.",
+    "ja": "The Commander（Scarlet AI）: 意図のインテリジェント・ルーティング、ガバナンスの統御、および自動化ワークフローのデプロイを司る中央集権型AIオーケストレーション・レイヤー。"
+  },
+  "Vibe Working Ethos: (1) AI-First Mandate, (2) Radical Agility & Prototyping, (3) Simple & Minimal Footprints, (4) Asynchronous Documentation.": {
+    "ko": "Vibe Working 핵심 행동 양식(Ethos): (1) AI-First 원칙(AI-First Mandate), (2) 급진적 민첩성 및 프로토타이핑(Radical Agility & Prototyping), (3) 군더더기 없는 최소화된 풋프린트(Simple & Minimal Footprints), (4) 비동기식 문서화(Asynchronous Documentation).",
+    "ja": "Vibe Working 指針: (1) AI-First原則の徹底、(2) 徹底したアジリティと迅速なプロトタイピング、(3) 組織フットプリントの極小化とシンプルさ、(4) 非同期ドキュメンテーション。"
+  },
+  "PPDMCCPP & TTP Matrix: Every initiative matures through Pipelines & Projects ➔ Development & Management ➔ Contents & Courses ➔ Platforms & Proposals, governed strictly by TTP (Target, Timeline, Process).": {
+    "ko": "PPDMCCPP 및 TTP 매트릭스: 모든 이니셔티브는 TTP(Target, Timeline, Process)의 엄격한 거버넌스 하에 파이프라인 및 프로젝트(Pipelines & Projects) ➔ 개발 및 운영 관리(Development & Management) ➔ 콘텐츠 및 코스(Contents & Courses) ➔ 플랫폼 및 제안(Platforms & Proposals)의 단계를 거쳐 고도화됩니다.",
+    "ja": "PPDMCCPP & TTPマトリクス: すべての事業構想は、TTP（Target: 目標、Timeline: タイムライン、Process: プロセス）の厳格な統制のもと、Pipelines & Projects ➔ Development & Management ➔ Contents & Courses ➔ Platforms & Proposals へと段階的進化（マチュリティ）を遂げます。"
+  },
+  "Meritocratic Profit Sharing: Up to 30% of net project profits are algorithmically allocated to the Shared Budget Pool based on verified TTP milestone completion.": {
+    "ko": "성과주의 기반 이익 배분(Meritocratic Profit Sharing): 검증된 TTP 마일스톤 달성도를 기준으로, 프로젝트 순이익의 최대 30%를 알고리즘에 따라 공동 예산 풀(Shared Budget Pool)에 분배합니다.",
+    "ja": "実力主義に基づくプロフィットシェアリング: 検証されたTTPマイルストーンの達成度に応じ、プロジェクト純利益の最大30%がアルゴリズムに基づき共有バジェットプール（Shared Budget Pool）へ配分されます。"
+  },
+  "Project Blueprint & Workflow Mapping: Decomposes macro initiatives into sequential/parallel nodes and assigns exact intent_id handlers (e.g., Phase 1: WEB_CENTER ➔ Phase 2: ANALYSIS_CENTER ➔ Phase 3: TEAM_MKT). Publishes standardized governance files (prd.md, tech_stack.md, skills.md, roadmap.md).": {
+    "ko": "프로젝트 청사진 및 워크플로우 매핑: 매크로 이니셔티브를 순차/병렬 노드로 분해하고 정확한 intent_id 핸들러를 배정함(예: Phase 1: WEB_CENTER ➔ Phase 2: ANALYSIS_CENTER ➔ Phase 3: TEAM_MKT). 표준화된 거버넌스 파일(prd.md, tech_stack.md, skills.md, roadmap.md) 배포.",
+    "ja": "プロジェクト設計図＆ワークフロー・マッピング: 全社的マクロ構想をシーケンシャル/パラレルな実行ノードへ分解し、最適なintent_idハンドラーへ割付（例: フェーズ1: WEB_CENTER ➔ フェーズ2: ANALYSIS_CENTER ➔ フェーズ3: TEAM_MKT）。標準化されたガバナンス文書（prd.md、tech_stack.md、skills.md、roadmap.md）を発行・管理します。"
+  },
+  "AI Steering & Guardrails: Defines project-specific boundaries, tone-of-manner, budget caps (linked to Money), and priority levels.": {
+    "ko": "AI 조향 및 가드레일(AI Steering & Guardrails): 프로젝트별 운영 경계, 톤앤매너, 예산 상한선(Money 연동) 및 우선순위를 정의함.",
+    "ja": "AIステアリング＆ガードレール: プロジェクト固有の境界条件、トーン＆マナー（適格表現規律）、予算上限（Moneyモジュール連携）、および優先度パラメータを規定します。"
+  },
+  "Human-in-the-Loop (HITL) Gates: Enforces mandatory CEO approval checkpoints (APPROVED / REJECTED) before high-impact execution or capital commitment.": {
+    "ko": "Human-in-the-Loop (HITL) 게이트: 중대한 사업적 실행 및 자본 약정(Capital Commitment) 전, 필수적인 CEO 승인 체크포인트(APPROVED / REJECTED)를 강제 집행합니다.",
+    "ja": "Human-in-the-Loop（HITL）ゲート：極めて重要な意思決定・業務執行および資本コミットメント（投資実行）に先立ち、CEOによる必須承認チェックポイント（APPROVED / REJECTED）を強制適用。"
+  },
+  "Integrated Dashboard & Sunsetting: Tracks real-time completion percentages, isolates workflow bottlenecks, archives deliverables, and executes monthly portfolio pruning (sunsetting underperforming ventures).": {
+    "ko": "통합 대시보드 및 선세팅(Sunsetting): 실시간 진척도를 추적하고 워크플로우 병목 구간을 격리하며, 산출물을 아카이빙하는 동시에 월 단위 포트폴리오 프루닝(저성과 벤처 일몰·정리)을 단행합니다.",
+    "ja": "統合ダッシュボード＆サンセッティング：リアルタイムのタスク進捗率を可視化し、ワークフロー上のボトルネックを特定・隔離するとともに、成果物をアーカイブ化し、月次のポートフォリオ・プルーニング（低採算事業・ベンチャーのサンセッティング／撤退）を厳格に執行。"
+  },
+  "Real-Time Cash Position: Aggregates live spendable cash across corporate bank accounts and FX wallets, computing True Free Cash (Total Bank Balance - 7-Day Scheduled Payouts).": {
+    "ko": "실시간 현금 포지션(Real-Time Cash Position): 법인 계좌 및 외환(FX) 지갑 전반의 실시간 가용 현금을 취합하여, 실질 잉여현금(True Free Cash = 총 계좌 잔액 - 7일 내 예정 지급액)을 정밀 산출합니다.",
+    "ja": "リアルタイム・キャッシュポジション：全社銀行口座および為替（FX）ウォレットの即時投下可能資本を集約し、「真のフリーキャッシュ（総銀行残高 − 7日以内の確定支払予定額）」を動的に算出。"
+  },
+  "Receivables (“Money to Get”): Chronological inflow calendar tracking client deposits, marketplace settlements (Shopee, Amazon, Coupang), and overdue collection alerts synced from TEAM_SALES_OPR.": {
+    "ko": "매출채권(Receivables / 'Money to Get'): 고객사 입금, 마켓플레이스(Shopee, Amazon, Coupang) 정산 내역 및 TEAM_SALES_OPR과 연동된 연체 회수 경보를 시계열 자금 유입 캘린더를 통해 정밀 추적합니다.",
+    "ja": "売掛債権管理（「回収予定資金」）：クライアントからの着金予定、主要マーケットプレイス（Shopee、Amazon、Coupang）の売上精算、およびTEAM_SALES_OPRから同期される期日超過回収アラートを時系列インフロー・カレンダーで一元管理。"
+  },
+  "Payables & Hold Control (“Money to Give”): Outflow queue synced from TEAM_SCM and TEAM_FINANCE, allowing the CEO to tag disbursements as MUST_PAY_ON_TIME, NEGOTIABLE_DELAY, or HOLD_PAYMENT.": {
+    "ko": "매입채무 및 지급 보류 통제(Payables & Hold Control / 'Money to Give'): TEAM_SCM 및 TEAM_FINANCE와 동기화된 자금 유출 큐를 기반으로, CEO가 지급 항목을 MUST_PAY_ON_TIME(정기 지급), NEGOTIABLE_DELAY(지연 협의 가능), HOLD_PAYMENT(지급 보류)로 분류·통제합니다.",
+    "ja": "買掛債務＆支払保留統制（「支払予定資金」）：TEAM_SCMおよびTEAM_FINANCEから集約されたアウトフローキューに基づき、CEOが各支払に対し「MUST_PAY_ON_TIME（期日厳守）」、「NEGOTIABLE_DELAY（延期交渉可）」、「HOLD_PAYMENT（支払保留）」のステータスタグを付与・統制。"
+  },
+  "30/60/90-Day Survival Runway: Tracks net cash movement (Opening + Inflow - Outflow = Closing) and triggers early cash-crunch warnings before launching new projects.": {
+    "ko": "30/60/90일 생존 런웨이(Survival Runway): 순현금 이동(기초 잔액 + 유입 - 유출 = 기말 잔액)을 지속 추적하여 신규 프로젝트 개시 전 현금 경색(Cash-crunch) 조기 경보를 가동합니다.",
+    "ja": "30/60/90日サバイバル・ランウェイ：正味キャッシュフロー（期首残高 ＋ 流入 − 流出 ＝ 期末残高）を追跡し、新規プロジェクト着手前に資金ショートリスクに対する早期警戒アラートを発動。"
+  },
+  "Mandate: Direct customer revenue generation, CRM account management, quotation/offer generation, order closing, and short-term sales forecasting.": {
+    "ko": "핵심 책무(Mandate): 고객 직접 수익 창출, CRM 어카운트 관리, 견적 및 오퍼 발행, 수주 종결(Order Closing) 및 단기 매출 예측을 총괄합니다.",
+    "ja": "ミッション／所掌業務：直接的なトップライン（売上）の創出、CRMアカウントマネジメント、見積・オファーの策定、受注クロージング、および高精度な短期売上予測の策定。"
+  },
+  "Daily Cadence: Omnichannel inquiry capture (WhatsApp/Instagram/Web); CRM lead scoring & routing; 5-minute response SLA verification; B2B tiered proposal PDF verification; online/offline price list sync; advance payment (50% deposit) reminder triggers.": {
+    "ko": "일일 케이던스(Daily Cadence): 옴니채널 인콰이어리 인입(WhatsApp/Instagram/Web), CRM 리드 스코어링 및 라우팅, 5분 응답 SLA 검증, B2B 티어별 제안서 PDF 검증, 온·오프라인 단가표 동기화, 계약금(50% 선수금) 리마인더 트리거 실행.",
+    "ja": "デイリーケイデンス（日次業務）：オムニチャネル（WhatsApp／Instagram／Web）からのリード捕捉、CRMリードスコアリングおよびルーティング、5分以内応答SLAの達成検証、B2B階層別提案PDFの検証、オンライン／オフライン価格表の動的同期、前受金（50%デポジット）督促トリガーの発行。"
+  },
+  "Weekly Cadence: 7-day stalled pipeline follow-up triggers; lead-scoring weight calibration; key distributor meeting logging; affiliate/reseller promo tracking; dynamic sales commission calculation.": {
+    "ko": "주간 케이던스(Weekly Cadence): 7일 이상 정체된 파이프라인 후속 조치 가동, 리드 스코어링 가중치 보정(Calibration), 핵심 총판 미팅 로깅, 어필리에이트/리셀러 프로모션 추적, 동적 영업 인센티브/커미션 산출.",
+    "ja": "ウィークリーケイデンス（週次業務）：7日間停滞パイプラインへのフォローアップトリガー発動、リードスコアリング配重のキャリブレーション、主要ディストリビューターとの商談ログ記録、アフィリエイト／リセラー販促効果測定、動的セールスコミッションの算定。"
+  },
+  "Monthly Cadence: Wholesaler volume-discount reconciliation; global customer intent heatmap generation; sales target & quota forecasting; VIP top-10% buyer retention programs; compiling Voice-of-Customer (VOC) product feedback for TEAM_DVMP.": {
+    "ko": "월간 케이던스(Monthly Cadence): 도매 볼륨 디스카운트 정산, 글로벌 고객 구매의도 히트맵 생성, 매출 목표 및 쿼터(Quota) 예측, 상위 10% VIP 바이어 리텐션 프로그램 가동, TEAM_DVMP 이관용 고객의 소리(VOC) 제품 피드백 취합.",
+    "ja": "マンスリーケイデンス（月次業務）：卸売ボリュームディスカウントの照合精算、グローバル顧客意図ヒートマップの生成、売上ターゲットおよびクォータ予測、上位10%のVIPバイヤーリテンションプログラムの実行、TEAM_DVMPへの顧客の声（VOC）フィードバックの統合集約。"
+  },
+  "Exclusion Boundary: Pre-contract B2B partner scouting belongs to TEAM_DVMP; physical fulfillment belongs to TEAM_SCM; LTV/CAC math modeling belongs to ANALYSIS_CENTER.": {
+    "ko": "업무 경계(Exclusion Boundary): 계약 체결 전 B2B 파트너 발굴은 TEAM_DVMP 관할이며, 물리적 물류 이행(Fulfillment)은 TEAM_SCM, LTV/CAC 수리적 모델링은 ANALYSIS_CENTER의 고유 영역입니다.",
+    "ja": "業務管掌境界（除外事項）：契約締結前のB2Bパートナー開拓はTEAM_DVMP、物流・フルフィルメント実務はTEAM_SCM、LTV/CAC数理モデリングはANALYSIS_CENTERの専管事項とする。"
+  },
+  "Mandate: Pre-sales business model (BM) architecture, new market entry (ASEAN/Global), strategic alliances, Joint Ventures (JV), ODM/OEM proprietary brand planning, and B2B distributor scouting.": {
+    "ko": "핵심 책무(Mandate): 프리세일즈 비즈니스 모델(BM) 아키텍처 수립, 신시장 진출(ASEAN/글로벌), 전략적 제휴, 합작법인(JV), ODM/OEM 독점 PB 기획 및 B2B 총판 발굴을 총괄합니다.",
+    "ja": "ミッション／所掌業務：プレセールス段階におけるビジネスモデル（BM）のアーキテクチャ設計、新規市場参入（ASEAN／グローバル）、戦略的アライアンス、合弁事業（JV）組成、ODM/OEMプライベートブランド（PB）企画、およびB2Bディストリビューターの発掘。"
+  },
+  "Daily Cadence: Morning 30-min global BM trend extraction; partner pipeline logging (SC Biz Galaxy, PT. SISTAR Indonesia); micro-project heartbeat tracking; TTP task queue matching for external specialists.": {
+    "ko": "일일 케이던스(Daily Cadence): 매일 아침 30분간 글로벌 BM 트렌드 추출, 파트너 파이프라인 로깅(SC Biz Galaxy, PT. SISTAR Indonesia), 마이크로 프로젝트 하트비트 모니터링, 외부 전문가 전용 TTP 태스크 큐 매칭을 수행합니다.",
+    "ja": "デイリーケイデンス（日次業務）：毎朝30分間のグローバルBMトレンド抽出、パートナーパイプラインの記録（SC Biz Galaxy、PT. SISTAR Indonesia）、マイクロプロジェクトのハートビート監視、外部スペシャリスト向けTTPタスクキューのマッチング。"
+  },
+  "Weekly Cadence: Project milestone velocity review; core partner alignment syncs; JV & PB contract structure review (IP ownership, profit-share terms); cross-functional viability sync with Sales and SCM.": {
+    "ko": "주간 케이던스(Weekly Cadence): 프로젝트 마일스톤 속도(Velocity) 점검, 핵심 파트너 전략적 정렬 싱크, JV 및 PB 계약 구조 검토(IP 소유권, 수익 배분 조건), 영업 및 SCM 부서와의 다기능적 사업 타당성 동기화를 진행합니다.",
+    "ja": "ウィークリーケイデンス（週次業務）：プロジェクト・マイルストーンのベロシティ検証、中核パートナーとの戦略的アライメント同期、JVおよびPB契約ストラクチャーの精査（知的財産権の帰属、プロフィットシェア条項）、営業およびSCMとのクロスファンクショナルな実現可能性評価。"
+  },
+  "Monthly Cadence: Ecosystem architecture & sitemap audit (sistarcompany.com/biz); strategic partner contribution scoring; mid-to-long term roadmap calibration; next-cycle territory expansion planning.": {
+    "ko": "월간 케이던스(Monthly Cadence): 생태계 아키텍처 및 사이트맵 감사(sistarcompany.com/biz), 전략적 파트너 기여도 평가(Scoring), 중장기 로드맵 재교정(Calibration), 차기 사이클 권역(Territory) 확장 계획을 수립합니다.",
+    "ja": "マンスリーケイデンス（月次業務）：エコシステム・アーキテクチャおよびサイトマップ監査（sistarcompany.com/biz）、戦略パートナー貢献度スコアリング、中長期ロードマップのキャリブレーション、次期テリトリー展開戦略の策定。"
+  },
+  "Exclusion Boundary: Once a partner signs a contract and places recurring orders, hand off to TEAM_SALES_OPR. Web scraping belongs to WEB_CENTER; ROI simulations belong to ANALYSIS_CENTER.": {
+    "ko": "업무 경계(Exclusion Boundary): 파트너십 계약 체결 및 반복 발주 발생 즉시 업무를 TEAM_SALES_OPR로 이관합니다. 웹 스크래핑은 WEB_CENTER, ROI 시뮬레이션은 ANALYSIS_CENTER의 관할 업무입니다.",
+    "ja": "業務管掌境界（除外事項）：パートナーによる契約締結およびリピート発注フェーズへの移行後はTEAM_SALES_OPRへ完全移管。ウェブスクレイピングはWEB_CENTER、投資対効果（ROI）シミュレーションはANALYSIS_CENTERの専管事項とする。"
+  },
+  "Mandate: Brand positioning, go-to-market (GTM) strategy, paid advertising budget & ROAS planning, B2B/B2C pitch deck structuring, and lifecycle campaign architecture.": {
+    "ko": "핵심 책무(Mandate): 브랜드 포지셔닝, 시장 진입(GTM) 전략, 유료 광고 예산 집행 및 ROAS 기획, B2B/B2C 피치덱 구조화, 전주기 라이프사이클 캠페인 아키텍처 수립.",
+    "ja": "職務権限（Mandate）：ブランドポジショニング、市場投入（GTM）戦略、ペイド広告予算およびROAS策定、B2B/B2C向けピッチデック構築、ならびにライフサイクルキャンペーンアーキテクチャの設計。"
+  },
+  "Daily Cadence: Paid ad spend burn-rate & ROAS tracking (Google, Meta, TikTok); short-form hook 3-second retention split-test analysis; EDM newsletter deliverability & domain health check; affiliate code activation sync.": {
+    "ko": "일간 실행 주기(Daily Cadence): 유료 광고비 소진율(Burn-rate) 및 ROAS 추적(Google, Meta, TikTok); 숏폼 훅(Hook) 3초 리텐션 분할 검정(Split-test) 분석; EDM 뉴스레터 도달률 및 도메인 건전성 진단; 어필리에이트 코드 활성화 동기화.",
+    "ja": "デイリー業務（Daily Cadence）：ペイド広告消費バーンレートおよびROASトラッキング（Google、Meta、TikTok）、ショート動画フックにおける3秒維持率のスプリットテスト分析、EDMニュースレター到達率およびドメインヘルスモニタリング、アフィリエイトコードアクティベーション同期。"
+  },
+  "Weekly Cadence: Multi-channel content calendar optimization; organic vs. paid traffic funnel breakdown; A/B conversion copywriting strategy; AI search visibility (AEO/GEO) audit; automated abandoned-cart trigger testing.": {
+    "ko": "주간 실행 주기(Weekly Cadence): 옴니채널 콘텐츠 캘린더 최적화; 오가닉 대(vs.) 유료 트래픽 퍼널 상세 분석; A/B 전환 카피라이팅 전략 수립; AI 검색 가시성(AEO/GEO) 감사; 장바구니 이탈 자동화 트리거 검증.",
+    "ja": "ウィークリー業務（Weekly Cadence）：マルチチャネル・コンテンツカレンダーの最適化、オーガニック対ペイドトラフィックのファネル分解分析、A/Bコンバージョンコピーライティング戦略、AI検索ビジビリティ（AEO/GEO）監査、カゴ落ち（Abandoned-cart）自動トリガーの検証。"
+  },
+  "Monthly Cadence: Next-month campaign theme alignment with TEAM_SCM clearance stock; omnichannel ROI audit; brand semantic core expansion; customer persona refresh; IR growth newsletter strategy.": {
+    "ko": "월간 실행 주기(Monthly Cadence): TEAM_SCM 재고 소진(Clearance) 계획과 연계된 익월 캠페인 테마 정렬; 옴니채널 ROI 감사; 브랜드 시맨틱 코어(Semantic Core) 확장; 타깃 페르소나 리프레시; IR 성장 뉴스레터 전략 수립.",
+    "ja": "マンスリー業務（Monthly Cadence）：TEAM_SCMの滞留在庫と連動した翌月キャンペーンテーマの策定、オムニチャネルROI監査、ブランドセマンティックコアの拡張、顧客ペルソナの刷新、IRグロースニュースレター戦略の立案。"
+  },
+  "Exclusion Boundary: Actual video/image/copy rendering belongs to MEDIA_CENTER; daily social comment replies & KOL outreach belong to COMM_CENTER; technical SEO/scraping belongs to WEB_CENTER.": {
+    "ko": "업무 제외 경계(Exclusion Boundary): 실물 영상/이미지/카피 렌더링은 MEDIA_CENTER 소관; 일간 소셜 댓글 대응 및 KOL 아웃리치는 COMM_CENTER 소관; 테크니컬 SEO 및 스크래핑은 WEB_CENTER 소관.",
+    "ja": "管轄外境界（Exclusion Boundary）：動画・画像・コピーの実制作レンダリングはMEDIA_CENTERの管轄。日次SNSコメント返信およびKOLアウトリーチはCOMM_CENTERの管轄。テクニカルSEOおよびスクレイピングはWEB_CENTERの管轄。"
+  },
+  "Mandate: Physical supply chain execution, Rolling Purchasing Forecasts (RPF), vendor procurement (PO), inbound/outbound logistics, customs clearance, inventory control, and 3PL warehousing.": {
+    "ko": "핵심 책무(Mandate): 실물 공급망 실행, 롤링 구매 예측(RPF), 벤더 조달(PO), 인바운드/아웃바운드 물류, 통관, 재고 통제 및 3PL 풀필먼트·창고 관리.",
+    "ja": "職務権限（Mandate）：実物サプライチェーンの執行、ローリング発注予測（RPF）、ベンダー調達（PO）、輸出入ロジスティクス、通関業務、在庫統制、および3PL倉庫管理。"
+  },
+  "Daily Cadence: Safety-stock automated PO trigger verification; computer-vision warehouse inventory sync; inbound container gate-entry & customs clearance monitoring; outbound fulfillment error tracking; real-time freight tariff logging; cold-chain IoT temperature/humidity telemetry check.": {
+    "ko": "일간 실행 주기(Daily Cadence): 안전재고 기반 자동 발주(PO) 트리거 검증; 컴퓨터 비전 기반 창고 재고 동기화; 인바운드 컨테이너 게이트 입고 및 통관 모니터링; 아웃바운드 풀필먼트 오류 추적; 실시간 운임 요율(Freight Tariff) 로깅; 콜드체인 IoT 온·습도 텔레메트리 점검.",
+    "ja": "デイリー業務（Daily Cadence）：安全在庫に基づく自動発注（PO）トリガーの検証、コンピュータビジョンによる倉庫在庫同期、インバウンドコンテナのゲートインおよび通関ステータス監視、アウトバウンドフルフィルメントのエラートラッキング、リアルタイム運賃タリフの記録、コールドチェーンIoT温湿度テレメトリー監査。"
+  },
+  "Weekly Cadence: LTL freight pooling route optimization; 3-month RPF baseline update; supplier lead-time variance audit; 3PL SLA scorecard audit; dead-stock (30d+) vs. shortage triage; cross-docking pipeline scan; warehouse rack space utilization mapping.": {
+    "ko": "주간 실행 주기(Weekly Cadence): LTL 화물 풀링 경로 최적화; 3개월 RPF 베이스라인 업데이트; 공급사 리드타임 편차 감사; 3PL SLA 스코어카드 평가; 장기 악성 재고(30일 이상) 대비 품절 리스크 선별(Triage); 크로스도킹 파이프라인 스캔; 창고 랙 공간 가용률 매핑.",
+    "ja": "ウィークリー業務（Weekly Cadence）：LTL（混載便）プーリングルートの最適化、3ヶ月RPFベースラインの更新、サプライヤーリードタイム分散監査、3PL SLAスコアカード評価、デッドストック（30日超）対在庫欠品のトリアージ、クロスドッキングパイプラインの精査、倉庫ラックスペース占有率マッピング。"
+  },
+  "Monthly Cadence: Supplier unit-cost & credit-note tier calibration; RPF accuracy back-testing (M-1 vs. M MAPD); end-to-end Landed Cost reconciliation per SKU; inventory turnover ratio analysis; 3PL/forwarder contract renewal negotiation; SCM CapEx planning.": {
+    "ko": "월간 실행 주기(Monthly Cadence): 공급사 단가 및 크레딧 노트(Credit Note) 티어 보정; RPF 정확도 백테스팅(전월 대 당월 MAPD); SKU별 엔드투엔드 최종 도입원가(Landed Cost) 정산 조정; 재고자산 회전율 분석; 3PL/포워더 계약 갱신 협상; SCM CapEx 투자 계획 수립.",
+    "ja": "マンスリー業務（Monthly Cadence）：サプライヤー単価およびクレジットノートティアのキャリブレーション、RPF予測精度のバックテスト（M-1対MのMAPD）、SKU別エンドツーエンド着地原価（Landed Cost）の照合、棚卸資産回転率分析、3PL・フォワーダー契約更新交渉、SCM CapEx（設備投資）計画策定。"
+  },
+  "Exclusion Boundary: Customer sales forecasting belongs to TEAM_SALES_OPR; global port disruption risk monitoring belongs to RISK_CENTER.": {
+    "ko": "업무 제외 경계(Exclusion Boundary): 고객 수요 및 매출 예측은 TEAM_SALES_OPR 소관; 글로벌 항만 적체 및 물류 마비 리스크 모니터링은 RISK_CENTER 소관.",
+    "ja": "管轄外境界（Exclusion Boundary）：顧客販売予測はTEAM_SALES_OPRの管轄。グローバル港湾途絶リスクの監視はRISK_CENTERの管轄。"
+  },
+  "Mandate: Accrual accounting, bookkeeping, tax filing & VAT compliance, international transfer pricing, AP/AR invoice auditing, cost accounting (COGS), and statutory financial statements (P&L, Balance Sheet).": {
+    "ko": "핵심 책무(Mandate): 발생주의 회계, 기장(Bookkeeping), 세무 신고 및 부가가치세 컴플라이언스, 국제 이전가격(Transfer Pricing), 매입·매출(AP/AR) 인보이스 감사, 매출원가(COGS) 원가회계, 법정 재무제표(손익계산서, 대차대조표) 작성.",
+    "ja": "職務権限（Mandate）：発生主義会計、記帳、税務申告および付加価値税（VAT）コンプライアンス、国際移転価格税制、AP/ARインボイス監査、原価計算（COGS）、ならびに法定財務諸表（P&L、貸借対照表）の作成。"
+  },
+  "Daily Cadence: Automated QR/PG settlement reconciliation (Stripe, Toss); daily cloud/AI token burn audit (Google AI Studio, AWS, OpenAI); automated invoice-to-bank matching; corporate card ledger categorization; daily approximate Net Profit Margin (NPM) calculation.": {
+    "ko": "일간 실행 주기(Daily Cadence): 자동화된 QR/PG 정산 대사(Stripe, Toss); 일간 클라우드/AI 토큰 소진(Burn) 감사(Google AI Studio, AWS, OpenAI); 은행 입출금-인보이스 자동 매칭; 법인카드 전표 원장 분류; 일간 추정 순이익률(NPM) 산출.",
+    "ja": "デイリー業務（Daily Cadence）：自動QR/PG決済リコンサイル（Stripe、Toss）、日次クラウド/AIトークン消費バーン監査（Google AI Studio、AWS、OpenAI）、請求書と銀行口座データの自動突合、コーポレートカード仕訳分類、日次概算純利益率（NPM）の算出。"
+  },
+  "Weekly Cadence: Closed-loop P&L validation; vendor invoice audit prior to payment authorization; weekly tax/VAT accrual provisioning; zero-variance bank reconciliation; government subsidy & R&D tax credit tracking; delay-penalty Credit Note reconciliation.": {
+    "ko": "주간 실행 주기(Weekly Cadence): 폐루프(Closed-loop) 손익(P&L) 검증; 지급 승인 전 공급업체 인보이스 감사; 주간 세무/부가가치세 미지급금 충당 설정; 무오차(Zero-variance) 은행 계좌 대사; 정부 보조금 및 R&D 세액공제 추적; 지체상금 기반 크레딧 노트(Credit Note) 정산 대사.",
+    "ja": "ウィークリー業務（Weekly Cadence）：クローズドループ型P&L検証、支払承認前のベンダー請求書監査、週次税務・VAT引当金計上、残高差異ゼロを担保する銀行照合、政府助成金および研究開発（R&D）税制優遇トラッキング、遅延ペナルティに基づくクレジットノートリコンサイル。"
+  },
+  "Monthly Cadence: Investor-grade telemetry P&L serialization; zero-headcount fixed-drag assessment; global tax shield & transfer pricing audit; project-wise CapEx/OpEx accounting; shareholder equity ledger lock; SaaS subscription optimization; intangible asset amortization.": {
+    "ko": "월간 실행 주기(Monthly Cadence): 기관투자자급 텔레메트리 손익계산서(P&L) 시계열 구조화; 인력 무증원 기반 고정비 항력(Fixed-drag) 평가; 글로벌 절세효과(Tax Shield) 및 이전가격 감사; 프로젝트별 CapEx/OpEx 회계 처리; 주주지분 원장 마감(Lock); SaaS 구독 최적화; 무형자산 상각.",
+    "ja": "マンスリー業務（Monthly Cadence）：機関投資家開示水準のテレメトリーP&Lシリアライゼーション、ゼロヘッドカウント下での固定費ドラッグ（Fixed-drag）評価、グローバルタックスシールドおよび移転価格監査、プロジェクト別CapEx/OpEx会計、株主資本台帳ロック、SaaSサブスクリプション最適化、無形固定資産の減価償却処理。"
+  },
+  "Exclusion Boundary: CEO daily checkbook & payment hold decisions belong to MOD_MONEY_CASHBOOK; FX crisis stress-testing belongs to RISK_CENTER.": {
+    "ko": "제외 경계: CEO 일일 출납 장부 및 지급 보류 결정은 MOD_MONEY_CASHBOOK 관할이며, 외환 위기 스트레스 테스트는 RISK_CENTER 관할에 속함.",
+    "ja": "除外境界（スコープ外）: CEOの日次出納帳管理および支払保留の意思決定はMOD_MONEY_CASHBOOKの管轄であり、為替危機ストレステストはRISK_CENTERの管轄に属する。"
+  },
+  "Mandate: Fractional talent sourcing, recruiting, TTP performance evaluation, algorithmic profit-sharing & payroll administration, onboarding/offboarding access governance, and corporate culture alignment.": {
+    "ko": "핵심 책무: 프랙셔널(Fractional) 인재 소싱, 리크루팅, TTP 성과 평가, 알고리즘 기반 이익 배분 및 급여 정산 관리, 온보딩/오프보딩 액세스 거버넌스, 기업 문화 얼라인먼트.",
+    "ja": "所掌責務（マンデート）: フラクショナル（専門外部・副業）タレントのソーシングおよびリクルーティング、TTPパフォーマンス評価、アルゴリズムに基づくプロフィットシェアリングおよび給与計算・支払管理、オンボーディング／オフボーディングにおけるアクセスガバナンス、ならびに企業文化の浸透・アライメント。"
+  },
+  "Daily Cadence: Fractional micro-log verification; Upwork/Kmong/Fastwork task-block completion audit; workspace engagement tracking (Slack/Notion/GitHub); contractor dispute mediation; automated contractor onboarding credential check; TTP task queue replenishment.": {
+    "ko": "일간 주기: 프랙셔널 마이크로 로그 검증; Upwork/크몽/Fastwork 태스크 블록 완료 감사; 워크스페이스 참여도 트래킹(Slack/Notion/GitHub); 외주 계약자 분쟁 중재; 계약자 자동 온보딩 자격 증명 검증; TTP 태스크 큐 보충.",
+    "ja": "日次ケイデンス: フラクショナル人材のマイクロログ検証、Upwork/Kmong/Fastworkのタスクブロック完了監査、ワークスペース・エンゲージメント追跡（Slack/Notion/GitHub）、業務委託契約者間の紛争調停、オンボーディングにおけるクレデンシャル自動検証、TTPタスクキューの補充・最適化。"
+  },
+  "Weekly Cadence: TTP task block allocation to gig pools; task unit-cost market calibration; freelancer output quality audit (whitelist/blacklist); core architect 1:1 alignment; cross-functional friction resolution; ATS resume screening.": {
+    "ko": "주간 주기: 긱(Gig) 풀 대상 TTP 태스크 블록 배분; 태스크 단위 원가 시장 캘리브레이션; 프리랜서 산출물 품질 감사(화이트리스트/블랙리스트 관리); 핵심 아키텍트 1:1 얼라인먼트; 기능 간(Cross-functional) 마찰 해소; ATS 이력서 스크리닝.",
+    "ja": "週次ケイデンス: ギグプールへのTTPタスクブロック配分、タスク単価の市場適合性キャリブレーション、フリーランス成果物品質監査（ホワイトリスト／ブラックリスト管理）、コアアーキテクトとの1on1アライメント、部門間フリクションの解消、ATS（採用管理システム）レジュメスクリーニング。"
+  },
+  "Monthly Cadence: Algorithmic profit-sharing pool distribution; fractional vs. full-time cost efficiency report; global remote contractor legal compliance audit; Qubit velocity culture evaluation; quarterly MBO/OKR setup; offboarding access revocation audit; leadership succession mapping.": {
+    "ko": "월간 주기: 알고리즘 기반 이익 배분 풀 분배; 프랙셔널 대 정규직 비용 효율성 보고; 글로벌 원격 계약자 법적 컴플라이언스 감사; Qubit 속도 문화 평가; 분기별 MBO/OKR 수립; 오프보딩 접근 권한 회수 감사; 리더십 승계 매핑.",
+    "ja": "月次ケイデンス: アルゴリズムに基づくプロフィットシェアリングプールの配分実行、フラクショナル人材対フルタイム人材の費用対効果レポート作成、グローバルリモート業務委託契約の法的コンプライアンス監査、Qubitベロシティ文化評価、四半期MBO/OKR策定、オフボーディングに伴うアクセス権限剥奪の監査、リーダーシップサクセッションマッピング。"
+  },
+  "Exclusion Boundary: Creating training courses, SOPs, and Loom guides belongs to LEARN_CENTER.": {
+    "ko": "제외 경계: 교육 과정, SOP 및 Loom 가이드 제작은 LEARN_CENTER 관할에 속함.",
+    "ja": "除外境界（スコープ外）: トレーニングコース、SOP（標準作業手順書）、およびLoomガイドの策定・作成はLEARN_CENTERの管轄に属する。"
+  },
+  "Mandate: Global product certifications (FDA, CE, KC, veterinary/import permits), trademark & patent IP filings, contract drafting/redlining (NDA, MSA, JV), promotional legal compliance, and corporate governance.": {
+    "ko": "핵심 책무: 글로벌 제품 인증(FDA, CE, KC, 동물용 의약품/수입 인허가), 상표 및 특허 IP 출원, 계약서 입안/수정 검토(NDA, MSA, JV), 프로모션 법적 컴플라이언스 및 기업 거버넌스.",
+    "ja": "所掌責務（マンデート）: グローバル製品認証（FDA、CE、KC、動物用医薬品／輸入許可等）、商標・特許等のIP（知的財産）出願、契約書の起草およびレビュー・改訂（NDA、MSA、JV契約）、プロモーション関連法規へのコンプライアンス遵守、ならびにコーポレートガバナンスの統括。"
+  },
+  "Daily Cadence: Global regulatory press scraping (FSC, FTC, FDA, customs updates); smart-contract/credit ToS violation audit; regulatory dashboard integrity verification.": {
+    "ko": "일간 주기: 글로벌 규제 당국 보도자료 스크래핑(금융위, 공정위, FDA, 관세청 최신 동향); 스마트 컨트랙트/여신 이용약관 위반 감사; 규제 대시보드 무결성 검증.",
+    "ja": "日次ケイデンス: グローバル規制動向・公式発表のスクレイピング（FSC、FTC、FDA、税関アップデート等）、スマートコントラクトおよびクレジット利用規約（ToS）違反監査、規制ダッシュボードのデータ整合性検証。"
+  },
+  "Weekly Cadence: GDPR/privacy policy compliance check; partner entity liability firewall review (isolating SC Biz Galaxy coupon liabilities from holding company); marketing copy & packaging legal filtering; global trademark & domain squatting survey; vendor SLA breach legal documentation.": {
+    "ko": "주간 주기: GDPR/개인정보 처리방침 컴플라이언스 점검; 파트너 법인 책임 방화벽 검토(지주회사로부터 SC Biz Galaxy 쿠폰 부채 격리); 마케팅 카피 및 패키징 법적 필터링; 글로벌 상표 및 도메인 스쿼팅 실태 조사; 벤더 SLA 위반 법적 문서화.",
+    "ja": "週次ケイデンス: GDPRおよびプライバシーポリシーのコンプライアンス検証、提携先エンティティ間の法的責任ファイアウォール監査（SC Biz Galaxyのクーポン債務リスクの持株会社からの完全隔離）、マーケティングコピーおよびパッケージングの法的フィルタリング、グローバル商標およびドメインスクワッティング調査、ベンダーSLA違反の法的証憑ドキュメント化。"
+  },
+  "Monthly Cadence: Global health/labeling regulatory shield inspection; cross-border FX & digital asset legal assessment; enterprise IP portfolio registration; AML/CFT payment rail audit; litigation/dispute exposure mapping; whistleblower channel audit.": {
+    "ko": "월간 주기: 글로벌 헬스케어/라벨링 규제 차폐막 점검; 크로스보더 외환 및 디지털 자산 법적 평가; 전사 IP 포트폴리오 등록; AML/CFT 결제 레일 감사; 소송/분쟁 익스포저 매핑; 내부고발자 채널 감사.",
+    "ja": "月次ケイデンス: グローバル健康・表示規制シールド（防衛体制）の点検、国境を越えた為替（FX）およびデジタル資産取引の適法性評価、全社的IPポートフォリオの権利化・登録、AML/CFT（アンチマネーロンダリング／テロ資金供与対策）決済レール監査、訴訟・紛争エクスポージャーマッピング、内部通報チャネルの監査。"
+  },
+  "Exclusion Boundary: Cybersecurity firewalls/IAM belong to TEAM_IT; macro risk early warnings & OFAC screening belong to RISK_CENTER.": {
+    "ko": "제외 경계: 사이버 보안 방화벽/IAM은 TEAM_IT 관할이며, 거시적 리스크 조기 경보 및 OFAC 스크리닝은 RISK_CENTER 관할에 속함.",
+    "ja": "除外境界（スコープ外）: サイバーセキュリティファイアウォールおよびIAM（アイデンティティ・アクセス管理）はTEAM_ITの管轄であり、マクロリスク早期警戒およびOFAC（米国外国資産管理局）スクリーニングはRISK_CENTERの管轄に属する。"
+  },
+  "Mandate: Internal IT infrastructure, cloud servers (AWS/Firebase/Vercel), on-premise hardware nodes (64GB Mini PCs), cybersecurity, IAM access control, API key rotation, and runtime bug troubleshooting.": {
+    "ko": "핵심 책무: 사내 IT 인프라, 클라우드 서버(AWS/Firebase/Vercel), 온프레미스 하드웨어 노드(64GB Mini PC), 사이버 보안, IAM 접근 제어, API 키 로테이션, 런타임 버그 트러블슈팅.",
+    "ja": "所掌責務（マンデート）: 社内ITインフラストラクチャ、クラウドサーバー（AWS/Firebase/Vercel）、オンプレミスハードウェアノード（64GB Mini PC群）、サイバーセキュリティ、IAMアクセス制御、APIキーローテーション、ならびにランタイムバグのトラブルシューティング・障害対応。"
+  },
+  "Daily Cadence: Local Mini PC (Ollama) thermal & compute load check; frontend/backend runtime error log debugging; server firewall DDoS traffic cleanup; SSL certificate expiry tracking; DLP (Data Leakage Prevention) scan against public LLM leaks; gatekeeper access token audit.": {
+    "ko": "일간 주기: 로컬 Mini PC(Ollama) 발열 및 컴퓨팅 로드 점검; 프론트엔드/백엔드 런타임 에러 로그 디버깅; 서버 방화벽 DDoS 트래픽 차단·정리; SSL 인증서 만료 추적; 퍼블릭 LLM 데이터 유출 방지를 위한 DLP(데이터 손실 방지) 스캔; 게이트키퍼 액세스 토큰 감사.",
+    "ja": "日次ケイデンス: ローカルMini PC（Ollama）の熱管理およびコンピュート負荷監視、フロントエンド／バックエンドのランタイムエラーログのデバッグ解析、サーバーファイアウォールによるDDoSトラフィックの遮断・排除、SSL/TLS証明書有効期限トラッキング、パブリックLLM情報漏洩防止のためのDLP（データ漏洩防止）スキャン、ゲートキーパーアクセストークンの監査。"
+  },
+  "Weekly Cadence: Cloud IAM least-privilege authorization audit; API token & secret key rotation; hardware node stress testing; npm/Python dependency CVE vulnerability scan; sandbox backup restoration test; OWASP Top 10 penetration scan.": {
+    "ko": "주간 주기: 클라우드 IAM 최소 권한 원칙 인가 감사; API 토큰 및 시크릿 키 로테이션; 하드웨어 노드 스트레스 테스트; npm/Python 의존성 CVE 취약점 스캔; 샌드박스 백업 복구 테스트; OWASP Top 10 모의 침투 스캔.",
+    "ja": "週次ケイデンス: クラウドIAMの最小権限原則に基づく認可監査、APIトークンおよびシークレットキーのローテーション、ハードウェアノードのストレステスト実行、npm/Python依存関係におけるCVE脆弱性スキャン、サンドボックス環境でのバックアップリストア検証、OWASP Top 10に準拠したペネトレーションテスト・スキャン。"
+  },
+  "Monthly Cadence: Core software framework & package upgrades; multi-site domain & firebase.json routing cleanup; UI/UX component library standardization; Disaster Recovery (DR) 4-hour mock drill; IT hardware CapEx planning.": {
+    "ko": "월간 핵심 과업 주기(Monthly Cadence): 코어 소프트웨어 프레임워크 및 패키지 업그레이드; 멀티 사이트 도메인 및 firebase.json 라우팅 정리; UI/UX 컴포넌트 라이브러리 표준화; 재해 복구(DR) 4시간 모의 훈련; IT 하드웨어 자본지출(CapEx) 계획 수립.",
+    "ja": "月次サイクル（ケイデンス）：コアソフトウェアフレームワークおよびパッケージのアップグレード、マルチサイトドメインおよびfirebase.jsonルーティングの最適化・整理、UI/UXコンポーネントライブラリの標準化、ディザスタリカバリ（DR）4時間模擬訓練の実施、ITハードウェア設備投資（CapEx）計画策定。"
+  },
+  "Exclusion Boundary: Database schema/SQL/RAG indexing belong to DATA_CENTER; web scraping/storefront ops belong to WEB_CENTER; workflow automation/GAS/n8n belong to AUTO_CENTER.": {
+    "ko": "업무 제외 경계(Exclusion Boundary): 데이터베이스 스키마/SQL/RAG 인덱싱은 DATA_CENTER 소관; 웹 스크래핑/스토어프론트 운영은 WEB_CENTER 소관; 워크플로우 자동화/GAS/n8n은 AUTO_CENTER 소관.",
+    "ja": "管轄外（除外範囲）：データベーススキーマ／SQL／RAGインデックス構築はDATA_CENTER管轄、ウェブスクレイピング／ストアフロント運用はWEB_CENTER管轄、ワークフロー自動化／GAS／n8nはAUTO_CENTER管轄とする。"
+  },
+  "Mandate: Pure mathematical evaluation, quantitative modeling, feasibility studies, ROI/Break-Even Point (BEP) simulations, pricing elasticity, and post-mortem audits.": {
+    "ko": "핵심 책무(Mandate): 순수 수학적 평가, 정량적 모델링, 타당성 분석(Feasibility Studies), ROI/손익분기점(BEP) 시뮬레이션, 가격 탄력성 분석 및 사후 정밀 감사(Post-mortem Audits).",
+    "ja": "統括責務（マンデート）：純粋数学的評価、定量的モデリング、実現可能性調査（フィージビリティスタディ）、ROI／損益分岐点（BEP）シミュレーション、価格弾力性分析、および事後監査（ポストモータム）。"
+  },
+  "Standard Operations: Business model stress-testing against price drops; project-level BEP & unit-margin simulation; B2B vs. D2C LTV/CAC ratio modeling; lost-deal & system-downtime Root Cause Analysis (RCA); warehouse/automation economic ROI quantification.": {
+    "ko": "표준 운영 업무(Standard Operations): 가격 하락에 대비한 비즈니스 모델 스트레스 테스트; 프로젝트 단위 BEP 및 공헌이익(Unit Margin) 시뮬레이션; B2B 대 D2C LTV/CAC 비율 모델링; 수주 실패(Lost-deal) 및 시스템 다운타임에 대한 근본 원인 분석(RCA); 물류 창고/자동화 설비의 경제적 ROI 정량화.",
+    "ja": "標準業務（SOP）：価格下落耐性に関するビジネスモデルのストレステスト、プロジェクト単位のBEPおよびユニットマージンシミュレーション、B2B対D2CのLTV/CAC比率モデリング、失注案件およびシステムダウンタイムの根本原因分析（RCA）、倉庫・自動化投資に対する経済的ROIの定量化。"
+  },
+  "Mandate: End-to-end production and localization of visual, audio, and written creative assets based on briefs from TEAM_MKT or TEAM_SALES_OPR.": {
+    "ko": "핵심 책무(Mandate): TEAM_MKT 또는 TEAM_SALES_OPR의 기획 브리프를 기반으로 한 시각·청각·서면 크리에이티브 자산의 엔드투엔드(End-to-End) 제작 및 로컬라이제이션.",
+    "ja": "統括責務（マンデート）：TEAM_MKTまたはTEAM_SALES_OPRからのブリーフに基づく、ビジュアル、オーディオ、テキストクリエイティブアセットのエンドツーエンド制作およびローカライゼーション。"
+  },
+  "Standard Operations: Daily multi-outcome shoppable content rendering (up to 10 shorts/newsletters); AI avatar & visual asset generation (HeyGen/Canva/Adobe); high-fatigue ad creative refreshes; multilingual cultural localization & script translation; AIGC editorial quality control; raw media archive compression & Digital Asset Management (DAM).": {
+    "ko": "표준 운영 업무(Standard Operations): 일일 다중 성과 쇼퍼블(Shoppable) 콘텐츠 렌더링(쇼츠/뉴스레터 최대 10건); AI 아바타 및 비주얼 자산 생성(HeyGen/Canva/Adobe); 피로도 높은 광고 크리에이티브 교체(Refresh); 다국어 문화적 현지화 및 스크립트 번역; AIGC 편집 품질 관리(QC); 로우 미디어 아카이브 압축 및 디지털 자산 관리(DAM).",
+    "ja": "標準業務（SOP）：日次のOne Task, Multi Outcomes型ショッパブルコンテンツレンダリング（ショート動画／ニュースレター最大10本）、AIアバターおよびビジュアルアセット生成（HeyGen／Canva／Adobe）、高疲弊度広告クリエイティブのリフレッシュ、多言語カルチャライズおよびスクリプト翻訳、AIGCエディトリアル品質管理、生メディアアーカイブの圧縮およびデジタルアセット管理（DAM）。"
+  },
+  "Mandate: Capturing institutional knowledge, documenting Standard Operating Procedures (SOPs), and building scalable training curricula for Challengers and partners.": {
+    "ko": "핵심 책무(Mandate): 조직의 제도적 지식(Institutional Knowledge) 내재화, 표준운영절차(SOP) 문서화, 챌린저(Challengers) 및 파트너를 위한 확장 가능한 교육 커리큘럼 구축.",
+    "ja": "統括責務（マンデート）：組織知（インスティテューショナル・ナレッジ）の抽出・体系化、標準業務手順書（SOP）のドキュメント化、ならびにChallengersおよびパートナー向けの拡張性の高いトレーニングカリキュラムの構築。"
+  },
+  "Standard Operations: Weekly 5-minute Loom screen-share SOP updates; partner & Challenger onboarding playbooks; post-update revisions of Sales, SCM, and Marketing SOP manuals; interactive competency quizzes; internal wiki link & knowledge directory maintenance.": {
+    "ko": "표준 운영 업무(Standard Operations): 주간 5분 Loom 화면 공유 SOP 업데이트; 파트너 및 챌린저 온보딩 플레이북 제작; 영업, SCM, 마케팅 SOP 매뉴얼의 업데이트 후속 개정; 인터랙티브 역량 평가 퀴즈; 내부 위키 링크 및 지식 디렉토리 유지 관리.",
+    "ja": "標準業務（SOP）：週次の5分間Loom画面共有SOPアップデート、パートナーおよびChallenger向けオンボーディングプレイブックの策定、セールス・SCM・マーケティングSOPマニュアルの改訂・同期、インタラクティブな習熟度確認クイズの作成、社内Wikiリンクおよびナレッジディレクトリの保守管理。"
+  },
+  "Mandate: External community building, organic social media operations, influencer/KOL partnerships, and real-time social sentiment intelligence.": {
+    "ko": "핵심 책무(Mandate): 외부 커뮤니티 빌딩, 오가닉 소셜 미디어 운영, 인플루언서/KOL 파트너십 구축 및 실시간 소셜 센티먼트 인텔리전스 확보.",
+    "ja": "統括責務（マンデート）：外部コミュニティ形成、オーガニックソーシャルメディア運用、インフルエンサー／KOLパートナーシップ推進、およびリアルタイム・ソーシャルセンチメント・インテリジェンスの収集・分析。"
+  },
+  "Standard Operations: Multi-channel social publishing & scheduling (Instagram, YouTube, TikTok, LinkedIn, Discord, Telegram); comment & DM engagement; LLM sentiment parsing of brand mentions; KOL/influencer outreach & relationship management; community growth & viral trend monitoring.": {
+    "ko": "표준 운영 업무(Standard Operations): 멀티 채널 소셜 퍼블리싱 및 스케줄링(Instagram, YouTube, TikTok, LinkedIn, Discord, Telegram); 댓글 및 DM 인게이지먼트; 브랜드 언급에 대한 LLM 기반 감성 분석(Sentiment Parsing); KOL/인플루언서 아웃리치 및 관계 관리; 커뮤니티 성장률 및 바이럴 트렌드 모니터링.",
+    "ja": "標準業務（SOP）：マルチチャネルソーシャルパブリッシングおよびスケジューリング（Instagram、YouTube、TikTok、LinkedIn、Discord、Telegram）、コメント・DMエンゲージメント対応、ブランド言及に対するLLMセンチメント解析、KOL／インフルエンサーへのアウトリーチおよびリレーションシップマネジメント、コミュニティ成長率およびバイラルトレンドのモニタリング。"
+  },
+  "Mandate: Central data engineering, database administration, ETL pipeline integrity, master data hygiene, and Vector DB / RAG memory management.": {
+    "ko": "핵심 책무(Mandate): 중앙 데이터 엔지니어링, 데이터베이스 관리(DBA), ETL 파이프라인 무결성 확보, 마스터 데이터 정합성 관리(Hygiene), Vector DB / RAG 메모리 거버넌스.",
+    "ja": "統括責務（マンデート）：全社データエンジニアリングの統括、データベース管理、ETLパイプラインの整合性維持、マスターデータのクレンジング・ガバナンス、ならびにVector DB／RAGメモリの統合管理。"
+  },
+  "Standard Operations: Supabase/PostgreSQL read/write latency & schema tuning; automated ETL data injection & validation; CRM & master data deduplication/cleansing; weekly Vector DB re-indexing & Dify/NotebookLM knowledge resync; clearing transient RAG caches to prevent token bloat.": {
+    "ko": "표준 운영 업무(Standard Operations): Supabase/PostgreSQL 읽기/쓰기 레이턴시 및 스키마 튜닝; 자동화된 ETL 데이터 인젝션 및 유효성 검증; CRM 및 마스터 데이터 중복 제거/정제(Cleansing); 주간 Vector DB 재인덱싱 및 Dify/NotebookLM 지식 동기화; 토큰 비대화(Token Bloat) 방지를 위한 임시 RAG 캐시 소거.",
+    "ja": "標準業務（SOP）：Supabase／PostgreSQLの読み取り・書き込みレイテンシおよびスキーマチューニング、自動ETLデータインジェクションおよびバリデーション、CRM・マスターデータの重複排除およびクレンジング、週次Vector DBリインデックスおよびDify／NotebookLMナレッジ再同期、トークン肥大化を防止するためのトランジェントRAGキャッシュのパージ。"
+  },
+  "Mandate: Live external web browser execution, e-commerce marketplace storefront operations, programmatic web scraping, and search visibility engineering.": {
+    "ko": "핵심 책무(Mandate): 실시간 외부 웹 브라우저 실행, 이커머스 마켓플레이스 스토어프론트 운영, 프로그래머틱 웹 스크래핑 및 검색 가시성 엔지니어링(Search Visibility Engineering).",
+    "ja": "統括責務（マンデート）：実環境外部ウェブブラウザ実行、Eコマースマーケットプレイスのストアフロント運用、プログラマティック・ウェブスクレイピング、および検索ビジビリティ・エンジニアリング。"
+  },
+  "Standard Operations: Amazon, Shopee, and Coupang product listings & storefront ops; automated Browse AI / Apify scraping (competitor pricing, B2B distributor leads, trending keywords); technical SEO, AEO (AI Engine Optimization), and backlink health audits; landing page CRO & CTA link integrity verification.": {
+    "ko": "표준 운영 업무(Standard Operations): Amazon, Shopee, Coupang 제품 리스팅 및 스토어프론트 운영; Browse AI / Apify 기반 자동화 스크래핑(경쟁사 가격, B2B 유통사 리드, 트렌드 키워드); 테크니컬 SEO, AEO(AI 엔진 최적화) 및 백링크 건전성 감사; 랜딩 페이지 CRO(전환율 최적화) 및 CTA 링크 무결성 검증.",
+    "ja": "標準業務（SOP）：Amazon、Shopee、Coupangのプロダクトリスティングおよびストアフロント運用、Browse AI／Apifyを用いたスクレイピング自動化（競合価格、B2Bディストリビューターリード、トレンドキーワードの抽出）、テクニカルSEO、AEO（AI検索エンジン最適化）および被リンク健全性監査、ランディングページのCRO（コンバージョン率最適化）およびCTAリンク整合性検証。"
+  },
+  "Mandate: Proactive enterprise threat detection, early-warning telemetry, financial/credit/supply-chain stress defense, and Business Continuity Planning (BCP).": {
+    "ko": "핵심 책무(Mandate): 전사적 차원의 선제적 위협 탐지, 조기 경보 텔레메트리 구축, 재무·신용·공급망 스트레스 방어 및 사업연속성계획(BCP) 수립·가동.",
+    "ja": "マンデート: 先行的エンタープライズ脅威検知、早期警戒テレメトリー、財務・信用・サプライチェーンのストレス耐性防御、および事業継続計画（BCP）の策定・運用統括。"
+  },
+  "Standard Operations: Intra-day FX volatility alerts; B2B distributor credit-limit & default risk monitoring; global shipping route & port disruption early warnings; secondary/tertiary supplier redundancy verification; phishing & dark-web brand spoofing detection; global sanction list (OFAC) screening; crisis TF emergency playbooks.": {
+    "ko": "표준 운영(Standard Operations): 일중(Intra-day) FX 변동성 경보, B2B 유통사 여신 한도 및 디폴트 리스크 모니터링, 글로벌 해운 항로 및 항만 마비 조기 경보, 2차·3차 공급망 리던던시(대체 경로) 검증, 피싱 및 다크웹 브랜드 사칭 탐지, 글로벌 제재 목록(OFAC) 스크리닝, 위기대응 TF 비상 플레이북 실행.",
+    "ja": "標準運用業務: イントラデイ為替ボラティリティアラート、B2B販売代理店の与信枠およびデフォルトリスク監視、グローバル航路・港湾途絶の早期警戒、二次・三次サプライヤーの冗長性検証、フィッシングおよびダークウェブ上のブランド偽装検知、国際制裁リスト（OFAC）スクリーニング、危機対応タスクフォース（TF）緊急プレイブックの実行。"
+  },
+  "Mandate: Architecting, coding, and maintaining end-to-end automation pipelines, API/webhook bridges, and AI prompt engineering systems across *SC.": {
+    "ko": "핵심 책무(Mandate): *SC 전반의 엔드투엔드 자동화 파이프라인, API/웹훅 브리지, AI 프롬프트 엔지니어링 시스템의 아키텍처 설계, 개발 및 고도화 유지보수.",
+    "ja": "マンデート: *SC全域におけるエンドツーエンド自動化パイプライン、API/Webhookブリッジ、およびAIプロンプトエンジニアリングシステムのアーキテクチャ設計・実装・保守運用。"
+  },
+  "Standard Operations: Building GAS, n8n, Make, Zapier, and Python automation workflows; daily heartbeat monitoring & recovery of failed webhooks/triggers; weekly prompt-drift audits & system prompt calibration; monthly conversion of manual departmental SOPs into zero-touch automated code pipelines; cross-model AI API cost-to-performance optimization.": {
+    "ko": "표준 운영(Standard Operations): GAS, n8n, Make, Zapier 및 Python 기반 자동화 워크플로우 구축, 실패한 웹훅/트리거에 대한 일일 하트비트 모니터링 및 복구, 주간 프롬프트 드리프트 감사 및 시스템 프롬프트 캘리브레이션, 부서별 수작업 SOP의 무인(Zero-touch) 자동화 코드 파이프라인 월간 전환, 이기종 AI 모델 간 API 비용 대비 성능 최적화.",
+    "ja": "標準運用業務: GAS、n8n、Make、Zapier、Pythonを用いた自動化ワークフロー構築、失敗したWebhook/トリガーの日次ハートビート監視および自動復旧、週次プロンプトドリフト監査およびシステムプロンプトのキャリブレーション、月次の部門別手動SOPからゼロタッチ自動化コードパイプラインへの移行、マルチモデルAI APIの費用対効果（コストパフォーマンス）最適化。"
+  },
+  "Daily Pulse (Zero-Friction Execution): Automated telemetry checks, SLA enforcement (5-min lead response), safety-stock & cash-buffer alerts, content rendering, and webhook recovery.": {
+    "ko": "일일 펄스(무마찰 실행 체계): 자동화 텔레메트리 점검, SLA 집행(5분 리드 대응), 안전재고 및 현금 완충재(Cash-buffer) 경보, 콘텐츠 렌더링, 웹훅 장애 복구.",
+    "ja": "デイリーパルス（ゼロフリクション実行）: 自動テレメトリー検証、SLA厳格執行（5分以内のリード対応）、安全在庫およびキャッシュバッファー警戒アラート、コンテンツレンダリング、Webhook障害復旧。"
+  },
+  "Weekly Calibration (Optimization & Hygiene): RPF baseline updates, pipeline velocity triggers, creative refreshes, Vector DB resyncs, prompt drift audits, and freelancer quality scoring.": {
+    "ko": "주간 캘리브레이션(최적화 및 정합성 관리): RPF 베이스라인 업데이트, 파이프라인 속도 트리거 점검, 크리에이티브 에셋 리프레시, Vector DB 재동기화, 프롬프트 드리프트 감사, 프리랜서 품질 평가 스코어링.",
+    "ja": "ウィークリー・キャリブレーション（最適化・健全性維持）: RPFベースライン更新、パイプラインベロシティ・トリガー調整、クリエイティブリフレッシュ、Vector DB再同期、プロンプトドリフト監査、フリーランサー品質スコアリング。"
+  },
+  "Monthly Architecture (Strategic Realignment): End-to-end financial & landed-cost reconciliations, portfolio pruning (sunsetting), transfer pricing & IP audits, DR mock drills, and next-cycle OKR/budget allocation.": {
+    "ko": "월간 아키텍처(전략적 재정렬): 엔드투엔드 재무 및 양륙원가(Landed-cost) 정산, 포트폴리오 슬림화(선셋팅), 이전가격 및 IP 감사, 재해복구(DR) 모의 훈련, 차기 사이클 OKR 및 예산 배분.",
+    "ja": "マンスリー・アーキテクチャ（戦略的再整合）: エンドツーエンドの財務および着地原価（Landed Cost）照合、ポートフォリオプルーニング（事業サンセット／統廃合）、移転価格および知的財産（IP）監査、DR（災害復旧）模擬訓練、次期OKR策定および資本・予算配分。"
+  },
+  "Executive Head 1": {
+    "ko": "총괄 집행부 1 (Executive Head 1)",
+    "ja": "エグゼクティブヘッド 1"
+  },
+  "MOD_MGNT_PROJECTS (Mgnt Projects)": {
+    "ko": "MOD_MGNT_PROJECTS (프로젝트 경영 관리)"
+  },
+  "Macro project blueprints, cross-center workflow mapping, AI steering guardrails, and CEO Human-in-the-Loop (HITL) approval gates.": {
+    "ko": "매크로 프로젝트 청사진 수립, 센터 간 워크플로우 매핑, AI 거버넌스 가드레일 제어, CEO 휴먼인더루프(HITL) 승인 관문 총괄.",
+    "ja": "マクロプロジェクト設計図（ブループリント）、センター横断ワークフローマッピング、AIステアリング・ガードレール策定、およびCEO Human-in-the-Loop (HITL) 承認ゲート統制。"
+  },
+  "Does NOT execute departmental tasks; governs project architecture and approvals only.": {
+    "ko": "개별 부서의 단위 실무는 수행하지 않으며, 오직 프로젝트 아키텍처 거버넌스 및 최종 승인 권한만을 행사함.",
+    "ja": "各部門の個別タスクは実行せず、プロジェクト全体のアーキテクチャ設計および承認統制のみをガバナンスする。"
+  },
+  "Executive Head 2": {
+    "ko": "총괄 집행부 2 (Executive Head 2)",
+    "ja": "エグゼクティブヘッド 2"
+  },
+  "MOD_MONEY_CASHBOOK (Money)": {
+    "ko": "MOD_MONEY_CASHBOOK (자금 관리)"
+  },
+  "CEO cash-basis liquidity ledger: live bank balances, True Free Cash, Money-to-Get/Give queues, payment HOLD controls, and 30/60/90-day survival runway.": {
+    "ko": "CEO 직속 현금주의 유동성 원장: 실시간 은행 계좌 잔고, 순 잉여현금(True Free Cash), 미수/미지급금 큐 관리, 지급 보류(HOLD) 통제, 30/60/90일 생존 런웨이(Runway) 산출.",
+    "ja": "CEO直轄の現金主義流動性元帳: リアルタイム銀行残高、True Free Cash、入出金（回収／支払）待機キュー、支払保留（HOLD）統制、ならびに30日／60日／90日間の生存ランウェイ管理。"
+  },
+  "Ignores accrual accounting, depreciation, and tax filings (owned by TEAM_FINANCE).": {
+    "ko": "발생주의 회계, 감가상각 및 세무 신고는 일절 배제함 (해당 업무는 TEAM_FINANCE 소관).",
+    "ja": "発生主義会計、減価償却、税務申告等は管轄外とする（TEAM_FINANCEが所管）。"
+  },
+  "AI Center 1": {
+    "ko": "AI 센터 1 (AI Center 1)",
+    "ja": "AIセンター 1"
+  },
+  "CMD_CENTER (Command Center)": {
+    "ko": "CMD_CENTER (통합 지휘 본부)"
+  },
+  "Multi-department orchestration, cross-team conflict resolution, and executive synthesis combining 2+ Centers/Teams.": {
+    "ko": "다부서 오케스트레이션, 팀 간 이해관계 충돌 조정, 2개 이상의 센터/팀을 포괄하는 최고경영진 수준의 종합 의사결정.",
+    "ja": "複数部門のオーケストレーション、チーム間コンフリクトの調停、および2つ以上のセンター／チームを統合する経営意思決定（エグゼクティブ・シンセシス）。"
+  },
+  "Never route single-department tasks here.": {
+    "ko": "단일 부서 전용 실무 태스크는 본 센터로 절대 라우팅하지 말 것.",
+    "ja": "単一部門に閉じるタスクは、本センターへルーティングしないこと。"
+  },
+  "AI Center 2": {
+    "ko": "AI 센터 2 (AI Center 2)",
+    "ja": "AIセンター 2"
+  },
+  "ANALYSIS_CENTER (Analysis Center)": {
+    "ko": "ANALYSIS_CENTER (분석 센터)",
+    "ja": "ANALYSIS_CENTER（アナリシスセンター）"
+  },
+  "Quantitative modeling, project feasibility studies, ROI/BEP simulations, LTV/CAC math, pricing elasticity, and post-mortem audits.": {
+    "ko": "정량적 모델링, 사업 타당성 분석, ROI/BEP 시뮬레이션, LTV/CAC 수리적 분석, 가격 탄력성 및 사후 감사(Post-mortem audit).",
+    "ja": "定量的モデリング、プロジェクト事業性評価（フィージビリティスタディ）、ROI／BEP（損益分岐点）シミュレーション、LTV/CAC数理分析、価格弾力性分析、および事後検証（ポストモータム）監査。"
+  },
+  "Does NOT store raw data (DATA_CENTER) or manage bookkeeping (TEAM_FINANCE).": {
+    "ko": "원시 데이터(Raw data) 저장(DATA_CENTER) 및 회계/출납 관리(TEAM_FINANCE)는 수행하지 않음.",
+    "ja": "※ローデータ保管（DATA_CENTER）および財務会計・簿記管理（TEAM_FINANCE）は所管外。"
+  },
+  "MEDIA_CENTER (Media Center)": {
+    "ko": "MEDIA_CENTER (미디어 센터)",
+    "ja": "MEDIA_CENTER（メディアセンター）"
+  },
+  "Production & editing of creative assets: AI images, videos, 3D renders, promotional copywriting, localization/translation, and DAM asset formatting.": {
+    "ko": "크리에이티브 에셋 제작 및 편집: AI 생성 이미지, 비디오, 3D 렌더링, 프로모션 카피라이팅, 로컬라이제이션/번역 및 DAM 에셋 포맷팅.",
+    "ja": "クリエイティブアセットの制作・編集：AI画像、動画、3Dレンダリング、プロモーションコピーライティング、ローカライゼーション／翻訳、DAM（デジタルアセット管理）アセットフォーマット最適化。"
+  },
+  "Does NOT plan ad budgets/strategy (TEAM_MKT) or post to SNS feeds (COMM_CENTER).": {
+    "ko": "광고 예산/전략 수립(TEAM_MKT) 및 SNS 피드 게시(COMM_CENTER)는 수행하지 않음.",
+    "ja": "※広告予算・マーケティング戦略策定（TEAM_MKT）およびSNSフィード投稿（COMM_CENTER）は所管外。"
+  },
+  "LEARN_CENTER (Learning Center)": {
+    "ko": "LEARN_CENTER (러닝 센터)",
+    "ja": "LEARN_CENTER（ラーニングセンター）"
+  },
+  "Internal training curricula, Standard Operating Procedures (SOPs), Loom tutorial libraries, onboarding playbooks, and competency quizzes.": {
+    "ko": "사내 교육 커리큘럼, 표준운영절차(SOP), Loom 튜토리얼 라이브러리, 온보딩 플레이북 및 직무 역량 평가 퀴즈.",
+    "ja": "社内教育カリキュラム、標準作業手順書（SOP）、Loomチュートリアルライブラリ、オンボーディングプレイブック、およびコンピテンシー評価クイズ。"
+  },
+  "Does NOT handle hiring, payroll, or HR administration (TEAM_HR).": {
+    "ko": "채용, 급여 정산 및 일반 인사 행정(TEAM_HR)은 관할하지 않음.",
+    "ja": "※採用、給与計算、人事労務管理（TEAM_HR）は所管外。"
+  },
+  "COMM_CENTER (Community Center)": {
+    "ko": "COMM_CENTER (커뮤니티 센터)",
+    "ja": "COMM_CENTER（コミュニティセンター）"
+  },
+  "External social channels (Instagram, YouTube, TikTok, LinkedIn, Discord), post scheduling, comment/DM replies, KOL/influencer ops, and social sentiment.": {
+    "ko": "대외 소셜 채널(Instagram, YouTube, TikTok, LinkedIn, Discord), 포스팅 스케줄링, 댓글/DM 응대, KOL/인플루언서 오퍼레이션 및 소셜 센티먼트 분석.",
+    "ja": "外部ソーシャルチャネル（Instagram、YouTube、TikTok、LinkedIn、Discord）運用、投稿スケジューリング、コメント／DM対応、KOL・インフルエンサーリレーションズ、およびソーシャルセンチメント分析。"
+  },
+  "Excludes e-commerce marketplaces (WEB_CENTER) and paid ad strategy (TEAM_MKT).": {
+    "ko": "이커머스 마켓플레이스 운영(WEB_CENTER) 및 유료 광고 전략 수립(TEAM_MKT)은 제외됨.",
+    "ja": "※ECマーケットプレイス（WEB_CENTER）およびペイド広告戦略（TEAM_MKT）は対象外。"
+  },
+  "DATA_CENTER (Data Center)": {
+    "ko": "DATA_CENTER (데이터 센터)",
+    "ja": "DATA_CENTER（データセンター）"
+  },
+  "Database administration (Supabase/SQL/NoSQL), ETL pipelines, master data hygiene/deduplication, Vector DB/RAG indexing, and raw queries.": {
+    "ko": "데이터베이스 관리(Supabase/SQL/NoSQL), ETL 파이프라인, 마스터 데이터 정제/중복 제거, Vector DB/RAG 인덱싱 및 로우 쿼리(Raw queries) 처리.",
+    "ja": "データベース管理（Supabase／SQL／NoSQL）、ETLパイプライン、マスターデータのクレンジング／名寄せ・重複排除、ベクトルDB／RAGインデックス構築、および生クエリ実行。"
+  },
+  "Provides clean raw data only; does NOT run business ROI models (ANALYSIS_CENTER).": {
+    "ko": "정제된 원시 데이터만을 공급하며, 비즈니스 ROI 모델링(ANALYSIS_CENTER)은 수행하지 않음.",
+    "ja": "クレンジング済みローデータの供給に特化。ビジネスROIモデリング（ANALYSIS_CENTER）は所管外。"
+  },
+  "WEB_CENTER (Web Work Center)": {
+    "ko": "WEB_CENTER (웹 워크 센터)",
+    "ja": "WEB_CENTER（Webオペレーション統括センター）"
+  },
+  "Live external web execution: e-commerce marketplace ops (Amazon, Shopee, Coupang), competitor price scraping, web forms, and technical SEO/CRO.": {
+    "ko": "실시간 외부 웹 실행: 이커머스 마켓플레이스 운영(Amazon, Shopee, Coupang), 경쟁사 가격 스크래핑, 웹 폼 및 테크니컬 SEO/CRO.",
+    "ja": "外部Web環境におけるリアルタイム実行：ECマーケットプレイス運用（Amazon、Shopee、Coupang）、競合価格スクレイピング、Webフォーム処理、およびテクニカルSEO／CROの最適化。"
+  },
+  "Operates on external websites/marketplaces only; excludes internal DBs (DATA_CENTER).": {
+    "ko": "외부 웹사이트 및 마켓플레이스에 한하여 작동하며, 내부 DB(DATA_CENTER)는 엄격히 제외됨.",
+    "ja": "外部Webサイトおよびマーケットプレイス運用に限定。社内データベース（DATA_CENTER）は所掌外とする。"
+  },
+  "RISK_CENTER (Risk Management)": {
+    "ko": "RISK_CENTER (리스크 관리 센터)",
+    "ja": "RISK_CENTER（統合リスクマネジメントセンター）"
+  },
+  "Proactive threat detection, FX volatility alerts, client credit default warnings, supply chain disruption BCP, fraud/dark-web spoofing, and PR crisis protocols.": {
+    "ko": "선제적 위협 탐지, 외환(FX) 변동성 경보, 고객사 신용 부도 조기 경보, 공급망 교란 대응 BCP, 사기/다크웹 스푸핑 모니터링 및 대외 PR 위기관리 프로토콜.",
+    "ja": "プロアクティブな脅威検知、為替ボラティリティアラート、取引先信用リスク・デフォルト警告、サプライチェーン寸断BCP、不正・ダークウェブなりすまし監視、および広報（PR）クライシス対応プロトコル。"
+  },
+  "Focuses on preventative alerts & crisis protocols; routine legal sits in TEAM_RA.": {
+    "ko": "예방적 경보 및 위기관리 프로토콜에 집중하며, 통상적인 법무 업무는 TEAM_RA의 소관임.",
+    "ja": "予防的アラートおよび有事クライシスプロトコルに特化。定常的な法務業務はTEAM_RAが管掌。"
+  },
+  "AUTO_CENTER (Automation Center)": {
+    "ko": "AUTO_CENTER (자동화 센터)",
+    "ja": "AUTO_CENTER（自律自動化推進センター）"
+  },
+  "Designing, coding, and maintaining automated workflows (GAS, n8n, Make, Zapier, Python), webhook bridges, prompt engineering, and prompt drift audits.": {
+    "ko": "자동화 워크플로우(GAS, n8n, Make, Zapier, Python) 설계·코딩·유지보수, 웹훅 브릿지 구축, 프롬프트 엔지니어링 및 프롬프트 드리프트 감사.",
+    "ja": "自動化ワークフロー（GAS、n8n、Make、Zapier、Python）の設計・実装・保守、Webhookブリッジ構築、プロンプトエンジニアリング、およびプロンプトドリフト監査。"
+  },
+  "Builds the automation pipe; business rules inside the pipe belong to functional Teams.": {
+    "ko": "자동화 파이프라인 구축을 전담하며, 파이프라인 내부의 비즈니스 룰은 각 기능별 조직(Teams)의 소관임.",
+    "ja": "自動化パイプラインの構築に限定。パイプライン内部のビジネスルールは各機能チームが管掌。"
+  },
+  "Tier / Domain": {
+    "ko": "티어 / 도메인",
+    "ja": "階層／ドメイン（Tier / Domain）"
+  },
+  "Module / Center ID": {
+    "ko": "모듈 / 센터 ID",
+    "ja": "モジュール／センターID"
+  },
+  "Core Mandate (MECE Scope)": {
+    "ko": "핵심 책무 (MECE 범위)",
+    "ja": "主要管掌領域（MECEスコープ）"
+  },
+  "Strict Exclusion Boundary": {
+    "ko": "엄격한 배제 경계",
+    "ja": "厳格な適用除外境界"
+  },
+  "*SC : SISTAR Company": {
+    "ja": "*SC（SISTAR Company）"
+  },
+  "🔹 Team AI: Human Resources (ID: TEAM_HR)": {
+    "ja": "🔹 Team AI: 人事・組織開発（ID: TEAM_HR）"
+  },
+  "AI Center 3": {
+    "ja": "AIセンター 3"
+  },
+  "AI Center 4": {
+    "ja": "AIセンター 4"
+  },
+  "AI Center 5": {
+    "ja": "AIセンター 5"
+  },
+  "AI Center 6": {
+    "ja": "AIセンター 6"
+  },
+  "AI Center 7": {
+    "ja": "AIセンター 7"
   }
 };
