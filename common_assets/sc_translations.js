@@ -106031,7 +106031,8 @@ window.SC_TRANSLATIONS = {
     "ja": "エグゼクティブヘッド 1"
   },
   "MOD_MGNT_PROJECTS (Mgnt Projects)": {
-    "ko": "MOD_MGNT_PROJECTS (프로젝트 경영 관리)"
+    "ko": "MOD_MGNT_PROJECTS (프로젝트 경영 관리)",
+    "ja": "MOD_MGNT_PROJECTS (プロジェクト統括管理)"
   },
   "Macro project blueprints, cross-center workflow mapping, AI steering guardrails, and CEO Human-in-the-Loop (HITL) approval gates.": {
     "ko": "매크로 프로젝트 청사진 수립, 센터 간 워크플로우 매핑, AI 거버넌스 가드레일 제어, CEO 휴먼인더루프(HITL) 승인 관문 총괄.",
@@ -106046,7 +106047,8 @@ window.SC_TRANSLATIONS = {
     "ja": "エグゼクティブヘッド 2"
   },
   "MOD_MONEY_CASHBOOK (Money)": {
-    "ko": "MOD_MONEY_CASHBOOK (자금 관리)"
+    "ko": "MOD_MONEY_CASHBOOK (자금 관리)",
+    "ja": "MOD_MONEY_CASHBOOK (資金管理・出納)"
   },
   "CEO cash-basis liquidity ledger: live bank balances, True Free Cash, Money-to-Get/Give queues, payment HOLD controls, and 30/60/90-day survival runway.": {
     "ko": "CEO 직속 현금주의 유동성 원장: 실시간 은행 계좌 잔고, 순 잉여현금(True Free Cash), 미수/미지급금 큐 관리, 지급 보류(HOLD) 통제, 30/60/90일 생존 런웨이(Runway) 산출.",
@@ -106061,7 +106063,8 @@ window.SC_TRANSLATIONS = {
     "ja": "AIセンター 1"
   },
   "CMD_CENTER (Command Center)": {
-    "ko": "CMD_CENTER (통합 지휘 본부)"
+    "ko": "CMD_CENTER (통합 지휘 본부)",
+    "ja": "CMD_CENTER (統合司令センター)"
   },
   "Multi-department orchestration, cross-team conflict resolution, and executive synthesis combining 2+ Centers/Teams.": {
     "ko": "다부서 오케스트레이션, 팀 간 이해관계 충돌 조정, 2개 이상의 센터/팀을 포괄하는 최고경영진 수준의 종합 의사결정.",
@@ -106191,21 +106194,226 @@ window.SC_TRANSLATIONS = {
     "ja": "*SC（SISTAR Company）"
   },
   "🔹 Team AI: Human Resources (ID: TEAM_HR)": {
-    "ja": "🔹 Team AI: 人事・組織開発（ID: TEAM_HR）"
+    "ja": "🔹 Team AI: 人事・組織開発（ID: TEAM_HR）",
+    "ko": "🔹 팀 AI: 인적자원관리 (ID: TEAM_HR)"
   },
   "AI Center 3": {
-    "ja": "AIセンター 3"
+    "ja": "AIセンター 3",
+    "ko": "AI 센터 3"
   },
   "AI Center 4": {
-    "ja": "AIセンター 4"
+    "ja": "AIセンター 4",
+    "ko": "AI 센터 4"
   },
   "AI Center 5": {
-    "ja": "AIセンター 5"
+    "ja": "AIセンター 5",
+    "ko": "AI 센터 5"
   },
   "AI Center 6": {
-    "ja": "AIセンター 6"
+    "ja": "AIセンター 6",
+    "ko": "AI 센터 6"
   },
   "AI Center 7": {
-    "ja": "AIセンター 7"
+    "ja": "AIセンター 7",
+    "ko": "AI 센터 7"
+  },
+  "3. Media Center(콘텐츠·영상·디자인 제작)": {
+    "ko": "3. 미디어 센터",
+    "ja": "3. Media Center（コンテンツ・映像・デザイン制作）"
+  },
+  "*SC (Sistar Company) Organization & AI Centers Architecture": {
+    "ko": "*SC (SISTAR Company) 조직 편제 및 AI 센터 아키텍처",
+    "ja": "*SC (SISTAR Company) 組織体制およびAIセンター・アーキテクチャ"
+  },
+  "1. Organizational Hierarchy (조직 편제 구조)": {
+    "ko": "1. 조직 편제 구조 (Organizational Hierarchy)",
+    "ja": "1. 組織階層構造（組織編制体系）"
+  },
+  "2. Tier 1: Executive Control Modules (최상위 의사결정 관제탑)": {
+    "ko": "2. Tier 1: 최고 경영진 통제 모듈 (최상위 의사결정 관제탑)",
+    "ja": "2. Tier 1：エグゼクティブ・コントロール・モジュール（最高意思決定管制塔）"
+  },
+  "3. Tier 2: Command Center & 8 Functional Team AIs (사업 실행 조직)": {
+    "ko": "3. Tier 2: 커맨드 센터 및 8대 기능별 팀 AI (사업 실행 조직)",
+    "ja": "3. Tier 2：コマンドセンターおよび8つの機能別チームAI（事業執行組織）"
+  },
+  "4. Tier 3: Specialized AI Centers (전사 공통 전문 센터)": {
+    "ko": "4. Tier 3: 전문 AI 센터 (전사 공통 전문 센터)",
+    "ja": "4. Tier 3：特化型AIセンター（全社共通専門センター）"
+  },
+  "*SC operates as an AI-Native Venture Builder, structured into 3 Tiers: Executive Control Towers (Heads), a Central Command & Execution Hub (Center 1), and 8 Specialized Functional Centers (Centers 2–9).": {
+    "ko": "*SC는 총 3개 계층(3 Tiers)으로 구성된 AI-네이티브 벤처 빌더(AI-Native Venture Builder)로서, 최고 의사결정 관제탑(Heads), 중앙 지휘 및 실행 허브(Center 1), 그리고 8대 특화 기능 센터(Centers 2–9) 체제로 운용됩니다.",
+    "ja": "*SCはAIネイティブ・ベンチャービルダーとして機能し、エグゼクティブ・コントロールタワー（統轄本部）、中央司令・実行ハブ（Center 1）、および8つの特化型機能センター（Center 2〜9）の3層構造（3 Tiers）で構成されています。"
+  },
+  "• Sales & Opr.(영업·CRM·수주)": {
+    "ko": "• Sales & Opr. (영업·CRM·수주 집행)",
+    "ja": "• Sales & Opr.（営業・CRM・受注）"
+  },
+  "• Biz Dvmp.(신사업·파트너십)": {
+    "ko": "• Biz Dvmp. (신사업 개발·전략적 파트너십)",
+    "ja": "• Biz Dvmp.（新規事業開発・パートナーシップ）"
+  },
+  "• Marketing(브랜드·캠페인)": {
+    "ko": "• Marketing (브랜드 자산화·캠페인 드라이브)",
+    "ja": "• Marketing（ブランド戦略・マーケティングキャンペーン）"
+  },
+  "• SCM(구매·물류·통관)": {
+    "ko": "• SCM (조달·물류 최적화·통관 거버넌스)",
+    "ja": "• SCM（購買・物流・通関）"
+  },
+  "• Finance(회계·세무·결산)": {
+    "ko": "• Finance (재무회계·세무 전략·결산 통제)",
+    "ja": "• Finance（会計・税務・決算）"
+  },
+  "• HR(인재·성과·보상)": {
+    "ko": "• HR (핵심인재 확보·성과 평가·전략적 보상 체계)",
+    "ja": "• HR（人材・人事評価・報酬）"
+  },
+  "• RA & Legal(인허가·법무·지재권)": {
+    "ko": "• RA & Legal (글로벌 인허가·컴플라이언스·지식재산권 방어)",
+    "ja": "• RA & Legal（許認可・法務・知的財産権）"
+  },
+  "• IT(서버·보안·인프라)": {
+    "ko": "• IT (엔터프라이즈 서버·정보보안·코어 인프라)",
+    "ja": "• IT（サーバー・セキュリティ・インフラ）"
+  },
+  "2. Analysis Center(정량 분석·ROI 시뮬레이션)": {
+    "ko": "2. Analysis Center (정량적 데이터 분석·ROI 다이내믹 시뮬레이션)",
+    "ja": "2. Analysis Center（定量分析・ROIシミュレーション）"
+  },
+  "4. Learning Center(SOP 매뉴얼·교육 커리큘럼)": {
+    "ko": "4. Learning Center (엔터프라이즈 SOP 매뉴얼·역량 내재화 커리큘럼)",
+    "ja": "4. Learning Center（SOPマニュアル・教育カリキュラム）"
+  },
+  "5. Community Center(SNS·인플루언서·커뮤니티)": {
+    "ko": "5. Community Center (글로벌 SNS·인플루언서 연계·커뮤니티 생태계 구축)",
+    "ja": "5. Community Center（SNS・インフルエンサー・コミュニティ運用）"
+  },
+  "6. Data Center(DB·ETL·RAG 데이터 관리)": {
+    "ko": "6. Data Center (통합 DB·ETL 파이프라인·GraphRAG 엔터프라이즈 데이터 거버넌스)",
+    "ja": "6. Data Center（DB・ETL・RAGデータマネジメント）"
+  },
+  "7. Web Work Center(이커머스·웹 스크래핑·SEO)": {
+    "ko": "7. Web Work Center (크로스보더 이커머스·인텔리전스 웹 스크래핑·글로벌 SEO 최적화)",
+    "ja": "7. Web Work Center（Eコマース・ウェブスクレイピング・SEO）"
+  },
+  "8. Risk Center(위기 감지·환율·신용 방어)": {
+    "ko": "8. Risk Center (다차원 리스크 감지·환율 변동성 헤징·기업 신용 방어 체계)",
+    "ja": "8. Risk Center（危機検知・為替ヘッジ・信用防衛）"
+  },
+  "9. Automation Center(업무 자동화·AI 파이프라인)": {
+    "ko": "9. Automation Center (비즈니스 프로세스 자동화·엔드투엔드 AI 파이프라인)",
+    "ja": "9. Automation Center（業務自動化・AIパイプライン構築）"
+  },
+  "Mgnt Projects (MOD_MGNT_PROJECTS): Designs macro project blueprints, assigns workflows across AI Centers, enforces operational guardrails, and manages CEO approval gates (Human-in-the-Loop).": {
+    "ko": "Mgnt Projects (MOD_MGNT_PROJECTS): 거시적 프로젝트 청사진을 설계하고, 멀티 AI Center 간 워크플로우를 전략적으로 배분하며, 운영 가드레일을 강제 집행하고, CEO 승인 게이트(Human-in-the-Loop)를 총괄 통제합니다.",
+    "ja": "Mgnt Projects (MOD_MGNT_PROJECTS)：マクロプロジェクトのブループリントを設計し、各AIセンターへのワークフロー配分、運用のガードレール適用、ならびにCEO承認ゲート（Human-in-the-Loop）の統轄管理を実行。"
+  },
+  "Money (MOD_MONEY_CASHBOOK): Manages real-time cash liquidity (“CEO's Cashbook”), tracking actual bank balances, True Free Cash, receivables, payment hold controls, and 30/60/90-day survival runways.": {
+    "ko": "Money (MOD_MONEY_CASHBOOK): 실시간 유동성을 전략적으로 통제(\"CEO's Cashbook\")하며, 실제 은행 잔고, 진성 잉여현금(True Free Cash), 매출채권, 지출 집행 동결 승인권 및 30/60/90일 생존 런웨이(Runway)를 정밀 추적·관리합니다.",
+    "ja": "Money (MOD_MONEY_CASHBOOK)：リアルタイムのキャッシュ流動性を統括管理（「CEO's Cashbook」）し、実働銀行残高、True Free Cash（実質フリーキャッシュ）、売掛債権、支払留保コントロール、ならびに30/60/90日のサバイバル・ランウェイを追跡・制御。"
+  },
+  "Business Development (TEAM_DVMP): Leads pre-sales market entry, global distributor scouting, Joint Ventures (JV), and proprietary brand (ODM/OEM) structuring.": {
+    "ko": "Business Development (TEAM_DVMP): 프리세일즈 시장 침투, 글로벌 총판 스카우팅, 합작투자회사(JV) 설립, 자체 독점 브랜드(ODM/OEM) 아키텍처 설계를 주도합니다.",
+    "ja": "事業開発部門 (TEAM_DVMP)：プレセールス市場参入、グローバルディストリビューターの開拓・選定、合弁事業（JV）の組成、および独自ブランド（ODM/OEM）のストラクチャリングを統括。"
+  },
+  "Marketing (TEAM_MKT): Defines brand positioning, Go-To-Market (GTM) strategies, paid ad ROAS budgets, and commercial pitch decks.": {
+    "ko": "Marketing (TEAM_MKT): 브랜드 포지셔닝 체계화, Go-To-Market (GTM) 시장 진입 전략, 유료 광고 ROAS 최적화 예산 배분, 대외 투자·영업용 커머셜 피치덱을 총괄 기획합니다.",
+    "ja": "マーケティング部門 (TEAM_MKT)：ブランドポジショニング、Go-To-Market（GTM）戦略、ペイド広告ROAS予算配分、およびコマーシャルピッチデックの策定・定義を管掌。"
+  },
+  "Supply Chain Management (TEAM_SCM): Executes vendor procurement (PO), Rolling Purchasing Forecasts (RPF), cross-border customs clearance, inventory control, and 3PL logistics.": {
+    "ko": "Supply Chain Management (TEAM_SCM): 벤더 조달 발주(PO), 롤링 구매 예측(RPF), 국가 간(Cross-border) 통관 행정, 통합 재고 통제, 3PL 스마트 풀필먼트 물류를 전담 집행합니다.",
+    "ja": "サプライチェーンマネジメント部門 (TEAM_SCM)：ベンダー調達（PO）、ローリング購買予測（RPF）、越境通関業務、在庫統制、および3PL物流オペレーションを執行。"
+  },
+  "Finance (TEAM_FINANCE): Handles statutory accounting, tax/VAT compliance, international transfer pricing, invoice auditing, and P&L reporting.": {
+    "ko": "재무본부 (TEAM_FINANCE): 법정 회계, 세무 및 부가세 컴플라이언스, 글로벌 이전가격(Transfer Pricing), 송장 감사, 손익(P&L) 보고를 총괄 관할함.",
+    "ja": "財務・経理部門 (TEAM_FINANCE)：法定会計、税務/VATコンプライアンス、国際移転価格税制への対応、インボイス監査、および損益（P&L）報告を管轄。"
+  },
+  "Human Resources (TEAM_HR): Manages global fractional talent sourcing, TTP performance evaluations, algorithmic profit-sharing, and access governance.": {
+    "ko": "인사본부 (TEAM_HR): 글로벌 프랙셔널 탤런트(Fractional Talent) 소싱, TTP 성과 평가, 알고리즘 기반 이익 배분, 통합 접근 거버넌스를 전담 통제함.",
+    "ja": "人事部門 (TEAM_HR)：グローバル・フラクショナル人材のソーシング、TTPパフォーマンス評価、アルゴリズムに基づくプロフィットシェアリング、およびアクセスガバナンスを統括。"
+  },
+  "Regulatory Affairs & Legal (TEAM_RA): Secures global product certifications (FDA, CE, KC), trademarks/patents, contract drafting (NDA/MSA), and regulatory compliance.": {
+    "ko": "규제·법무본부 (TEAM_RA): 글로벌 제품 인허가(FDA, CE, KC) 획득, 상표 및 특허 관리, 전략 계약서(NDA/MSA) 입안, 법적 규제 준수를 완벽히 보증함.",
+    "ja": "薬事法務部門 (TEAM_RA)：グローバル製品認証（FDA、CE、KC）の取得、商標/特許の知財管理、契約書（NDA/MSA）起草、および各種規制コンプライアンスを担保。"
+  },
+  "IT Infrastructure (TEAM_IT): Maintains cloud servers, local hardware nodes, cybersecurity, access permissions (IAM), and system stability.": {
+    "ko": "IT 인프라본부 (TEAM_IT): 클라우드 서버 아키텍처, 로컬 하드웨어 노드, 사이버 보안, 접근 권한 관리(IAM), 엔터프라이즈 시스템 안정성을 유지·통제함.",
+    "ja": "ITインフラストラクチャ部門 (TEAM_IT)：クラウドサーバー、ローカルハードウェアノード、サイバーセキュリティ、アクセス権限管理（IAM）、およびシステムの高可用性・安定稼働を維持。"
+  },
+  "2. Analysis Center (ANALYSIS_CENTER): Performs quantitative feasibility studies, ROI/Break-Even Point (BEP) simulations, margin modeling, and post-mortem audits.": {
+    "ko": "2. 분석 센터 (ANALYSIS_CENTER): 정량적 타당성 검토(Feasibility Study), ROI 및 손익분기점(BEP) 시뮬레이션, 마진 모델링, 사후 성과 감사(Post-mortem Audit)를 수행함.",
+    "ja": "2. アナリシスセンター (ANALYSIS_CENTER)：定量的フィージビリティスタディ、ROI/損益分岐点（BEP）シミュレーション、マージンモデリング、および事後検証（ポストモーテム）監査を実行。"
+  },
+  "3. Media Center (MEDIA_CENTER): Produces and localizes visual, video, 3D, and written creative assets based on commercial briefs.": {
+    "ko": "3. 미디어 센터 (MEDIA_CENTER): 상업적 브리프에 기반하여 시각, 비디오, 3D, 텍스트 형태의 크리에이티브 에셋을 제작하고 글로벌 로컬라이제이션을 실행함.",
+    "ja": "3. メディアセンター (MEDIA_CENTER)：コマーシャルブリーフに基づき、ビジュアル、映像、3D、テキスト等の各種クリエイティブアセットの制作およびローカライズを管掌。"
+  },
+  "4. Learning Center (LEARN_CENTER): Captures institutional know-how into Standard Operating Procedures (SOPs), onboarding playbooks, and training curricula.": {
+    "ko": "4. 러닝 센터 (LEARN_CENTER): 기업의 핵심 제도적 노하우를 표준운영절차(SOP), 온보딩 플레이북, 체계적 교육 커리큘럼으로 정형화하여 내재화함.",
+    "ja": "4. ラーニングセンター (LEARN_CENTER)：組織的知見・ノウハウを標準作業手順書（SOP）、オンボーディングプレイブック、および研修カリキュラムへと体系化。"
+  },
+  "5. Community Center (COMM_CENTER): Manages external social channels (Instagram, YouTube, TikTok, Discord), influencer (KOL) partnerships, and brand sentiment.": {
+    "ko": "5. 커뮤니티 센터 (COMM_CENTER): 외부 소셜 채널(Instagram, YouTube, TikTok, Discord), 핵심 인플루언서(KOL) 파트너십, 글로벌 브랜드 센티먼트를 통합 관리함.",
+    "ja": "5. コミュニティセンター (COMM_CENTER)：外部ソーシャルチャネル（Instagram、YouTube、TikTok、Discord）、インフルエンサー（KOL）アライアンス、およびブランドセンチメントを統括・管理。"
+  },
+  "6. Data Center (DATA_CENTER): Governs enterprise databases (SQL/NoSQL), ETL data pipelines, master data hygiene, and Vector DB (RAG) memory indexing.": {
+    "ko": "6. 데이터 센터 (DATA_CENTER): 전사 엔터프라이즈 데이터베이스(SQL/NoSQL), ETL 데이터 파이프라인, 마스터 데이터 정합성, Vector DB (RAG) 메모리 인덱싱을 거버넌스함.",
+    "ja": "6. データセンター (DATA_CENTER)：エンタープライズデータベース（SQL/NoSQL）、ETLデータパイプライン、マスターデータのクレンジング・整合性管理、およびベクトルデータベース（RAG）のメモリインデックス化を統括。"
+  },
+  "7. Web Work Center (WEB_CENTER): Executes live web operations including global marketplace storefronts (Amazon, Shopee, Coupang), web scraping, and technical SEO/CRO.": {
+    "ko": "7. 웹 워크 센터 (WEB_CENTER): 글로벌 마켓플레이스 스토어프론트(Amazon, Shopee, Coupang) 운영, 웹 스크래핑, 테크니컬 SEO/CRO 등 실시간 웹 오퍼레이션을 전담 실행함.",
+    "ja": "7. ウェブワークセンター (WEB_CENTER)：グローバルマーケットプレイス（Amazon、Shopee、Coupang等）のストアフロント運用、Webスクレイピング、テクニカルSEO/CROを含むリアルタイムWebオペレーションを執行。"
+  },
+  "8. Risk Management Center (RISK_CENTER): Monitors proactive threats including FX volatility, client credit defaults, supply chain disruptions, and Business Continuity Planning (BCP).": {
+    "ko": "8. 리스크 관리 센터 (RISK_CENTER): 외환(FX) 변동성, 고객 신용 부도, 공급망 단절 리스크를 선제적으로 모니터링하고 사업 연속성 계획(BCP)을 통제함.",
+    "ja": "8. リスクマネジメントセンター (RISK_CENTER)：為替（FX）ボラティリティ、取引先の信用リスク/デフォルト、サプライチェーン寸断などの潜在的脅威のプロアクティブな監視、ならびに事業継続計画（BCP）を統制。"
+  },
+  "9. Automation Center (AUTO_CENTER): Builds and maintains end-to-end automation workflows (GAS, n8n, Make, Python), API bridges, and AI prompt engineering.": {
+    "ko": "9. 자동화 센터 (AUTO_CENTER): 엔드투엔드 자동화 워크플로우(GAS, n8n, Make, Python), API 브리지, AI 프롬프트 엔지니어링을 설계·구축 및 유지보수함.",
+    "ja": "9. オートメーションセンター (AUTO_CENTER)：E2Eの自動化ワークフロー（GAS、n8n、Make、Python）、APIブリッジ、およびAIプロンプトエンジニアリングの構築・保守を担当。"
+  },
+  "AI Center 8": {
+    "ko": "AI 센터 8",
+    "ja": "AIセンター 8"
+  },
+  "AI Center 9": {
+    "ko": "AI 센터 9",
+    "ja": "AIセンター 9"
+  },
+  "• Head 1: Mgnt Projects (전략·관제)": {
+    "ko": "• Head 1: 경영 프로젝트(전략·관제)",
+    "ja": "• Head 1: 経営プロジェクト（戦略・管制）"
+  },
+  "• Head 2: Money (현금·유동성 가계부)": {
+    "ko": "• Head 2: 재무 및 자금 운용(현금·유동성 가계부)",
+    "ja": "• Head 2: 資金統括（キャッシュ・流動性管理）"
+  },
+  "[AI Center 1] COMMAND CENTER": {
+    "ko": "[AI 센터 1] 커맨드 센터(COMMAND CENTER)",
+    "ja": "[AIセンター1] コマンドセンター"
+  },
+  "8 Functional Team AIs": {
+    "ko": "8대 기능 조직 특화 AI",
+    "ja": "8つの機能別チームAI"
+  },
+  "[AI Centers 2–9] SPECIALIZED CENTERS": {
+    "ko": "[AI 센터 2–9] 전문 특화 센터(SPECIALIZED CENTERS)",
+    "ja": "[AIセンター2〜9] 特化型専門センター"
+  },
+  "1. Command Center (CMD_CENTER): Orchestrates multi-department initiatives, aligns company-wide OKRs, and resolves cross-team bottlenecks.": {
+    "ko": "1. 커맨드 센터(CMD_CENTER): 다부서 연계 이니셔티브를 총괄 오케스트레이션하고, 전사 OKR을 유기적으로 정렬하며, 부서 간 병목 현상을 해결.",
+    "ja": "1. コマンドセンター（CMD_CENTER）：複数部門横断イニシアチブのオーケストレーション、全社OKRの整合性確立、およびチーム間ボトルネックの解消を牽引。"
+  },
+  "The *SC Universe:": {
+    "ko": "*SC Universe:",
+    "ja": "*SC Universe："
+  },
+  "Core Execution Engines:": {
+    "ko": "핵심 실행 엔진:",
+    "ja": "コア実行エンジン："
+  },
+  "*SC EXECUTIVE COCKPIT": {
+    "ja": "*SC エグゼクティブコックピット"
   }
 };
