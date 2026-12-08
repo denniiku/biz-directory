@@ -76297,16 +76297,19 @@ window.SC_TRANSLATIONS = {
     "ko": "24시간 미만"
   },
   "Legal Firewall": {
-    "ko": "법적 방화벽"
+    "ko": "법적 방화벽",
+    "ja": "リーガル・ファイアウォール"
   },
   "Product Category": {
-    "ko": "제품 카테고리"
+    "ko": "제품 카테고리",
+    "ja": "製品区分"
   },
   "SISMii Beauty": {
     "ko": "시스미 뷰티"
   },
   "Optical Telemetry": {
-    "ko": "광학 텔레메트리"
+    "ko": "광학 텔레메트리",
+    "ja": "光学テレメトリー"
   },
   "Biz Galaxy": {
     "ko": "비즈-갤럭시"
@@ -84186,7 +84189,8 @@ window.SC_TRANSLATIONS = {
     "ko": "부적합 시 조치"
   },
   "Moisture Content": {
-    "ko": "수분 함량(Moisture Content)"
+    "ko": "수분 함량(Moisture Content)",
+    "ja": "水分含有量"
   },
   "AOAC 930.15 Vacuum Oven": {
     "ko": "AOAC 930.15 진공 건조기법(Vacuum Oven)"
@@ -87486,7 +87490,8 @@ window.SC_TRANSLATIONS = {
     "ko": "*SC Biz-Hub 생태계 마진"
   },
   "Economic Advantage": {
-    "ko": "경제적 우위"
+    "ko": "경제적 우위",
+    "ja": "経済的優位性"
   },
   "Wholesale Arbitrage Sourcing": {
     "ko": "도매 아비트라지 소싱"
@@ -87567,1081 +87572,1404 @@ window.SC_TRANSLATIONS = {
     "ko": "모노그래프 BG-0101 • 핵심 앵커 엔터프라이즈 브레인 • 인지 운영 체제"
   },
   "*SC — SISTAR Mind Company: Autonomous Cognitive Nervous System & Enterprise Brain": {
-    "ko": "*SC — SISTAR Mind Company: 자율 인지 신경계 및 엔터프라이즈 브레인"
+    "ko": "*SC — SISTAR Mind Company: 자율 인지 신경계 및 엔터프라이즈 브레인",
+    "ja": "*SC — SISTAR Mind Company：自律型認知神経系およびエンタープライズ・ブレイン"
   },
   "SISTAR Mind Company functions as the autonomous central nervous system and enterprise intelligence infrastructure of the Signal Star Universe (*SC). Operating continuously across 24-hour cycles, it integrates overnight cross-border telemetry harvesting, dual-engine vector retrieval-augmented generation (RAG), and zero-friction Google Workspace AI ERP automation to maintain institutional market supremacy at fixed operational cost.": {
-    "ko": "SISTAR Mind Company는 Signal Star Universe(*SC)의 자율 중추신경계이자 엔터프라이즈 인텔리전스 인프라스트럭처로 기능합니다. 24시간 연속 사이클로 가동되며, 심야 크로스보더 텔레메트리 수집, 듀얼 엔진 벡터 검색 증강 생성(RAG), 무마찰(zero-friction) Google Workspace AI ERP 자동화를 통합하여 고정된 운영 비용으로 기관 차원의 시장 지배력을 유지합니다."
+    "ko": "SISTAR Mind Company는 Signal Star Universe(*SC)의 자율 중추신경계이자 엔터프라이즈 인텔리전스 인프라스트럭처로 기능합니다. 24시간 연속 사이클로 가동되며, 심야 크로스보더 텔레메트리 수집, 듀얼 엔진 벡터 검색 증강 생성(RAG), 무마찰(zero-friction) Google Workspace AI ERP 자동화를 통합하여 고정된 운영 비용으로 기관 차원의 시장 지배력을 유지합니다.",
+    "ja": "SISTAR Mind Companyは、Signal Star Universe（*SC）の自律型中枢神経系およびエンタープライズ・インテリジェンス基盤として機能します。24時間連続稼働サイクルの中で、夜間のクロスボーダー・テレメトリ収集、デュアルエンジン・ベクトル検索拡張生成（RAG）、そしてフリクションレスなGoogle Workspace AI ERP自動化を統合し、固定運用コストで機関投資家基準の市場優位性を堅持します。"
   },
   "Overnight Data Harvesting (10 PM - 8 AM)": {
-    "ko": "심야 데이터 하베스팅 (오후 10시 – 오전 8시)"
+    "ko": "심야 데이터 하베스팅 (오후 10시 – 오전 8시)",
+    "ja": "夜間データハーベスティング（22:00〜翌08:00）"
   },
   "Hallucination Rate via Citation Grounding": {
-    "ko": "인용 그라운딩 기반 환각률"
+    "ko": "인용 그라운딩 기반 환각률",
+    "ja": "出典グラウンディングによるハルシネーション率"
   },
   "Automated AI ERP on Google Workspace": {
-    "ko": "Google Workspace 기반 자동화 AI ERP"
+    "ko": "Google Workspace 기반 자동화 AI ERP",
+    "ja": "Google Workspace基盤の自律型AI ERP"
   },
   "Eliminated Legacy Enterprise SaaS Fees": {
-    "ko": "기존 엔터프라이즈 SaaS 비용 전면 제거"
+    "ko": "기존 엔터프라이즈 SaaS 비용 전면 제거",
+    "ja": "レガシー・エンタープライズSaaS費用の完全排除"
   },
   "CHAPTER 01 ARCHITECTURAL TAXONOMY & GENESIS": {
     "ko": "CHAPTER 01 아키텍처 분류 체계 및 형성사"
   },
   "1. The Cognitive Imperative: Beyond Newtonian Administrative Friction": {
-    "ko": "1. 인지적 지상과제: 뉴턴 역학적 행정 마찰을 넘어서"
+    "ko": "1. 인지적 지상과제: 뉴턴 역학적 행정 마찰을 넘어서",
+    "ja": "1. 認知的必然性：ニュートン力学的管理摩擦の超越"
   },
   "Traditional corporate structures suffer from acute cognitive degradation. Corporate memory is fragmented across disconnected inboxes, disparate spreadsheets, and siloed ERP software licenses that charge recurring per-seat fees without delivering proactive intelligence. When key personnel depart or cross-border trade variables fluctuate, institutional execution stalls.": {
-    "ko": "전통적 기업 구조는 극심한 인지 저하를 겪고 있습니다. 기업 기억은 파편화된 수신함, 제각각인 스프레드시트, 선제적 인텔리전스 제공 없이 사용자 계정당 반복 비용만 청구하는 사일로화된 ERP 소프트웨어 라이선스에 분절되어 있습니다. 핵심 인력이 이탈하거나 크로스보더 무역 변수가 요동칠 때 조직 차원의 실행력은 마비됩니다."
+    "ko": "전통적 기업 구조는 극심한 인지 저하를 겪고 있습니다. 기업 기억은 파편화된 수신함, 제각각인 스프레드시트, 선제적 인텔리전스 제공 없이 사용자 계정당 반복 비용만 청구하는 사일로화된 ERP 소프트웨어 라이선스에 분절되어 있습니다. 핵심 인력이 이탈하거나 크로스보더 무역 변수가 요동칠 때 조직 차원의 실행력은 마비됩니다.",
+    "ja": "従来の企業構造は深刻な認知的劣化（Cognitive Degradation）に苦しんでいます。企業メモリは分断された受信トレイ、散乱するスプレッドシート、そしてプロアクティブな知見をもたらすことなくアカウント単位のライセンス費用を請求し続けるサイロ化したERPの狭間で断片化されています。その結果、重要人材の離職やクロスボーダー貿易変数の変動に直面した際、組織の実行力は停滞を余儀なくされます。"
   },
   "SISTAR Mind Company was engineered under the constitutional principles of the *SC Master PRD to replace linear administrative bottlenecks with an entangled, continuous cognitive loop. Positioned as the foundational engine of Layer 4 (Ecosystem Arenas) in the Signal Star Universe, Mind Company transforms passive information into proactive operational maneuvers across all 8 international bases (Korea SCK, Indonesia SCI, Singapore SCS, USA SCU, Vietnam SCV, India SCIND, China SCC, Japan SCJ).": {
-    "ko": "SISTAR Mind Company는 선형적인 행정적 병목 현상을 얽힘 기반의 연속적 인지 루프로 대체하기 위해 *SC Master PRD의 헌법적 원칙에 따라 설계되었습니다. Signal Star Universe의 레이어 4(생태계 아레나) 핵심 엔진으로 자리잡은 Mind Company는 8대 글로벌 거점(한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ) 전반에서 수동적 정보를 선제적 운영 기동으로 전환합니다."
+    "ko": "SISTAR Mind Company는 선형적인 행정적 병목 현상을 얽힘 기반의 연속적 인지 루프로 대체하기 위해 *SC Master PRD의 헌법적 원칙에 따라 설계되었습니다. Signal Star Universe의 레이어 4(생태계 아레나) 핵심 엔진으로 자리잡은 Mind Company는 8대 글로벌 거점(한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ) 전반에서 수동적 정보를 선제적 운영 기동으로 전환합니다.",
+    "ja": "SISTAR Mind Companyは、線形的な管理ボトルネックを量子もつれ的かつ連続的な認知ループへと置換すべく、*SC Master PRDの基幹原則に則って設計されました。Signal Star Universeにおけるレイヤー4（Ecosystem Arenas）の基盤エンジンとして位置づけられるMind Companyは、世界8大拠点（韓国SCK、インドネシアSCI、シンガポールSCS、米国SCU、ベトナムSCV、インドSCIND、中国SCC、日本SCJ）にわたり、受動的情報をプロアクティブな戦略的機動オペレーションへと昇華させます。"
   },
   "Fragmented Human Overhead": {
-    "ko": "파편화된 인적 오버헤드"
+    "ko": "파편화된 인적 오버헤드",
+    "ja": "断片化された人的オーバーヘッド"
   },
   "Relies on manual data entry, disconnected third-party ERP suites, subjective human reporting, and 14-day lag times in supply chain intelligence. Administrative expenses scale linearly with revenue, eroding gross margins.": {
-    "ko": "수작업 데이터 입력, 단절된 서드파티 ERP 스위트, 주관적 인적 보고, 공급망 인텔리전스의 14일 지연에 의존합니다. 관리 비용이 매출과 선형적으로 비례 증가하여 매출총이익을 잠식합니다."
+    "ko": "수작업 데이터 입력, 단절된 서드파티 ERP 스위트, 주관적 인적 보고, 공급망 인텔리전스의 14일 지연에 의존합니다. 관리 비용이 매출과 선형적으로 비례 증가하여 매출총이익을 잠식합니다.",
+    "ja": "手動のデータ入力、分断されたサードパーティ製ERPスイート、主観的な人的報告、および14日間のサプライチェーン・インテリジェンスの遅延に依存。管理費が売上に比例して線形増大し、売上総利益を侵食する構造。"
   },
   "Autonomous Multi-Agent Loop": {
-    "ko": "자율 멀티 에이전트 루프"
+    "ko": "자율 멀티 에이전트 루프",
+    "ja": "自律型マルチエージェント・ループ"
   },
   "Continuous overnight scraping, pgvector neural embedding, automated accounting reconciliations on Google Workspace, and real-time CCTV inventory tracking. Near-zero marginal cost per new transaction vector.": {
-    "ko": "지속적인 심야 스크래핑, pgvector 신경망 임베딩, Google Workspace 기반 자동 회계 대사 및 실시간 CCTV 재고 추적. 신규 트랜잭션 벡터당 한계비용 제로(0) 수렴."
+    "ko": "지속적인 심야 스크래핑, pgvector 신경망 임베딩, Google Workspace 기반 자동 회계 대사 및 실시간 CCTV 재고 추적. 신규 트랜잭션 벡터당 한계비용 제로(0) 수렴.",
+    "ja": "夜間の継続的スクレイピング、pgvectorによるニューラル埋め込み、Google Workspace上での自動会計照合、およびCCTVによるリアルタイム在庫追跡。新規トランザクション・ベクトルあたりの限界費用をほぼゼロに抑制。"
   },
   "CHAPTER 02 TELEMETRY INGESTION PIPELINE": {
     "ko": "CHAPTER 02 텔레메트리 수집 파이프라인"
   },
   "2. The Overnight Data Factory (10:00 PM – 8:00 AM)": {
-    "ko": "2. 심야 데이터 팩토리 (오후 10:00 – 오전 8:00)"
+    "ko": "2. 심야 데이터 팩토리 (오후 10:00 – 오전 8:00)",
+    "ja": "2. オーバーナイト・データファクトリー（22:00～8:00）"
   },
   "Between 22:00 and 08:00 local operational windows, when human personnel are offline, the SISTAR Mind Company Overnight Data Factory activates an array of headless Playwright and Apify micro-crawlers. These distributed agents systematically monitor global commodity price feeds, raw botanical pricing in Southeast Asia, competitor SKU shifts on Shopee and Tokopedia, HS-code duty updates, and regulatory filings from national veterinary and food safety bodies.": {
-    "ko": "인적 자원이 오프라인 상태인 현지 운영 시간 22:00부터 08:00 사이에 SISTAR Mind Company 심야 데이터 팩토리는 일련의 헤드리스 Playwright 및 Apify 마이크로 크롤러 어레이를 가동합니다. 이 분산형 에이전트들은 글로벌 원자재 가격 피드, 동남아시아 천연 식물 원료 가격, Shopee 및 Tokopedia의 경쟁사 SKU 변동, HS코드 관세 개정 사항, 각국 수의·식품 안전 당국의 규제 제출 문서를 체계적으로 모니터링합니다."
+    "ko": "인적 자원이 오프라인 상태인 현지 운영 시간 22:00부터 08:00 사이에 SISTAR Mind Company 심야 데이터 팩토리는 일련의 헤드리스 Playwright 및 Apify 마이크로 크롤러 어레이를 가동합니다. 이 분산형 에이전트들은 글로벌 원자재 가격 피드, 동남아시아 천연 식물 원료 가격, Shopee 및 Tokopedia의 경쟁사 SKU 변동, HS코드 관세 개정 사항, 각국 수의·식품 안전 당국의 규제 제출 문서를 체계적으로 모니터링합니다.",
+    "ja": "現地オペレーション時間帯の22:00から08:00にかけて、人的リソースがオフラインとなる夜間ウィンドウにおいて、SISTAR Mind Companyの「Overnight Data Factory」はヘッドレスPlaywrightおよびApifyマイクロクローラーの分散アレイを起動します。これらの自律分散エージェントは、グローバルコモディティ価格フィード、東南アジアにおける植物性原材料相場、ShopeeおよびTokopedia上の競合SKU動態、HSコード関税改定情報、ならびに各国の動物用医薬品・食品安全規制機関への届出データを体系的かつ網羅的に監視・収集します。"
   },
   "Raw unstructured payloads are sanitized, schema-validated, and cross-referenced with internal Google Drive repositories and Keep memos. This telemetry is immediately normalized into structured JSONL artifacts before being forwarded to the semantic embedding engine.": {
-    "ko": "비정형 원시 페이로드는 정제 및 스키마 검증을 거쳐 내부 Google Drive 저장소 및 Keep 메모와 교차 대조됩니다. 이 텔레메트리는 시맨틱 임베딩 엔진으로 전송되기 직전 구조화된 JSONL 아티팩트로 즉각 정규화됩니다."
+    "ko": "비정형 원시 페이로드는 정제 및 스키마 검증을 거쳐 내부 Google Drive 저장소 및 Keep 메모와 교차 대조됩니다. 이 텔레메트리는 시맨틱 임베딩 엔진으로 전송되기 직전 구조화된 JSONL 아티팩트로 즉각 정규화됩니다.",
+    "ja": "収集された未加工の非構造化ペイロードは、サニタイズ処理およびスキーマ検証を経て、社内Google DriveリポジトリやKeepメモと相互照合されます。このテレメトリーデータは即座に構造化JSONLアーティファクトへと正規化された後、セマンティック埋め込みエンジンへとフォワードされます。"
   },
   "CHAPTER 03 MATHEMATICAL FORMALISM": {
     "ko": "CHAPTER 03 수학적 정식화"
   },
   "3. Mathematical Formalism of Cognitive Information Entropy & Retrieval Accuracy": {
-    "ko": "3. 인지 정보 엔트로피 및 검색 정확도의 수학적 정식화"
+    "ko": "3. 인지 정보 엔트로피 및 검색 정확도의 수학적 정식화",
+    "ja": "3. 認知情報エントロピーおよび検索精度の数学的定式化"
   },
   "To guarantee that automated decisioning remains free of LLM hallucinations, SISTAR Mind Company enforces strict dual-engine vector boundary constraints. A retrieval query $q$ is executed across high-dimensional vector space using cosine distance thresholds weighted by recency decay functions and source credibility scores.": {
-    "ko": "자동화된 의사결정에서 LLM의 환각을 원천 배제하기 위해, SISTAR Mind Company는 엄격한 듀얼 엔진 벡터 경계 제약을 강제합니다. 검색 쿼리 $q$는 최신성 감쇠 함수와 소스 신뢰도 점수로 가중된 코사인 거리 임계값을 사용하여 고차원 벡터 공간에서 실행됩니다."
+    "ko": "자동화된 의사결정에서 LLM의 환각을 원천 배제하기 위해, SISTAR Mind Company는 엄격한 듀얼 엔진 벡터 경계 제약을 강제합니다. 검색 쿼리 $q$는 최신성 감쇠 함수와 소스 신뢰도 점수로 가중된 코사인 거리 임계값을 사용하여 고차원 벡터 공간에서 실행됩니다.",
+    "ja": "自動的意思決定におけるLLMハルシネーション（幻覚）を完全に排除するため、SISTAR Mind Companyは厳格なデュアルエンジン・ベクトル境界制約を課しています。検索クエリ $q$ は、時間減衰関数（Recency Decay）およびソース信頼性スコアによって重み付けされたコサイン距離閾値に基づき、高次元ベクトル空間上で実行されます。"
   },
   "Where $\\mathbf{v}_q$ is the query embedding vector, $\\mathbf{v}_{d_i}$ is the stored document vector in Supabase pgvector, $\\Delta t_i$ represents elapsed time since verified data collection in hours, and $\\sigma_{\\text{audit}}(s_i)$ is the deterministic provenance rating of source $s_i \\in \\{1688, \\text{Customs}, \\text{Internal ERP}\\}$. Only documents with $C(q, D_i) \\ge 0.885$ are admitted into prompt assembly, eliminating speculative hallucinations.": {
-    "ko": "여기서 $\\mathbf{v}_q$는 쿼리 임베딩 벡터, $\\mathbf{v}_{d_i}$는 Supabase pgvector에 저장된 문서 벡터, $\\Delta t_i$는 검증된 데이터 수집 이후 경과 시간(단위: 시간), $\\sigma_{\\text{audit}}(s_i)$는 출처 $s_i \\in \\{1688, \\text{Customs}, \\text{Internal ERP}\\}$에 대한 결정론적 기원 평가 등급입니다. $C(q, D_i) \\ge 0.885$를 만족하는 문서만이 프롬프트 어셈블리에 인입되어 추측성 환각을 원천 차단합니다."
+    "ko": "여기서 $\\mathbf{v}_q$는 쿼리 임베딩 벡터, $\\mathbf{v}_{d_i}$는 Supabase pgvector에 저장된 문서 벡터, $\\Delta t_i$는 검증된 데이터 수집 이후 경과 시간(단위: 시간), $\\sigma_{\\text{audit}}(s_i)$는 출처 $s_i \\in \\{1688, \\text{Customs}, \\text{Internal ERP}\\}$에 대한 결정론적 기원 평가 등급입니다. $C(q, D_i) \\ge 0.885$를 만족하는 문서만이 프롬프트 어셈블리에 인입되어 추측성 환각을 원천 차단합니다.",
+    "ja": "ここで $\\mathbf{v}_q$ はクエリ埋め込みベクトル、$\\mathbf{v}_{d_i}$ はSupabase pgvector内に格納されたドキュメントベクトル、$\\Delta t_i$ は検証済みデータ収集からの経過時間（時間単位）、$\\sigma_{\\text{audit}}(s_i)$ はソース $s_i \\in \\{1688, \\text{Customs}, \\text{Internal ERP}\\}$ の決定論的プロベナンス（出所）評価を表します。$C(q, D_i) \\ge 0.885$ を満たすドキュメントのみがプロンプト構築への採用を許可され、思弁的なハルシネーションを根絶します。"
   },
   "CHAPTER 04 AI ERP & PHYSICAL VISION INTEGRATION": {
     "ko": "CHAPTER 04 AI ERP 및 피지컬 비전 통합"
   },
   "4. 8-Department Google Workspace AI ERP & CCTV Vision Stock Opname": {
-    "ko": "4. 8대 핵심 부서 Google Workspace AI ERP 및 CCTV 비전 재고실사(Stock Opname)"
+    "ko": "4. 8대 핵심 부서 Google Workspace AI ERP 및 CCTV 비전 재고실사(Stock Opname)",
+    "ja": "4. 8部門横断Google Workspace AI ERPおよびCCTVビジョンによる実地棚卸（Stock Opname）"
   },
   "Instead of saddling operational affiliates with expensive licenses for legacy ERP platforms, SISTAR Mind Company natively architects its ERP on Google Workspace (Sheets, Docs, Drive, BigQuery, AppSheet) augmented by Gemini 1.5 Pro and Flash agents.": {
-    "ko": "운영 계열사에 레거시 ERP 플랫폼의 막대한 라이선스 비용을 전가하는 대신, SISTAR Mind Company는 Gemini 1.5 Pro 및 Flash 에이전트를 통해 고도화된 Google Workspace(Sheets, Docs, Drive, BigQuery, AppSheet) 기반의 네이티브 ERP 아키텍처를 직접 구축했습니다."
+    "ko": "운영 계열사에 레거시 ERP 플랫폼의 막대한 라이선스 비용을 전가하는 대신, SISTAR Mind Company는 Gemini 1.5 Pro 및 Flash 에이전트를 통해 고도화된 Google Workspace(Sheets, Docs, Drive, BigQuery, AppSheet) 기반의 네이티브 ERP 아키텍처를 직접 구축했습니다.",
+    "ja": "SISTAR Mind Companyは、事業子会社にレガシーERPプラットフォームの高額なライセンス負担を課すことなく、Gemini 1.5 ProおよびFlashエージェントによって機能拡張されたGoogle Workspace（Sheets、Docs、Drive、BigQuery、AppSheet）上にネイティブERPアーキテクチャを構築しています。"
   },
   "Warehousing operations across our manufacturing nodes integrate high-resolution CCTV camera streams connected to Gemini Vision AI. The visual system performs automated Stock Opname (physical inventory counting), auditing pallet stacks, raw material super-sacks, and retail sachet boxes with automated discrepancy alerting.": {
-    "ko": "당사 제조 거점 전반의 물류·창고 운영은 Gemini Vision AI와 연동된 고해상도 CCTV 스트림을 통합하여 관리됩니다. 해당 비전 시스템은 파렛트 적재물, 원자재 톤백(super-sacks), 소포장 샤셰(sachet) 박스를 정밀 감사하여 자동 오차 알림과 함께 재고실사(Stock Opname)를 완전 자동화합니다."
+    "ko": "당사 제조 거점 전반의 물류·창고 운영은 Gemini Vision AI와 연동된 고해상도 CCTV 스트림을 통합하여 관리됩니다. 해당 비전 시스템은 파렛트 적재물, 원자재 톤백(super-sacks), 소포장 샤셰(sachet) 박스를 정밀 감사하여 자동 오차 알림과 함께 재고실사(Stock Opname)를 완전 자동화합니다.",
+    "ja": "当社の製造拠点全域にわたる倉庫オペレーションでは、Gemini Vision AIと連携した高解像度CCTVカメラストリームを統合しています。この画像認識システムは、パレットの積載状況、原材料フレコンバッグ（スーパーサック）、市販用個包装サシェボックスの自動実地棚卸（Stock Opname）を自律的に実行し、実在庫差異をリアルタイムで検知・アラート発報します。"
   },
   "Primary AI Agent Role": {
-    "ko": "핵심 AI 에이전트 역할"
+    "ko": "핵심 AI 에이전트 역할",
+    "ja": "主幹AIエージェントの統括機能"
   },
   "Underlying Stack": {
-    "ko": "기반 기술 스택"
+    "ko": "기반 기술 스택",
+    "ja": "基盤技術スタック"
   },
   "Operational Outcome": {
-    "ko": "운영 성과"
+    "ko": "운영 성과",
+    "ja": "運用成果"
   },
   "Finance & VAT": {
-    "ko": "재무 및 부가가치세(VAT)"
+    "ko": "재무 및 부가가치세(VAT)",
+    "ja": "財務・付加価値税（VAT）"
   },
   "Automated ledger balance, e-Tax invoice reconciliation, 70/30 split audit": {
-    "ko": "원장 잔액 자동 대사, 전자세금계산서 정산, 70/30 배분 감사"
+    "ko": "원장 잔액 자동 대사, 전자세금계산서 정산, 70/30 배분 감사",
+    "ja": "元帳残高の自動照合、電子税務インボイス消込、70/30スプリット監査"
   },
   "Zero-delay month-end closing; automated tax filings": {
-    "ko": "월말 결산 지연 제로화; 세무 신고 완전 자동화"
+    "ko": "월말 결산 지연 제로화; 세무 신고 완전 자동화",
+    "ja": "月次決算の遅延ゼロ化、税務申告の完全自動化"
   },
   "Human Resources": {
-    "ko": "인사(HR)"
+    "ko": "인사(HR)",
+    "ja": "人事・労務（HR）"
   },
   "25th monthly payroll calculations, performance index score, leave tracking": {
-    "ko": "매월 25일 급여 자동 산출, KPI 성과 지표 평정, 휴가 트래킹"
+    "ko": "매월 25일 급여 자동 산출, KPI 성과 지표 평정, 휴가 트래킹",
+    "ja": "毎月25日の給与計算処理、業績評価インデックススコア算定、有給・休暇トラッキング"
   },
   "Zero payroll discrepancies across 8 international bases": {
-    "ko": "8개 글로벌 거점 전역 급여 산정 오차율 0% 달성"
+    "ko": "8개 글로벌 거점 전역 급여 산정 오차율 0% 달성",
+    "ja": "海外8拠点における給与計算差異ゼロ（整合率100%）"
   },
   "Sales & CRM": {
-    "ko": "영업 및 CRM"
+    "ko": "영업 및 CRM",
+    "ja": "営業・CRM"
   },
   "Lead intake, wholesale quotation generation, deal velocity tracking": {
-    "ko": "인바운드 리드 수임, 도매 견적 자동 산출, 딜 체결 속도 추적"
+    "ko": "인바운드 리드 수임, 도매 견적 자동 산출, 딜 체결 속도 추적",
+    "ja": "リードインテーク、ホールセール見積書自動生成、ディールベロシティ（商談進捗速度）トラッキング"
   },
   "Under 3-minute turnaround for complex B2B export quotes": {
-    "ko": "복합 B2B 수출 견적 리드타임 3분 이내로 단축"
+    "ko": "복합 B2B 수출 견적 리드타임 3분 이내로 단축",
+    "ja": "複雑なB2B輸出見積のターンアラウンドを3分未満に短縮"
   },
   "Warehouse & Logistics": {
-    "ko": "창고 및 물류"
+    "ko": "창고 및 물류",
+    "ja": "倉庫管理・ロジスティクス"
   },
   "CCTV automated pallet counting, box sachet volume tracking": {
-    "ko": "CCTV 기반 파렛트 자동 계수, 샤셰 박스 볼륨 추적"
+    "ko": "CCTV 기반 파렛트 자동 계수, 샤셰 박스 볼륨 추적",
+    "ja": "CCTVを活用したパレット自動カウント、外箱・分包サシェ容積トラッキング"
   },
   "Stock Opname completed in 4 minutes without manual tallying": {
-    "ko": "수기 계수 없는 4분 초고속 재고실사(Stock Opname) 완료"
+    "ko": "수기 계수 없는 4분 초고속 재고실사(Stock Opname) 완료",
+    "ja": "手作業の集計を完全排除し、実地棚卸（Stock Opname）を4分間で完了"
   },
   "Regulatory Affairs": {
-    "ko": "규제 대응 및 인허가(RA)"
+    "ko": "규제 대응 및 인허가(RA)",
+    "ja": "薬事・規制対応（レギュラトリーアフェアーズ）"
   },
   "BPOM, FDA, and MAFF dossier preparation & compliance cross-checking": {
-    "ko": "BPOM, FDA 및 일본 농림수산성(MAFF) 제출 서류 작성 및 규제 준수 교차 검증"
+    "ko": "BPOM, FDA 및 일본 농림수산성(MAFF) 제출 서류 작성 및 규제 준수 교차 검증",
+    "ja": "BPOM、FDA、MAFF提出用ドシエの作成およびコンプライアンス・クロスチェック"
   },
   "100% compliant export dossiers ready for submission": {
-    "ko": "규제 적합성 100% 충족 및 즉시 제출 가능한 수출 인허가 서류 완제"
+    "ko": "규제 적합성 100% 충족 및 즉시 제출 가능한 수출 인허가 서류 완제",
+    "ja": "規制要件を100%充足した即時申請可能な輸出用ドシエ"
   },
   "CHAPTER 05 DUAL-RETURN REVENUE MODEL": {
     "ko": "CHAPTER 05 DUAL-RETURN 수익 모델"
   },
   "5. Dual-Return SaaS & MCP Agent API Monetization": {
-    "ko": "5. 듀얼 리턴 SaaS 및 MCP 에이전트 API 모네타이제이션"
+    "ko": "5. 듀얼 리턴 SaaS 및 MCP 에이전트 API 모네타이제이션",
+    "ja": "5. デュアルリターンSaaSおよびMCPエージェントAPIマネタイゼーション"
   },
   "SISTAR Mind Company does not merely function as a corporate cost-center. It executes a dual-return capitalization model: internal cost elimination paired with external high-margin enterprise monetization.": {
-    "ko": "SISTAR Mind Company는 단순한 사내 비용 부서(Cost-Center)에 머물지 않습니다. 내부 운영 비용 절감과 대외 고마진 엔터프라이즈 모네타이제이션을 결합한 듀얼 리턴(Dual-Return) 자본화 모델을 단행합니다."
+    "ko": "SISTAR Mind Company는 단순한 사내 비용 부서(Cost-Center)에 머물지 않습니다. 내부 운영 비용 절감과 대외 고마진 엔터프라이즈 모네타이제이션을 결합한 듀얼 리턴(Dual-Return) 자본화 모델을 단행합니다.",
+    "ja": "SISTAR Mind Companyは単なる社内コストセンターにとどまりません。内部コストの徹底的な削減と、外部向け高粗利エンタープライズ収益化を両輪とする「デュアルリターン資本化モデル」を実行しています。"
   },
   "Externally, Mind Company packages its proven AI ERP frameworks, custom enterprise RAG pipelines, and specialized Model Context Protocol (MCP) servers as enterprise SaaS offerings for international trade consortiums and manufacturing enterprises seeking automated cognitive transformation.": {
-    "ko": "대외적으로 Mind Company는 실전 검증된 AI ERP 프레임워크, 맞춤형 엔터프라이즈 RAG 파이프라인, 특화된 Model Context Protocol(MCP) 서버를 패키징하여 자동화된 인지 혁신을 추구하는 글로벌 무역 컨소시엄 및 제조 기업을 위한 엔터프라이즈 SaaS로 상용화합니다."
+    "ko": "대외적으로 Mind Company는 실전 검증된 AI ERP 프레임워크, 맞춤형 엔터프라이즈 RAG 파이프라인, 특화된 Model Context Protocol(MCP) 서버를 패키징하여 자동화된 인지 혁신을 추구하는 글로벌 무역 컨소시엄 및 제조 기업을 위한 엔터프라이즈 SaaS로 상용화합니다.",
+    "ja": "対外的には、実証済みのAI ERPフレームワーク、カスタム・エンタープライズRAGパイプライン、ならびに特化型Model Context Protocol (MCP) サーバーをパッケージ化し、認知的自動トランスフォーメーションを志向する国際貿易コンソーシアムや製造業エンタープライズ向けにエンタープライズSaaSソリューションとして提供しています。"
   },
   "CHAPTER 06 GOVERNANCE & SETTLEMENT FIREWALL": {
     "ko": "제6장 거버넌스 및 정산 파이어월"
   },
   "6. Triple Control Towers, Legal Firewall & 70/30 Settlement Security": {
-    "ko": "6. 삼중 컨트롤 타워, 법적 파이어월 및 70/30 정산 보안 체계"
+    "ko": "6. 삼중 컨트롤 타워, 법적 파이어월 및 70/30 정산 보안 체계",
+    "ja": "6. トリプル・コントロールタワー、法務ファイアウォール、および70/30決済セキュリティ"
   },
   "Operational integrity within the *SC ecosystem is secured through a robust legal firewall. SISTAR Mind Company operates under strict liability separation: holding company intellectual property and sovereign algorithms reside within SC Index, while commercial execution and trading transactions are conducted by operating affiliates within Biz Galaxy.": {
-    "ko": "*SC 생태계 내 운영 무결성은 강력한 법적 파이어월을 통해 확보됩니다. SISTAR Mind Company는 엄격한 책임 분리 원칙하에 운영되며, 지주사 지식재산권(IP)과 독점적 주권 알고리즘은 SC Index에 귀속되고, 상업적 실행 및 무역 거래는 Biz Galaxy 산하의 사업 운영 계열사를 통해 수행됩니다."
+    "ko": "*SC 생태계 내 운영 무결성은 강력한 법적 파이어월을 통해 확보됩니다. SISTAR Mind Company는 엄격한 책임 분리 원칙하에 운영되며, 지주사 지식재산권(IP)과 독점적 주권 알고리즘은 SC Index에 귀속되고, 상업적 실행 및 무역 거래는 Biz Galaxy 산하의 사업 운영 계열사를 통해 수행됩니다.",
+    "ja": "*SCエコシステム内のオペレーショナル・インテグリティ（運用の健全性）は、堅牢なリーガル・ファイアウォールによって担保されています。SISTAR Mind Companyは厳格な責任分離モデルの下で運用されており、持株会社の知的財産および中核アルゴリズムはSC Indexに帰属・保全される一方、商業的実行および商取引はBiz Galaxy傘下の事業子会社群によって執行されます。"
   },
   "All B2B cross-border commercial transactions are backed by 3-Month Rolling Purchasing Forecasts (RPF), insured by Korea Trade Insurance Corporation (K-SURE) export credit coverage, and settled via automated Payment Gateway (PG) webhook splits allocating 70% to primary production/fulfillment and 30% to reserve and liquidity vaults.": {
-    "ko": "모든 B2B 크로스보더 상거래는 3개월 롤링 구매 예측(RPF)을 기반으로 뒷받침되며, 한국무역보험공사(K-SURE)의 수출신용보증 보험 적용을 받고, 1차 생산/풀필먼트에 70%, 예비금 및 유동성 금고에 30%를 배분하는 자동화된 결제 게이트웨이(PG) 웹훅 분할 정산 시스템을 통해 결제됩니다."
+    "ko": "모든 B2B 크로스보더 상거래는 3개월 롤링 구매 예측(RPF)을 기반으로 뒷받침되며, 한국무역보험공사(K-SURE)의 수출신용보증 보험 적용을 받고, 1차 생산/풀필먼트에 70%, 예비금 및 유동성 금고에 30%를 배분하는 자동화된 결제 게이트웨이(PG) 웹훅 분할 정산 시스템을 통해 결제됩니다.",
+    "ja": "すべてのB2Bクロスボーダー商取引は、3ヶ月ローリング購買予測（RPF）に裏付けられ、韓国貿易保険公社（K-SURE）の輸出信用保険によって保全されています。決済はペイメントゲートウェイ（PG）の自動Webhookスプリット処理を通じて実行され、一次生産およびフルフィルメントに70%、リザーブおよび流動性ボールトに30%が配分されます。"
   },
   "Governing Body / Mechanism": {
-    "ko": "거버넌스 주체 / 메커니즘"
+    "ko": "거버넌스 주체 / 메커니즘",
+    "ja": "ガバナンス統括機関／執行メカニズム"
   },
   "Function & Protection Scope": {
-    "ko": "기능 및 보호 범위"
+    "ko": "기능 및 보호 범위",
+    "ja": "機能および保護対象範囲"
   },
   "Contingency Trigger": {
-    "ko": "비상 대응 트리거"
+    "ko": "비상 대응 트리거",
+    "ja": "コンティンジェンシー・トリガー"
   },
   "Protects core proprietary IP and algorithms from operating liabilities": {
-    "ko": "핵심 독점 IP 및 알고리즘을 운영상의 법적 책임으로부터 분리 보호"
+    "ko": "핵심 독점 IP 및 알고리즘을 운영상의 법적 책임으로부터 분리 보호",
+    "ja": "事業運営上の負債・リスクから中核知財（IP）および独自アルゴリズムを隔離保護"
   },
   "Automatic SPV insolvency ringfencing": {
-    "ko": "특수목적법인(SPV) 부실 위험에 대한 자동 링펜싱(자산 격리)"
+    "ko": "특수목적법인(SPV) 부실 위험에 대한 자동 링펜싱(자산 격리)",
+    "ja": "SPV（特別目的事業体）倒産隔離（リングフェンシング）の自動執行"
   },
   "Credit Defense": {
-    "ko": "신용 방어 체계"
+    "ko": "신용 방어 체계",
+    "ja": "クレジット・ディフェンス（信用リスク防壁）"
   },
   "K-SURE Export Insurance": {
-    "ko": "K-SURE 수출보험"
+    "ko": "K-SURE 수출보험",
+    "ja": "K-SURE 輸出信用保険"
   },
   "Underwrites international accounts receivable against default risks": {
-    "ko": "채무불이행 리스크에 대비하여 해외 매출채권 인수 및 보증"
+    "ko": "채무불이행 리스크에 대비하여 해외 매출채권 인수 및 보증",
+    "ja": "債務不履行リスクに対する海外売掛債権のアンダーライティング（引受保証）"
   },
   "Immediate payout upon 30-day payment delinquency": {
-    "ko": "30일 이상 대금 연체 발생 시 즉각적인 보험금 지급"
+    "ko": "30일 이상 대금 연체 발생 시 즉각적인 보험금 지급",
+    "ja": "支払遅延30日経過時点での即時保険金支払い実行"
   },
   "Settlement Webhook": {
-    "ko": "정산 웹훅"
+    "ko": "정산 웹훅",
+    "ja": "決済連動Webhook"
   },
   "70/30 Automated PG Split": {
-    "ko": "70/30 자동 PG 분할 정산"
+    "ko": "70/30 자동 PG 분할 정산",
+    "ja": "70/30 自動PG（決済ゲートウェイ）スプリット"
   },
   "Divides gross inflows at gateway level between ops and reserve": {
-    "ko": "게이트웨이 단계에서 총 유입 자금을 운영비와 예비금으로 분할 배분"
+    "ko": "게이트웨이 단계에서 총 유입 자금을 운영비와 예비금으로 분할 배분",
+    "ja": "ゲートウェイ層での総流入資金（グロス）の事業資金と準備金への自動配分"
   },
   "Instant gateway freeze upon transaction anomaly": {
-    "ko": "거래 이상 징후 감지 시 게이트웨이 즉각 동결"
+    "ko": "거래 이상 징후 감지 시 게이트웨이 즉각 동결",
+    "ja": "トランザクション異常検知時におけるゲートウェイの即時自律凍結"
   },
   "Auditing Protocol": {
-    "ko": "감사 프로토콜"
+    "ko": "감사 프로토콜",
+    "ja": "監査プロトコル"
   },
   "*SC Triple Control Towers": {
-    "ko": "*SC 삼중 컨트롤 타워"
+    "ko": "*SC 삼중 컨트롤 타워",
+    "ja": "*SC トリプル・コントロールタワー"
   },
   "Continuous real-time surveillance of cross-border cash & inventory": {
-    "ko": "국경 간 현금 흐름 및 재고에 대한 지속적인 실시간 감시"
+    "ko": "국경 간 현금 흐름 및 재고에 대한 지속적인 실시간 감시",
+    "ja": "クロスボーダー資金動態および在庫のリアルタイム常時監視"
   },
   "Real-time executive notification and autonomous freeze": {
-    "ko": "실시간 경영진 보고 및 자율적 동결 집행"
+    "ko": "실시간 경영진 보고 및 자율적 동결 집행",
+    "ja": "経営陣へのリアルタイム通知および自律的凍結執行"
   },
   "CHAPTER 07 INSTITUTIONAL SYNERGY": {
     "ko": "제7장 기관적 시너지"
   },
   "7. Strategic Node Integration in the Biz Galaxy Constellation": {
-    "ko": "7. Biz Galaxy 성좌 내 전략적 노드 통합"
+    "ko": "7. Biz Galaxy 성좌 내 전략적 노드 통합",
+    "ja": "7. Biz Galaxy Constellationにおける戦略的ノード統合"
   },
   "As an anchor node within the *SC Biz Galaxy, SISTAR Mind Company provides the foundational intelligence substrate that powers all other industry verticals. Whether calculating automated feed formulations for SISPet, analyzing marine bio-salinity data for Aquasis, or auditing clinical trial dossiers for SISTAR MedIX, Mind Company guarantees that every enterprise vertical operates with cognitive superiority.": {
-    "ko": "*SC Biz Galaxy의 앵커 노드로서, SISTAR Mind Company는 여타 모든 산업 버티컬을 구동하는 기반 인텔리전스 기저층(Substrate)을 제공합니다. SISPet을 위한 자동 사료 배합 산출, Aquasis를 위한 해양 바이오 염도 데이터 분석, SISTAR MedIX를 위한 임상시험 서류 감사에 이르기까지, Mind Company는 모든 엔터프라이즈 버티컬이 인지적 우위를 바탕으로 작동하도록 보장합니다."
+    "ko": "*SC Biz Galaxy의 앵커 노드로서, SISTAR Mind Company는 여타 모든 산업 버티컬을 구동하는 기반 인텔리전스 기저층(Substrate)을 제공합니다. SISPet을 위한 자동 사료 배합 산출, Aquasis를 위한 해양 바이오 염도 데이터 분석, SISTAR MedIX를 위한 임상시험 서류 감사에 이르기까지, Mind Company는 모든 엔터프라이즈 버티컬이 인지적 우위를 바탕으로 작동하도록 보장합니다.",
+    "ja": "*SC Biz Galaxyにおけるアンカーノードとして、SISTAR Mind Companyは、他のすべての業界バーティカルを駆動する基盤的インテリジェンス・サブストレート（知能基盤）を提供します。SISPet向けの飼料自動配合計算、Aquasis向けの海洋バイオ塩分濃度データ解析、あるいはSISTAR MedIX向けの治験薬事文書監査に至るまで、Mind Companyはあらゆるエンタープライズ・バーティカルが認知的優位性（Cognitive Superiority）をもって運用されることを保証します。"
   },
   "\"Human executives must be liberated to formulate high-level strategic visions, structure alliances, and negotiate sovereign contracts. The routine ingestion of global market intelligence, mathematical reconciliation of ledgers, and operational surveillance must be executed autonomously by our enterprise brain.\"": {
-    "ko": "\"인간 경영진은 고차원적 전략 비전 수립, 동맹 구조화, 주권적 계약 협상에 집중할 수 있도록 해방되어야 합니다. 글로벌 시장 인텔리전스의 정기적 수집, 원장의 수학적 대사(Reconciliation), 운영 감시는 엔터프라이즈 브레인에 의해 자율적으로 실행되어야 합니다.\""
+    "ko": "\"인간 경영진은 고차원적 전략 비전 수립, 동맹 구조화, 주권적 계약 협상에 집중할 수 있도록 해방되어야 합니다. 글로벌 시장 인텔리전스의 정기적 수집, 원장의 수학적 대사(Reconciliation), 운영 감시는 엔터프라이즈 브레인에 의해 자율적으로 실행되어야 합니다.\"",
+    "ja": "「人間の経営陣は、高次の戦略的ビジョンの策定、アライアンスの構築、そして主権レベルの契約交渉に専念すべく解放されなければならない。グローバル市場インテリジェンスの日常的なインジェスチョン（収集・取込）、元帳の数学的照合、およびオペレーションの監視は、当社のエンタープライズ・ブレインによって自律的に執行されなければならない。」"
   },
   "MONOGRAPH BG-0101 • CORE ANCHOR": {
-    "ko": "모노그래프 BG-0101 • 핵심 앵커"
+    "ko": "모노그래프 BG-0101 • 핵심 앵커",
+    "ja": "モノグラフ BG-0101 • コア・アンカー"
   },
   "ENTERPRISE BRAIN • COGNITIVE OPERATING SYSTEM": {
-    "ko": "엔터프라이즈 브레인 • 인지 운영체제(Cognitive OS)"
+    "ko": "엔터프라이즈 브레인 • 인지 운영체제(Cognitive OS)",
+    "ja": "エンタープライズ・ブレイン • コグニティブ・オペレーティング・システム"
   },
   "Executive Intelligence Brief: Unmanned Cognitive Dominance": {
-    "ko": "경영진 인텔리전스 브리프: 무인 인지적 지배력"
+    "ko": "경영진 인텔리전스 브리프: 무인 인지적 지배력",
+    "ja": "エグゼクティブ・インテリジェンス・ブリーフ：無人化による認知的優位性"
   },
   "While global competitors incur escalating administrative overhead and executive fatigue, SISTAR Mind Company deploys an autonomous data-to-decision pipeline. By harvesting wholesale pricing indices, trade customs modifications, and SKU movements across Asia and the Americas between 10:00 PM and 8:00 AM, the company delivers verified, citation-backed decision matrices to executive leadership at the start of each business day.": {
-    "ko": "글로벌 경쟁사들이 눈덩이처럼 불어나는 관리 간접비와 경영진 피로도에 직면하는 동안, SISTAR Mind Company는 자율형 데이터-의사결정 파이프라인을 전개합니다. 오후 10시부터 익일 오전 8시 사이에 아시아와 미주 전역의 도매 가격 지수, 관세 개정 사항, SKU 이동 추이를 수집함으로써, 당사는 매 영업일 시작 시점에 출처 검증이 완료된 의사결정 매트릭스를 최고 경영진에 제공합니다."
+    "ko": "글로벌 경쟁사들이 눈덩이처럼 불어나는 관리 간접비와 경영진 피로도에 직면하는 동안, SISTAR Mind Company는 자율형 데이터-의사결정 파이프라인을 전개합니다. 오후 10시부터 익일 오전 8시 사이에 아시아와 미주 전역의 도매 가격 지수, 관세 개정 사항, SKU 이동 추이를 수집함으로써, 당사는 매 영업일 시작 시점에 출처 검증이 완료된 의사결정 매트릭스를 최고 경영진에 제공합니다.",
+    "ja": "グローバル競合他社が管理間接費の増大と経営陣の疲弊に直面する中、SISTAR Mind Companyは自律型の「データ・トゥ・ディシジョン（データから意思決定まで）」パイプラインを展開します。22:00から8:00の間にアジアおよび米州全域の卸売価格指数、貿易・関税制度の改定情報、SKU動態を収集することで、毎営業日の始業時に検証済みかつ出典の裏付けを持つ意思決定マトリクスを経営陣に提示します。"
   },
   "ARCHITECTURAL TAXONOMY & GENESIS": {
-    "ko": "아키텍처 분류체계 및 기원"
+    "ko": "아키텍처 분류체계 및 기원",
+    "ja": "アーキテクチャ分類体系および創成（ジェネシス）"
   },
   "TELEMETRY INGESTION PIPELINE": {
-    "ko": "원격 측정 수집 파이프라인 (Telemetry Ingestion Pipeline)"
+    "ko": "원격 측정 수집 파이프라인 (Telemetry Ingestion Pipeline)",
+    "ja": "テレメトリ・インジェスチョン・パイプライン"
   },
   "AI ERP & PHYSICAL VISION INTEGRATION": {
-    "ko": "AI ERP 및 피지컬 비전 융합"
+    "ko": "AI ERP 및 피지컬 비전 융합",
+    "ja": "AI ERPおよびフィジカル・ビジョン統合"
   },
   "DUAL-RETURN REVENUE MODEL": {
-    "ko": "이원화 수익 창출 모델 (Dual-Return Revenue Model)"
+    "ko": "이원화 수익 창출 모델 (Dual-Return Revenue Model)",
+    "ja": "デュアル・リターン型収益モデル"
   },
   "GOVERNANCE & SETTLEMENT FIREWALL": {
-    "ko": "거버넌스 및 정산 방화벽 (Governance & Settlement Firewall)"
+    "ko": "거버넌스 및 정산 방화벽 (Governance & Settlement Firewall)",
+    "ja": "ガバナンスおよび決済ファイアウォール"
   },
   "INSTITUTIONAL SYNERGY": {
-    "ko": "기관 단위 시너지 (Institutional Synergy)"
+    "ko": "기관 단위 시너지 (Institutional Synergy)",
+    "ja": "機関的シナジー"
   },
   "MONOGRAPH BG-0102 • PATHFINDING RADAR COGNITIVE GPS • ARBITRAGE & CORRIDOR ROUTING": {
     "ko": "모노그래프 BG-0102 • 경로 탐색 레이더 인지형 GPS • 차익거래 및 통상 회랑 라우팅"
   },
   "*SC — Mind Navi: Cognitive Trade GPS & Autonomous Market Pathfinding": {
-    "ko": "*SC — Mind Navi: 인지형 무역 GPS 및 자율 시장 경로 탐색"
+    "ko": "*SC — Mind Navi: 인지형 무역 GPS 및 자율 시장 경로 탐색",
+    "ja": "*SC — Mind Navi：コグニティブ・トレードGPSおよび自律型市場パスファインディング"
   },
   "Mind Navi operates as the cognitive navigation system of the Signal Star Universe. Powered by continuous cross-border telemetry and predictive graph algorithms, it calculates optimal global trade corridors, resolves customs and tariff complexities, and routes commercial transactions across 8 international hubs with minimum frictional loss.": {
-    "ko": "Mind Navi는 Signal Star Universe의 인지 내비게이션 시스템 역할을 수행합니다. 지속적인 국가 간 원격 측정 데이터와 예측 그래프 알고리즘을 기반으로, 최적의 글로벌 무역 회랑을 연산하고 복잡한 통관 및 관세 장벽을 해결하며 8개 글로벌 거점에 걸쳐 마찰 손실을 최소화한 상업 거래 라우팅을 실행합니다."
+    "ko": "Mind Navi는 Signal Star Universe의 인지 내비게이션 시스템 역할을 수행합니다. 지속적인 국가 간 원격 측정 데이터와 예측 그래프 알고리즘을 기반으로, 최적의 글로벌 무역 회랑을 연산하고 복잡한 통관 및 관세 장벽을 해결하며 8개 글로벌 거점에 걸쳐 마찰 손실을 최소화한 상업 거래 라우팅을 실행합니다.",
+    "ja": "Mind Naviは、Signal Star Universeにおけるコグニティブ・ナビゲーションシステムとして機能する。継続的なクロスボーダー・テレメトリと予測型グラフアルゴリズムを駆使し、最適なグローバルトレード・コリドーを算定、複雑な通関・関税要件を解消しながら、世界8大拠点間における商業取引を最小限の摩擦損失でルーティングする。"
   },
   "Global Multi-Modal Corridor Calculation": {
-    "ko": "글로벌 복합 운송 회랑 연산"
+    "ko": "글로벌 복합 운송 회랑 연산",
+    "ja": "グローバル・マルチモーダル回廊演算"
   },
   "Tariff Exemption Optimization": {
-    "ko": "관세 면제 최적화"
+    "ko": "관세 면제 최적화",
+    "ja": "関税減免最適化"
   },
   "Synchronized Trade Nodes across Asia-Pacific": {
-    "ko": "아시아-태평양 전역의 동기화된 무역 노드"
+    "ko": "아시아-태평양 전역의 동기화된 무역 노드",
+    "ja": "アジア太平洋全域における同期化貿易ノード"
   },
   "Net Margin Expansion via Dynamic Arbitrage": {
-    "ko": "동적 차익거래를 통한 순마진 확대"
+    "ko": "동적 차익거래를 통한 순마진 확대",
+    "ja": "ダイナミック・アービトラージによる純利益率（ネットマージン）の拡大"
   },
   "CHAPTER 01 FUNCTIONAL TOPOLOGY": {
     "ko": "CHAPTER 01 기능적 위상수학 (Functional Topology)"
   },
   "1. The Problem of Classical Trade Friction and Asymmetric Blindspots": {
-    "ko": "1. 고전적 무역 마찰 및 비대칭적 블라인드스팟의 한계"
+    "ko": "1. 고전적 무역 마찰 및 비대칭적 블라인드스팟의 한계",
+    "ja": "1. 古典的貿易摩擦と非対称なブラインドスポットにおける課題"
   },
   "Traditional trading companies rely on static freight forwarders, manual customs brokers, and ad-hoc email negotiations. This outdated methodology leads to catastrophic blindspots: unforeseen demurrage charges, missed free-trade tariff exemptions, unexpected currency devaluation, and inefficient routing through congested transshipment terminals.": {
-    "ko": "전통적인 종합상사는 고정된 운송 주선인, 수작업 기반 관세사, 임의적 이메일 협상에 의존합니다. 이러한 구시대적 방법론은 예측 불가능한 체선료 발생, 자유무역협정(FTA) 관세 면제 기회 상실, 급격한 통화 가치 절하, 혼잡한 환적 항만 경유로 인한 비효율 등 치명적인 블라인드스팟을 초래합니다."
+    "ko": "전통적인 종합상사는 고정된 운송 주선인, 수작업 기반 관세사, 임의적 이메일 협상에 의존합니다. 이러한 구시대적 방법론은 예측 불가능한 체선료 발생, 자유무역협정(FTA) 관세 면제 기회 상실, 급격한 통화 가치 절하, 혼잡한 환적 항만 경유로 인한 비효율 등 치명적인 블라인드스팟을 초래합니다.",
+    "ja": "従来の商社モデルは、静的な貨物輸送業者（フォワーダー）、属人的な通関業者、場当たり的な電子メール交渉に依存している。この旧態依然とした手法は、予期せぬ超過保管料（デマレージ）の発生、自由貿易協定による関税減免の逸失、不測の為替下落、混雑する中継ターミナル経由による非効率なルーティングなど、致命的なブラインドスポットをもたらす。"
   },
   "Mind Navi eliminates these human vulnerabilities by constructing an algorithmic digital twin of global cross-border trade flows. Functioning as the specialized navigational arm of SISTAR Mind Company, it continuously scans trade channels between our 8 national operational bases to identify high-spread arbitrage opportunities before market conditions equilibrate.": {
-    "ko": "Mind Navi는 글로벌 국가 간 무역 흐름에 대한 알고리즘 기반 디지털 트윈을 구축하여 이러한 인적 취약성을 원천 차단합니다. SISTAR Mind Company의 특화된 항법 엔진으로서, 8개국 운영 거점 간 무역 채널을 실시간 스캔하고 시장 조건이 균형을 이루기 전 고수익 차익거래 기회를 선제적으로 포착합니다."
+    "ko": "Mind Navi는 글로벌 국가 간 무역 흐름에 대한 알고리즘 기반 디지털 트윈을 구축하여 이러한 인적 취약성을 원천 차단합니다. SISTAR Mind Company의 특화된 항법 엔진으로서, 8개국 운영 거점 간 무역 채널을 실시간 스캔하고 시장 조건이 균형을 이루기 전 고수익 차익거래 기회를 선제적으로 포착합니다.",
+    "ja": "Mind Naviは、グローバルな国境を越えた貿易フローのアルゴリズム的デジタルツインを構築することで、これら人的脆弱性を排除する。SISTAR Mind Companyの高度なナビゲーション部門として機能し、世界8カ国の事業拠点間における貿易チャネルを常時スキャンし、市場環境が均衡へ収束する前に高スプレッドな裁定取引機会を特定する。"
   },
   "Static Routing & Hidden Surcharges": {
-    "ko": "정적 라우팅 및 잠재 부대비용"
+    "ko": "정적 라우팅 및 잠재 부대비용",
+    "ja": "静的ルーティングと潜在的サーチャージ"
   },
   "Relies on broker quotes that take 48-72 hours, resulting in fixed freight pricing that ignores real-time container imbalances, sub-optimal tariff classifications, and high port dwell penalties.": {
-    "ko": "견적 수령까지 48-72시간이 소요되는 브로커 방식에 의존하여, 실시간 컨테이너 수급 불균형, 차선의 HS 코드 분류, 과도한 항만 체류 페널티를 반영하지 못하는 고정 운임 리스크에 노출됩니다."
+    "ko": "견적 수령까지 48-72시간이 소요되는 브로커 방식에 의존하여, 실시간 컨테이너 수급 불균형, 차선의 HS 코드 분류, 과도한 항만 체류 페널티를 반영하지 못하는 고정 운임 리스크에 노출됩니다.",
+    "ja": "48〜72時間を要するブローカー見積もりに依存し、リアルタイムのコンテナ需給不均衡、不適切な関税分類、港湾滞留に伴う高額なペナルティを度外視した固定運賃設定を余儀なくされる。"
   },
   "Dynamic Multi-Hop Optimization": {
-    "ko": "동적 멀티홉(Multi-Hop) 최적화"
+    "ko": "동적 멀티홉(Multi-Hop) 최적화",
+    "ja": "動的マルチホップ最適化"
   },
   "Real-time graph search across ocean, air, and bonded transit nodes. Automatically selects HS-code sub-classifications yielding lowest duty and routes shipments through lowest-congestion ports.": {
-    "ko": "해상, 항공, 보세 운송 노드를 아우르는 실시간 그래프 탐색을 수행합니다. 최저 관세율이 적용되는 세부 HS 코드를 자동 선별하고, 혼잡도가 가장 낮은 항만으로 선적 경로를 재배치합니다."
+    "ko": "해상, 항공, 보세 운송 노드를 아우르는 실시간 그래프 탐색을 수행합니다. 최저 관세율이 적용되는 세부 HS 코드를 자동 선별하고, 혼잡도가 가장 낮은 항만으로 선적 경로를 재배치합니다.",
+    "ja": "海上、航空、保税通過ノードを網羅するリアルタイム・グラフ探索を実施。関税率を最小化するHSコードの細分類を自動選定し、最も混雑の少ない港湾を経由する貨物輸送ルートを策定する。"
   },
   "CHAPTER 02 PATHFINDING ARCHITECTURE": {
     "ko": "CHAPTER 02 경로 탐색 아키텍처 (Pathfinding Architecture)"
   },
   "2. Dynamic Multi-Dimensional Trade Routing Pipeline": {
-    "ko": "2. 동적 다차원 무역 라우팅 파이프라인"
+    "ko": "2. 동적 다차원 무역 라우팅 파이프라인",
+    "ja": "2. 動的多次元トレードルーティング・パイプライン"
   },
   "Mind Navi ingests shipping line APIs, air cargo space spot rates, port wait-time telemetry, and customs database indices. When an *SC enterprise prepares to export finished pet nutraceuticals, clinical veterinary reagents, or raw botanical concentrates, Mind Navi evaluates every possible physical and legal route.": {
-    "ko": "Mind Navi는 선사 API, 항공 화물 스페이스 스팟 운임, 항만 대기 시간 텔레메트리, 관세 데이터베이스 지수를 통합 수집합니다. *SC 계열 기업이 반려동물용 완제 뉴트라슈티컬, 임상 동물용 진단 시약, 천연 식물성 농축 원료를 수출할 때, Mind Navi는 모든 물리적·법적 이동 경로를 종합적으로 평가합니다."
+    "ko": "Mind Navi는 선사 API, 항공 화물 스페이스 스팟 운임, 항만 대기 시간 텔레메트리, 관세 데이터베이스 지수를 통합 수집합니다. *SC 계열 기업이 반려동물용 완제 뉴트라슈티컬, 임상 동물용 진단 시약, 천연 식물성 농축 원료를 수출할 때, Mind Navi는 모든 물리적·법적 이동 경로를 종합적으로 평가합니다.",
+    "ja": "Mind Naviは、船会社API、航空貨物スペースのスポットレート、港湾待機時間のテレメトリデータ、通関データベースのインデックスをリアルタイムに取り込む。*SC傘下企業がペット用ニュートラシューティカルズ完成品、臨床獣医用診断試薬、または植物濃縮抽出原料の輸出を行う際、Mind Naviは物理的および法的観点からあらゆる実現可能ルートを網羅的に評価する。"
   },
   "CHAPTER 03 PATH OPTIMIZATION MATHEMATICS": {
     "ko": "CHAPTER 03 경로 최적화 수학적 모델링"
   },
   "3. Formulation of Total Landed Frictional Cost (TLFC)": {
-    "ko": "3. 총 착지 마찰 비용(TLFC)의 정식화"
+    "ko": "3. 총 착지 마찰 비용(TLFC)의 정식화",
+    "ja": "3. 総陸揚摩擦コスト（TLFC）の定式化"
   },
   "Mind Navi formulates each cross-border trade route as a cost-minimization problem across an edge graph $G = (V, E)$. The objective is to identify a path $P^*$ connecting supplier node $S$ to buyer node $B$ that minimizes the Total Landed Frictional Cost while observing delivery deadline constraints $T_{\\max}$.": {
-    "ko": "Mind Navi는 각 국가 간 무역 경로를 에지 그래프 $G = (V, E)$ 상의 비용 최소화 문제로 정식화합니다. 본 모델의 목적은 공급자 노드 $S$와 바이어 노드 $B$를 연결하면서, 납기 제약 조건 $T_{\\max}$를 충족함과 동시에 총 착지 마찰 비용(Total Landed Frictional Cost)을 최소화하는 최적 경로 $P^*$를 도출하는 것입니다."
+    "ko": "Mind Navi는 각 국가 간 무역 경로를 에지 그래프 $G = (V, E)$ 상의 비용 최소화 문제로 정식화합니다. 본 모델의 목적은 공급자 노드 $S$와 바이어 노드 $B$를 연결하면서, 납기 제약 조건 $T_{\\max}$를 충족함과 동시에 총 착지 마찰 비용(Total Landed Frictional Cost)을 최소화하는 최적 경로 $P^*$를 도출하는 것입니다.",
+    "ja": "Mind Naviは、各クロスボーダー貿易ルートをエッジグラフ $G = (V, E)$ におけるコスト最小化問題として定式化する。その目的は、納品期限制約 $T_{\\max}$ を遵守しつつ、総陸揚摩擦コスト（TLFC）を最小化する、サプライヤーノード $S$ からバイヤーノード $B$ への最適経路 $P^*$ を特定することである。"
   },
   "Where $F_e$ is direct freight and bunker adjustment per TEU, $\\tau_e$ is the effective duty rate under active Free Trade Agreements, $\\xi_e$ represents forward foreign exchange slippage hedging cost, and $\\mu$ is the financial demurrage and perishable spoilage penalty per hour of delay. By solving $P^*$ in under 140ms, Mind Navi locks in the optimal path before freight markets adjust.": {
-    "ko": "여기서 $F_e$는 TEU당 직접 운임 및 유류할증료(BAF), $\\tau_e$는 발효 중인 자유무역협정 하의 실효 관세율, $\\xi_e$는 선물환 슬리피지 헷징 비용, $\\mu$는 지연 시간당 체선료 및 부패성 화물의 감가 페널티를 나타냅니다. Mind Navi는 140ms 이내에 $P^*$를 연산하여 해운 시장의 가격 재조정이 일어나기 전에 최적 경로를 확정합니다."
+    "ko": "여기서 $F_e$는 TEU당 직접 운임 및 유류할증료(BAF), $\\tau_e$는 발효 중인 자유무역협정 하의 실효 관세율, $\\xi_e$는 선물환 슬리피지 헷징 비용, $\\mu$는 지연 시간당 체선료 및 부패성 화물의 감가 페널티를 나타냅니다. Mind Navi는 140ms 이내에 $P^*$를 연산하여 해운 시장의 가격 재조정이 일어나기 전에 최적 경로를 확정합니다.",
+    "ja": "ここで、$F_e$ はTEUあたりの直接運賃および燃油サーチャージ調整額、$\\tau_e$ は適用中の自由貿易協定（FTA）に基づく実効関税率、$\\xi_e$ は先物為替スリッページヘッジコスト、$\\mu$ は遅延1時間あたりの財務的デマレージおよび生鮮品腐敗ペナルティを表します。Mind Naviは140ミリ秒未満で $P^*$ を解くことにより、運賃市場の変動に先んじて最適ルートを確定（ロックイン）します。"
   },
   "CHAPTER 04 CORRIDOR BENCHMARKS": {
     "ko": "CHAPTER 04 회랑 벤치마크 (Corridor Benchmarks)"
   },
   "4. Multi-Hub Corridor Benchmarking & Route Performance": {
-    "ko": "4. 멀티 허브 회랑 벤치마킹 및 라우팅 퍼포먼스"
+    "ko": "4. 멀티 허브 회랑 벤치마킹 및 라우팅 퍼포먼스",
+    "ja": "4. マルチハブ・コリドーのベンチマーク評価およびルートパフォーマンス"
   },
   "Mind Navi governs active trade corridors linking Korea, Indonesia, Vietnam, Singapore, China, Japan, India, and the United States. The table below illustrates empirical performance across key active bilateral shipping pairs.": {
-    "ko": "Mind Navi는 한국, 인도네시아, 베트남, 싱가포르, 중국, 일본, 인도, 미국을 잇는 핵심 무역 회랑을 관제합니다. 하단의 표는 주요 활성 양자 간 운송 페어의 실증적 성능 지표를 나타냅니다."
+    "ko": "Mind Navi는 한국, 인도네시아, 베트남, 싱가포르, 중국, 일본, 인도, 미국을 잇는 핵심 무역 회랑을 관제합니다. 하단의 표는 주요 활성 양자 간 운송 페어의 실증적 성능 지표를 나타냅니다.",
+    "ja": "Mind Naviは、韓国、インドネシア、ベトナム、シンガポール、中国、日本、インド、米国を結ぶアクティブな貿易回廊を統括・制御します。下表は、主要な二国間アクティブ輸送ペアにおける実証的パフォーマンスを示しています。"
   },
   "Corridor Pair": {
-    "ko": "운송 회랑(Corridor) 페어"
+    "ko": "운송 회랑(Corridor) 페어",
+    "ja": "輸送コリドーペア"
   },
   "Commodity / Product Line": {
-    "ko": "품목군 / 제품 라인업"
+    "ko": "품목군 / 제품 라인업",
+    "ja": "取扱品目／プロダクトライン"
   },
   "Applicable Treaty / Scheme": {
-    "ko": "적용 협정 / 제도"
+    "ko": "적용 협정 / 제도",
+    "ja": "適用条約／スキーム"
   },
   "Baseline Transit": {
-    "ko": "기준 운송 소요 기간(Baseline)"
+    "ko": "기준 운송 소요 기간(Baseline)",
+    "ja": "ベースライン輸送リードタイム"
   },
   "Navi Optimized Transit": {
-    "ko": "Navi 최적화 운송 기간"
+    "ko": "Navi 최적화 운송 기간",
+    "ja": "Navi最適化輸送リードタイム"
   },
   "Cost Reduction": {
-    "ko": "비용 절감률"
+    "ko": "비용 절감률",
+    "ja": "コスト削減"
   },
   "Busan (SCK) -> Jakarta (SCI)": {
-    "ko": "부산 (SCK) -> 자카르타 (SCI)"
+    "ko": "부산 (SCK) -> 자카르타 (SCI)",
+    "ja": "釜山 (SCK) -> ジャカルタ (SCI)"
   },
   "Micro-Sachet Pet Therapeutics (SISPet)": {
-    "ko": "마이크로 사셰 반려동물 치료제 (SISPet)"
+    "ko": "마이크로 사셰 반려동물 치료제 (SISPet)",
+    "ja": "マイクロサシェ ペット治療薬 (SISPet)"
   },
   "AKFTA / RCEP Form AK": {
     "ko": "한-아세안 FTA(AKFTA) / RCEP Form AK"
   },
   "16 days": {
-    "ko": "16일"
+    "ko": "16일",
+    "ja": "16日間"
   },
   "8 days (Bonded Express)": {
-    "ko": "8일 (보세 특송)"
+    "ko": "8일 (보세 특송)",
+    "ja": "8日間（保税エクスプレス）"
   },
   "-22.4% landed cost": {
-    "ko": "양륙비용(Landed Cost) -22.4%"
+    "ko": "양륙비용(Landed Cost) -22.4%",
+    "ja": "仕向地持込原価（Landed Cost）-22.4%"
   },
   "Surabaya (SCI) -> Incheon (SCK)": {
-    "ko": "수라바야 (SCI) -> 인천 (SCK)"
+    "ko": "수라바야 (SCI) -> 인천 (SCK)",
+    "ja": "スラバヤ (SCI) -> 仁川 (SCK)"
   },
   "Raw Botanical Extracts (SisAyurvedic)": {
-    "ko": "천연 식물성 추출 원료 (SisAyurvedic)"
+    "ko": "천연 식물성 추출 원료 (SisAyurvedic)",
+    "ja": "植物エキス原薬 (SisAyurvedic)"
   },
   "IK-CEPA Certificate of Origin": {
-    "ko": "한-인니 CEPA(IK-CEPA) 원산지증명서"
+    "ko": "한-인니 CEPA(IK-CEPA) 원산지증명서",
+    "ja": "IK-CEPA 原産地証明書"
   },
   "19 days": {
-    "ko": "19일"
+    "ko": "19일",
+    "ja": "19日間"
   },
   "11 days": {
-    "ko": "11일"
+    "ko": "11일",
+    "ja": "11日間"
   },
   "-18.1% (Zero Duty)": {
-    "ko": "-18.1% (무관세 적용)"
+    "ko": "-18.1% (무관세 적용)",
+    "ja": "-18.1%（無税適用）"
   },
   "Singapore (SCS) -> Da Nang (SCV)": {
-    "ko": "싱가포르 (SCS) -> 다낭 (SCV)"
+    "ko": "싱가포르 (SCS) -> 다낭 (SCV)",
+    "ja": "シンガポール (SCS) -> ダナン (SCV)"
   },
   "Diagnostic Biosensors (SISTAR Dx)": {
-    "ko": "진단용 바이오센서 (SISTAR Dx)"
+    "ko": "진단용 바이오센서 (SISTAR Dx)",
+    "ja": "診断用バイオセンサー (SISTAR Dx)"
   },
   "ATIGA Intra-ASEAN": {
-    "ko": "ATIGA 아세안 역내 특혜무역"
+    "ko": "ATIGA 아세안 역내 특혜무역",
+    "ja": "ATIGA（ASEAN物品貿易協定）域内ルート"
   },
   "7 days": {
-    "ko": "7일"
+    "ko": "7일",
+    "ja": "7日間"
   },
   "3 days (Air-Sea Hybrid)": {
-    "ko": "3일 (항공·해상 복합운송)"
+    "ko": "3일 (항공·해상 복합운송)",
+    "ja": "3日間（Air-Seaハイブリッド輸送）"
   },
   "Shenzhen (SCC) -> Busan (SCK)": {
-    "ko": "선전 (SCC) -> 부산 (SCK)"
+    "ko": "선전 (SCC) -> 부산 (SCK)",
+    "ja": "深圳（SCC）→ 釜山（SCK）"
   },
   "Veterinary POCT Cartridges & Hardware": {
-    "ko": "동물용 POCT 카트리지 및 하드웨어"
+    "ko": "동물용 POCT 카트리지 및 하드웨어",
+    "ja": "動物用POCTカートリッジおよびハードウェア"
   },
   "RCEP Electronic Data Exchange": {
-    "ko": "RCEP 전자데이터교환(EDI)"
+    "ko": "RCEP 전자데이터교환(EDI)",
+    "ja": "RCEP電子データ交換（EDI）"
   },
   "6 days": {
-    "ko": "6일"
+    "ko": "6일",
+    "ja": "6日間"
   },
   "2.5 days": {
-    "ko": "2.5일"
+    "ko": "2.5일",
+    "ja": "2.5日間"
   },
   "CHAPTER 05 REAL-TIME RISK RADAR": {
     "ko": "CHAPTER 05 실시간 리스크 레이더"
   },
   "5. The Predictive Trade Risk Radar & Early Warning System": {
-    "ko": "5. 예측형 무역 리스크 레이더 및 조기경보 시스템"
+    "ko": "5. 예측형 무역 리스크 레이더 및 조기경보 시스템",
+    "ja": "5. 予測型貿易リスクレーダーおよび早期警戒システム"
   },
   "Beyond route planning, Mind Navi operates an active risk radar. By analyzing satellite Automatic Identification System (AIS) vessel movements, maritime weather alerts, and labor negotiation developments at critical ports, the radar flags emerging disruptions before containers leave port terminals.": {
-    "ko": "단순한 경로 계획을 넘어, Mind Navi는 능동형 리스크 레이더를 가동합니다. 위성 기반 선박자동식별장치(AIS)의 선박 동선, 해양 기상 특보, 주요 항만의 노사 교섭 동향을 정밀 분석함으로써, 컨테이너가 항만 터미널을 출항하기 전 발생 가능한 잠재적 병목 및 장애를 선제적으로 감지하고 경고합니다."
+    "ko": "단순한 경로 계획을 넘어, Mind Navi는 능동형 리스크 레이더를 가동합니다. 위성 기반 선박자동식별장치(AIS)의 선박 동선, 해양 기상 특보, 주요 항만의 노사 교섭 동향을 정밀 분석함으로써, 컨테이너가 항만 터미널을 출항하기 전 발생 가능한 잠재적 병목 및 장애를 선제적으로 감지하고 경고합니다.",
+    "ja": "単なる航路計画にとどまらず、Mind Naviは能動的リスクレーダーを運用しています。衛星自動船舶識別装置（AIS）による船舶動静データ、海上気象警報、主要港湾における労使交渉の動向を解析することで、コンテナが港湾ターミナルを出発する前に潜在的ディスラプションを検知・警告します。"
   },
   "CHAPTER 06 COMMERCIAL IMPACT & ROI": {
     "ko": "제06장 상업적 임팩트 및 ROI"
   },
   "6. Commercial Value Realization for *SC Ecosystem Verticals": {
-    "ko": "6. *SC 생태계 버티컬의 상업적 가치 실현"
+    "ko": "6. *SC 생태계 버티컬의 상업적 가치 실현",
+    "ja": "6. *SCエコシステム・バーティカルにおける商業的価値の具現化"
   },
   "Mind Navi does not exist in isolation; it functions as the spatial optimization layer for all business verticals within the Biz Galaxy constellation. By lowering trade friction, it expands the addressable operating margin for every affiliate brand.": {
-    "ko": "Mind Navi는 고립되어 단독으로 작동하지 않으며, Biz Galaxy 콘스텔레이션 내 모든 비즈니스 버티컬을 유기적으로 관통하는 공간 최적화 레이어(Spatial Optimization Layer)로 기능합니다. 무역 마찰을 극소화함으로써, 모든 계열사 브랜드의 유효 영업이익률(Addressable Operating Margin)을 구조적으로 확장합니다."
+    "ko": "Mind Navi는 고립되어 단독으로 작동하지 않으며, Biz Galaxy 콘스텔레이션 내 모든 비즈니스 버티컬을 유기적으로 관통하는 공간 최적화 레이어(Spatial Optimization Layer)로 기능합니다. 무역 마찰을 극소화함으로써, 모든 계열사 브랜드의 유효 영업이익률(Addressable Operating Margin)을 구조적으로 확장합니다.",
+    "ja": "Mind Naviは単体で存在するのではなく、Biz Galaxyコンステレーション内の全事業バーティカルに対する空間最適化レイヤーとして機能します。貿易摩擦を低減させることで、傘下の全ブランドにおける獲得可能な営業利益率（Operating Margin）を拡大します。"
   },
   "Vertical / Sibling Brand": {
-    "ko": "버티컬 / 패밀리 브랜드"
+    "ko": "버티컬 / 패밀리 브랜드",
+    "ja": "バーティカル／シブリングブランド"
   },
   "Navigational Challenge": {
-    "ko": "물류 항로 난제"
+    "ko": "물류 항로 난제",
+    "ja": "ナビゲーション上の戦略課題"
   },
   "Mind Navi Solution": {
-    "ko": "Mind Navi 솔루션"
+    "ko": "Mind Navi 솔루션",
+    "ja": "Mind Naviソリューション"
   },
   "Measured Enterprise Impact": {
-    "ko": "정량화된 엔터프라이즈 임팩트"
+    "ko": "정량화된 엔터프라이즈 임팩트",
+    "ja": "実証された企業価値インパクト"
   },
   "High freight ratio on bulky kibble bags": {
-    "ko": "부피가 큰 키블(kibble) 사료 포대로 인한 과도한 해상 운임 비중"
+    "ko": "부피가 큰 키블(kibble) 사료 포대로 인한 과도한 해상 운임 비중",
+    "ja": "嵩高なキブル（ドライフード）包装に起因する高運賃比率"
   },
   "Routes concentrated base formulas + localized micro-sachet packaging": {
-    "ko": "농축 베이스 포뮬러 해상 운송 + 현지 마이크로 샤셰 소포장 패키징 경로화"
+    "ko": "농축 베이스 포뮬러 해상 운송 + 현지 마이크로 샤셰 소포장 패키징 경로화",
+    "ja": "濃縮ベースフォーミュラ輸送と現地マイクロサシェ包装の最適化ルーティング"
   },
   "64% reduction in ocean freight volume": {
-    "ko": "해상 화물 용적 64% 감축"
+    "ko": "해상 화물 용적 64% 감축",
+    "ja": "海上輸送容積の64%削減を達成"
   },
   "Cold-chain temperature sensitivity & customs delays": {
-    "ko": "콜드체인 온도 민감도 및 통관 지연 리스크"
+    "ko": "콜드체인 온도 민감도 및 통관 지연 리스크",
+    "ja": "コールドチェーンにおける温度感度リスクおよび通関遅延課題"
   },
   "Pre-cleared green-channel routing via bonded medical hubs": {
-    "ko": "보세 의료 허브를 경유하는 사전 승인 그린채널 라우팅"
+    "ko": "보세 의료 허브를 경유하는 사전 승인 그린채널 라우팅",
+    "ja": "保税医療ハブを経由した事前通関グリーンチャネル・ルーティング"
   },
   "Zero temperature excursions in 1,200+ clinical shipments": {
-    "ko": "1,200건 이상의 임상 배송 중 온도 이탈(Temperature Excursion) 0건 달성"
+    "ko": "1,200건 이상의 임상 배송 중 온도 이탈(Temperature Excursion) 0건 달성",
+    "ja": "1,200件超の臨床輸送における温度逸脱ゼロを達成"
   },
   "Indian botanical export restrictions & phytosanitary testing": {
-    "ko": "인도산 식물성 원료 수출 규제 및 식물위생검역 장벽"
+    "ko": "인도산 식물성 원료 수출 규제 및 식물위생검역 장벽",
+    "ja": "インド産植物原料の輸出規制および植物検疫検査"
   },
   "Pre-inspected corridor routing through certified Singapore bio-vaults": {
-    "ko": "공인 싱가포르 바이오 볼트(Bio-vault)를 경유하는 사전 검증 회랑 라우팅"
+    "ko": "공인 싱가포르 바이오 볼트(Bio-vault)를 경유하는 사전 검증 회랑 라우팅",
+    "ja": "認証済みシンガポール・バイオボールトを経由した事前検査済み回廊ルーティング"
   },
   "Eliminated 100% of border rejection incidents": {
-    "ko": "통관 거부 사례 100% 원천 차단"
+    "ko": "통관 거부 사례 100% 원천 차단",
+    "ja": "国境通関拒絶インシデントを100%排除"
   },
   "Rapid POCT delivery demands for outbreak control": {
-    "ko": "감염병 확산 조기 차단을 위한 신속 POCT 배송 수요"
+    "ko": "감염병 확산 조기 차단을 위한 신속 POCT 배송 수요",
+    "ja": "感染拡大抑止（アウトブレイク制御）に向けた迅速POCT配送需要"
   },
   "Automated courier split dispatching directly to clinic networks": {
-    "ko": "클리닉 네트워크 직배송 체계로 연결되는 자동 분할 특송(Split Dispatching)"
+    "ko": "클리닉 네트워크 직배송 체계로 연결되는 자동 분할 특송(Split Dispatching)",
+    "ja": "提携クリニック網直結型・自動クーリエ分割ディスパッチ"
   },
   "Under 48-hour delivery across East Asia": {
-    "ko": "동아시아 전역 48시간 이내 배송 완결"
+    "ko": "동아시아 전역 48시간 이내 배송 완결",
+    "ja": "東アジア全域における48時間以内配送"
   },
   "CHAPTER 07 STRATEGIC GOVERNANCE": {
     "ko": "제07장 전략적 거버넌스"
   },
   "7. Institutional Governance & Ethical Pathfinding Commitments": {
-    "ko": "7. 제도적 거버넌스 및 윤리적 패스파인딩 책무"
+    "ko": "7. 제도적 거버넌스 및 윤리적 패스파인딩 책무",
+    "ja": "7. 機関投資家基準のガバナンスと倫理的パスファインディングへのコミットメント"
   },
   "Every corridor calculation performed by Mind Navi adheres to international maritime environmental standards, prioritizing carbon-efficient transport legs where time elasticity permits. Furthermore, all customs classifications strictly conform to World Customs Organization (WCO) standards, reinforced by automated audit trails accessible to international trade authorities.": {
-    "ko": "Mind Navi가 수행하는 모든 물류 회랑(Corridor) 연산은 국제 해사 환경 기준을 엄격히 준수하며, 시간적 탄력성이 허용되는 범위 내에서 탄소 효율성이 가장 높은 운송 구간을 최우선 배정합니다. 나아가 모든 품목 분류는 세계관세기구(WCO) 표준에 정밀히 부합하도록 집행되며, 글로벌 무역 당국이 실시간 검증할 수 있는 자동화된 감사 추적(Audit Trail) 기술을 통해 무결성을 보증합니다."
+    "ko": "Mind Navi가 수행하는 모든 물류 회랑(Corridor) 연산은 국제 해사 환경 기준을 엄격히 준수하며, 시간적 탄력성이 허용되는 범위 내에서 탄소 효율성이 가장 높은 운송 구간을 최우선 배정합니다. 나아가 모든 품목 분류는 세계관세기구(WCO) 표준에 정밀히 부합하도록 집행되며, 글로벌 무역 당국이 실시간 검증할 수 있는 자동화된 감사 추적(Audit Trail) 기술을 통해 무결성을 보증합니다.",
+    "ja": "Mind Naviによって実行されるすべての回廊計算は国際海事環境基準に準拠し、時間弾力性が許容する範囲内で低炭素輸送区間を優先配分します。さらに、すべての税関品目分類は世界税関機構（WCO）基準に厳格に準拠しており、国際貿易監督当局がアクセス可能な自動監査証跡によって担保されています。"
   },
   "\"The globe is not a collection of fragmented, high-friction borders. Under Mind Navi, international trade becomes a continuous, mathematically optimized continuum where distance is subordinate to algorithmic intelligence.\"": {
-    "ko": "\"세계는 파편화되고 마찰이 심한 국경들의 집합체가 아닙니다. Mind Navi의 지휘 하에 국제 무역은 물리적 거리가 알고리즘 지능에 완벽히 종속되는, 연속적이고 수학적으로 최적화된 연속체(Continuum)로 전환됩니다.\""
+    "ko": "\"세계는 파편화되고 마찰이 심한 국경들의 집합체가 아닙니다. Mind Navi의 지휘 하에 국제 무역은 물리적 거리가 알고리즘 지능에 완벽히 종속되는, 연속적이고 수학적으로 최적화된 연속체(Continuum)로 전환됩니다.\"",
+    "ja": "「地球は分断された高摩擦な国境の集合体ではありません。Mind Naviのもとでは、国際貿易は連続的かつ数学的に最適化されたコンティニュアム（連続体）へと昇華し、距離はアルゴリズム的インテリジェンスに従属するのです。」"
   },
   "MONOGRAPH BG-0102 • PATHFINDING RADAR": {
-    "ko": "모노그래프 BG-0102 • 패스파인딩 레이더"
+    "ko": "모노그래프 BG-0102 • 패스파인딩 레이더",
+    "ja": "MONOGRAPH BG-0102 • パスファインディング・レーダー"
   },
   "COGNITIVE GPS • ARBITRAGE & CORRIDOR ROUTING": {
-    "ko": "인지형 GPS • 아비트라지 및 회랑 라우팅"
+    "ko": "인지형 GPS • 아비트라지 및 회랑 라우팅",
+    "ja": "コグニティブGPS • アービトラージ＆コリドー・ルーティング"
   },
   "Executive Brief: Algorithmic Arbitrage & Dynamic Corridor Selection": {
-    "ko": "경영진 브리프: 알고리즘 기반 차익거래 및 동적 회랑(Corridor) 선정"
+    "ko": "경영진 브리프: 알고리즘 기반 차익거래 및 동적 회랑(Corridor) 선정",
+    "ja": "エグゼクティブ・サマリー：アルゴリズム的裁定取引と動的コリドー選定"
   },
   "International commerce is fraught with asymmetric information, volatile shipping rates, and sudden regulatory pivots. Mind Navi dynamically models global trade topologies as weighted multi-dimensional graphs. By analyzing real-time port congestion, foreign exchange fluctuations, and preferential bilateral tariff exemptions (such as RCEP, CEPA, and ASEAN-Korea FTA), Mind Navi guarantees that *SC enterprises always move capital and goods along the path of maximum profitability.": {
-    "ko": "국제 무역은 정보 비대칭성, 급변하는 운임 지수, 급격한 규제 피벗의 불확실성에 상시 직면해 있습니다. Mind Navi는 글로벌 무역 위상(topology)을 가중치가 부여된 다차원 그래프로 동적 모델링합니다. 실시간 항만 혼잡도, 환율 변동성 및 양자간 특혜 관세 면제 혜택(RCEP, CEPA, 한-아세안 FTA 등)을 분석함으로써, Mind Navi는 *SC 기업이 항상 자본과 화물을 최대 수익성의 경로를 따라 이동시키도록 보장합니다."
+    "ko": "국제 무역은 정보 비대칭성, 급변하는 운임 지수, 급격한 규제 피벗의 불확실성에 상시 직면해 있습니다. Mind Navi는 글로벌 무역 위상(topology)을 가중치가 부여된 다차원 그래프로 동적 모델링합니다. 실시간 항만 혼잡도, 환율 변동성 및 양자간 특혜 관세 면제 혜택(RCEP, CEPA, 한-아세안 FTA 등)을 분석함으로써, Mind Navi는 *SC 기업이 항상 자본과 화물을 최대 수익성의 경로를 따라 이동시키도록 보장합니다.",
+    "ja": "国際商業は、情報の非対称性、変動性の高い運賃、突発的な規制変更といったリスクに常に晒されている。Mind Naviは、グローバルな貿易トポロジーを重み付け多次元グラフとして動的にモデル化する。リアルタイムの港湾混雑状況、為替変動、二国間特恵関税免除（RCEP、CEPA、ASEAN・韓国FTAなど）を解析することで、Mind Naviは*SC傘下企業が常に最大の収益性を実現する経路に沿って資本と物資を移動させることを保証する。"
   },
   "FUNCTIONAL TOPOLOGY": {
-    "ko": "기능적 토폴로지"
+    "ko": "기능적 토폴로지",
+    "ja": "機能トポロジー"
   },
   "PATHFINDING ARCHITECTURE": {
-    "ko": "경로 탐색 아키텍처"
+    "ko": "경로 탐색 아키텍처",
+    "ja": "経路探索アーキテクチャ"
   },
   "PATH OPTIMIZATION MATHEMATICS": {
-    "ko": "경로 최적화 수리 모델"
+    "ko": "경로 최적화 수리 모델",
+    "ja": "経路最適化数理"
   },
   "CORRIDOR BENCHMARKS": {
-    "ko": "무역 회랑 벤치마크"
+    "ko": "무역 회랑 벤치마크",
+    "ja": "コリドー（回廊）ベンチマーク"
   },
   "REAL-TIME RISK RADAR": {
-    "ko": "실시간 리스크 레이더"
+    "ko": "실시간 리스크 레이더",
+    "ja": "リアルタイム・リスクレーダー"
   },
   "COMMERCIAL IMPACT & ROI": {
-    "ko": "상업적 파급효과 및 ROI"
+    "ko": "상업적 파급효과 및 ROI",
+    "ja": "商業的インパクトおよび投資対効果（ROI）"
   },
   "STRATEGIC GOVERNANCE": {
-    "ko": "전략적 거버넌스"
+    "ko": "전략적 거버넌스",
+    "ja": "戦略的ガバナンス"
   },
   "MONOGRAPH BG-0103 • RISK ENGINE NEURO-FEEDBACK QUANTUM • RISK QUANTIFICATION": {
     "ko": "모노그래프 BG-0103 • 리스크 엔진 뉴로-피드백 퀀텀 • 리스크 정량화"
   },
   "*SC — NFQ: Neuro-Feedback Quantum & Algorithmic Risk Quantification": {
-    "ko": "*SC — NFQ: 뉴로-피드백 퀀텀 및 알고리즘 기반 리스크 정량화"
+    "ko": "*SC — NFQ: 뉴로-피드백 퀀텀 및 알고리즘 기반 리스크 정량화",
+    "ja": "*SC — NFQ：ニューロフィードバック量子およびアルゴリズム的リスク定量化"
   },
   "NFQ (Neuro-Feedback Quantum / Natural Frequency Quantification) provides the rigorous mathematical risk governance and probabilistic verification layer of SISTAR Mind Company. It quantifies decision uncertainty, audits contract boundary conditions, and prevents cognitive executive biases through continuous algorithmic feedback loops.": {
-    "ko": "NFQ(Neuro-Feedback Quantum / Natural Frequency Quantification)는 SISTAR Mind Company의 엄밀한 수학적 리스크 거버넌스 및 확률적 검증 레이어를 제공합니다. 의사결정의 불확실성을 정량화하고, 계약 경계 조건을 감사하며, 지속적인 알고리즘 피드백 루프를 통해 경영진의 인지 편향을 원천 차단합니다."
+    "ko": "NFQ(Neuro-Feedback Quantum / Natural Frequency Quantification)는 SISTAR Mind Company의 엄밀한 수학적 리스크 거버넌스 및 확률적 검증 레이어를 제공합니다. 의사결정의 불확실성을 정량화하고, 계약 경계 조건을 감사하며, 지속적인 알고리즘 피드백 루프를 통해 경영진의 인지 편향을 원천 차단합니다.",
+    "ja": "NFQ（Neuro-Feedback Quantum / 自然頻度定量化）は、SISTAR Mind Companyの厳密な数学的リスクガバナンスおよび確率的検証レイヤーを提供します。意思決定の不確実性を定量化し、契約の境界条件を監査するとともに、継続的なアルゴリズム・フィードバックループを通じて経営陣の認知的バイアスを排除します。"
   },
   "Contract Breach Prevention Accuracy": {
-    "ko": "계약 위반 방지 정확도"
+    "ko": "계약 위반 방지 정확도",
+    "ja": "契約不履行抑止精度"
   },
   "Cashflow Stress Test Tolerance": {
-    "ko": "현금흐름 스트레스 테스트 내구도"
+    "ko": "현금흐름 스트레스 테스트 내구도",
+    "ja": "キャッシュフロー・ストレステスト耐性"
   },
   "Monte Carlo In-Flight Simulations": {
-    "ko": "인플라이트 몬테카를로 시뮬레이션"
+    "ko": "인플라이트 몬테카를로 시뮬레이션",
+    "ja": "インフライト・モンテカルロ・シミュレーション"
   },
   "Across Ecosystem Trade Facilities": {
-    "ko": "생태계 무역 금융 한도 전반"
+    "ko": "생태계 무역 금융 한도 전반",
+    "ja": "エコシステム横断型トレード・ファシリティ"
   },
   "CHAPTER 01 THEORETICAL FOUNDATION": {
     "ko": "CHAPTER 01 이론적 토대"
   },
   "1. Beyond Intuitive Gambling: The Science of Natural Frequency Quantification": {
-    "ko": "1. 직관적 도박을 넘어: 자연 빈도 정량화(Natural Frequency Quantification)의 과학"
+    "ko": "1. 직관적 도박을 넘어: 자연 빈도 정량화(Natural Frequency Quantification)의 과학",
+    "ja": "1. 直感的な投機からの脱却：固有周波数定量化の科学"
   },
   "Traditional executives routinely evaluate strategic risk through narrative reasoning and subjective \"gut feelings.\" When presented with complex probabilistic dependencies—such as counterparty creditworthiness entangled with foreign exchange volatility and customs clearing bottlenecks—human intuition exhibits systematic cognitive biases, frequently overweighting recent successes and underestimating compounding failure chains.": {
-    "ko": "전통적인 경영진은 통상 서사적 추론과 주관적인 '직관'에 의존하여 전략적 리스크를 평가해 왔습니다. 환율 변동성 및 통관 병목 현상과 얽힌 거래 상대방의 신용도와 같이 복잡한 확률적 종속성에 직면할 때, 인간의 직관은 체계적인 인지 편향을 드러내며 최근의 성공 사례를 과대평가하고 복합적으로 누적되는 연쇄 실패 위험을 과소평가하곤 합니다."
+    "ko": "전통적인 경영진은 통상 서사적 추론과 주관적인 '직관'에 의존하여 전략적 리스크를 평가해 왔습니다. 환율 변동성 및 통관 병목 현상과 얽힌 거래 상대방의 신용도와 같이 복잡한 확률적 종속성에 직면할 때, 인간의 직관은 체계적인 인지 편향을 드러내며 최근의 성공 사례를 과대평가하고 복합적으로 누적되는 연쇄 실패 위험을 과소평가하곤 합니다.",
+    "ja": "従来の経営陣は、戦略的リスクをナラティブに基づく推論や主観的な「直感」を通じて評価しがちです。しかし、為替変動リスクや通関のボトルネックと複雑に交絡した取引先の信用力など、複合的な確率的依存関係に直面した際、人間の直感は体系的な認知的バイアスを露呈し、直近の成功体験を過大評価する一方で、連鎖的な破綻リスクを過小評価する傾向にあります。"
   },
   "NFQ replaces emotional heuristics with Natural Frequency Quantification and Bayesian Neuro-Feedback loops. By translating abstract conditional probabilities into concrete, observable frequency trees, NFQ enables *SC leadership to visualize real-world failure distributions and enforce automated stop-loss thresholds before capital is irrevocably deployed.": {
-    "ko": "NFQ는 감정적 휴리스틱을 자연 빈도 정량화(Natural Frequency Quantification) 및 베이지안 뉴로-피드백 루프로 대체합니다. 추상적인 조건부 확률을 구체적이고 관측 가능한 빈도 트리(frequency tree)로 전환함으로써, NFQ는 *SC 경영진이 실제 실패 분포를 시각화하고 자본이 비가역적으로 투입되기 전에 자동화된 손절(stop-loss) 임계값을 집행할 수 있도록 지원합니다."
+    "ko": "NFQ는 감정적 휴리스틱을 자연 빈도 정량화(Natural Frequency Quantification) 및 베이지안 뉴로-피드백 루프로 대체합니다. 추상적인 조건부 확률을 구체적이고 관측 가능한 빈도 트리(frequency tree)로 전환함으로써, NFQ는 *SC 경영진이 실제 실패 분포를 시각화하고 자본이 비가역적으로 투입되기 전에 자동화된 손절(stop-loss) 임계값을 집행할 수 있도록 지원합니다.",
+    "ja": "NFQは、感情的ヒューリスティクスを自然頻度定量化（Natural Frequency Quantification）およびベイズ型ニューロフィードバックループへと置換します。抽象的な条件付き確率を具体的かつ観測可能な頻度ツリーへと変換することで、NFQは*SC経営陣に対して現実世界の破綻確率分布を可視化し、取り返しのつかない資本投下が行われる前に自動化された損切り（ストップロス）閾値を執行可能にします。"
   },
   "Narrative-Driven Overconfidence": {
-    "ko": "서사 기반의 과잉 확신"
+    "ko": "서사 기반의 과잉 확신",
+    "ja": "ナラティブ駆動型の過剰確信"
   },
   "Decisions driven by sunk cost fallacies, optimistic projections, and vague contractual clauses without automated stress testing, leading to unanticipated liquidity traps.": {
-    "ko": "자동화된 스트레스 테스트의 부재 속에서 매몰비용 오류, 낙관적 전망, 모호한 계약 조항에 의해 주도된 의사결정은 예상치 못한 유동성 함정으로 이어집니다."
+    "ko": "자동화된 스트레스 테스트의 부재 속에서 매몰비용 오류, 낙관적 전망, 모호한 계약 조항에 의해 주도된 의사결정은 예상치 못한 유동성 함정으로 이어집니다.",
+    "ja": "サンクコスト効果、楽観的見通し、そして自動化されたストレステストを欠いた曖昧な契約条項に起因する意思決定は、予期せぬ流動性の罠を招きます。"
   },
   "Empirical Frequency Trees": {
-    "ko": "실증적 빈도 트리"
+    "ko": "실증적 빈도 트리",
+    "ja": "実証的頻度ツリー"
   },
   "Continuous automated simulations of default probabilities, margin erosion, and shipment delays. Capital commitments are automatically gated by mathematical risk coefficients.": {
-    "ko": "디폴트 확률, 마진 잠식 및 선적 지연에 대한 지속적인 자동화 시뮬레이션을 수행합니다. 자본 집행은 수학적 리스크 계수에 의해 자동으로 통제(gate)됩니다."
+    "ko": "디폴트 확률, 마진 잠식 및 선적 지연에 대한 지속적인 자동화 시뮬레이션을 수행합니다. 자본 집행은 수학적 리스크 계수에 의해 자동으로 통제(gate)됩니다.",
+    "ja": "債務不履行確率、マージン侵食、出荷遅延に関する継続的な自動シミュレーション。資本コミットメントは、数学的リスク係数によって自動的にゲーティングされます。"
   },
   "CHAPTER 02 QUANTIFICATION WORKFLOW": {
     "ko": "CHAPTER 02 정량화 워크플로우"
   },
   "2. The NFQ Neuro-Feedback Calibration Cycle": {
-    "ko": "2. NFQ 뉴로-피드백 캘리브레이션 사이클"
+    "ko": "2. NFQ 뉴로-피드백 캘리브레이션 사이클",
+    "ja": "2. NFQニューロフィードバック・キャリブレーション・サイクル"
   },
   "Whenever an *SC business unit initiates an international commercial transaction—such as a multi-ton raw material procurement or a distributor franchise agreement—the transaction parameters are submitted to the NFQ validation engine. The system decomposes the agreement into discrete risk vectors, subjecting them to thousands of simulated adversarial scenarios.": {
-    "ko": "*SC 사업부가 수천 톤 규모의 원자재 조달이나 총판 프랜차이즈 계약과 같은 국제 상거래를 개시할 때마다, 거래 파라미터는 NFQ 검증 엔진에 제출됩니다. 시스템은 계약을 이산적 리스크 벡터로 분해하고, 수천 건의 적대적 시뮬레이션 시나리오에 노출시킵니다."
+    "ko": "*SC 사업부가 수천 톤 규모의 원자재 조달이나 총판 프랜차이즈 계약과 같은 국제 상거래를 개시할 때마다, 거래 파라미터는 NFQ 검증 엔진에 제출됩니다. 시스템은 계약을 이산적 리스크 벡터로 분해하고, 수천 건의 적대적 시뮬레이션 시나리오에 노출시킵니다.",
+    "ja": "*SCの事業部門が国際商業取引（数千トン規模の原材料調達や販売店フランチャイズ契約など）を開始する際、その取引パラメータは即座にNFQ検証エンジンへと送信されます。システムは契約を個別のリスクベクトルへと分解し、数千回に及ぶ敵対的シナリオシミュレーションを実行します。"
   },
   "CHAPTER 03 BAYESIAN FORMULATION": {
     "ko": "CHAPTER 03 베이지안 공식화"
   },
   "3. Mathematical Formalism of Dynamic Neuro-Feedback Weighting": {
-    "ko": "3. 동적 뉴로-피드백 가중치 부여의 수리적 형식체계"
+    "ko": "3. 동적 뉴로-피드백 가중치 부여의 수리적 형식체계",
+    "ja": "3. 動的ニューロフィードバック重み付けの数理的定式化"
   },
   "NFQ models contractual compliance under multi-variable environmental stress using recursive Bayesian updating. The posterior probability of transaction success $\\mathcal{P}(\\text{Success} \\mid \\mathbf{X})$ is dynamically evaluated across observable market vectors $\\mathbf{X} = \\{x_{\\text{FX}}, x_{\\text{Port}}, x_{\\text{Credit}}\\}$.": {
-    "ko": "NFQ는 재귀적 베이지안 갱신(recursive Bayesian updating)을 활용하여 다변수 환경 스트레스 하에서의 계약 이행률을 모델링합니다. 거래 성공의 사후 확률 $\\mathcal{P}(\\text{Success} \\mid \\mathbf{X})$은 관측 가능한 시장 벡터 $\\mathbf{X} = \\{x_{\\text{FX}}, x_{\\text{Port}}, x_{\\text{Credit}}\\}$ 전반에 걸쳐 동적으로 평가됩니다."
+    "ko": "NFQ는 재귀적 베이지안 갱신(recursive Bayesian updating)을 활용하여 다변수 환경 스트레스 하에서의 계약 이행률을 모델링합니다. 거래 성공의 사후 확률 $\\mathcal{P}(\\text{Success} \\mid \\mathbf{X})$은 관측 가능한 시장 벡터 $\\mathbf{X} = \\{x_{\\text{FX}}, x_{\\text{Port}}, x_{\\text{Credit}}\\}$ 전반에 걸쳐 동적으로 평가됩니다.",
+    "ja": "NFQは、再帰的ベイズ更新を用いて多変数環境ストレス下での契約遵守をモデル化します。取引成功の事後確率 $\\mathcal{P}(\\text{Success} \\mid \\mathbf{X})$ は、観測可能な市場ベクトル $\\mathbf{X} = \\{x_{\\text{FX}}, x_{\\text{Port}}, x_{\\text{Credit}}\\}$ を通じて動的に評価されます。"
   },
   "Where $\\Theta_{\\text{critical}} = 0.945$ represents the mandatory institutional gating threshold. If the posterior confidence drops below $\\Theta_{\\text{critical}}$, the transaction is automatically halted until compensating covenants (e.g., higher advance deposits or letter of credit collateralization) restore the required mathematical equilibrium.": {
-    "ko": "여기서 $\\Theta_{\\text{critical}} = 0.945$는 의무적인 기관 게이팅 임계값(Gating Threshold)을 나타냅니다. 사후 신뢰도(posterior confidence)가 $\\Theta_{\\text{critical}}$ 미만으로 하락할 경우, 보완적 확약 조항(예: 선수금 인상 또는 신용장 담보 설정)을 통해 요구되는 수학적 평형이 회복될 때까지 해당 거래는 자동으로 중단됩니다."
+    "ko": "여기서 $\\Theta_{\\text{critical}} = 0.945$는 의무적인 기관 게이팅 임계값(Gating Threshold)을 나타냅니다. 사후 신뢰도(posterior confidence)가 $\\Theta_{\\text{critical}}$ 미만으로 하락할 경우, 보완적 확약 조항(예: 선수금 인상 또는 신용장 담보 설정)을 통해 요구되는 수학적 평형이 회복될 때까지 해당 거래는 자동으로 중단됩니다.",
+    "ja": "ここで $\\Theta_{\\text{critical}} = 0.945$ は、機関基準として必須とされるゲーティング閾値を表します。事後信頼度が $\\Theta_{\\text{critical}}$ を下回った場合、取引は自動的に停止され、補償コベナンツ（前払金比率の引き上げや信用状による担保保全など）によって要求される数学的均衡が回復するまで執行は保留されます。"
   },
   "CHAPTER 04 EMPIRICAL RISK AUDIT": {
     "ko": "CHAPTER 04 실증적 리스크 감사"
   },
   "4. NFQ Operational Stress-Testing Matrix": {
-    "ko": "4. NFQ 운영 스트레스 테스트 매트릭스"
+    "ko": "4. NFQ 운영 스트레스 테스트 매트릭스",
+    "ja": "4. NFQ運用ストレステスト・マトリクス"
   },
   "To demonstrate the protective power of NFQ, the matrix below outlines how classical trade default scenarios are intercepted and remediated prior to commercial execution.": {
-    "ko": "NFQ의 방어적 통제 역량을 실증하기 위해, 아래 매트릭스는 전통적인 무역 채무불이행 시나리오가 상업적 실행 이전에 어떻게 선제적으로 차단되고 교정되는지 개략적으로 제시합니다."
+    "ko": "NFQ의 방어적 통제 역량을 실증하기 위해, 아래 매트릭스는 전통적인 무역 채무불이행 시나리오가 상업적 실행 이전에 어떻게 선제적으로 차단되고 교정되는지 개략적으로 제시합니다.",
+    "ja": "NFQの防御的堅牢性を実証すべく、下表のマトリクスは、従来の貿易デフォルトシナリオが商取引の執行（エグゼキューション）前にいかに捕捉・遮断され、是正されるかを提示している。"
   },
   "Commercial Hazard": {
-    "ko": "상업적 위험 요인"
+    "ko": "상업적 위험 요인",
+    "ja": "コマーシャル・ハザード（商業的リスク事象）"
   },
   "Traditional Risk Outcome": {
-    "ko": "전통적 리스크 귀결"
+    "ko": "전통적 리스크 귀결",
+    "ja": "従来型のリスク帰結"
   },
   "NFQ Algorithmic Intervention": {
-    "ko": "NFQ 알고리즘적 개입"
+    "ko": "NFQ 알고리즘적 개입",
+    "ja": "NFQアルゴリズム介入"
   },
   "Protected Margin": {
-    "ko": "보호된 마진"
+    "ko": "보호된 마진",
+    "ja": "保全マージン"
   },
   "Currency Devaluation (>5%)": {
-    "ko": "통화 가치 절하 (>5%)"
+    "ko": "통화 가치 절하 (>5%)",
+    "ja": "通貨減価リスク（>5%）"
   },
   "Buyer payment default upon cargo arrival": {
-    "ko": "화물 도착 시 바이어의 대금 결제 불이행"
+    "ko": "화물 도착 시 바이어의 대금 결제 불이행",
+    "ja": "貨物到着時におけるバイヤーの支払い不履行（デフォルト）"
   },
   "Mandatory dual-currency clause with automated FX hedging collar": {
-    "ko": "자동화된 FX 헷징 칼라(FX Hedging Collar)가 포함된 의무적 이중 통화 조항"
+    "ko": "자동화된 FX 헷징 칼라(FX Hedging Collar)가 포함된 의무적 이중 통화 조항",
+    "ja": "自動為替ヘッジ・カラーを伴う二重通貨条項の義務化"
   },
   "100% principal protected": {
-    "ko": "원금 100% 보호"
+    "ko": "원금 100% 보호",
+    "ja": "元本100%保全"
   },
   "Port Quarantine Delay": {
-    "ko": "항만 검역 지연"
+    "ko": "항만 검역 지연",
+    "ja": "港湾検疫遅延"
   },
   "Perishable goods expire; demurrage costs": {
-    "ko": "부패성 화물 변질 및 체선료(Demurrage) 발생"
+    "ko": "부패성 화물 변질 및 체선료(Demurrage) 발생",
+    "ja": "生鮮品・期限性貨物の劣化およびデマレージ（滞船料等）の発生"
   },
   "Pre-shipment electronic lab certificate binding & green-lane corridor": {
-    "ko": "선적 전 전자 시험인증서 구속력 부여 및 그린레인(신속 통관 회랑) 운영"
+    "ko": "선적 전 전자 시험인증서 구속력 부여 및 그린레인(신속 통관 회랑) 운영",
+    "ja": "船積前電子ラボ分析証明書の拘束力付与およびグリーンレーン回廊の適用"
   },
   "Zero cargo spoilage loss": {
-    "ko": "화물 변질 손실 제로(Zero)"
+    "ko": "화물 변질 손실 제로(Zero)",
+    "ja": "貨物腐敗損失ゼロ"
   },
   "Contractual Ambiguity": {
-    "ko": "계약상의 모호성"
+    "ko": "계약상의 모호성",
+    "ja": "契約条項の曖昧性"
   },
   "Costly arbitration across foreign jurisdictions": {
-    "ko": "해외 관할권 전반에 걸친 막대한 중재 비용 발생"
+    "ko": "해외 관할권 전반에 걸친 막대한 중재 비용 발생",
+    "ja": "異管轄区域を跨ぐ多額の仲裁コスト"
   },
   "Standardized *SC Sing-Arb arbitration clauses with automated PG escrow": {
-    "ko": "자동화된 PG 에스크로가 연동된 표준화된 *SC Sing-Arb 중재 조항"
+    "ko": "자동화된 PG 에스크로가 연동된 표준화된 *SC Sing-Arb 중재 조항",
+    "ja": "自動PGエスクローを連動させた標準化*SC Sing-Arb仲裁条項"
   },
   "Legal dispute costs reduced by 95%": {
-    "ko": "법적 분쟁 비용 95% 절감"
+    "ko": "법적 분쟁 비용 95% 절감",
+    "ja": "法的紛争コストを95%削減"
   },
   "Raw Material Price Surge": {
-    "ko": "원자재 가격 급등"
+    "ko": "원자재 가격 급등",
+    "ja": "原材料価格の急騰"
   },
   "Supplier cancels order or compromises quality": {
-    "ko": "공급업체의 주문 취소 또는 품질 훼손"
+    "ko": "공급업체의 주문 취소 또는 품질 훼손",
+    "ja": "サプライヤーによる発注キャンセルまたは品質低下"
   },
   "3-Month Rolling Purchasing Forecast (RPF) index-linked pricing bands": {
-    "ko": "3개월 롤링 구매 예측(RPF) 기반 지수 연동형 가격 밴드"
+    "ko": "3개월 롤링 구매 예측(RPF) 기반 지수 연동형 가격 밴드",
+    "ja": "3ヶ月ローリング購買予測（RPF）指数連動型プライシングバンド"
   },
   "Guaranteed raw material supply continuity": {
-    "ko": "원자재 공급 연속성 보장"
+    "ko": "원자재 공급 연속성 보장",
+    "ja": "原材料供給の継続性担保"
   },
   "CHAPTER 05 EXECUTIVE COGNITIVE MAPPING": {
     "ko": "CHAPTER 05 최고경영진 인지 매핑"
   },
   "5. Executive Feedback Loop & Anti-Bias Calibration": {
-    "ko": "5. 최고경영진 피드백 루프 및 편향 방지 캘리브레이션"
+    "ko": "5. 최고경영진 피드백 루프 및 편향 방지 캘리브레이션",
+    "ja": "5. エグゼクティブ・フィードバックループおよびバイアス排除キャリブレーション"
   },
   "The human mind is prone to emotional fatigue, particularly when managing multi-tier cross-border logistics across differing time zones. NFQ delivers real-time cognitive biofeedback alerts to executives via their Google Workspace consoles whenever approval velocity exceeds safe analytical deliberation intervals.": {
-    "ko": "인간의 인지는 시차가 상이한 다계층 크로스보더 공급망을 관리할 때 정서적 피로에 취약합니다. NFQ는 결재 승인 속도가 안전한 분석적 숙고 주기를 초과할 때마다 Google Workspace 콘솔을 통해 최고경영진에게 실시간 인지 바이오피드백 경보를 전달합니다."
+    "ko": "인간의 인지는 시차가 상이한 다계층 크로스보더 공급망을 관리할 때 정서적 피로에 취약합니다. NFQ는 결재 승인 속도가 안전한 분석적 숙고 주기를 초과할 때마다 Google Workspace 콘솔을 통해 최고경영진에게 실시간 인지 바이오피드백 경보를 전달합니다.",
+    "ja": "人間の精神機能は、とりわけ異なるタイムゾーンを跨ぐ多層的なクロスボーダー・ロジスティクスの運用下において、感情的疲労に晒されやすい。NFQは、承認速度が安全な分析的熟議インターバルを超過した場合、Google Workspaceコンソールを通じて経営陣へリアルタイムの認知的バイオフィードバック・アラートを発信する。"
   },
   "CHAPTER 06 CAPITAL EFFICIENCY & METRICS": {
     "ko": "CHAPTER 06 자본 효율성 및 지표"
   },
   "6. Quantifiable Enterprise Solvency & Capital Resilience": {
-    "ko": "6. 정량화 가능한 기업 지급능력 및 자본 회복탄력성"
+    "ko": "6. 정량화 가능한 기업 지급능력 및 자본 회복탄력성",
+    "ja": "6. 定量化可能な企業の支払能力および資本レジリエンス"
   },
   "By eliminating high-variance outcomes, NFQ directly elevates the institutional credit rating of *SC operating entities, enabling favorable export insurance terms and preferential financing from global trade institutions.": {
-    "ko": "고분산 결과(High-Variance Outcomes)를 원천 제거함으로써, NFQ는 *SC 운영 법인의 기관 신용등급을 직접적으로 제고하고 글로벌 무역 금융기관으로부터 유리한 수출보험 조건 및 우대 금융을 확보할 수 있도록 지원합니다."
+    "ko": "고분산 결과(High-Variance Outcomes)를 원천 제거함으로써, NFQ는 *SC 운영 법인의 기관 신용등급을 직접적으로 제고하고 글로벌 무역 금융기관으로부터 유리한 수출보험 조건 및 우대 금융을 확보할 수 있도록 지원합니다.",
+    "ja": "高分散な不確定要素（ハイ・バリアンス・アウトカム）を排除することで、NFQは*SC事業主体の機関信用格付けを直接的に向上させ、有利な輸出保険条件およびグローバルな貿易金融機関からの優遇ファイナンスを実現する。"
   },
   "Financial Metric": {
-    "ko": "재무 지표"
+    "ko": "재무 지표",
+    "ja": "財務指標"
   },
   "Pre-NFQ Baseline": {
-    "ko": "NFQ 도입 전 베이스라인"
+    "ko": "NFQ 도입 전 베이스라인",
+    "ja": "Pre-NFQベースライン"
   },
   "NFQ Operational Performance": {
-    "ko": "NFQ 운용 실적"
+    "ko": "NFQ 운용 실적",
+    "ja": "NFQ運用パフォーマンス"
   },
   "Institutional Significance": {
-    "ko": "기관 관점의 전략적 의의"
+    "ko": "기관 관점의 전략적 의의",
+    "ja": "機関投資家的意義"
   },
   "Default Loss Rate": {
-    "ko": "채무불이행 손실률"
+    "ko": "채무불이행 손실률",
+    "ja": "デフォルト損失率"
   },
   "2.8% of Gross Invoiced Volume": {
-    "ko": "총 송장 발행액(GIV)의 2.8%"
+    "ko": "총 송장 발행액(GIV)의 2.8%",
+    "ja": "総請求高（Gross Invoiced Volume）の2.8%"
   },
   "0.00% across all audited trades": {
-    "ko": "감사 대상 전 거래 기준 0.00%"
+    "ko": "감사 대상 전 거래 기준 0.00%",
+    "ja": "全監査済取引において0.00%"
   },
   "Zero bad-debt write-offs in corporate history": {
-    "ko": "법인 설립 이래 대손상각(Bad-Debt Write-Off) 0건 달성"
+    "ko": "법인 설립 이래 대손상각(Bad-Debt Write-Off) 0건 달성",
+    "ja": "創業以来の貸倒損失ゼロの実績"
   },
   "K-SURE Insurance Underwrite Premium": {
-    "ko": "K-SURE 인수 심사 보험료율"
+    "ko": "K-SURE 인수 심사 보험료율",
+    "ja": "K-SURE保険引受保険料"
   },
   "1.45% of Facility Value": {
-    "ko": "여신 한도액의 1.45%"
+    "ko": "여신 한도액의 1.45%",
+    "ja": "ファシリティ評価額の1.45%"
   },
   "0.38% (Tier-1 Enterprise Rating)": {
-    "ko": "0.38% (Tier-1 우량기업 등급)"
+    "ko": "0.38% (Tier-1 우량기업 등급)",
+    "ja": "0.38%（Tier-1企業格付け）"
   },
   "Direct annual treasury savings of $120,000+": {
-    "ko": "연간 120,000달러 이상의 직접적 재무비용 절감"
+    "ko": "연간 120,000달러 이상의 직접적 재무비용 절감",
+    "ja": "年間120,000ドル超の直接的な財務コスト削減"
   },
   "Working Capital Turnover Velocity": {
-    "ko": "운전자본 회전속도"
+    "ko": "운전자본 회전속도",
+    "ja": "運転資本回転速度"
   },
   "44 days per trade cycle": {
-    "ko": "거래 사이클당 44일"
+    "ko": "거래 사이클당 44일",
+    "ja": "取引サイクルあたり44日"
   },
   "18 days (Automated Settlement)": {
-    "ko": "18일 (자동화 정산 체계)"
+    "ko": "18일 (자동화 정산 체계)",
+    "ja": "18日（自動決済）"
   },
   "2.44x acceleration in capital efficiency": {
-    "ko": "자본 효율성 2.44배 가속화"
+    "ko": "자본 효율성 2.44배 가속화",
+    "ja": "資本効率の2.44倍の高速化"
   },
   "Audit Reconciliation Time": {
-    "ko": "회계감사 대사(Reconciliation) 소요 기간"
+    "ko": "회계감사 대사(Reconciliation) 소요 기간",
+    "ja": "監査照合所要時間"
   },
   "12 business days post-quarter": {
-    "ko": "분기 마감 후 영업일 기준 12일"
+    "ko": "분기 마감 후 영업일 기준 12일",
+    "ja": "四半期末後12営業日"
   },
   "Under 2 hours (Real-Time Ledgers)": {
-    "ko": "2시간 미만 (실시간 원장 반영)"
+    "ko": "2시간 미만 (실시간 원장 반영)",
+    "ja": "2時間未満（リアルタイム元帳）"
   },
   "Immediate investor and tax authority transparency": {
-    "ko": "투자자 및 과세 당국 대상 즉각적 투명성 확보"
+    "ko": "투자자 및 과세 당국 대상 즉각적 투명성 확보",
+    "ja": "投資家および税務当局に対する即時透明性の確保"
   },
   "CHAPTER 07 INSTITUTIONAL DOCTRINE": {
     "ko": "CHAPTER 07 INSTITUTIONAL DOCTRINE (기관 거버넌스 원칙)"
   },
   "7. Constitutional Commitment to Risk Discipline": {
-    "ko": "7. 리스크 규율에 대한 헌법적 책무"
+    "ko": "7. 리스크 규율에 대한 헌법적 책무",
+    "ja": "7. リスク規律への規範的コミットメント"
   },
   "NFQ is not an impediment to entrepreneurial velocity; it is the mathematical brake system that permits high-speed execution. Just as high-performance vehicles require advanced braking systems to navigate treacherous turns, *SC utilizes NFQ to enter volatile emerging markets with total confidence.": {
-    "ko": "NFQ는 사업적 실행 속도를 저해하는 장애물이 아니며, 초고속 실행을 가능케 하는 수학적 제동 시스템입니다. 고성능 차량이 험준한 급커브를 돌파하기 위해 첨단 제동 장치를 필요로 하듯, *SC는 NFQ를 활용하여 극심한 변동성의 신흥 시장에 완전한 확신을 갖고 진입합니다."
+    "ko": "NFQ는 사업적 실행 속도를 저해하는 장애물이 아니며, 초고속 실행을 가능케 하는 수학적 제동 시스템입니다. 고성능 차량이 험준한 급커브를 돌파하기 위해 첨단 제동 장치를 필요로 하듯, *SC는 NFQ를 활용하여 극심한 변동성의 신흥 시장에 완전한 확신을 갖고 진입합니다.",
+    "ja": "NFQは事業推進の速度（アントレプレナーシップ・ヴェロシティ）を阻害するものではなく、超高速エグゼキューションを可能にする数学的ブレーキシステムである。高性能車両が過酷な急カーブを走破するために高度な制動システムを不可欠とするのと同様、*SCはNFQを駆使することで、ボラティリティの高い新興市場へ絶対的な確信をもって参入する。"
   },
   "\"We do not gamble on the future of international trade. We compute its probabilities, insulate against its tail risks, and advance only when mathematical victory is assured.\"": {
-    "ko": "\"우리는 국제 무역의 미래를 두고 도박하지 않습니다. 확률을 계산하고, 꼬리 위험(Tail Risk)을 원천 차단하며, 수학적 승리가 확증되었을 때에만 전진합니다.\""
+    "ko": "\"우리는 국제 무역의 미래를 두고 도박하지 않습니다. 확률을 계산하고, 꼬리 위험(Tail Risk)을 원천 차단하며, 수학적 승리가 확증되었을 때에만 전진합니다.\"",
+    "ja": "「我々は国際貿易の未来に投機しない。その確率を計算し、テールリスクを完全に遮断し、数学的勝利が担保されたときにのみ前進する。」"
   },
   "MONOGRAPH BG-0103 • RISK ENGINE": {
-    "ko": "모노그래프 BG-0103 • 리스크 엔진"
+    "ko": "모노그래프 BG-0103 • 리스크 엔진",
+    "ja": "モノグラフ BG-0103 • リスクエンジン"
   },
   "NEURO-FEEDBACK QUANTUM • RISK QUANTIFICATION": {
-    "ko": "NEURO-FEEDBACK QUANTUM • 리스크 정량화"
+    "ko": "NEURO-FEEDBACK QUANTUM • 리스크 정량화",
+    "ja": "ニューロフィードバック・クオンタム • リスク定量化"
   },
   "Executive Brief: Stochastic Defense Against Cognitive Bias": {
-    "ko": "경영진 브리프: 인지 편향에 대응하는 확률론적 방어 체계"
+    "ko": "경영진 브리프: 인지 편향에 대응하는 확률론적 방어 체계",
+    "ja": "エグゼクティブ・ブリーフ：認知的バイアスに対する確率論的防御"
   },
   "In high-stakes international commerce, catastrophic loss rarely stems from external shocks alone; it stems from uncalibrated human intuition, confirmation bias, and failure to account for tail risks in contractual terms. NFQ transforms executive decision-making into a quantifiable, neuro-feedback-governed process where every commercial commitment is scored against historical contract breach probabilities and capital solvency stress models.": {
-    "ko": "막대한 이해관계가 걸린 국제 상거래에서 치명적 손실은 외부 충격만으로 발생하지 않습니다. 보정되지 않은 인간의 직관, 확증 편향, 그리고 계약 조건 내 꼬리 위험을 반영하지 못한 실패에서 기인합니다. NFQ는 최고경영진의 의사결정을 정량화되고 뉴로피드백으로 통제되는 프로세스로 전환하여, 모든 상업적 약속을 과거 계약 위반 확률 및 자본 지급여력 스트레스 모델에 대조해 정밀하게 점수화합니다."
+    "ko": "막대한 이해관계가 걸린 국제 상거래에서 치명적 손실은 외부 충격만으로 발생하지 않습니다. 보정되지 않은 인간의 직관, 확증 편향, 그리고 계약 조건 내 꼬리 위험을 반영하지 못한 실패에서 기인합니다. NFQ는 최고경영진의 의사결정을 정량화되고 뉴로피드백으로 통제되는 프로세스로 전환하여, 모든 상업적 약속을 과거 계약 위반 확률 및 자본 지급여력 스트레스 모델에 대조해 정밀하게 점수화합니다.",
+    "ja": "極めて利害の大きい国際商業において、壊滅的な損失が外部ショックのみに起因することは稀です。それはむしろ、較正されていない人間の直感、確証バイアス、契約条項におけるテールリスク算定の欠如から生じます。NFQは経営陣の意思決定プロセスを、ニューロフィードバックによって統制された定量可能なプロセスへと変革し、すべての商業的コミットメントを過去の契約不履行確率および自己資本ソルベンシー・ストレステストモデルと照合してスコアリングします。"
   },
   "THEORETICAL FOUNDATION": {
-    "ko": "이론적 토대"
+    "ko": "이론적 토대",
+    "ja": "理論的基盤"
   },
   "QUANTIFICATION WORKFLOW": {
-    "ko": "정량화 워크플로우"
+    "ko": "정량화 워크플로우",
+    "ja": "定量化ワークフロー"
   },
   "BAYESIAN FORMULATION": {
-    "ko": "베이지안 정식화"
+    "ko": "베이지안 정식화",
+    "ja": "ベイズ定式化"
   },
   "EMPIRICAL RISK AUDIT": {
-    "ko": "실증적 리스크 감사"
+    "ko": "실증적 리스크 감사",
+    "ja": "実証的リスク監査"
   },
   "EXECUTIVE COGNITIVE MAPPING": {
-    "ko": "경영진 인지 매핑"
+    "ko": "경영진 인지 매핑",
+    "ja": "エグゼクティブ認知マッピング"
   },
   "CAPITAL EFFICIENCY & METRICS": {
-    "ko": "자본 효율성 및 핵심 지표"
+    "ko": "자본 효율성 및 핵심 지표",
+    "ja": "資本効率および主要指標"
   },
   "INSTITUTIONAL DOCTRINE": {
-    "ko": "제도적 원칙"
+    "ko": "제도적 원칙",
+    "ja": "機関ドクトリン（運用基本方針）"
   },
   "MONOGRAPH BG-0104 • DIAGNOSTIC BATTERY AI BENCHMARKING • DRIFT PREVENTION": {
     "ko": "모노그래프 BG-0104 • 진단 배터리 AI 벤치마킹 • 드리프트 방지"
   },
   "*SC — Mind Test: Cognitive Diagnostic Battery & Autonomous Verification Protocols": {
-    "ko": "*SC — Mind Test: 인지 진단 배터리 및 자율 검증 프로토콜"
+    "ko": "*SC — Mind Test: 인지 진단 배터리 및 자율 검증 프로토콜",
+    "ja": "*SC — Mind Test：認知的診断バッテリー＆自律検証プロトコル"
   },
   "Mind Test is the institutional quality-assurance and automated benchmarking battery of SISTAR Mind Company. It continuously subjects multi-agent LLM systems, prompt templates, and ERP workflows to rigorous stress-testing, preventing silent semantic drift, verifying factual grounding, and certifying mission-critical decision integrity.": {
-    "ko": "Mind Test는 SISTAR Mind Company의 제도적 품질 보증(QA) 및 자동화된 벤치마킹 배터리입니다. 멀티 에이전트 LLM 시스템, 프롬프트 템플릿, ERP 워크플로우를 엄격한 스트레스 테스트에 지속적으로 노출시켜 암묵적인 시맨틱 드리프트(silent semantic drift)를 방지하고 사실적 근거성(factual grounding)을 검증하며 미션 크리티컬한 의사결정 무결성을 공인합니다."
+    "ko": "Mind Test는 SISTAR Mind Company의 제도적 품질 보증(QA) 및 자동화된 벤치마킹 배터리입니다. 멀티 에이전트 LLM 시스템, 프롬프트 템플릿, ERP 워크플로우를 엄격한 스트레스 테스트에 지속적으로 노출시켜 암묵적인 시맨틱 드리프트(silent semantic drift)를 방지하고 사실적 근거성(factual grounding)을 검증하며 미션 크리티컬한 의사결정 무결성을 공인합니다.",
+    "ja": "Mind Testは、SISTAR Mind Companyが提供する機関投資家水準の品質保証および自動ベンチマーク・バッテリーです。マルチエージェントLLMシステム、プロンプトテンプレート、ERPワークフローに対して継続的な厳格ストレステストを実施し、潜在的なセマンティックドリフトを抑止し、事実に基づくグラウンディングを検証し、ミッションクリティカルな意思決定の完全性を担保します。"
   },
   "Daily Automated Regression Test Cases": {
-    "ko": "일일 자동화 회귀 테스트 케이스"
+    "ko": "일일 자동화 회귀 테스트 케이스",
+    "ja": "日次自動回帰テストケース"
   },
   "Semantic Consistency Across LLM Updates": {
-    "ko": "LLM 업데이트 전반의 시맨틱 일관성"
+    "ko": "LLM 업데이트 전반의 시맨틱 일관성",
+    "ja": "LLMアップデート間におけるセマンティック整合性"
   },
   "Full System Integrity Certification Cycle": {
-    "ko": "전사 시스템 무결성 인증 주기"
+    "ko": "전사 시스템 무결성 인증 주기",
+    "ja": "全システム完全性認証サイクル"
   },
   "Audit Trail of All Multi-Agent Decisions": {
-    "ko": "모든 멀티 에이전트 의사결정에 대한 감사 추적(Audit Trail)"
+    "ko": "모든 멀티 에이전트 의사결정에 대한 감사 추적(Audit Trail)",
+    "ja": "全マルチエージェント意思決定の監査証跡"
   },
   "CHAPTER 01 SYSTEMIC CHALLENGE": {
     "ko": "제1장 시스템적 도전 과제"
   },
   "1. The Silent Menace of Enterprise Model Drift": {
-    "ko": "1. 엔터프라이즈 모델 드리프트의 은밀한 위협"
+    "ko": "1. 엔터프라이즈 모델 드리프트의 은밀한 위협",
+    "ja": "1. エンタープライズモデルドリフトという静かなる脅威"
   },
   "In enterprise AI environments, the greatest operational threat is not outright system failure, but undetectable probabilistic drift. When foundation model providers update their API weights, reasoning behaviors subtly change. A prompt that accurately calculated VAT tax distributions yesterday may introduce rounding anomalies or omit mandatory customs declarations today.": {
-    "ko": "엔터프라이즈 AI 환경에서 가장 중대한 운영상의 위협은 전면적인 시스템 장애가 아니라 감지 불가능한 확률적 드리프트(probabilistic drift)입니다. 파운데이션 모델 제공업체가 API 가중치를 업데이트하면 추론 거동이 미묘하게 변질됩니다. 어제까지 부가가치세(VAT) 분배를 정확히 연산하던 프롬프트가 오늘은 반올림 오차를 발생시키거나 필수 세관 신고 항목을 누락할 수 있습니다."
+    "ko": "엔터프라이즈 AI 환경에서 가장 중대한 운영상의 위협은 전면적인 시스템 장애가 아니라 감지 불가능한 확률적 드리프트(probabilistic drift)입니다. 파운데이션 모델 제공업체가 API 가중치를 업데이트하면 추론 거동이 미묘하게 변질됩니다. 어제까지 부가가치세(VAT) 분배를 정확히 연산하던 프롬프트가 오늘은 반올림 오차를 발생시키거나 필수 세관 신고 항목을 누락할 수 있습니다.",
+    "ja": "エンタープライズAI環境において最大の運用上の脅威は、明白なシステム障害ではなく、検知困難な確率論的ドリフトです。基底モデル提供者がAPIの重みを更新する際、推論挙動には微小な変化が生じます。昨日まで付加価値税（VAT）の配分を正確に算出していたプロンプトが、今日には端数処理の異常を引き起こしたり、必須の税関申告項目を脱落させたりする事態が発生します。"
   },
   "Mind Test was engineered to establish permanent mathematical guardrails around every autonomous workflow in the *SC ecosystem. By maintaining an immutable golden corpus of historical edge cases, regulatory filings, and complex commercial negotiations, Mind Test ensures that every AI agent maintains consistent institutional knowledge regardless of underlying model updates.": {
-    "ko": "Mind Test는 *SC 생태계 내 모든 자율 워크플로우에 불변의 수학적 가드레일을 구축하도록 설계되었습니다. 과거의 엣지 케이스, 규제 신고 내역, 복잡한 상업적 협상 데이터를 망라한 불변의 골든 코퍼스(golden corpus)를 유지함으로써, Mind Test는 기반 모델의 업데이트와 무관하게 모든 AI 에이전트가 일관된 기관 지식을 보존하도록 보장합니다."
+    "ko": "Mind Test는 *SC 생태계 내 모든 자율 워크플로우에 불변의 수학적 가드레일을 구축하도록 설계되었습니다. 과거의 엣지 케이스, 규제 신고 내역, 복잡한 상업적 협상 데이터를 망라한 불변의 골든 코퍼스(golden corpus)를 유지함으로써, Mind Test는 기반 모델의 업데이트와 무관하게 모든 AI 에이전트가 일관된 기관 지식을 보존하도록 보장합니다.",
+    "ja": "Mind Testは、*SCエコシステム内のすべての自律型ワークフローに永続的な数学的ガードレールを確立するために設計されました。過去のエッジケース、規制当局への提出文書、複雑な商業交渉に関する不変の「ゴールデンコーパス」を保持することにより、基礎となるモデルが更新された場合でも、各AIエージェントが一貫した機関レベルのナレッジを維持することを保証します。"
   },
   "Silent Knowledge Degradation": {
-    "ko": "암묵적 지식 저하"
+    "ko": "암묵적 지식 저하",
+    "ja": "潜在的ナレッジ劣化（サイレント・デグラデーション）"
   },
   "Enterprises rely on static prompts that fail silently during model API updates, resulting in erroneous inventory counts, inaccurate B2B quotations, and catastrophic regulatory non-compliance.": {
-    "ko": "기업들이 정적 프롬프트에 의존하는 경우 모델 API 업데이트 시 조용히 실패하여 재고 실사 오류, 부정확한 B2B 견적 발행, 파국적인 규제 미준수 사태로 이어집니다."
+    "ko": "기업들이 정적 프롬프트에 의존하는 경우 모델 API 업데이트 시 조용히 실패하여 재고 실사 오류, 부정확한 B2B 견적 발행, 파국적인 규제 미준수 사태로 이어집니다.",
+    "ja": "多くの企業は静的なプロンプトに依存しているため、モデルAPIの更新時にサイレント障害が発生し、在庫計上の誤謬、不正確なB2B見積提示、さらには致命的なコンプライアンス違反へと直結します。"
   },
   "Continuous Verification Sandbox": {
-    "ko": "지속적 검증 샌드박스"
+    "ko": "지속적 검증 샌드박스",
+    "ja": "継続的検証サンドボックス"
   },
   "Automated synthetic red-teaming, strict JSON schema conformance validation, and semantic regression testing before any agent code or prompt is promoted to live production.": {
-    "ko": "에이전트 코드나 프롬프트가 라이브 프로덕션으로 승격되기 전에 자동화된 합성 레드팀(synthetic red-teaming), 엄격한 JSON 스키마 적합성 검증, 시맨틱 회귀 테스트를 거칩니다."
+    "ko": "에이전트 코드나 프롬프트가 라이브 프로덕션으로 승격되기 전에 자동화된 합성 레드팀(synthetic red-teaming), 엄격한 JSON 스키마 적합성 검증, 시맨틱 회귀 테스트를 거칩니다.",
+    "ja": "エージェントコードやプロンプトが本番環境へデプロイされる前に、自動化された合成レッドチーム演習、厳格なJSONスキーマ適合性検証、およびセマンティック回帰テストを実施。"
   },
   "CHAPTER 02 TESTING PIPELINE": {
     "ko": "제2장 테스팅 파이프라인"
   },
   "2. The 4-Tier Automated Verification Architecture": {
-    "ko": "2. 4계층 자동 검증 아키텍처"
+    "ko": "2. 4계층 자동 검증 아키텍처",
+    "ja": "2. 4層構造の自動検証アーキテクチャ"
   },
   "Mind Test operates an end-to-end multi-agent evaluation pipeline. Before any daily market summary, customs filing, or ERP ledger update is finalized, it must traverse the 4 tiers of the Mind Test verification gauntlet.": {
-    "ko": "Mind Test는 엔드투엔드 멀티 에이전트 평가 파이프라인을 가동합니다. 매일의 시장 동향 보고서, 세관 통관 서류, ERP 원장 업데이트가 최종 확정되기 전, 반드시 Mind Test의 4계층 검증 건틀릿을 통과해야 합니다."
+    "ko": "Mind Test는 엔드투엔드 멀티 에이전트 평가 파이프라인을 가동합니다. 매일의 시장 동향 보고서, 세관 통관 서류, ERP 원장 업데이트가 최종 확정되기 전, 반드시 Mind Test의 4계층 검증 건틀릿을 통과해야 합니다.",
+    "ja": "Mind Testはエンド・ツー・エンドのマルチエージェント評価パイプラインを運用しています。日次市況サマリー、通関申告、ERP元帳更新などのトランザクションは、確定される前にMind Testによる4層構造の厳格な検証ガントレットを通過することが義務付けられています。"
   },
   "CHAPTER 03 METRIC FORMULATION": {
     "ko": "제3장 지표 수식화"
   },
   "3. Mathematical Quantification of Semantic Integrity & Drift": {
-    "ko": "3. 시맨틱 무결성 및 드리프트의 수학적 정량화"
+    "ko": "3. 시맨틱 무결성 및 드리프트의 수학적 정량화",
+    "ja": "3. セマンティック整合性とドリフトの数学的定量化"
   },
   "To evaluate agent output stability, Mind Test utilizes a composite Semantic Integrity Metric (SIM). SIM aggregates BLEU/ROUGE syntactic fidelity, embedding cosine distance against the canonical golden set, and deterministic factual verification scores.": {
-    "ko": "에이전트 출력의 안정성을 평가하기 위해 Mind Test는 복합 시맨틱 무결성 지표(SIM, Semantic Integrity Metric)를 활용합니다. SIM은 BLEU/ROUGE 구문 충실도, 정본 골든 셋(canonical golden set) 대비 임베딩 코사인 거리, 결정론적 사실 검증 점수를 종합 집계합니다."
+    "ko": "에이전트 출력의 안정성을 평가하기 위해 Mind Test는 복합 시맨틱 무결성 지표(SIM, Semantic Integrity Metric)를 활용합니다. SIM은 BLEU/ROUGE 구문 충실도, 정본 골든 셋(canonical golden set) 대비 임베딩 코사인 거리, 결정론적 사실 검증 점수를 종합 집계합니다.",
+    "ja": "エージェントの出力安定性を評価するため、Mind Testは複合指標であるSemantic Integrity Metric（SIM：意味的一貫性指標）を採用しています。SIMは、BLEU/ROUGE構文忠実度、カノニカル・ゴールデンセットに対する埋め込みコサイン距離、および決定論的事実検証スコアを統合・算出します。"
   },
   "Where $\\mathbf{e}_y$ and $\\mathbf{e}_{y^*}$ are vector embeddings of the generated and canonical responses, $\\text{JSD}$ is Jensen-Shannon Divergence of token probability distributions, and $\\mathbb{I}$ is a strict indicator function requiring binary schema validity. A production deployment requires $\\text{SIM} \\ge 0.980$, preventing any release with degraded reasoning capacity.": {
-    "ko": "여기서 $\\mathbf{e}_y$와 $\\mathbf{e}_{y^*}$는 각각 생성된 응답과 표준 응답(canonical response)의 벡터 임베딩이며, $\\text{JSD}$는 토큰 확률 분포의 젠슨-섀넌 발산(Jensen-Shannon Divergence), $\\mathbb{I}$는 엄격한 이진 스키마 유효성을 요구하는 지시 함수(indicator function)입니다. 프로덕션 배포에는 $\\text{SIM} \\ge 0.980$이 요구되며, 이를 통해 추론 역량이 저하된 일체의 릴리스를 원천 차단합니다."
+    "ko": "여기서 $\\mathbf{e}_y$와 $\\mathbf{e}_{y^*}$는 각각 생성된 응답과 표준 응답(canonical response)의 벡터 임베딩이며, $\\text{JSD}$는 토큰 확률 분포의 젠슨-섀넌 발산(Jensen-Shannon Divergence), $\\mathbb{I}$는 엄격한 이진 스키마 유효성을 요구하는 지시 함수(indicator function)입니다. 프로덕션 배포에는 $\\text{SIM} \\ge 0.980$이 요구되며, 이를 통해 추론 역량이 저하된 일체의 릴리스를 원천 차단합니다.",
+    "ja": "ここで、$\\mathbf{e}_y$ および $\\mathbf{e}_{y^*}$ は生成レスポンスおよび正解（カノニカル）レスポンスのベクトル埋め込み、$\\text{JSD}$ はトークン確率分布のイェンセン・シャノン情報量（Jensen-Shannon Divergence）、$\\mathbb{I}$ はバイナリスキーマ妥当性を要求する厳格な指示関数を示します。本番環境へのデプロイには $\\text{SIM} \\ge 0.980$ が必須要件であり、推論能力が劣化したあらゆるリリースの混入を未然に遮断します。"
   },
   "CHAPTER 04 TEST SUITE TAXONOMY": {
     "ko": "제4장 테스트 스위트 분류 체계"
   },
   "4. Comprehensive Diagnostic Test Suites & Coverage": {
-    "ko": "4. 포괄적 진단 테스트 스위트 및 커버리지"
+    "ko": "4. 포괄적 진단 테스트 스위트 및 커버리지",
+    "ja": "4. 包括的診断テストスイートおよびカバレッジ"
   },
   "The Mind Test diagnostic battery comprises specialized test suites tailored to each operational domain of the *SC enterprise, as detailed in the matrix below.": {
-    "ko": "Mind Test 진단 배터리는 아래 매트릭스에 상세히 기술된 바와 같이 *SC 엔터프라이즈의 각 운영 도메인에 최적화된 특화 테스트 스위트로 구성됩니다."
+    "ko": "Mind Test 진단 배터리는 아래 매트릭스에 상세히 기술된 바와 같이 *SC 엔터프라이즈의 각 운영 도메인에 최적화된 특화 테스트 스위트로 구성됩니다.",
+    "ja": "Mind Testの診断バッテリーは、後述のマトリクスに示す通り、*SCエンタープライズの各業務領域に特化して設計された専門テストスイート群で構成されています。"
   },
   "Diagnostic Suite": {
-    "ko": "진단 스위트"
+    "ko": "진단 스위트",
+    "ja": "診断スイート"
   },
   "Target Agent / Workflow": {
-    "ko": "대상 에이전트 / 워크플로우"
+    "ko": "대상 에이전트 / 워크플로우",
+    "ja": "対象エージェント／ワークフロー"
   },
   "Primary Test Vectors": {
-    "ko": "주요 테스트 벡터"
+    "ko": "주요 테스트 벡터",
+    "ja": "主要検証ベクトル"
   },
   "Benchmark Threshold": {
-    "ko": "벤치마크 임계치"
+    "ko": "벤치마크 임계치",
+    "ja": "ベンチマーク閾値"
   },
   "Tax & VAT Reconciliation": {
-    "ko": "조세 및 부가세(VAT) 정합성 대사"
+    "ko": "조세 및 부가세(VAT) 정합성 대사",
+    "ja": "税務・付加価値税（VAT）照合"
   },
   "Finance AI Agent": {
-    "ko": "재무 AI 에이전트"
+    "ko": "재무 AI 에이전트",
+    "ja": "財務AIエージェント"
   },
   "Multi-currency cross-border tax split, rounding precision": {
-    "ko": "다중 통화 국경 간 세액 분할 및 반올림 정밀도"
+    "ko": "다중 통화 국경 간 세액 분할 및 반올림 정밀도",
+    "ja": "複数通貨間クロスボーダー税分割・端数処理精度"
   },
   "100.00% exact numerical match": {
-    "ko": "100.00% 절대 수치 일치"
+    "ko": "100.00% 절대 수치 일치",
+    "ja": "100.00% 完全数値一致"
   },
   "Tariff & HS Classification": {
-    "ko": "관세율 및 HS 품목 분류"
+    "ko": "관세율 및 HS 품목 분류",
+    "ja": "関税率・HSコード分類"
   },
   "Trade Regulatory Agent": {
-    "ko": "무역 규제 준수 에이전트"
+    "ko": "무역 규제 준수 에이전트",
+    "ja": "貿易規制エージェント"
   },
   "Complex petfood/supplement ingredient classifications": {
-    "ko": "복합 펫푸드/영양제 원료 성분 분류"
+    "ko": "복합 펫푸드/영양제 원료 성분 분류",
+    "ja": "複雑なペットフード／サプリメント原材料成分分類"
   },
   "&ge; 99.8% WCO code alignment": {
     "ko": "&ge; 99.8% WCO 코드 일치율"
   },
   "Inventory Vision Audit": {
-    "ko": "비전 기반 재고 실사 감사"
+    "ko": "비전 기반 재고 실사 감사",
+    "ja": "在庫ビジョン監査"
   },
   "CCTV Stock Opname Agent": {
-    "ko": "CCTV 재고 실사(Stock Opname) 에이전트"
+    "ko": "CCTV 재고 실사(Stock Opname) 에이전트",
+    "ja": "CCTV棚卸（Stock Opname）エージェント"
   },
   "Partial occlusion, low-light warehouse camera feeds": {
-    "ko": "부분 폐색 및 저조도 물류창고 카메라 피드"
+    "ko": "부분 폐색 및 저조도 물류창고 카메라 피드",
+    "ja": "部分遮蔽（オクルージョン）・低照度倉庫カメラ映像"
   },
   "&le; 0.1% pallet count error": {
     "ko": "&le; 0.1% 팔레트 계수 오차율"
   },
   "Executive Brief Grounding": {
-    "ko": "경영진 브리핑 그라운딩(Grounding)"
+    "ko": "경영진 브리핑 그라운딩(Grounding)",
+    "ja": "エグゼクティブ・ブリーフの事実妥当性担保（Grounding）"
   },
   "Overnight Data Refinery Agent": {
-    "ko": "야간 데이터 정제(Overnight Data Refinery) 에이전트"
+    "ko": "야간 데이터 정제(Overnight Data Refinery) 에이전트",
+    "ja": "夜間データ精製エージェント"
   },
   "Citation attribution to source raw scrapings": {
-    "ko": "원천 로우 스크래핑 데이터에 대한 출처 인용 연계"
+    "ko": "원천 로우 스크래핑 데이터에 대한 출처 인용 연계",
+    "ja": "収集元生データへの出典帰属・アトリビューション"
   },
   "Zero ungrounded assertions allowed": {
-    "ko": "근거 없는 진술(Ungrounded Assertion) 허용 오차 제로"
+    "ko": "근거 없는 진술(Ungrounded Assertion) 허용 오차 제로",
+    "ja": "根拠なき言明の完全排除（ゼロ・トレランス）"
   },
   "CHAPTER 05 DISASTER RECOVERY SANDBOX": {
     "ko": "CHAPTER 05 재해 복구(DR) 샌드박스"
   },
   "5. Automated Rollback & Self-Healing Circuit Breaker": {
-    "ko": "5. 자동 롤백 및 자가 치유 서킷 브레이커"
+    "ko": "5. 자동 롤백 및 자가 치유 서킷 브레이커",
+    "ja": "5. 自動ロールバックおよび自己修復サーキットブレーカー"
   },
   "If a newly deployed prompt or model update triggers a test regression in the Mind Test sandbox, the system trips an automated circuit breaker. Live operations are instantly reverted to the preceding verified checkpoint while diagnostic telemetry is routed to the technical steering committee.": {
-    "ko": "새롭게 배포된 프롬프트나 모델 업데이트가 Mind Test 샌드박스 내에서 테스트 회귀(Regression)를 유발하는 경우, 시스템은 자동 서킷 브레이커를 작동시킵니다. 실운영 환경은 즉각 사전 검증된 체크포인트로 롤백되며, 진단 텔레메트리 데이터는 기술운영위원회로 즉시 전송됩니다."
+    "ko": "새롭게 배포된 프롬프트나 모델 업데이트가 Mind Test 샌드박스 내에서 테스트 회귀(Regression)를 유발하는 경우, 시스템은 자동 서킷 브레이커를 작동시킵니다. 실운영 환경은 즉각 사전 검증된 체크포인트로 롤백되며, 진단 텔레메트리 데이터는 기술운영위원회로 즉시 전송됩니다.",
+    "ja": "新たにデプロイされたプロンプトやモデルアップデートがMind Testサンドボックス内でリグレッション（性能退行）を引き起こした場合、システムは自動的にサーキットブレーカーを作動させます。本番運用は即座に直前の検証済みチェックポイントへとロールバックされ、診断テレメトリデータは技術運営委員会へと伝送されます。"
   },
   "CHAPTER 06 RELIABILITY METRICS": {
     "ko": "CHAPTER 06 신뢰성 지표"
   },
   "6. Quantified Operational Uptime & Error Elimination": {
-    "ko": "6. 정량화된 가동 시간(Uptime) 및 오류 무결화"
+    "ko": "6. 정량화된 가동 시간(Uptime) 및 오류 무결화",
+    "ja": "6. 定量化された稼働率（アップタイム）とエラーの根絶"
   },
   "Through continuous diagnostic validation, Mind Test establishes enterprise-grade reliability metrics that exceed traditional human-operated corporate administrative standards.": {
-    "ko": "지속적인 진단 검증을 통해 Mind Test는 기존 인적 운영 중심의 기업 행정 표준을 상회하는 엔터프라이즈급 신뢰성 지표를 확립합니다."
+    "ko": "지속적인 진단 검증을 통해 Mind Test는 기존 인적 운영 중심의 기업 행정 표준을 상회하는 엔터프라이즈급 신뢰성 지표를 확립합니다.",
+    "ja": "継続的な診断検証を通じて、Mind Testは従来の人間主導による企業管理基準を凌駕する、エンタープライズグレードの信頼性メトリクスを確立します。"
   },
   "System Component": {
-    "ko": "시스템 구성 요소"
+    "ko": "시스템 구성 요소",
+    "ja": "システム構成要素"
   },
   "Mean Time Between Drift (MTBD)": {
-    "ko": "드리프트 간 평균 시간(MTBD)"
+    "ko": "드리프트 간 평균 시간(MTBD)",
+    "ja": "ドリフト間平均時間（MTBD）"
   },
   "Autonomous Recovery Time": {
-    "ko": "자율 복구 시간"
+    "ko": "자율 복구 시간",
+    "ja": "自律復旧時間"
   },
   "Production Accuracy": {
-    "ko": "프로덕션 정확도"
+    "ko": "프로덕션 정확도",
+    "ja": "プロダクション精度"
   },
   "Overnight Price Harvester": {
-    "ko": "오버나이트 가격 하베스터"
+    "ko": "오버나이트 가격 하베스터",
+    "ja": "夜間価格収集エージェント"
   },
   "> 90 days": {
-    "ko": "> 90일"
+    "ko": "> 90일",
+    "ja": "> 90日"
   },
   "< 45 seconds (auto-proxy switch)": {
-    "ko": "< 45초 (자동 프록시 전환)"
+    "ko": "< 45초 (자동 프록시 전환)",
+    "ja": "< 45秒（自動プロキシ切り替え）"
   },
   "Dual-Engine Vector RAG": {
-    "ko": "듀얼 엔진 벡터 RAG"
+    "ko": "듀얼 엔진 벡터 RAG",
+    "ja": "デュアルエンジン・ベクトルRAG"
   },
   "Zero drift (fixed embedding space)": {
-    "ko": "드리프트 제로 (고정 임베딩 공간)"
+    "ko": "드리프트 제로 (고정 임베딩 공간)",
+    "ja": "ドリフトゼロ（固定埋め込み空間）"
   },
   "Instant fallback to local cache": {
-    "ko": "로컬 캐시 즉시 폴백"
+    "ko": "로컬 캐시 즉시 폴백",
+    "ja": "ローカルキャッシュへの即時フォールバック"
   },
   "100.00% citation backed": {
-    "ko": "100.00% 인용 근거 보장"
+    "ko": "100.00% 인용 근거 보장",
+    "ja": "100.00%の出典裏付け保証"
   },
   "Workspace AI ERP Ledgers": {
-    "ko": "워크스페이스 AI ERP 원장"
+    "ko": "워크스페이스 AI ERP 원장",
+    "ja": "ワークスペースAI ERP元帳"
   },
   "> 180 days": {
-    "ko": "> 180일"
+    "ko": "> 180일",
+    "ja": "> 180日"
   },
   "< 15 seconds (formula reset)": {
-    "ko": "< 15초 (수식 리셋)"
+    "ko": "< 15초 (수식 리셋)",
+    "ja": "< 15秒（計算式リセット）"
   },
   "100.00% reconciliation": {
-    "ko": "100.00% 정합성 대사 완료"
+    "ko": "100.00% 정합성 대사 완료",
+    "ja": "100.00%の勘定照合一致率"
   },
   "Cross-Border Quotation Bot": {
-    "ko": "크로스보더 견적 봇"
+    "ko": "크로스보더 견적 봇",
+    "ja": "クロスボーダー見積生成ボット"
   },
   "> 120 days": {
-    "ko": "> 120일"
+    "ko": "> 120일",
+    "ja": "> 120日"
   },
   "< 2 minutes (golden prompt rollback)": {
-    "ko": "< 2분 (골든 프롬프트 롤백)"
+    "ko": "< 2분 (골든 프롬프트 롤백)",
+    "ja": "< 2分（ゴールデンプロンプトへのロールバック）"
   },
   "CHAPTER 07 INSTITUTIONAL ASSURANCE": {
     "ko": "CHAPTER 07 제도적 보증"
   },
   "7. The Guarantee of Cognitive Permanence": {
-    "ko": "7. 인지적 영속성의 보증"
+    "ko": "7. 인지적 영속성의 보증",
+    "ja": "7. 認知的永続性の保証"
   },
   "Human organizations lose capability when experienced staff resign. In contrast, under the governance of Mind Test, the Signal Star Universe retains and compounds its institutional intelligence indefinitely. Every edge case encountered across our 20+ years of international trade is codified into our permanent test corpus, ensuring that the enterprise brain grows stronger every day.": {
-    "ko": "인간 조직은 숙련된 인력이 퇴사할 때 역량 손실을 겪습니다. 반면 Mind Test의 거버넌스 체계 하에서 Signal Star Universe는 조직의 제도적 지능을 무기한 영속시키며 복리적으로 증폭합니다. 지난 20여 년간의 글로벌 무역 실무에서 마주한 모든 엣지 케이스는 당사의 영구 테스트 코퍼스로 성문화되어, 엔터프라이즈 브레인이 매일 더욱 강력해지도록 보장합니다."
+    "ko": "인간 조직은 숙련된 인력이 퇴사할 때 역량 손실을 겪습니다. 반면 Mind Test의 거버넌스 체계 하에서 Signal Star Universe는 조직의 제도적 지능을 무기한 영속시키며 복리적으로 증폭합니다. 지난 20여 년간의 글로벌 무역 실무에서 마주한 모든 엣지 케이스는 당사의 영구 테스트 코퍼스로 성문화되어, 엔터프라이즈 브레인이 매일 더욱 강력해지도록 보장합니다.",
+    "ja": "人間主導の組織は、熟練人材の退職に伴いその能力を不可逆的に喪失します。これに対し、Mind Testのガバナンス下において、Signal Star Universeはその組織的知性を永続的に保持し、複利的に蓄積し続けます。20年以上の国際貿易実務で遭遇したあらゆるエッジケースは永続的なテストコーパスへとコード化され、エンタープライズの頭脳は日々自己強化を遂げています。"
   },
   "\"An unverified thought is a liability. Every model, prompt, and mathematical algorithm powering the Signal Star Universe must prove its factual accuracy and compliance in the fires of Mind Test before it is permitted to guide our enterprise.\"": {
-    "ko": "\"검증되지 않은 사고는 부채에 불과합니다. Signal Star Universe를 구동하는 모든 모델, 프롬프트, 수학적 알고리즘은 당사의 엔터프라이즈를 선도하도록 허용되기 전에, Mind Test라는 혹독한 시험대에서 사실적 정확성과 규정 준수 역량을 철저히 입증해야 합니다.\""
+    "ko": "\"검증되지 않은 사고는 부채에 불과합니다. Signal Star Universe를 구동하는 모든 모델, 프롬프트, 수학적 알고리즘은 당사의 엔터프라이즈를 선도하도록 허용되기 전에, Mind Test라는 혹독한 시험대에서 사실적 정확성과 규정 준수 역량을 철저히 입증해야 합니다.\"",
+    "ja": "「検証されていない思考は負債である。Signal Star Universeを駆動するすべてのモデル、プロンプト、そして数理アルゴリズムは、当社のエンタープライズを主導する権限を与えられる前に、Mind Testという過酷な試練の中でその事実的正確性とコンプライアンスを証明しなければならない。」"
   },
   "MONOGRAPH BG-0104 • DIAGNOSTIC BATTERY": {
-    "ko": "모노그래프 BG-0104 • 진단 배터리"
+    "ko": "모노그래프 BG-0104 • 진단 배터리",
+    "ja": "モノグラフ BG-0104 • 診断バッテリー"
   },
   "AI BENCHMARKING • DRIFT PREVENTION": {
-    "ko": "AI 벤치마킹 • 드리프트 방지"
+    "ko": "AI 벤치마킹 • 드리프트 방지",
+    "ja": "AIベンチマーク評価 • ドリフト抑止"
   },
   "Executive Brief: Continuous Cognitive Regression Auditing": {
-    "ko": "경영진 요약 보고: 지속적 인지 회귀 감사"
+    "ko": "경영진 요약 보고: 지속적 인지 회귀 감사",
+    "ja": "エグゼクティブ・ブリーフ：継続的認知回帰監査"
   },
   "As enterprise AI pipelines expand, subtle model drift, latent prompt degradations, and API version upgrades can silently corrupt accounting ledgers, misclassify customs codes, or hallucinate commercial quotes. Mind Test functions as an automated red-team and diagnostic proving ground, executing thousands of synthetic regression tests every 24 hours to ensure 100% adherence to *SC constitutional standards.": {
-    "ko": "엔터프라이즈 AI 파이프라인이 확장됨에 따라 미세한 모델 드리프트, 잠재적 프롬프트 저하, API 버전 업그레이드는 회계 원장을 은밀히 오염시키거나 관세 코드를 오분류하고, 상업적 견적 상의 환각을 유발할 위험을 초래합니다. Mind Test는 자동화된 레드팀이자 진단 시험장(Proving Ground)으로 작동하며, 매 24시간마다 수천 건의 합성 회귀 테스트를 수행하여 *SC 헌법적 기준을 100% 준수하도록 확증합니다."
+    "ko": "엔터프라이즈 AI 파이프라인이 확장됨에 따라 미세한 모델 드리프트, 잠재적 프롬프트 저하, API 버전 업그레이드는 회계 원장을 은밀히 오염시키거나 관세 코드를 오분류하고, 상업적 견적 상의 환각을 유발할 위험을 초래합니다. Mind Test는 자동화된 레드팀이자 진단 시험장(Proving Ground)으로 작동하며, 매 24시간마다 수천 건의 합성 회귀 테스트를 수행하여 *SC 헌법적 기준을 100% 준수하도록 확증합니다.",
+    "ja": "エンタープライズAIパイプラインの拡張に伴い、微細なモデルドリフト、潜在的なプロンプトの劣化、APIバージョンの更新は、会計元帳の破損、関税コードの誤分類、商業見積もりのハルシネーション（虚偽生成）を密かに引き起こすリスクを孕んでいます。Mind Testは、自動化されたレッドチームおよび診断試験場として機能し、24時間ごとに数千件の合成回帰テストを実行することで、*SCの規律基準に対する100%の準拠を保証します。"
   },
   "SYSTEMIC CHALLENGE": {
-    "ko": "시스템적 과제"
+    "ko": "시스템적 과제",
+    "ja": "構造的課題"
   },
   "TESTING PIPELINE": {
-    "ko": "테스팅 파이프라인"
+    "ko": "테스팅 파이프라인",
+    "ja": "検証パイプライン"
   },
   "METRIC FORMULATION": {
-    "ko": "지표 공식화"
+    "ko": "지표 공식화",
+    "ja": "評価指標の定式化"
   },
   "TEST SUITE TAXONOMY": {
-    "ko": "테스트 스위트 분류 체계"
+    "ko": "테스트 스위트 분류 체계",
+    "ja": "テストスイート分類体系"
   },
   "DISASTER RECOVERY SANDBOX": {
-    "ko": "재해 복구 샌드박스"
+    "ko": "재해 복구 샌드박스",
+    "ja": "ディザスタリカバリ・サンドボックス"
   },
   "RELIABILITY METRICS": {
-    "ko": "신뢰도 지표"
+    "ko": "신뢰도 지표",
+    "ja": "信頼性メトリクス"
   },
   "INSTITUTIONAL ASSURANCE": {
-    "ko": "제도적 보증"
+    "ko": "제도적 보증",
+    "ja": "機関投資家水準のアシュアランス"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-01 ENTERPRISE BRAIN • CLUSTER ARCHITECTURE": {
     "ko": "L2 커맨드 허브 모노그래프 • BG-01 엔터프라이즈 브레인 • 클러스터 아키텍처"
   },
   "*SC — SISTAR Mind Company: Enterprise Cognitive Command Hub": {
-    "ko": "*SC — SISTAR Mind Company: 엔터프라이즈 인지 커맨드 허브"
+    "ko": "*SC — SISTAR Mind Company: 엔터프라이즈 인지 커맨드 허브",
+    "ja": "*SC — SISTAR Mind Company：エンタープライズ認知統括コマンドハブ"
   },
   "The SISTAR Mind Company cluster serves as the foundational intelligence engine of Layer 4 (Ecosystem Arenas) in the Signal Star Universe. Integrating core cognitive automation, Mind Navi dynamic trade pathfinding, NFQ probabilistic risk quantification, and Mind Test automated diagnostic verification, the cluster operates as a unified cognitive operating system powering all commercial verticals across 8 international bases.": {
-    "ko": "SISTAR Mind Company 클러스터는 Signal Star Universe의 Layer 4(생태계 아레나)를 구동하는 기반 인텔리전스 엔진 역할을 수행합니다. 코어 인지 자동화, Mind Navi 동적 무역 경로 탐색, NFQ 확률론적 리스크 정량화, Mind Test 자동 진단 검증 체계를 통합하여, 본 클러스터는 8개 글로벌 거점에 걸친 전 상업 버티컬을 지원하는 단일 통합 인지 운영체제(Cognitive OS)로 작동합니다."
+    "ko": "SISTAR Mind Company 클러스터는 Signal Star Universe의 Layer 4(생태계 아레나)를 구동하는 기반 인텔리전스 엔진 역할을 수행합니다. 코어 인지 자동화, Mind Navi 동적 무역 경로 탐색, NFQ 확률론적 리스크 정량화, Mind Test 자동 진단 검증 체계를 통합하여, 본 클러스터는 8개 글로벌 거점에 걸친 전 상업 버티컬을 지원하는 단일 통합 인지 운영체제(Cognitive OS)로 작동합니다.",
+    "ja": "SISTAR Mind Company クラスターは、Signal Star Universe における第4層（エコシステム・アリーナ）の基盤インテリジェンスエンジンとして機能します。中核となる認知自動化、Mind Navi による動的貿易経路探索、NFQ による確率論的リスク定量化、および Mind Test による自動診断検証を統合することで、本クラスターは世界8拠点に展開する全商業バーティカルを駆動する統合認知オペレーティングシステムとして稼働します。"
   },
   "Unbroken Autonomous Operation": {
-    "ko": "무중단 자율 운영 체계"
+    "ko": "무중단 자율 운영 체계",
+    "ja": "無停止自律運用"
   },
   "Unified Operations Across Asia-Pacific": {
-    "ko": "아시아·태평양 전역 통합 운영"
+    "ko": "아시아·태평양 전역 통합 운영",
+    "ja": "アジア太平洋全域の統合オペレーション"
   },
   "Zero Legacy SaaS Tollgate Dependencies": {
-    "ko": "레거시 SaaS 톨게이트 의존도 제로(Zero)"
+    "ko": "레거시 SaaS 톨게이트 의존도 제로(Zero)",
+    "ja": "レガシーSaaSトールゲートへの依存度ゼロ"
   },
   "CHAPTER 01 CLUSTER TOPOLOGY": {
     "ko": "CHAPTER 01 클러스터 토폴로지"
   },
   "1. Cluster Architecture & The 4 Cognitive Pillars": {
-    "ko": "1. 클러스터 아키텍처 및 4대 인지 기둥(Cognitive Pillars)"
+    "ko": "1. 클러스터 아키텍처 및 4대 인지 기둥(Cognitive Pillars)",
+    "ja": "1. クラスターアーキテクチャおよび4つの認知的支柱"
   },
   "The SISTAR Mind Company cluster is structured around four interlocking nodes, each executing a specialized cognitive discipline within the *SC ecosystem:": {
-    "ko": "SISTAR Mind Company 클러스터는 *SC 생태계 내에서 특화된 인지 도메인을 수행하는 4개의 상호 연동형 노드로 구성됩니다:"
+    "ko": "SISTAR Mind Company 클러스터는 *SC 생태계 내에서 특화된 인지 도메인을 수행하는 4개의 상호 연동형 노드로 구성됩니다:",
+    "ja": "SISTAR Mind Company クラスターは連動する4つのノードによって構成されており、各ノードが *SC エコシステム内において特化した認知的専門規律を実行します："
   },
   "Central Nervous System & AI ERP": {
-    "ko": "중추 신경계 및 AI ERP"
+    "ko": "중추 신경계 및 AI ERP",
+    "ja": "中枢神経系およびAI ERP"
   },
   "Coordinates the 24/7 Overnight Data Factory, Dual-Engine Vector RAG (NotebookLM + Dify), and 8-team automated ERP on Google Workspace, alongside real-time CCTV Stock Opname.": {
-    "ko": "24/7 오버나이트 데이터 팩토리, 듀얼 엔진 벡터 RAG(NotebookLM + Dify), Google Workspace 기반 8개 팀 자동화 ERP, 그리고 실시간 CCTV 재고 실사(Stock Opname) 체계를 유기적으로 조율합니다."
+    "ko": "24/7 오버나이트 데이터 팩토리, 듀얼 엔진 벡터 RAG(NotebookLM + Dify), Google Workspace 기반 8개 팀 자동화 ERP, 그리고 실시간 CCTV 재고 실사(Stock Opname) 체계를 유기적으로 조율합니다.",
+    "ja": "24時間365日無停止のOvernight Data Factory、デュアルエンジンVector RAG（NotebookLM + Dify）、Google Workspace基盤の8チーム自動化ERP、およびCCTVリアルタイム棚卸資産実査（Stock Opname）を統括制御。"
   },
   "Cognitive Trade GPS & Arbitrage": {
-    "ko": "인지형 무역 GPS 및 차익 거래(Arbitrage)"
+    "ko": "인지형 무역 GPS 및 차익 거래(Arbitrage)",
+    "ja": "認知的トレードGPSおよびアービトラージ"
   },
   "Computes multi-modal trade corridors, resolves customs duty exemptions under RCEP/CEPA, and routes cross-border shipments with minimal landed frictional cost.": {
-    "ko": "복합 운송 무역 회랑을 연산하고, RCEP/CEPA 체제하의 관세 면제 최적화를 수행하며, 최소 착지 마찰 비용(Landed Frictional Cost)으로 국경 간 물류 경로를 설정합니다."
+    "ko": "복합 운송 무역 회랑을 연산하고, RCEP/CEPA 체제하의 관세 면제 최적화를 수행하며, 최소 착지 마찰 비용(Landed Frictional Cost)으로 국경 간 물류 경로를 설정합니다.",
+    "ja": "マルチモーダル貿易回廊の演算、RCEP/CEPAに基づく関税免除の自動判定・適用、ならびに着地フリクションコストを最小化する国境間輸送ルートの最適化を実行。"
   },
   "Probabilistic Risk Quantification": {
-    "ko": "확률론적 리스크 정량화"
+    "ko": "확률론적 리스크 정량화",
+    "ja": "確率論的リスク定量化"
   },
   "Executes Monte Carlo stress-testing, Bayesian contract default gating, and automated 70/30 PG webhook split settlements to insulate capital from market shocks.": {
-    "ko": "몬테카를로 스트레스 테스트, 베이즈 확률 기반 계약 채무불이행 게이팅, 자동화된 70/30 PG 웹훅 분할 정산을 집행하여 시장 충격으로부터 자본을 격리 및 방어합니다."
+    "ko": "몬테카를로 스트레스 테스트, 베이즈 확률 기반 계약 채무불이행 게이팅, 자동화된 70/30 PG 웹훅 분할 정산을 집행하여 시장 충격으로부터 자본을 격리 및 방어합니다.",
+    "ja": "モンテカルロ・ストレステスト、ベイズ推定に基づく契約不履行ゲーティング、および自動化された70/30 PG Webhookスプリット決済を実行し、市場ショックから資本を隔離・保全。"
   },
   "Cognitive Diagnostic Battery": {
-    "ko": "인지 진단 배터리 체계"
+    "ko": "인지 진단 배터리 체계",
+    "ja": "認知診断バッテリー"
   },
   "Runs 2,400+ automated regression cases daily, enforces Semantic Integrity Metrics (SIM &ge; 0.980), and triggers self-healing circuit breakers upon detecting model drift.": {
     "ko": "일일 2,400회 이상의 자동화 회귀 테스트를 수행하고, 의미론적 무결성 지표(SIM &ge; 0.980)를 강제하며, 모델 드리프트 감지 시 자체 복구 서킷 브레이커를 작동시킵니다."
@@ -88650,4147 +88978,5394 @@ window.SC_TRANSLATIONS = {
     "ko": "CHAPTER 02 통합 토폴로지"
   },
   "2. End-to-End Cognitive Integration Loop": {
-    "ko": "2. 엔드투엔드(End-to-End) 인지 통합 루프"
+    "ko": "2. 엔드투엔드(End-to-End) 인지 통합 루프",
+    "ja": "2. エンドツーエンドの認知統合ループ"
   },
   "The diagram below models how the 4 nodes of the SISTAR Mind Company cluster synchronize their outputs into an unbroken continuous decision-to-execution pipeline.": {
-    "ko": "아래 다이어그램은 SISTAR Mind Company 클러스터의 4개 노드가 각 산출물을 동기화하여 무중단 연속 의사결정-실행 파이프라인으로 전환하는 구조를 모델링합니다."
+    "ko": "아래 다이어그램은 SISTAR Mind Company 클러스터의 4개 노드가 각 산출물을 동기화하여 무중단 연속 의사결정-실행 파이프라인으로 전환하는 구조를 모델링합니다.",
+    "ja": "下図は、SISTAR Mind Companyクラスターの4つのノードが各出力を同期させ、意思決定から実行まで途切れることのない連続パイプラインへと統合するメカニズムをモデル化したものである。"
   },
   "CHAPTER 03 CLUSTER EFFICIENCY DYNAMICS": {
     "ko": "CHAPTER 03 클러스터 효율성 동역학"
   },
   "3. Mathematical Formalism of Cluster Cognitive Synergy": {
-    "ko": "3. 클러스터 인지 시너지의 수학적 형식화"
+    "ko": "3. 클러스터 인지 시너지의 수학적 형식화",
+    "ja": "3. クラスター認知シナジーの数学的定式化"
   },
   "The composite operational efficiency $\\Phi_{\\text{cluster}}$ of the SISTAR Mind Company L2 section is governed by the multiplicative product of each node's fidelity, scaled by an overhead dampening coefficient.": {
-    "ko": "SISTAR Mind Company L2 섹션의 복합 운영 효율성 $\\Phi_{\\text{cluster}}$는 각 노드의 충실도(fidelity)의 승법적 곱과 오버헤드 감쇠 계수의 스케일링에 의해 결정됩니다."
+    "ko": "SISTAR Mind Company L2 섹션의 복합 운영 효율성 $\\Phi_{\\text{cluster}}$는 각 노드의 충실도(fidelity)의 승법적 곱과 오버헤드 감쇠 계수의 스케일링에 의해 결정됩니다.",
+    "ja": "SISTAR Mind Company L2セクションにおける複合運用効率 $\\Phi_{\\text{cluster}}$ は、各ノードの忠実度の相乗積にオーバーヘッド減衰係数を乗じることで決定される。"
   },
   "Where $\\eta_k$ represents the verified performance coefficient of each respective node ($\\eta_{\\text{Core}} \\ge 0.999$, $\\eta_{\\text{Navi}} \\ge 0.985$, $\\eta_{\\text{NFQ}} \\ge 0.995$, $\\eta_{\\text{Test}} \\ge 0.990$), $\\Omega_{\\text{human-friction}}$ measures non-automated manual intervention points, and $\\kappa \\cdot T_{\\text{automated}}$ reflects the system's autonomous operating velocity. As manual friction approaches zero, cluster efficiency converges to its theoretical maximum.": {
-    "ko": "여기서 $\\eta_k$는 각 노드의 검증된 성능 계수($\\eta_{\\text{Core}} \\ge 0.999$, $\\eta_{\\text{Navi}} \\ge 0.985$, $\\eta_{\\text{NFQ}} \\ge 0.995$, $\\eta_{\\text{Test}} \\ge 0.990$)를 나타내며, $\\Omega_{\\text{human-friction}}$은 비자동화 수작업 개입 지점을 측정하고, $\\kappa \\cdot T_{\\text{automated}}$는 시스템의 자율 운영 속도를 반영합니다. 수작업 마찰이 0에 수렴함에 따라 클러스터 효율성은 이론적 최대치에 수렴하게 됩니다."
+    "ko": "여기서 $\\eta_k$는 각 노드의 검증된 성능 계수($\\eta_{\\text{Core}} \\ge 0.999$, $\\eta_{\\text{Navi}} \\ge 0.985$, $\\eta_{\\text{NFQ}} \\ge 0.995$, $\\eta_{\\text{Test}} \\ge 0.990$)를 나타내며, $\\Omega_{\\text{human-friction}}$은 비자동화 수작업 개입 지점을 측정하고, $\\kappa \\cdot T_{\\text{automated}}$는 시스템의 자율 운영 속도를 반영합니다. 수작업 마찰이 0에 수렴함에 따라 클러스터 효율성은 이론적 최대치에 수렴하게 됩니다.",
+    "ja": "ここで $\\eta_k$ は各ノードの実証済み性能係数（$\\eta_{\\text{Core}} \\ge 0.999$、$\\eta_{\\text{Navi}} \\ge 0.985$、$\\eta_{\\text{NFQ}} \\ge 0.995$、$\\eta_{\\text{Test}} \\ge 0.990$）を示し、$\\Omega_{\\text{human-friction}}$ は非自動化の人為的介入ポイントを測定、$\\kappa \\cdot T_{\\text{automated}}$ はシステムの自律運用速度を反映する。人的フリクションがゼロに漸近するにつれ、クラスター効率は理論上の極大値へと収束する。"
   },
   "CHAPTER 04 CROSS-VERTICAL IMPACT": {
     "ko": "CHAPTER 04 산업 버티컬 간 파급 효과"
   },
   "4. Support Matrix Across Biz Galaxy Industry Verticals": {
-    "ko": "4. Biz Galaxy 산업 버티컬 전반의 지원 매트릭스"
+    "ko": "4. Biz Galaxy 산업 버티컬 전반의 지원 매트릭스",
+    "ja": "4. Biz Galaxy 業界バーティカル横断支援マトリクス"
   },
   "The table below details how the unified SISTAR Mind Company cluster powers each major commercial industry vertical across the Biz Galaxy constellation.": {
-    "ko": "아래 표는 통합 SISTAR Mind Company 클러스터가 Biz Galaxy 군집 내 주요 상업 산업 버티컬을 어떻게 구동하는지 상세히 보여줍니다."
+    "ko": "아래 표는 통합 SISTAR Mind Company 클러스터가 Biz Galaxy 군집 내 주요 상업 산업 버티컬을 어떻게 구동하는지 상세히 보여줍니다.",
+    "ja": "下表は、統合されたSISTAR Mind Companyクラスターが、Biz Galaxyコンステレーション全体の主要な商業インダストリー・バーティカルをいかに駆動しているかの詳細を示す。"
   },
   "Biz Galaxy Vertical": {
-    "ko": "Biz Galaxy 산업 버티컬"
+    "ko": "Biz Galaxy 산업 버티컬",
+    "ja": "Biz Galaxy バーティカル"
   },
   "Primary Mind Hub Contribution": {
-    "ko": "Mind Hub 핵심 기여 영역"
+    "ko": "Mind Hub 핵심 기여 영역",
+    "ja": "中核Mind Hubによる戦略的貢献"
   },
   "Integrated Sub-System": {
-    "ko": "통합 서브시스템"
+    "ko": "통합 서브시스템",
+    "ja": "統合サブシステム"
   },
   "Tangible Strategic Result": {
-    "ko": "가시적 전략 성과"
+    "ko": "가시적 전략 성과",
+    "ja": "具現化された戦略的成果"
   },
   "Feed formula price optimization & micro-sachet inventory CCTV": {
-    "ko": "사료 배합비 단가 최적화 및 마이크로 사셰 재고 관제 CCTV"
+    "ko": "사료 배합비 단가 최적화 및 마이크로 사셰 재고 관제 CCTV",
+    "ja": "飼料配合価格の最適化およびマイクロ小袋（サシェ）在庫のCCTVモニタリング"
   },
   "Eliminated formulation waste; real-time warehouse pallet counts": {
-    "ko": "배합 손실 제로화 및 창고 팔레트 실시간 전수 계측"
+    "ko": "배합 손실 제로화 및 창고 팔레트 실시간 전수 계측",
+    "ja": "配合ロスの完全排除、リアルタイムな倉庫パレット棚卸計数"
   },
   "Prescription cold-chain corridor routing & clinical trial RAG": {
-    "ko": "전문의약품 콜드체인 회랑 라우팅 및 임상시험 전용 RAG"
+    "ko": "전문의약품 콜드체인 회랑 라우팅 및 임상시험 전용 RAG",
+    "ja": "処方コールドチェーン回廊の最適ルーティングおよび治験データRAG"
   },
   "Zero temperature excursions; 100% compliant export dossiers": {
-    "ko": "온도 이탈률 0% 달성 및 수출 인허가 서류 100% 규격 준수"
+    "ko": "온도 이탈률 0% 달성 및 수출 인허가 서류 100% 규격 준수",
+    "ja": "温度逸脱ゼロの達成、100%適合する輸出関連申請書類一式の自動生成"
   },
   "Marine livestock quarantine compliance & water quality analytics": {
-    "ko": "해양 생물 검역 규제 준수 및 수질 정밀 분석 인텔리전스"
+    "ko": "해양 생물 검역 규제 준수 및 수질 정밀 분석 인텔리전스",
+    "ja": "海洋生体検疫コンプライアンス統制および水質アナリティクス"
   },
   "Trans-Pacific live marine transport mortality rate < 0.4%": {
-    "ko": "환태평양 활어·해양생물 운송 폐사율 0.4% 미만 달성"
+    "ko": "환태평양 활어·해양생물 운송 폐사율 0.4% 미만 달성",
+    "ja": "環太平洋生体海洋輸送における斃死率0.4%未満を達成"
   },
   "Indian botanical export permit tracking & bioactive assay RAG": {
-    "ko": "인도산 천연물 수출 허가 추적 및 생리활성 검정 RAG"
+    "ko": "인도산 천연물 수출 허가 추적 및 생리활성 검정 RAG",
+    "ja": "インド産ボタニカル輸出許認可トラッキングおよび生理活性アッセイRAG"
   },
   "Zero regulatory border rejection incidents across 24 months": {
-    "ko": "24개월 연속 규제 당국 국경 통관 거부 0건 달성"
+    "ko": "24개월 연속 규제 당국 국경 통관 거부 0건 달성",
+    "ja": "24ヶ月間における規制当局による国境通関拒絶インシデントゼロを維持"
   },
   "Automated curriculum adaptation & student evaluation pipelines": {
-    "ko": "커리큘럼 자동 최적화 및 학습자 정밀 평가 파이프라인"
+    "ko": "커리큘럼 자동 최적화 및 학습자 정밀 평가 파이프라인",
+    "ja": "カリキュラム自動適応および受講生評価パイプライン"
   },
   "Instant personalized learning track synthesis for global students": {
-    "ko": "글로벌 학습자를 위한 개인 맞춤형 교육 트랙 즉시 합성"
+    "ko": "글로벌 학습자를 위한 개인 맞춤형 교육 트랙 즉시 합성",
+    "ja": "グローバル受講生向けパーソナライズド学習トラックの即時統合生成"
   },
   "Derma-cosmetic ingredient price tracking & cross-border sales CRM": {
-    "ko": "더마 코스메틱 원료가 추적 및 크로스보더 세일즈 CRM"
+    "ko": "더마 코스메틱 원료가 추적 및 크로스보더 세일즈 CRM",
+    "ja": "機能性コスメ原料価格トラッキングおよび越境セールスCRM"
   },
   "Sub-3 minute B2B export quotation across 8 regional currencies": {
-    "ko": "8개 글로벌 통화 기반 3분 이내 B2B 수출 견적 산출"
+    "ko": "8개 글로벌 통화 기반 3분 이내 B2B 수출 견적 산출",
+    "ja": "主要8通貨対応・3分以内でのB2B輸出見積自動算出"
   },
   "5. Regional Synchronization Across 8 International Bases": {
-    "ko": "5. 8대 글로벌 거점 간 지역 동기화 체계"
+    "ko": "5. 8대 글로벌 거점 간 지역 동기화 체계",
+    "ja": "5. 世界8大拠点における地域間同期"
   },
   "The SISTAR Mind Company cluster maintains continuous cryptographic data synchronization across *SC's 8 global operations hubs, eliminating regional latency and information asymmetry.": {
-    "ko": "SISTAR Mind Company 클러스터는 *SC의 8대 글로벌 운영 허브 전반에 걸쳐 암호화 데이터 동기화를 상시 유지하여, 권역 간 레이턴시와 정보 비대칭성을 원천적으로 제거합니다."
+    "ko": "SISTAR Mind Company 클러스터는 *SC의 8대 글로벌 운영 허브 전반에 걸쳐 암호화 데이터 동기화를 상시 유지하여, 권역 간 레이턴시와 정보 비대칭성을 원천적으로 제거합니다.",
+    "ja": "SISTAR Mind Companyクラスターは、*SCが展開する世界8箇所のオペレーションハブ間で暗号化データ同期を常時維持し、地域的なレイテンシおよび情報の非対称性を排除する。"
   },
   "6. Quantified Financial Capital Efficiency & SaaS Elimination": {
-    "ko": "6. 정량화된 재무 자본 효율성 및 SaaS 비용 제거"
+    "ko": "6. 정량화된 재무 자본 효율성 및 SaaS 비용 제거",
+    "ja": "6. 定量化された財務資本効率とレガシーSaaSの淘汰・削減"
   },
   "By deploying an internally authored, unified cognitive architecture, *SC achieves complete administrative software independence, eliminating legacy license fees while creating high-margin external licensing revenues.": {
-    "ko": "자체 설계한 단일 인지 아키텍처를 전면 배포함으로써, *SC는 경영 관리 소프트웨어의 완전한 기술적 자립을 달성하고 레거시 라이선스 비용을 전면 배제하는 동시에 고마진 외부 라이선싱 수익을 창출합니다."
+    "ko": "자체 설계한 단일 인지 아키텍처를 전면 배포함으로써, *SC는 경영 관리 소프트웨어의 완전한 기술적 자립을 달성하고 레거시 라이선스 비용을 전면 배제하는 동시에 고마진 외부 라이선싱 수익을 창출합니다.",
+    "ja": "自社設計の統合認知アーキテクチャを展開することで、*SCは管理系ソフトウェアの完全な自律独立性を確立し、レガシーライセンス料を全廃すると同時に、高粗利の外販ライセンス収益を創出している。"
   },
   "Software Function": {
-    "ko": "소프트웨어 기능"
+    "ko": "소프트웨어 기능",
+    "ja": "ソフトウェア機能"
   },
   "Legacy Enterprise Provider": {
-    "ko": "레거시 엔터프라이즈 공급업체"
+    "ko": "레거시 엔터프라이즈 공급업체",
+    "ja": "既存エンタープライズプロバイダー"
   },
   "Industry Annual Cost": {
-    "ko": "업계 연간 비용"
+    "ko": "업계 연간 비용",
+    "ja": "業界年間想定コスト"
   },
   "SISTAR Mind Solution": {
-    "ko": "SISTAR Mind 솔루션"
+    "ko": "SISTAR Mind 솔루션",
+    "ja": "SISTAR Mindソリューション"
   },
   "Net Annual Cost": {
-    "ko": "순 연간 비용"
+    "ko": "순 연간 비용",
+    "ja": "年間純コスト"
   },
   "ERP & Financial Ledgers": {
-    "ko": "ERP 및 재무 원장"
+    "ko": "ERP 및 재무 원장",
+    "ja": "ERPおよび財務元帳システム"
   },
   "Google Workspace Native AI ERP": {
-    "ko": "Google Workspace 네이티브 AI ERP"
+    "ko": "Google Workspace 네이티브 AI ERP",
+    "ja": "Google WorkspaceネイティブAI ERP"
   },
   "Enterprise CRM & Pipeline": {
-    "ko": "엔터프라이즈 CRM 및 파이프라인"
+    "ko": "엔터프라이즈 CRM 및 파이프라인",
+    "ja": "エンタープライズCRMおよび案件パイプライン"
   },
   "Enterprise Knowledge Search": {
-    "ko": "엔터프라이즈 지식 검색"
+    "ko": "엔터프라이즈 지식 검색",
+    "ja": "エンタープライズナレッジ検索"
   },
   "Dual Vector RAG (NotebookLM/Dify)": {
-    "ko": "이중 벡터 RAG (NotebookLM/Dify)"
+    "ko": "이중 벡터 RAG (NotebookLM/Dify)",
+    "ja": "デュアルベクトルRAG（NotebookLM / Dify）"
   },
   "Logistics Tracking & Customs": {
-    "ko": "물류 추적 및 통관"
+    "ko": "물류 추적 및 통관",
+    "ja": "物流トラッキング・通関オペレーション"
   },
   "Total SaaS Burden": {
-    "ko": "총 SaaS 부담 비용"
+    "ko": "총 SaaS 부담 비용",
+    "ja": "SaaS総コスト負荷"
   },
   "Legacy Tech Monopolies": {
-    "ko": "레거시 빅테크 독점 공급업체"
+    "ko": "레거시 빅테크 독점 공급업체",
+    "ja": "レガシーテック独占企業群"
   },
   "$360,000+ / yr": {
-    "ko": "연간 $360,000+"
+    "ko": "연간 $360,000+",
+    "ja": "年間360,000ドル超"
   },
   "SISTAR Mind Company Cluster": {
-    "ko": "SISTAR Mind Company 클러스터"
+    "ko": "SISTAR Mind Company 클러스터",
+    "ja": "SISTAR Mind Companyクラスター"
   },
   "> $360,000 Net Savings": {
-    "ko": "> $360,000 순 절감액"
+    "ko": "> $360,000 순 절감액",
+    "ja": "360,000ドル超の純コスト削減効果"
   },
   "CHAPTER 07 CONCLUSION & FUTURE ROADMAP": {
     "ko": "제07장 결론 및 미래 로드맵"
   },
   "7. The Sovereign Future of Enterprise Cognition": {
-    "ko": "7. 엔터프라이즈 인지의 자주적 미래"
+    "ko": "7. 엔터프라이즈 인지의 자주적 미래",
+    "ja": "7. エンタープライズ認知の主権的未来"
   },
   "The SISTAR Mind Company cluster proves that medium-sized global enterprises no longer need to submit to the monopolistic pricing of legacy enterprise software conglomerates. By harnessing open-weights models, Google Workspace infrastructure, and our proprietary Qubit Algorithm™, we have forged an enterprise brain that outthinks, outmaneuvers, and out-executes legacy competitors.": {
-    "ko": "SISTAR Mind Company 클러스터는 글로벌 중견기업이 더 이상 레거시 엔터프라이즈 소프트웨어 독점 대기업의 가격 책정에 종속될 필요가 없음을 입증합니다. 오픈 가중치(open-weights) 모델, Google Workspace 인프라, 그리고 독자적인 Qubit Algorithm™을 결합하여, 당사는 레거시 경쟁사를 압도하는 심층적 사고력, 기동성 및 실행력을 갖춘 엔터프라이즈 브레인을 구축했습니다."
+    "ko": "SISTAR Mind Company 클러스터는 글로벌 중견기업이 더 이상 레거시 엔터프라이즈 소프트웨어 독점 대기업의 가격 책정에 종속될 필요가 없음을 입증합니다. 오픈 가중치(open-weights) 모델, Google Workspace 인프라, 그리고 독자적인 Qubit Algorithm™을 결합하여, 당사는 레거시 경쟁사를 압도하는 심층적 사고력, 기동성 및 실행력을 갖춘 엔터프라이즈 브레인을 구축했습니다.",
+    "ja": "SISTAR Mind Companyクラスターは、中堅規模のグローバル企業がレガシーなエンタープライズ・ソフトウェア複合企業の独占的価格設定に甘んじる必要がもはやないことを証明している。オープンウェイトモデル、Google Workspaceインフラストラクチャ、そして独自のQubit Algorithm™を高度に結集させることで、レガシー競合他社を思考力・機動力・実行力のすべてにおいて凌駕するエンタープライズ・ブレインを構築した。"
   },
   "\"From the overnight harvest of global trade data to the final settlement of cross-border ledgers, the SISTAR Mind Company cluster ensures that the Signal Star Universe never sleeps, never forgets, and never compromises on operational excellence.\"": {
-    "ko": "\"글로벌 무역 데이터의 야간 하베스팅부터 국경 간 원장의 최종 결제에 이르기까지, SISTAR Mind Company 클러스터는 Signal Star Universe가 결코 잠들지 않고, 망각하지 않으며, 운영상의 탁월함을 타협하지 않도록 보장합니다.\""
+    "ko": "\"글로벌 무역 데이터의 야간 하베스팅부터 국경 간 원장의 최종 결제에 이르기까지, SISTAR Mind Company 클러스터는 Signal Star Universe가 결코 잠들지 않고, 망각하지 않으며, 운영상의 탁월함을 타협하지 않도록 보장합니다.\"",
+    "ja": "「夜間における世界貿易データのハーベスティングから国境間元帳の最終決済に至るまで、SISTAR Mind CompanyクラスターはSignal Star Universeが決して眠らず、忘却せず、卓越したオペレーショナル・エクセレンスにおいて一切妥協しないことを担保する。」"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-01": {
-    "ko": "L2 커맨드 허브 모노그래프 • BG-01"
+    "ko": "L2 커맨드 허브 모노그래프 • BG-01",
+    "ja": "L2 コマンドハブ モノグラフ • BG-01"
   },
   "ENTERPRISE BRAIN • CLUSTER ARCHITECTURE": {
-    "ko": "엔터프라이즈 브레인 • 클러스터 아키텍처"
+    "ko": "엔터프라이즈 브레인 • 클러스터 아키텍처",
+    "ja": "エンタープライズブレイン • クラスターアーキテクチャ"
   },
   "Cluster Command Brief: Unified Cognitive Infrastructure": {
-    "ko": "클러스터 커맨드 브리프: 통합 인지 인프라"
+    "ko": "클러스터 커맨드 브리프: 통합 인지 인프라",
+    "ja": "クラスター統括ブリーフ：統合認知インフラストラクチャ"
   },
   "SISTAR Mind Company establishes an autonomous institutional brain for the Signal Star Universe. By orchestrating continuous overnight market surveillance, automated accounting ledgers on Google Workspace, dynamic multi-modal freight routing, and self-healing multi-agent testing, this L2 cluster eliminates millions in legacy software licenses while generating sustainable B2B SaaS cash flows.": {
-    "ko": "SISTAR Mind Company는 Signal Star Universe를 위한 자율 기관형 브레인을 구축합니다. 상시 야간 시장 모니터링, Google Workspace 기반 자동화 회계 원장, 동적 멀티모달 화물 라우팅 및 자가 치유형 멀티 에이전트 테스팅을 총괄 조율함으로써, 본 L2 클러스터는 수백만 달러에 달하는 레거시 소프트웨어 라이선스 비용을 절감하는 동시에 지속 가능한 B2B SaaS 현금 흐름을 창출합니다."
+    "ko": "SISTAR Mind Company는 Signal Star Universe를 위한 자율 기관형 브레인을 구축합니다. 상시 야간 시장 모니터링, Google Workspace 기반 자동화 회계 원장, 동적 멀티모달 화물 라우팅 및 자가 치유형 멀티 에이전트 테스팅을 총괄 조율함으로써, 본 L2 클러스터는 수백만 달러에 달하는 레거시 소프트웨어 라이선스 비용을 절감하는 동시에 지속 가능한 B2B SaaS 현금 흐름을 창출합니다.",
+    "ja": "SISTAR Mind Company は、Signal Star Universe における自律的機関頭脳（インスティテューショナル・ブレイン）を確立します。夜間継続市場サーベイランス、Google Workspace 上での会計元帳自動記帳、動的複合一貫輸送ルーティング、自己修復型マルチエージェントテストを統括実行することにより、この L2 クラスターは数百万ドル規模のレガシーソフトウェアライセンス費を淘汰・削減しながら、持続可能な B2B SaaS キャッシュフローを創出します。"
   },
   "CLUSTER TOPOLOGY": {
-    "ko": "클러스터 토폴로지"
+    "ko": "클러스터 토폴로지",
+    "ja": "クラスター・トポロジー"
   },
   "INTEGRATION TOPOLOGY": {
-    "ko": "통합 토폴로지"
+    "ko": "통합 토폴로지",
+    "ja": "統合トポロジー"
   },
   "CLUSTER EFFICIENCY DYNAMICS": {
-    "ko": "클러스터 효율성 다이내믹스"
+    "ko": "클러스터 효율성 다이내믹스",
+    "ja": "クラスター効率ダイナミクス"
   },
   "CROSS-VERTICAL IMPACT": {
-    "ko": "크로스 버티컬 임팩트"
+    "ko": "크로스 버티컬 임팩트",
+    "ja": "クロスバーティカル・インパクト"
   },
   "REGIONAL SYNCHRONIZATION": {
-    "ko": "지역별 동기화"
+    "ko": "지역별 동기화",
+    "ja": "リージョン間同期"
   },
   "GOVERNANCE & CAPEX AVOIDANCE": {
-    "ko": "거버넌스 및 CAPEX 절감"
+    "ko": "거버넌스 및 CAPEX 절감",
+    "ja": "ガバナンスとCapEx回避"
   },
   "CONCLUSION & FUTURE ROADMAP": {
-    "ko": "결론 및 미래 로드맵"
+    "ko": "결론 및 미래 로드맵",
+    "ja": "総括および将来のロードマップ"
   },
   "MONOGRAPH BG-0201 • SPECIALTY FELINE CLINICAL DIETETICS • FLUTD & MICRO-SACHET FORMULATIONS": {
     "ko": "모노그래프 BG-0201 • 고양이 임상 영양학 전문 연구 • FLUTD 및 마이크로 사셰 제형"
   },
   "*SC — Scarlet The Cat: Clinical Feline Nutrition & Micro-Sachet Formulations": {
-    "ko": "*SC — Scarlet The Cat: 고양이 임상 영양 및 마이크로 사셰 제형"
+    "ko": "*SC — Scarlet The Cat: 고양이 임상 영양 및 마이크로 사셰 제형",
+    "ja": "*SC — Scarlet The Cat：臨床猫栄養学およびマイクロサシェ製剤"
   },
   "Scarlet The Cat represents the clinical feline nutrition vertical within the SISPet galaxy. Engineered to combat chronic feline idiopathic cystitis, urolithiasis (FLUTD), and early-stage renal insufficiency, the brand democratizes specialized veterinary nutrition through precision botanical formulation and disruptive single-serve micro-sachet packaging.": {
-    "ko": "Scarlet The Cat은 SISPet 생태계 내 고양이 임상 영양 버티컬을 대변합니다. 만성 고양이 특발성 방광염, 요로결석증(FLUTD) 및 초기 신부전에 대응하도록 설계된 본 브랜드는 정밀 식물성 제형 기술과 혁신적인 1회 제공량 마이크로 사셰 패키징을 통해 전문 수의학적 영양 공급의 대중화를 실현합니다."
+    "ko": "Scarlet The Cat은 SISPet 생태계 내 고양이 임상 영양 버티컬을 대변합니다. 만성 고양이 특발성 방광염, 요로결석증(FLUTD) 및 초기 신부전에 대응하도록 설계된 본 브랜드는 정밀 식물성 제형 기술과 혁신적인 1회 제공량 마이크로 사셰 패키징을 통해 전문 수의학적 영양 공급의 대중화를 실현합니다.",
+    "ja": "Scarlet The Catは、SISPetエコシステムにおける臨床猫栄養学バーティカルを象徴するブランドです。慢性的な猫特発性膀胱炎、尿路結石症（FLUTD）、および初期腎不全の克服を目的に設計されており、精密な植物由来バイオフォーミュレーションと破壊的な1回使い切りマイクロサシェ包装を通じて、専門的な獣医臨床栄養の民主化を推進します。"
   },
   "Precision Urinary Target Range": {
-    "ko": "정밀 타깃 요로 건강 범위"
+    "ko": "정밀 타깃 요로 건강 범위",
+    "ja": "精密尿路管理標的レンジ"
   },
   "Controlled Low Magnesium Ash": {
-    "ko": "통제된 저마그네슘 조회분"
+    "ko": "통제된 저마그네슘 조회분",
+    "ja": "制御型低マグネシウム灰分"
   },
   "Single-Serving Micro-Sachet Price": {
-    "ko": "1회 제공량 마이크로 사셰 단가"
+    "ko": "1회 제공량 마이크로 사셰 단가",
+    "ja": "単回分マイクロサシェ提供単価"
   },
   "Documented in Partner Vet Clinics": {
-    "ko": "협력 동물병원 내 입증 데이터"
+    "ko": "협력 동물병원 내 입증 데이터",
+    "ja": "提携動物病院における臨床実証記録"
   },
   "CHAPTER 01 CLINICAL PATHOPHYSIOLOGY": {
     "ko": "제01장 임상 병태생리학"
   },
   "1. Feline Metabolic Vulnerability & The FLUTD Epidemic": {
-    "ko": "1. 고양이 대사 취약성 및 FLUTD 유행 현황"
+    "ko": "1. 고양이 대사 취약성 및 FLUTD 유행 현황",
+    "ja": "1. 猫特有の代謝的脆弱性とFLUTDの蔓延"
   },
   "As obligate carnivores, domestic cats exhibit unique metabolic pathways: a zero-carbohydrate evolutionary heritage, limited thirst drive, and reliance on dietary moisture to sustain glomerular filtration. In emerging markets across Southeast Asia and Latin America, commercial cat food is frequently formulated with excessive grain starches and cheap, high-ash bone meals, triggering struvite and calcium oxalate crystal precipitation.": {
-    "ko": "완전 육식동물인 반려묘는 무탄수화물 진화 유산, 제한된 갈증 반응, 사구체 여과 유지를 위한 식이 수분 의존도 등 고유한 대사 경로를 보입니다. 동남아시아 및 중남미 신흥 시장의 상업용 고양이 사료는 과도한 곡물 전분과 저가 고회분 골분을 빈번히 사용하여 스트루바이트 및 옥살산칼슘 결정 침전을 촉발합니다."
+    "ko": "완전 육식동물인 반려묘는 무탄수화물 진화 유산, 제한된 갈증 반응, 사구체 여과 유지를 위한 식이 수분 의존도 등 고유한 대사 경로를 보입니다. 동남아시아 및 중남미 신흥 시장의 상업용 고양이 사료는 과도한 곡물 전분과 저가 고회분 골분을 빈번히 사용하여 스트루바이트 및 옥살산칼슘 결정 침전을 촉발합니다.",
+    "ja": "完全肉食動物である猫は、炭水化物代謝を前提としない進化的背景、低い口渇反射、糸球体濾過量を維持するための食事中水分依存性など、独自の代謝経路を有します。東南アジアや中南米の新興市場では、市販のキャットフードに過剰な穀物デンプンや安価で高灰分な骨粉が使用されるケースが多く、これがストラバイトおよびシュウ酸カルシウムの結晶沈殿を誘発しています。"
   },
   "Feline Lower Urinary Tract Disease (FLUTD) constitutes the leading cause of emergency veterinary euthanasia across companion felines. Scarlet The Cat was formulated by the *SC Bio-Veterinary R&D group in Busan and Jakarta to eliminate dietary crystal nucleation while delivering essential amino acids in highly palatable micro-emulsions.": {
-    "ko": "고양이 하부 요로계 질환(FLUTD)은 반려묘 응급 안락사의 주요 원인입니다. 부산과 자카르타의 *SC 바이오 수의학 R&D 그룹이 개발한 Scarlet The Cat은 식이로 인한 결정 핵 생성을 억제하는 동시에 기호성이 극대화된 마이크로 에멀전을 통해 필수 아미노산을 공급하도록 설계되었습니다."
+    "ko": "고양이 하부 요로계 질환(FLUTD)은 반려묘 응급 안락사의 주요 원인입니다. 부산과 자카르타의 *SC 바이오 수의학 R&D 그룹이 개발한 Scarlet The Cat은 식이로 인한 결정 핵 생성을 억제하는 동시에 기호성이 극대화된 마이크로 에멀전을 통해 필수 아미노산을 공급하도록 설계되었습니다.",
+    "ja": "猫下部尿路疾患（FLUTD）は、伴侶猫における緊急安楽死の最大の要因となっています。Scarlet The Catは、釜山およびジャカルタの*SCバイオ獣医R&Dグループにより、食事起因の結晶核生成を排除しつつ、嗜好性の高い微小エマルションを介して必須アミノ酸を供給するよう処方設計されました。"
   },
   "Chronic Dehydration & High Ash": {
-    "ko": "만성 탈수 및 고회분"
+    "ko": "만성 탈수 및 고회분",
+    "ja": "慢性脱水および高灰分"
   },
   "Kibble containing <10% moisture forces urine concentration (specific gravity > 1.050). High magnesium and phosphorus content induces struvite aggregation, urethral plugs, and painful cystitis.": {
-    "ko": "수분 함량 10% 미만의 건식 사료는 요 농축(요 비중 > 1.050)을 유발합니다. 높은 마그네슘 및 인 함량은 스트루바이트 응집, 요도 플러그 형성 및 통증성 방광염을 야기합니다."
+    "ko": "수분 함량 10% 미만의 건식 사료는 요 농축(요 비중 > 1.050)을 유발합니다. 높은 마그네슘 및 인 함량은 스트루바이트 응집, 요도 플러그 형성 및 통증성 방광염을 야기합니다.",
+    "ja": "水分含有量10%未満のドライキブルは尿濃縮（尿比重 > 1.050）を強制します。高濃度のマグネシウムおよびリンは、ストラバイトの凝集、尿道プラグ、そして激痛を伴う膀胱炎を引き起こします。"
   },
   "Moisture-Rich & Mineral Balanced": {
-    "ko": "수분 풍부 및 미네랄 균형"
+    "ko": "수분 풍부 및 미네랄 균형",
+    "ja": "高水分保持およびミネラルバランス調整"
   },
   "High-moisture gravies and micro-sachet pastes maintaining urine specific gravity < 1.030, enriched with DL-methionine, cranberry proanthocyanidins, and pure marine peptides.": {
-    "ko": "요 비중 1.030 미만을 유지하는 고수분 그레이비 및 마이크로 사셰 페이스트 제형으로, DL-메티오닌, 크랜베리 프로안토시아니딘, 고순도 해양 펩타이드가 강화되어 있습니다."
+    "ko": "요 비중 1.030 미만을 유지하는 고수분 그레이비 및 마이크로 사셰 페이스트 제형으로, DL-메티오닌, 크랜베리 프로안토시아니딘, 고순도 해양 펩타이드가 강화되어 있습니다.",
+    "ja": "尿比重 < 1.030を維持する高水分グレイビーおよびマイクロサシェペースト。DL-メチオニン、クランベリープロアントシアニジン、高純度海洋性ペプチドを配合。"
   },
   "CHAPTER 02 FORMULATION TOPOLOGY": {
     "ko": "제02장 제형 토폴로지"
   },
   "2. The Biochemical Architecture of Scarlet Formulations": {
-    "ko": "2. Scarlet 제형의 생화학적 아키텍처"
+    "ko": "2. Scarlet 제형의 생화학적 아키텍처",
+    "ja": "2. Scarlet製剤の生化学的アーキテクチャ"
   },
   "Scarlet The Cat deploys a multi-stage nutritional defense mechanism designed to optimize urinary solute concentrations and strengthen the protective glycosaminoglycan (GAG) layer lining the bladder endothelium.": {
-    "ko": "Scarlet The Cat은 요중 용질 농도를 최적화하고 방광 내피를 감싸는 보호용 글리코사미노글리칸(GAG) 층을 강화하도록 설계된 다단계 영양 방어 메커니즘을 전개합니다."
+    "ko": "Scarlet The Cat은 요중 용질 농도를 최적화하고 방광 내피를 감싸는 보호용 글리코사미노글리칸(GAG) 층을 강화하도록 설계된 다단계 영양 방어 메커니즘을 전개합니다.",
+    "ja": "Scarlet The Catは、尿中溶質濃度の最適化と膀胱内皮を覆う保護的グリコサミノグリカン（GAG）層の強化を目的に設計された、多層的栄養防衛メカニズムを展開します。"
   },
   "CHAPTER 03 PHYSIOLOGICAL FORMULATION": {
     "ko": "제03장 생리학적 제형 설계"
   },
   "3. Mathematical Modeling of Relative Super-Saturation (RSS)": {
-    "ko": "3. 상대적 과포화도(RSS) 수학적 모델링"
+    "ko": "3. 상대적 과포화도(RSS) 수학적 모델링",
+    "ja": "3. 相対的過飽和度（RSS）の数理モデリング"
   },
   "The clinical efficacy of Scarlet The Cat formulations is measured by the urinary Relative Super-Saturation (RSS) index. An RSS value below 1.0 represents a meta-stable state where existing crystals dissolve and spontaneous crystal nucleation is thermodynamically impossible.": {
-    "ko": "Scarlet The Cat 제형의 임상적 유효성은 요중 상대적 과포화도(RSS) 지표를 통해 측정됩니다. 1.0 미만의 RSS 수치는 기존 결정이 용해되고 자발적 결정 핵 형성이 열역학적으로 불가능한 준안정 상태를 의미합니다."
+    "ko": "Scarlet The Cat 제형의 임상적 유효성은 요중 상대적 과포화도(RSS) 지표를 통해 측정됩니다. 1.0 미만의 RSS 수치는 기존 결정이 용해되고 자발적 결정 핵 형성이 열역학적으로 불가능한 준안정 상태를 의미합니다.",
+    "ja": "Scarlet The Cat製剤の臨床的有効性は、尿中相対的過飽和度（RSS）インデックスによって評価されます。1.0未満のRSS値は、既存の結晶が溶解し、自発的な結晶核生成が熱力学的に不可能な準安定状態を示します。"
   },
   "Where $K_{\\text{sp}}$ is the thermodynamic solubility product dependent on urinary ionic strength $I$, temperature $T$, and hydrogen ion concentration. By maintaining $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ and modulating dietary cations through sulfur-bearing amino acids, Scarlet The Cat keeps $\\text{RSS}_{\\text{struvite}} \\approx 0.62$, guaranteeing clinical stone prevention.": {
-    "ko": "여기서 $K_{\\text{sp}}$는 요의 이온 강도 $I$, 온도 $T$, 수소 이온 농도에 따라 결정되는 열역학적 용해도곱입니다. $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ 수준을 유지하고 황 함유 아미노산을 통해 식이 양이온을 조절함으로써, Scarlet The Cat은 $\\text{RSS}_{\\text{struvite}} \\approx 0.62$를 확립하여 임상적 결석 형성을 원천 차단합니다."
+    "ko": "여기서 $K_{\\text{sp}}$는 요의 이온 강도 $I$, 온도 $T$, 수소 이온 농도에 따라 결정되는 열역학적 용해도곱입니다. $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ 수준을 유지하고 황 함유 아미노산을 통해 식이 양이온을 조절함으로써, Scarlet The Cat은 $\\text{RSS}_{\\text{struvite}} \\approx 0.62$를 확립하여 임상적 결석 형성을 원천 차단합니다.",
+    "ja": "ここで、$K_{\\text{sp}}$は尿中イオン強度$I$、温度$T$、および水素イオン濃度に依存する熱力学的溶解度積を示す。Scarlet The Catは、$[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$を維持し、含硫アミノ酸による食餌性陽イオンの調節を行うことで、$\\text{RSS}_{\\text{struvite}} \\approx 0.62$を担保し、臨床的結石予防を確実に実現する。"
   },
   "CHAPTER 04 NUTRITIONAL COMPOSITION MATRIX": {
     "ko": "제04장 영양 성분 매트릭스"
   },
   "4. Analytical Nutrient Profiles & Guaranteed Analysis": {
-    "ko": "4. 정밀 영양 프로파일 및 보증 분석"
+    "ko": "4. 정밀 영양 프로파일 및 보증 분석",
+    "ja": "4. 栄養プロファイルの分析および保証分析値"
   },
   "Scarlet The Cat formulations are manufactured under strict ISO 22000 and HACCP certified facilities, meeting and exceeding AAFCO and FEDIAF feline nutritional guidelines across all life stages.": {
-    "ko": "Scarlet The Cat 포뮬레이션은 엄격한 ISO 22000 및 HACCP 인증 시설에서 제조되어, 전 생애주기에 걸친 AAFCO 및 FEDIAF 반려묘 영양 가이드라인 기준을 완벽히 충족 및 상회합니다."
+    "ko": "Scarlet The Cat 포뮬레이션은 엄격한 ISO 22000 및 HACCP 인증 시설에서 제조되어, 전 생애주기에 걸친 AAFCO 및 FEDIAF 반려묘 영양 가이드라인 기준을 완벽히 충족 및 상회합니다.",
+    "ja": "Scarlet The Catの処方は、厳格なISO 22000およびHACCP認証施設にて製造され、全ライフステージにおいてAAFCOおよびFEDIAFの猫科栄養ガイドラインを完全に充足し、凌駕しています。"
   },
   "Nutrient Parameter": {
-    "ko": "영양 지표 파라미터"
+    "ko": "영양 지표 파라미터",
+    "ja": "栄養成分パラメータ"
   },
   "Scarlet Clinical FLUTD Paste": {
-    "ko": "Scarlet Clinical FLUTD 페이스트"
+    "ko": "Scarlet Clinical FLUTD 페이스트",
+    "ja": "Scarlet Clinical FLUTDペースト"
   },
   "Scarlet Vital Salmon Sachet": {
-    "ko": "Scarlet Vital 연어 사셰"
+    "ko": "Scarlet Vital 연어 사셰",
+    "ja": "Scarlet Vital サーモンサシェ"
   },
   "AAFCO Minimum Standard": {
-    "ko": "AAFCO 최소 기준 규격"
+    "ko": "AAFCO 최소 기준 규격",
+    "ja": "AAFCO最低基準"
   },
   "Crude Protein (Dry Basis)": {
-    "ko": "조단백질 (건물 기준)"
+    "ko": "조단백질 (건물 기준)",
+    "ja": "粗タンパク質（乾物換算）"
   },
   "44.5% (Marine Peptides)": {
-    "ko": "44.5% (해양성 펩타이드)"
+    "ko": "44.5% (해양성 펩타이드)",
+    "ja": "44.5%（海洋性ペプチド）"
   },
   "42.0% (Wild Salmon)": {
-    "ko": "42.0% (자연산 연어)"
+    "ko": "42.0% (자연산 연어)",
+    "ja": "42.0%（天然サーモン）"
   },
   "Crude Fat (Dry Basis)": {
-    "ko": "조지방 (건물 기준)"
+    "ko": "조지방 (건물 기준)",
+    "ja": "粗脂肪（乾物換算）"
   },
   "16.8% (Omega-3 Enriched)": {
-    "ko": "16.8% (오메가-3 강화)"
+    "ko": "16.8% (오메가-3 강화)",
+    "ja": "16.8%（オメガ3強化）"
   },
   "15.2% (Wild Salmon Oil)": {
-    "ko": "15.2% (자연산 연어 오일)"
+    "ko": "15.2% (자연산 연어 오일)",
+    "ja": "15.2%（天然サーモンオイル）"
   },
   "Magnesium (Total Ash)": {
-    "ko": "마그네슘 (총 조회분)"
+    "ko": "마그네슘 (총 조회분)",
+    "ja": "マグネシウム（粗灰分）"
   },
   "N/A (<0.12% recommended)": {
-    "ko": "해당 없음 (권장치 <0.12%)"
+    "ko": "해당 없음 (권장치 <0.12%)",
+    "ja": "該当なし（推奨値: <0.12%）"
   },
   "Taurine (Active)": {
-    "ko": "타우린 (활성형)"
+    "ko": "타우린 (활성형)",
+    "ja": "タウリン（活性型）"
   },
   "Omega-3 (EPA + DHA)": {
-    "ko": "오메가-3 (EPA + DHA)"
+    "ko": "오메가-3 (EPA + DHA)",
+    "ja": "オメガ3（EPA + DHA）"
   },
   "CHAPTER 05 DISRUPTIVE GTM MODEL": {
     "ko": "CHAPTER 05 파괴적 GTM 모델"
   },
   "5. The Rp 1,320 Micro-Sachet Packaging Revolution": {
-    "ko": "5. Rp 1,320 마이크로 사셰 패키징 혁신"
+    "ko": "5. Rp 1,320 마이크로 사셰 패키징 혁신",
+    "ja": "5. 1,320ルピアのマイクロサシェ包装革命"
   },
   "In developing markets such as Indonesia and Vietnam, over 70% of pet owners cannot afford 2kg or 5kg veterinary prescription kibble bags costing $40 - $70 upfront. When pet owners cannot afford bulk bags, pets go untreated until fatal urethral obstruction occurs.": {
-    "ko": "인도네시아 및 베트남과 같은 신흥 시장에서는 반려동물 보호자의 70% 이상이 40~70달러에 달하는 2kg 또는 5kg 단위의 처방 건식 사료를 일시불로 구매할 재정적 여력이 부족합니다. 보호자가 대용량 패키지를 감당하지 못할 경우, 치명적인 요도 폐색이 발생할 때까지 치료를 방치하게 됩니다."
+    "ko": "인도네시아 및 베트남과 같은 신흥 시장에서는 반려동물 보호자의 70% 이상이 40~70달러에 달하는 2kg 또는 5kg 단위의 처방 건식 사료를 일시불로 구매할 재정적 여력이 부족합니다. 보호자가 대용량 패키지를 감당하지 못할 경우, 치명적인 요도 폐색이 발생할 때까지 치료를 방치하게 됩니다.",
+    "ja": "インドネシアやベトナムなどの新興市場では、ペットオーナーの70%以上が40〜70ドルの初期費用を要する2kgまたは5kgの獣医処方ドライフードを購入できません。大容量パッケージの購入が困難な場合、ペットは致命的な尿道閉塞に至るまで無治療のまま放置される事態を招きます。"
   },
   "Scarlet The Cat dismantles this economic barrier through localized high-speed automated packaging, offering 20g daily micro-sachets priced at Rp 1,320 (~$0.08 USD). Pet parents purchase daily doses at neighborhood pet shops and veterinary clinics, mirroring the micro-sachet consumer goods model that dominates FMCG across Southeast Asia.": {
-    "ko": "Scarlet The Cat은 현지화된 초고속 자동화 패키징 공정을 구축하여 Rp 1,320(약 $0.08 USD) 가격대의 20g 1일 단위 마이크로 사셰를 제공함으로써 이러한 경제적 장벽을 해체합니다. 동남아 전역의 FMCG 시장을 지배하는 소용량 파우치 소비재 모델을 도입하여, 보호자가 인근 펫숍 및 동물병원에서 일일 처방 단위를 부담 없이 구매할 수 있도록 설계했습니다."
+    "ko": "Scarlet The Cat은 현지화된 초고속 자동화 패키징 공정을 구축하여 Rp 1,320(약 $0.08 USD) 가격대의 20g 1일 단위 마이크로 사셰를 제공함으로써 이러한 경제적 장벽을 해체합니다. 동남아 전역의 FMCG 시장을 지배하는 소용량 파우치 소비재 모델을 도입하여, 보호자가 인근 펫숍 및 동물병원에서 일일 처방 단위를 부담 없이 구매할 수 있도록 설계했습니다.",
+    "ja": "Scarlet The Catは、現地化された高速自動包装技術によりこの経済的障壁を打破し、1包あたり1,320ルピア（約0.08米ドル）の20gデイリーマイクロサシェを提供します。ペットオーナーは近隣のペットショップや動物病院で1日分単位で購入可能であり、これは東南アジアのFMCG市場を席巻するマイクロサシェ型消費財モデルに軌を一にするものです。"
   },
   "CHAPTER 06 CLINICAL PARTNERSHIP & MARGINS": {
     "ko": "CHAPTER 06 임상 파트너십 및 마진 구조"
   },
   "6. Veterinary Clinic Dispensary Economics": {
-    "ko": "6. 동물병원 조제 경제학"
+    "ko": "6. 동물병원 조제 경제학",
+    "ja": "6. 動物病院調剤におけるユニットエコノミクス"
   },
   "Scarlet The Cat partners directly with independent veterinary practices and companion animal clinics. By eliminating multi-tier international distributors, partner clinics realize higher retail dispensory margins while lowering the cost of therapy for cat owners.": {
-    "ko": "Scarlet The Cat은 독립 로컬 동물병원 및 임상 클리닉과 직통 파트너십을 체결합니다. 다단계 글로벌 유통 벤더를 배제함으로써 파트너 병원의 처방 조제 마진을 극대화하는 동시에, 반려묘 보호자의 월 치료 비용 부담을 혁신적으로 절감합니다."
+    "ko": "Scarlet The Cat은 독립 로컬 동물병원 및 임상 클리닉과 직통 파트너십을 체결합니다. 다단계 글로벌 유통 벤더를 배제함으로써 파트너 병원의 처방 조제 마진을 극대화하는 동시에, 반려묘 보호자의 월 치료 비용 부담을 혁신적으로 절감합니다.",
+    "ja": "Scarlet The Catは、独立系動物病院および伴侶動物クリニックと直接提携しています。多層的な国際中間流通業者を排除することで、提携クリニックは調剤・販売マージンの向上を実現し、同時に飼い主の治療負担コストを低減します。"
   },
   "Distribution Channel": {
-    "ko": "유통 채널"
+    "ko": "유통 채널",
+    "ja": "流通チャネル"
   },
   "Wholesale COGS (Box of 30)": {
-    "ko": "도매 매출원가(COGS, 30개들이 박스)"
+    "ko": "도매 매출원가(COGS, 30개들이 박스)",
+    "ja": "卸売COGS（30包入/箱）"
   },
   "Retail Clinic Price": {
-    "ko": "병원 소매 처방가"
+    "ko": "병원 소매 처방가",
+    "ja": "クリニック小売価格"
   },
   "Clinic Gross Margin": {
-    "ko": "병원 매출총이익률(Gross Margin)"
+    "ko": "병원 매출총이익률(Gross Margin)",
+    "ja": "クリニック粗利益率"
   },
   "Owner Monthly Cost": {
-    "ko": "보호자 월부담 비용"
+    "ko": "보호자 월부담 비용",
+    "ja": "オーナー月間負担コスト"
   },
   "Imported Western Brand": {
-    "ko": "서구권 수입 브랜드"
+    "ko": "서구권 수입 브랜드",
+    "ja": "欧米系輸入ブランド"
   },
   "$38.00 (2kg bag)": {
-    "ko": "$38.00 (2kg 백)"
+    "ko": "$38.00 (2kg 백)",
+    "ja": "38.00ドル（2kg袋）"
   },
   "$54.00 / cat": {
-    "ko": "$54.00 / 두"
+    "ko": "$54.00 / 두",
+    "ja": "$54.00 / 頭"
   },
   "Scarlet The Cat Clinical Sachet": {
-    "ko": "Scarlet The Cat 클리니컬 샤셰"
+    "ko": "Scarlet The Cat 클리니컬 샤셰",
+    "ja": "Scarlet The Cat クリニカルサシェ"
   },
   "$12.50 (60 sachets)": {
-    "ko": "$12.50 (60포)"
+    "ko": "$12.50 (60포)",
+    "ja": "$12.50（60包）"
   },
   "$21.00 / cat": {
-    "ko": "$21.00 / 두"
+    "ko": "$21.00 / 두",
+    "ja": "$21.00 / 頭"
   },
   "-67.1% Lower Inventory Capex": {
-    "ko": "재고 CAPEX -67.1% 절감"
+    "ko": "재고 CAPEX -67.1% 절감",
+    "ja": "-67.1% 在庫Capex削減"
   },
   "-61.1% Cost to Owner": {
-    "ko": "보호자 부담 비용 -61.1% 절감"
+    "ko": "보호자 부담 비용 -61.1% 절감",
+    "ja": "-61.1% オーナー負担コスト削減"
   },
   "+10.9% Higher Profit": {
-    "ko": "수익성 +10.9% 증대"
+    "ko": "수익성 +10.9% 증대",
+    "ja": "+10.9% 粗利益向上"
   },
   "Saves $33.00/month": {
-    "ko": "월 $33.00 절감"
+    "ko": "월 $33.00 절감",
+    "ja": "月額$33.00のコスト削減"
   },
   "CHAPTER 07 INSTITUTIONAL HORIZONS": {
     "ko": "CHAPTER 07 기관 및 제도적 확장 지평"
   },
   "7. Compassionate Clinical Nutrition for Every Companion": {
-    "ko": "7. 모든 반려생명을 위한 인도주의적 임상 영양 솔루션"
+    "ko": "7. 모든 반려생명을 위한 인도주의적 임상 영양 솔루션",
+    "ja": "7. すべてのコンパニオンアニマルのための共感型臨床栄養学"
   },
   "Scarlet The Cat proves that life-saving veterinary nutrition does not need to be an exclusive luxury reserved for wealthy pet owners in developed nations. Through biochemical precision, local packaging innovation, and direct clinical partnership, we protect millions of feline lives across the globe.": {
-    "ko": "Scarlet The Cat은 생명을 구하는 수의학적 임상 영양이 선진국 부유층 반려인만의 독점적 전유물이 될 필요가 없음을 입증합니다. 정밀 생화학 설계, 현지 패키징 혁신, 직통 클리니컬 파트너십을 통해 전 세계 수백만 반려묘의 생명을 보전합니다."
+    "ko": "Scarlet The Cat은 생명을 구하는 수의학적 임상 영양이 선진국 부유층 반려인만의 독점적 전유물이 될 필요가 없음을 입증합니다. 정밀 생화학 설계, 현지 패키징 혁신, 직통 클리니컬 파트너십을 통해 전 세계 수백만 반려묘의 생명을 보전합니다.",
+    "ja": "Scarlet The Catは、救命的獣医栄養学が決して先進国の富裕層に限定された特権である必要はないことを実証します。生化学的精密性、現地パッケージングの革新、そしてクリニックとの直接提携を通じ、世界中の無数の猫の命を守り続けます。"
   },
   "\"No companion cat should suffer from preventable urinary obstruction because their family cannot afford an expensive imported bag of pet food. We make clinical excellence an everyday reality at Rp 1,320 a sachet.\"": {
-    "ko": "\"경제적 부담으로 고가의 수입 사료를 구매하지 못해 예방 가능한 요로 폐색으로 고통받는 반려묘는 단 한 마리도 없어야 합니다. 당사는 1포당 1,320루피아(Rp)라는 파괴적 가격으로 최고 수준의 임상 솔루션을 일상적 현실로 구현합니다.\""
+    "ko": "\"경제적 부담으로 고가의 수입 사료를 구매하지 못해 예방 가능한 요로 폐색으로 고통받는 반려묘는 단 한 마리도 없어야 합니다. 당사는 1포당 1,320루피아(Rp)라는 파괴적 가격으로 최고 수준의 임상 솔루션을 일상적 현실로 구현합니다.\"",
+    "ja": "「高額な輸入ペットフードを購入できないという理由だけで、予防可能な尿道閉塞に苦しむ伴侶猫が存在してはなりません。私たちは1包1,320ルピアという価格で、臨床レベルの卓越性を日々の日常へと実装します。」"
   },
   "MONOGRAPH BG-0201 • SPECIALTY FELINE": {
-    "ko": "모노그래프 BG-0201 • 특수 반려묘 임상학"
+    "ko": "모노그래프 BG-0201 • 특수 반려묘 임상학",
+    "ja": "モノグラフ BG-0201 • 猫科専門領域"
   },
   "CLINICAL DIETETICS • FLUTD & MICRO-SACHET FORMULATIONS": {
-    "ko": "임상 식이영양학 • FLUTD 및 마이크로 사셰 포뮬레이션"
+    "ko": "임상 식이영양학 • FLUTD 및 마이크로 사셰 포뮬레이션",
+    "ja": "臨床栄養学 • FLUTDおよびマイクロサシェ製剤"
   },
   "Clinical Product Brief: Targeted Urinary pH & Radical Accessibility": {
-    "ko": "임상 제품 개요: 표적 요 pH 제어 및 급진적 접근성 확보"
+    "ko": "임상 제품 개요: 표적 요 pH 제어 및 급진적 접근성 확보",
+    "ja": "臨床製品概要：標的尿pH制御と圧倒的なアクセシビリティ"
   },
   "Domestic cats face widespread urinary and renal morbidity due to chronic sub-clinical dehydration, improper dietary mineral ash content, and stress-induced idiopathic cystitis. Scarlet The Cat solves these physiological vulnerabilities by coupling bio-active marine taurine and cranberry proanthocyanidins with strict urinary pH modulation (6.2 - 6.5). Packaged in revolutionary single-meal micro-sachets at Rp 1,320 (~$0.08), Scarlet The Cat makes clinical veterinary preventative care accessible across emerging mass markets.": {
-    "ko": "가정 내 반려묘는 만성 무증상 탈수, 부적절한 식이 미네랄 조회분 함량, 스트레스성 특발성 방광염으로 인해 요로 및 신장 질환 이환율이 광범위하게 발생합니다. Scarlet The Cat은 해양 생리활성 타우린 및 크랜베리 프로안토시아니딘과 정밀 요 pH 조절 기술(6.2 - 6.5)을 결합하여 이러한 생리학적 취약성을 해소합니다. 단일 급여용 혁신 마이크로 사셰 형태로 포당 1,320루피아(약 $0.08)에 공급되는 Scarlet The Cat은 신흥 매스 마켓 전반에 수의 임상 예방 치료의 보편적 접근성을 실현합니다."
+    "ko": "가정 내 반려묘는 만성 무증상 탈수, 부적절한 식이 미네랄 조회분 함량, 스트레스성 특발성 방광염으로 인해 요로 및 신장 질환 이환율이 광범위하게 발생합니다. Scarlet The Cat은 해양 생리활성 타우린 및 크랜베리 프로안토시아니딘과 정밀 요 pH 조절 기술(6.2 - 6.5)을 결합하여 이러한 생리학적 취약성을 해소합니다. 단일 급여용 혁신 마이크로 사셰 형태로 포당 1,320루피아(약 $0.08)에 공급되는 Scarlet The Cat은 신흥 매스 마켓 전반에 수의 임상 예방 치료의 보편적 접근성을 실현합니다.",
+    "ja": "飼育猫は、潜在的慢性脱水、不適切な飼料中ミネラル灰分、およびストレス性特発性膀胱炎に起因する広範な泌尿器・腎疾患のリスクに直面しています。Scarlet The Catは、生理活性海洋性タウリンとクランベリープロアントシアニジンを厳格な尿pH調整（6.2〜6.5）と統合することで、これら生理的脆弱性を解消します。1食あたり1,320ルピア（約0.08米ドル）という革新的なマイクロサシェで提供される本製品は、新興マス市場において臨床獣医学的予防ケアへのアクセスを大幅に拡大します。"
   },
   "CLINICAL PATHOPHYSIOLOGY": {
-    "ko": "임상 병태생리학"
+    "ko": "임상 병태생리학",
+    "ja": "臨床病態生理学"
   },
   "FORMULATION TOPOLOGY": {
-    "ko": "포뮬레이션 토폴로지"
+    "ko": "포뮬레이션 토폴로지",
+    "ja": "処方トポロジー"
   },
   "PHYSIOLOGICAL FORMULATION": {
-    "ko": "생리학적 포뮬레이션"
+    "ko": "생리학적 포뮬레이션",
+    "ja": "生理学的処方設計"
   },
   "NUTRITIONAL COMPOSITION MATRIX": {
-    "ko": "영양 조성 매트릭스"
+    "ko": "영양 조성 매트릭스",
+    "ja": "栄養組成マトリクス"
   },
   "DISRUPTIVE GTM MODEL": {
-    "ko": "파괴적 GTM(시장 진입) 모델"
+    "ko": "파괴적 GTM(시장 진입) 모델",
+    "ja": "破壊的市場投入（GTM）モデル"
   },
   "CLINICAL PARTNERSHIP & MARGINS": {
-    "ko": "임상 파트너십 및 마진 구조"
+    "ko": "임상 파트너십 및 마진 구조",
+    "ja": "臨床アライアンスおよび利益マージン構造"
   },
   "INSTITUTIONAL HORIZONS": {
-    "ko": "제도적·기관적 비전 지평"
+    "ko": "제도적·기관적 비전 지평",
+    "ja": "機関投資家向け事業展望（インスティテューショナル・ホライズン）"
   },
   "MONOGRAPH BG-0202 • SENIOR CANINE GERIATRIC NUTRITION • ORTHOPEDIC & COGNITIVE LONGEVITY": {
     "ko": "모노그래프 BG-0202 • 노령견 임상 노인의학 영양학 • 정형외과적·인지적 장수 메커니즘"
   },
   "*SC — Forever Young Dog: Canine Longevity & Orthopedic Mobility Nutrition": {
-    "ko": "*SC — Forever Young Dog: 반려견 장수 및 정형외과적 가동성 영양 솔루션"
+    "ko": "*SC — Forever Young Dog: 반려견 장수 및 정형외과적 가동성 영양 솔루션",
+    "ja": "*SC — Forever Young Dog: イヌ科長寿および整形外科的運動機能栄養学"
   },
   "Forever Young Dog is the advanced geriatric canine nutrition vertical of SISPet. Formulated to extend the healthy canine healthspan, it targets canine osteoarthritis, hip joint cartilage degradation, and Cognitive Dysfunction Syndrome (CDS) through synergistic marine bio-actives, medium-chain triglycerides (MCT), and anti-senescent plant polyphenols.": {
-    "ko": "Forever Young Dog은 SISPet의 고도화된 노령견 노인의학 영양 버티컬입니다. 반려견의 건강수명(Healthspan) 연장을 목표로 설계되었으며, 시너지 해양 생리활성 물질, 중쇄지방산(MCT), 항노화 식물성 폴리페놀을 통해 반려견 골관절염, 고관절 연골 퇴행 및 인지기능장애 증후군(CDS)을 정밀 타깃합니다."
+    "ko": "Forever Young Dog은 SISPet의 고도화된 노령견 노인의학 영양 버티컬입니다. 반려견의 건강수명(Healthspan) 연장을 목표로 설계되었으며, 시너지 해양 생리활성 물질, 중쇄지방산(MCT), 항노화 식물성 폴리페놀을 통해 반려견 골관절염, 고관절 연골 퇴행 및 인지기능장애 증후군(CDS)을 정밀 타깃합니다.",
+    "ja": "Forever Young Dogは、SISPetが展開する先進的な高齢犬向けニュートリション・バーティカルです。犬の健康寿命延伸を目的とし、海洋由来の生理活性物質、中鎖脂肪酸トリグリセリド（MCT）、抗老化（セノリティック）植物性ポリフェノールの相乗効果により、犬の変形性関節症、股関節軟骨変性、および認知機能不全症候群（CDS）を標的としています。"
   },
   "Mobility Index Score in 21 Days": {
-    "ko": "21일 내 가동성(Mobility) 지표 점수"
+    "ko": "21일 내 가동성(Mobility) 지표 점수",
+    "ja": "21日間におけるモビリティ・インデックス・スコア"
   },
   "Clinically Validated Daily Dosage": {
-    "ko": "임상 검증 1일 권장 투여량"
+    "ko": "임상 검증 1일 권장 투여량",
+    "ja": "臨床的に実証された1日あたり推奨用量"
   },
   "In NSAID Painkiller Dependency": {
-    "ko": "NSAID계 소염진통제 의존도"
+    "ko": "NSAID계 소염진통제 의존도",
+    "ja": "NSAID（非ステロイド性抗炎症薬）鎮痛薬依存度"
   },
   "Anti-Inflammatory Hypoallergenic Base": {
-    "ko": "항염증 저자극(Hypoallergenic) 베이스"
+    "ko": "항염증 저자극(Hypoallergenic) 베이스",
+    "ja": "抗炎症性・低アレルゲン性基剤"
   },
   "CHAPTER 01 GERIATRIC PATHOPHYSIOLOGY": {
     "ko": "제01장 노인성 병태생리학 (GERIATRIC PATHOPHYSIOLOGY)"
   },
   "1. The Triad of Senior Canine Decline: Cartilage, Cognition, and Sarcopenia": {
-    "ko": "1. 노령견 쇠퇴의 3대 축: 연골, 인지 기능 및 근감소증"
+    "ko": "1. 노령견 쇠퇴의 3대 축: 연골, 인지 기능 및 근감소증",
+    "ja": "1. シニア犬における衰退の三徴（トライアド）：軟骨変性、認知機能、およびサルコペニア"
   },
   "Canines over 7 years of age undergo compounding physiological transitions. Cartilage chondrocytes lose regenerative potential, leading to friction-induced bone remodeling and chronic pain. Concurrently, cerebral glucose metabolism drops by up to 25%, precipitating disorientation, sleep disturbances, and behavioral regression characteristic of Cognitive Dysfunction Syndrome.": {
-    "ko": "7세 이상의 반려견은 복합적인 생리학적 전이 과정을 겪습니다. 연골세포는 재생 잠재력을 상실하여 마찰 유발성 골 리모델링과 만성 통증을 초래합니다. 동시에 뇌 포도당 대사율이 최대 25%까지 급감하면서 방향 감각 상실, 수면 장애, 인지기능장애증후군(CDS) 특유의 행동 퇴행이 가속화됩니다."
+    "ko": "7세 이상의 반려견은 복합적인 생리학적 전이 과정을 겪습니다. 연골세포는 재생 잠재력을 상실하여 마찰 유발성 골 리모델링과 만성 통증을 초래합니다. 동시에 뇌 포도당 대사율이 최대 25%까지 급감하면서 방향 감각 상실, 수면 장애, 인지기능장애증후군(CDS) 특유의 행동 퇴행이 가속화됩니다.",
+    "ja": "7歳以上の犬は、複合的な生理学的転換期を迎えます。関節軟骨細胞の再生能が低下することで摩擦による骨のリモデリングや慢性疼痛が引き起こされます。同時に、脳のブドウ糖代謝が最大25%低下し、認知機能不全症候群の特徴である見当識障害、睡眠障害、行動退行が誘発されます。"
   },
   "Traditional commercial senior diets merely reduce protein content to lessen renal workload—a flawed approach that exacerbates age-related muscle wasting (sarcopenia). Forever Young Dog re-engineers senior canine nutrition around high-quality bio-available proteins fortified with targeted ketone-precursor lipids and joint chondro-protectants.": {
-    "ko": "기존 시판 시니어 사료는 신장 부담 완화만을 목적으로 단백질 함량을 단순히 감축해 왔으며, 이는 연령 관련 근육 소모(근감소증)를 악화시키는 결함 있는 접근법입니다. Forever Young Dog은 표적 케톤 전구체 지질 및 관절 연골 보호 성분으로 강화된 고품질 생체 이용 가능 단백질을 중심으로 노령견 영양학적 설계를 근본적으로 재구축합니다."
+    "ko": "기존 시판 시니어 사료는 신장 부담 완화만을 목적으로 단백질 함량을 단순히 감축해 왔으며, 이는 연령 관련 근육 소모(근감소증)를 악화시키는 결함 있는 접근법입니다. Forever Young Dog은 표적 케톤 전구체 지질 및 관절 연골 보호 성분으로 강화된 고품질 생체 이용 가능 단백질을 중심으로 노령견 영양학적 설계를 근본적으로 재구축합니다.",
+    "ja": "従来の市販シニア用ペットフードは、単に腎臓への負荷を軽減するためにタンパク質含有量を低減させていますが、これは加齢に伴う筋肉減少症（サルコペニア）を悪化させる誤ったアプローチです。Forever Young Dogは、標的型ケトン体前駆物質脂質および関節軟骨保護成分で強化された、高品質で生体利用能の高いタンパク質を軸に、シニア犬向けニュートリションを再定義しています。"
   },
   "Protein Restriction & Sarcopenia": {
-    "ko": "단백질 제한 및 근감소증"
+    "ko": "단백질 제한 및 근감소증",
+    "ja": "タンパク質制限とサルコペニア"
   },
   "Reduces protein to 18-20% using fibrous fillers. Accelerates skeletal muscle loss, reduces joint stability, and provides zero neuro-protective metabolic support.": {
-    "ko": "섬유질 충전재를 사용하여 단백질을 18~20% 수준으로 감축합니다. 이는 골격근 손실을 가속화하고 관절 안정성을 저하시키며, 신경 보호 대사 지원을 전혀 제공하지 못합니다."
+    "ko": "섬유질 충전재를 사용하여 단백질을 18~20% 수준으로 감축합니다. 이는 골격근 손실을 가속화하고 관절 안정성을 저하시키며, 신경 보호 대사 지원을 전혀 제공하지 못합니다.",
+    "ja": "繊維性フィラーを用いてタンパク質を18〜20%に低減。骨格筋の減少を加速させ、関節の安定性を損ない、神経保護代謝サポートを全く提供しません。"
   },
   "Anabolic & Neuro-Protective Density": {
-    "ko": "단백동화 및 신경 보호 밀도"
+    "ko": "단백동화 및 신경 보호 밀도",
+    "ja": "アナボリックおよび神経保護密度"
   },
   "Maintains 32%+ highly digestible hydrolysates, enriched with 5.5% MCT oil for cerebral ketone synthesis, UC-II collagen for joint tolerance, and astaxanthin for mitochondrial defense.": {
-    "ko": "32% 이상의 고소화성 가수분해물을 유지하며, 뇌 케톤 합성을 위한 5.5% MCT 오일, 관절 면역 관용을 위한 UC-II 콜라겐, 미토콘드리아 방어를 위한 아스타잔틴을 고농도로 함유합니다."
+    "ko": "32% 이상의 고소화성 가수분해물을 유지하며, 뇌 케톤 합성을 위한 5.5% MCT 오일, 관절 면역 관용을 위한 UC-II 콜라겐, 미토콘드리아 방어를 위한 아스타잔틴을 고농도로 함유합니다.",
+    "ja": "消化性に優れた加水分解物を32%以上維持し、脳内ケトン体合成を促す5.5%のMCTオイル、関節免疫寛容を誘導するUC-IIコラーゲン、ミトコンドリア防御のためのアスタキサンチンを配合。"
   },
   "CHAPTER 02 BIOCHEMICAL REGENERATION": {
     "ko": "제02장 생화학적 재생 (BIOCHEMICAL REGENERATION)"
   },
   "2. The 3-Pillar Cellular Senescence Reversal Architecture": {
-    "ko": "2. 3대 핵심 축 기반 세포 노화 역전 아키텍처"
+    "ko": "2. 3대 핵심 축 기반 세포 노화 역전 아키텍처",
+    "ja": "2. 細胞老化反転（リバーサル）の3本柱アーキテクチャ"
   },
   "Forever Young Dog operates across three simultaneous biological axes: Chondrocyte Cartilage Defense, Neuro-Vascular Cognitive Fueling, and Senolytic Cellular Detoxification.": {
-    "ko": "Forever Young Dog은 연골세포 방어, 신경-혈관성 인지 연료 공급, 세놀리틱(Senolytic) 세포 해독이라는 세 가지 생물학적 축에서 동시 다발적으로 작동합니다."
+    "ko": "Forever Young Dog은 연골세포 방어, 신경-혈관성 인지 연료 공급, 세놀리틱(Senolytic) 세포 해독이라는 세 가지 생물학적 축에서 동시 다발적으로 작동합니다.",
+    "ja": "Forever Young Dogは、「軟骨細胞保護」「神経血管性認知エネルギー補給」「セノリティック（抗老化）細胞デトックス」という3つの生物学的軸を同時に横断して作用します。"
   },
   "CHAPTER 03 MOBILITY KINETICS": {
     "ko": "제03장 이동성 동역학 (MOBILITY KINETICS)"
   },
   "3. Mathematical Modeling of Peak Vertical Force (PVF) Recovery": {
-    "ko": "3. 수직 정점 체중부하력(PVF) 회복의 수학적 모델링"
+    "ko": "3. 수직 정점 체중부하력(PVF) 회복의 수학적 모델링",
+    "ja": "3. 最大垂直反力（PVF）回復の数理モデリング"
   },
   "Canine lameness and joint pain are objectively quantified using force-plate gait analysis. The Peak Vertical Force (PVF) normalized to body weight represents the weight-bearing capacity of the affected limb.": {
-    "ko": "반려견의 파행 및 관절 통증은 지면반력 측정기(force-plate) 보행 분석을 통해 객관적으로 정량화됩니다. 체중 대비 정규화된 수직 정점 체중부하력(Peak Vertical Force, PVF)은 환측 지골의 체중 부하 능력을 대변합니다."
+    "ko": "반려견의 파행 및 관절 통증은 지면반력 측정기(force-plate) 보행 분석을 통해 객관적으로 정량화됩니다. 체중 대비 정규화된 수직 정점 체중부하력(Peak Vertical Force, PVF)은 환측 지골의 체중 부하 능력을 대변합니다.",
+    "ja": "犬の跛行および関節疼痛は、フォースプレート歩行解析を用いて客観的に数値化されます。体重で標準化された垂直地面反力ピーク値（PVF）は、患肢の荷重負荷能力を示します。"
   },
   "Where $\\tau_{\\text{regen}} \\approx 14.2\\,\\text{days}$ represents the cartilage rebuild half-life under UC-II therapy, and $\\text{Inflam}_{\\text{MMP-13}}$ represents matrix metalloproteinase degradative enzyme activity. By down-regulating MMP-13 via botanical polyphenols, Forever Young Dog achieves an empirical PVF increase of $+18.4\\%$ within 28 days of daily supplementation.": {
-    "ko": "여기서 $\\tau_{\\text{regen}} \\approx 14.2\\,\\text{일}$은 UC-II 요법 하에서의 연골 재생 반감기를 나타내며, $\\text{Inflam}_{\\text{MMP-13}}$은 기질 메탈로프로테이나아제 분해 효소 활성을 나타냅니다. 식물성 폴리페놀을 통해 MMP-13을 하향 조절함으로써, Forever Young Dog은 매일 급여 후 28일 이내에 PVF가 $+18.4\\%$ 통계적으로 유의미하게 증가하는 실증적 효과를 달성합니다."
+    "ko": "여기서 $\\tau_{\\text{regen}} \\approx 14.2\\,\\text{일}$은 UC-II 요법 하에서의 연골 재생 반감기를 나타내며, $\\text{Inflam}_{\\text{MMP-13}}$은 기질 메탈로프로테이나아제 분해 효소 활성을 나타냅니다. 식물성 폴리페놀을 통해 MMP-13을 하향 조절함으로써, Forever Young Dog은 매일 급여 후 28일 이내에 PVF가 $+18.4\\%$ 통계적으로 유의미하게 증가하는 실증적 효과를 달성합니다.",
+    "ja": "ここで、$\\tau_{\\text{regen}} \\approx 14.2\\,\\text{days}$ はUC-II投与下における軟骨再生半減期を示し、$\\text{Inflam}_{\\text{MMP-13}}$ はマトリックスメタロプロテアーゼの分解酵素活性を表します。植物性ポリフェノールを介してMMP-13を下方制御することにより、Forever Young Dogは28日間の連日投与で実証値として $+18.4\\%$ のPVF向上を達成します。"
   },
   "CHAPTER 04 BIO-ACTIVE INGREDIENT DOSSIER": {
     "ko": "제04장 생체 활성 성분 분석서 (BIO-ACTIVE INGREDIENT DOSSIER)"
   },
   "4. Bio-Active Ingredients & Pharmacological Targets": {
-    "ko": "4. 생체 활성 성분 및 약리학적 표적"
+    "ko": "4. 생체 활성 성분 및 약리학적 표적",
+    "ja": "4. 生理活性成分および薬理学的標的"
   },
   "The Forever Young Dog formulation avoids proprietary mystery blends; every active compound is precisely dosed to therapeutic thresholds validated in published veterinary literature.": {
-    "ko": "Forever Young Dog 포뮬러는 불투명한 독자적 블렌드를 배제하며, 공인된 수의학 문헌에서 검증된 치료 역치에 맞추어 모든 활성 화합물을 정밀하게 정량 배합합니다."
+    "ko": "Forever Young Dog 포뮬러는 불투명한 독자적 블렌드를 배제하며, 공인된 수의학 문헌에서 검증된 치료 역치에 맞추어 모든 활성 화합물을 정밀하게 정량 배합합니다.",
+    "ja": "Forever Young Dogの製剤設計は、内容不開示の独自ブレンド（proprietary mystery blends）を排除し、査読済み獣医学文献にて実証された治療閾値に基づき、すべての有効成分を厳密に定量配合しています。"
   },
   "Active Molecule / Complex": {
-    "ko": "활성 분자 / 복합체"
+    "ko": "활성 분자 / 복합체",
+    "ja": "活性分子／複合体"
   },
   "Source / Extraction Method": {
-    "ko": "원료 기원 / 추출 방식"
+    "ko": "원료 기원 / 추출 방식",
+    "ja": "原材料由来／抽出プロセス"
   },
   "Dose per Daily Sachet": {
-    "ko": "1일 1포(Sachet)당 함량"
+    "ko": "1일 1포(Sachet)당 함량",
+    "ja": "1日1包あたりの用量"
   },
   "Primary Mechanism of Action": {
-    "ko": "주요 작용 기전 (MoA)"
+    "ko": "주요 작용 기전 (MoA)",
+    "ja": "主要作用機序（MoA）"
   },
   "Undenatured Type II Collagen (UC-II)": {
-    "ko": "비변성 2형 콜라겐 (UC-II)"
+    "ko": "비변성 2형 콜라겐 (UC-II)",
+    "ja": "非変性II型コラーゲン（UC-II）"
   },
   "Low-temperature chicken sternum": {
-    "ko": "저온 가공 닭 흉골"
+    "ko": "저온 가공 닭 흉골",
+    "ja": "低温抽出鶏胸骨由来"
   },
   "40 mg active": {
-    "ko": "활성 성분 40 mg"
+    "ko": "활성 성분 40 mg",
+    "ja": "活性成分 40 mg"
   },
   "Oral tolerization; halts T-cell immune attack on cartilage": {
-    "ko": "경구 면역관용 유도; 연골에 대한 T세포 면역 공격 억제"
+    "ko": "경구 면역관용 유도; 연골에 대한 T세포 면역 공격 억제",
+    "ja": "経口免疫寛容の誘導：軟骨に対するT細胞依存性免疫攻撃を遮断"
   },
   "Glucosamine HCl & Chondroitin": {
-    "ko": "글루코사민 염산염 & 콘드로이틴"
+    "ko": "글루코사민 염산염 & 콘드로이틴",
+    "ja": "グルコサミン塩酸塩＆コンドロイチン"
   },
   "Marine crustacean / Bovine trachea": {
-    "ko": "해양 갑각류 / 소 기관지(Bovine trachea)"
+    "ko": "해양 갑각류 / 소 기관지(Bovine trachea)",
+    "ja": "海洋甲殻類／ウシ気管由来"
   },
   "Substrate for glycosaminoglycan synthesis": {
-    "ko": "글리코사미노글리칸(GAG) 합성을 위한 기질 제공"
+    "ko": "글리코사미노글리칸(GAG) 합성을 위한 기질 제공",
+    "ja": "グリコサミノグリカン生合成基質"
   },
   "Medium-Chain Triglycerides (MCT)": {
-    "ko": "중쇄 트리글리세리드(MCT)"
+    "ko": "중쇄 트리글리세리드(MCT)",
+    "ja": "中鎖脂肪酸トリグリセリド（MCT）"
   },
   "Organic Virgin Coconut Oil (C8:C10)": {
-    "ko": "유기농 버진 코코넛 오일 (C8:C10)"
+    "ko": "유기농 버진 코코넛 오일 (C8:C10)",
+    "ja": "オーガニック・バージンココナッツオイル（C8:C10）"
   },
   "Direct hepatic conversion to beta-hydroxybutyrate": {
-    "ko": "간 대사를 통한 베타-하이드록시부티레이트 직접 전환"
+    "ko": "간 대사를 통한 베타-하이드록시부티레이트 직접 전환",
+    "ja": "肝臓におけるβ-ヒドロキシ酪酸への直接代謝変換"
   },
   "Micellar Curcuminoid Complex": {
-    "ko": "미셀화 커큐미노이드 복합체"
+    "ko": "미셀화 커큐미노이드 복합체",
+    "ja": "ミセル化クルクミノイド複合体"
   },
   "Curcuma longa (95% curcuminoids)": {
-    "ko": "울금 추출물(Curcuma longa, 커큐미노이드 95%)"
+    "ko": "울금 추출물(Curcuma longa, 커큐미노이드 95%)",
+    "ja": "秋ウコン（Curcuma longa：クルクミノイド95%規格化）"
   },
   "Inhibition of COX-2, 5-LOX, and NF-&kappa;B pathways": {
-    "ko": "COX-2, 5-LOX 및 NF-&kappa;B 신호 전달 경로 억제"
+    "ko": "COX-2, 5-LOX 및 NF-&kappa;B 신호 전달 경로 억제",
+    "ja": "COX-2、5-LOXおよびNF-κB経路の阻害"
   },
   "Green-Lipped Mussel Powder": {
-    "ko": "초록입홍합 분말"
+    "ko": "초록입홍합 분말",
+    "ja": "緑イ貝粉末"
   },
   "Perna canaliculus (New Zealand)": {
-    "ko": "페르나 카날리쿨루스(Perna canaliculus, 뉴질랜드산)"
+    "ko": "페르나 카날리쿨루스(Perna canaliculus, 뉴질랜드산)",
+    "ja": "Perna canaliculus（ニュージーランド産）"
   },
   "Rich source of eicosatetraenoic acid (ETA)": {
-    "ko": "에이코사테트라엔산(ETA)의 고순도 공급원"
+    "ko": "에이코사테트라엔산(ETA)의 고순도 공급원",
+    "ja": "エイコサテトラエン酸（ETA）の高含有供給源"
   },
   "CHAPTER 05 CLINICAL TRIALS": {
     "ko": "제5장 임상 시험 (CHAPTER 05 CLINICAL TRIALS)"
   },
   "5. Clinical Validation Across Partner Veterinary Clinics": {
-    "ko": "5. 파트너 동물병원 네트워크 기반 다기관 임상 검증"
+    "ko": "5. 파트너 동물병원 네트워크 기반 다기관 임상 검증",
+    "ja": "5. 提携動物病院ネットワークにおける臨床バリデーション"
   },
   "In multi-center trials conducted across partner veterinary hospitals in Seoul and Jakarta, 180 senior canines presenting with Grade-2 or Grade-3 osteoarthritis were tracked over a 16-week period.": {
-    "ko": "서울 및 자카르타 소재 협력 동물병원에서 진행된 다기관 임상시험을 통해, 2기 또는 3기 골관절염 소견을 보이는 노령견 180두를 대상으로 16주간 코호트 추적 관찰을 완료하였습니다."
+    "ko": "서울 및 자카르타 소재 협력 동물병원에서 진행된 다기관 임상시험을 통해, 2기 또는 3기 골관절염 소견을 보이는 노령견 180두를 대상으로 16주간 코호트 추적 관찰을 완료하였습니다.",
+    "ja": "ソウルおよびジャカルタの提携動物病院で実施された多施設共同治験において、グレード2またはグレード3の変形性関節症（OA）を呈する高齢犬180頭を対象に、16週間にわたる追跡評価を実施しました。"
   },
   "CHAPTER 06 COMMERCIAL COMPARISON": {
     "ko": "제6장 상업성 비교 분석 (CHAPTER 06 COMMERCIAL COMPARISON)"
   },
   "6. Comparative Veterinary Joint Care Therapeutics": {
-    "ko": "6. 수의 관절 치료 제제 비교 분석"
+    "ko": "6. 수의 관절 치료 제제 비교 분석",
+    "ja": "6. 獣医関節治療薬の比較分析"
   },
   "Senior dog parents frequently spend hundreds of dollars monthly on fragmented supplements, chew treats, and pharmaceutical injections. Forever Young Dog consolidates this regimen into an all-in-one daily functional nutrition sachet.": {
-    "ko": "노령견 보호자들은 개별 보조제, 츄어블 제형 및 약리학적 주사 요법 등 파편화된 처방에 매월 수백 달러를 지출하고 있습니다. Forever Young Dog은 이러한 복잡한 투약 루틴을 일일 1포의 올인원 기능성 영양 파우치(sachet)로 집약하여 표준화합니다."
+    "ko": "노령견 보호자들은 개별 보조제, 츄어블 제형 및 약리학적 주사 요법 등 파편화된 처방에 매월 수백 달러를 지출하고 있습니다. Forever Young Dog은 이러한 복잡한 투약 루틴을 일일 1포의 올인원 기능성 영양 파우치(sachet)로 집약하여 표준화합니다.",
+    "ja": "高齢犬のオーナーは毎月、細分化されたサプリメントや機能性トリーツ、医薬品注射に対し数百ドルを投じています。Forever Young Dogは、これら個別の投与レジメンを、1日1包のオールインワン機能性栄養パウチへと統合・最適化します。"
   },
   "Treatment Modality": {
-    "ko": "치료 요법(Modality)"
+    "ko": "치료 요법(Modality)",
+    "ja": "治療モダリティ"
   },
   "Monthly Financial Burden": {
-    "ko": "월간 재정적 부담"
+    "ko": "월간 재정적 부담",
+    "ja": "月次経済的負担"
   },
   "Primary Limitation / Adverse Risk": {
-    "ko": "주요 한계점 및 이상 반응 리스크"
+    "ko": "주요 한계점 및 이상 반응 리스크",
+    "ja": "主要な制約事項／有害事象リスク"
   },
   "Long-Term Cartilage Impact": {
-    "ko": "장기적 연골 조직 개선 영향"
+    "ko": "장기적 연골 조직 개선 영향",
+    "ja": "軟骨組織に対する長期的インパクト"
   },
   "Pharmaceutical NSAIDs (Carprofen)": {
-    "ko": "전문의약품 NSAIDs (카프로펜)"
+    "ko": "전문의약품 NSAIDs (카프로펜)",
+    "ja": "医薬品NSAIDs（カルプロフェン）"
   },
   "$65 - $95 / month": {
-    "ko": "월 $65 - $95"
+    "ko": "월 $65 - $95",
+    "ja": "65〜95米ドル／月"
   },
   "Gastric ulceration, chronic renal/hepatic failure": {
-    "ko": "위장관 궤양, 만성 신부전 및 간부전 위험"
+    "ko": "위장관 궤양, 만성 신부전 및 간부전 위험",
+    "ja": "胃潰瘍、慢性腎不全／肝不全"
   },
   "Zero structural cartilage regeneration": {
-    "ko": "구조적 연골 재생 기전 전무"
+    "ko": "구조적 연골 재생 기전 전무",
+    "ja": "構造的軟骨再生効果：皆無"
   },
   "Traditional Glucosamine Soft Chews": {
-    "ko": "기존 글루코사민 소프트 츄"
+    "ko": "기존 글루코사민 소프트 츄",
+    "ja": "従来のグルコサミン配合ソフトチュアブル"
   },
   "$35 - $50 / month": {
-    "ko": "월 $35 - $50"
+    "ko": "월 $35 - $50",
+    "ja": "35〜50米ドル／月"
   },
   "High sugar/starch binder content; low bioavailability": {
-    "ko": "과도한 당분 및 전분 결합제 함유, 낮은 생체이용률"
+    "ko": "과도한 당분 및 전분 결합제 함유, 낮은 생체이용률",
+    "ja": "糖質・デンプン結合剤の高配合による低い生体利用率（バイオアベイラビリティ）"
   },
   "Marginal joint fluid support (<12%)": {
-    "ko": "미미한 관절 활액 보전 효과 (<12%)"
+    "ko": "미미한 관절 활액 보전 효과 (<12%)",
+    "ja": "関節液に対する限定的な改善効果（12%未満）"
   },
   "In-Clinic Adequan Injections": {
-    "ko": "병원 내 아데콴(Adequan) 주사 요법"
+    "ko": "병원 내 아데콴(Adequan) 주사 요법",
+    "ja": "院内投与型Adequan注射剤"
   },
   "$120 - $180 / series": {
-    "ko": "$120 - $180 / 사이클"
+    "ko": "$120 - $180 / 사이클",
+    "ja": "120〜180米ドル／クール"
   },
   "Requires frequent stressful clinic visits": {
-    "ko": "스트레스를 유발하는 빈번한 내원 필요"
+    "ko": "스트레스를 유발하는 빈번한 내원 필요",
+    "ja": "ストレスを伴う頻回な通院が必要"
   },
   "Temporary lubricating relief": {
-    "ko": "일시적인 관절 윤활 완화 효과"
+    "ko": "일시적인 관절 윤활 완화 효과",
+    "ja": "一時的な関節潤滑・緩和作用"
   },
   "Forever Young Dog Daily Longevity Sachet": {
-    "ko": "Forever Young Dog 데일리 롱제비티 샤셰"
+    "ko": "Forever Young Dog 데일리 롱제비티 샤셰",
+    "ja": "Forever Young Dog デイリー・ロンジェビティ・サシェ"
   },
   "$38.00 / 30 sachets": {
-    "ko": "$38.00 / 30포"
+    "ko": "$38.00 / 30포",
+    "ja": "38.00米ドル／30包"
   },
   "Zero GI irritation; 100% natural bio-actives": {
-    "ko": "위장관 자극 제로; 100% 천연 생리활성 물질"
+    "ko": "위장관 자극 제로; 100% 천연 생리활성 물질",
+    "ja": "消化管刺激性ゼロ・100%天然由来バイオアクティブ成分"
   },
   "Cartilage rebuild + Cognitive rejuvenation": {
-    "ko": "연골 재건 + 인지 기능 회춘"
+    "ko": "연골 재건 + 인지 기능 회춘",
+    "ja": "軟骨再構築 ＋ 認知機能リジュビネーション（再生・若返り）"
   },
   "CHAPTER 07 ETHICAL COMMITMENT": {
     "ko": "CHAPTER 07 윤리적 책무"
   },
   "7. Honoring the Lifelong Canine Bond": {
-    "ko": "7. 반려견과의 평생에 걸친 유대 존중"
+    "ko": "7. 반려견과의 평생에 걸친 유대 존중",
+    "ja": "7. 生涯にわたる愛犬との絆への敬意"
   },
   "Our dogs give us their entire lives with unconditional fidelity. Forever Young Dog exists to ensure that their golden years are characterized by playful energy, comfortable movement, and deep cognitive presence alongside the families who love them.": {
-    "ko": "반려견은 무조건적인 충성으로 우리에게 평생을 바칩니다. Forever Young Dog은 반려견의 노후가 그들을 사랑하는 가족 곁에서 장난기 넘치는 에너지, 편안한 거동, 깊은 인지적 교감으로 채워지도록 보장하기 위해 존재합니다."
+    "ko": "반려견은 무조건적인 충성으로 우리에게 평생을 바칩니다. Forever Young Dog은 반려견의 노후가 그들을 사랑하는 가족 곁에서 장난기 넘치는 에너지, 편안한 거동, 깊은 인지적 교감으로 채워지도록 보장하기 위해 존재합니다.",
+    "ja": "愛犬は生涯を通じ、無条件の忠誠を私たちに捧げてくれます。Forever Young Dogは、彼らのシニア期を愛する家族と共に、躍動感あふれる活力、快適な運動性、そして明晰な認知機能を伴った豊かな時間とするために創出されました。"
   },
   "\"Old age should not be a sentence of chronic pain and quiet withdrawal. Through advanced bio-veterinary science, we give our canine companions their youth back, one day at a time.\"": {
-    "ko": "\"노화가 만성 통증과 무기력한 은둔을 의미하는 선고가 되어서는 안 됩니다. 첨단 바이오 수의학을 통해 우리는 반려견들에게 하루하루 젊음을 되돌려줍니다.\""
+    "ko": "\"노화가 만성 통증과 무기력한 은둔을 의미하는 선고가 되어서는 안 됩니다. 첨단 바이오 수의학을 통해 우리는 반려견들에게 하루하루 젊음을 되돌려줍니다.\"",
+    "ja": "「高齢化とは、慢性的な疼痛や活動性の緩慢な喪失を余儀なくされる宣告であってはなりません。最先端のバイオ獣医学を通じ、私たちは伴侶犬に対し、一日一日着実にその若々しさを再生します。」"
   },
   "MONOGRAPH BG-0202 • SENIOR CANINE": {
-    "ko": "모노그래프 BG-0202 • 노령견"
+    "ko": "모노그래프 BG-0202 • 노령견",
+    "ja": "学術モノグラフ BG-0202 • 高齢犬"
   },
   "GERIATRIC NUTRITION • ORTHOPEDIC & COGNITIVE LONGEVITY": {
-    "ko": "노령 동물 영양학 • 정형외과 및 인지 건강수명 연장"
+    "ko": "노령 동물 영양학 • 정형외과 및 인지 건강수명 연장",
+    "ja": "老年期栄養学 • 整形外科的＆認知機能ロンジェビティ"
   },
   "Clinical Product Brief: Extending the Active Canine Healthspan": {
-    "ko": "임상 제품 브리프: 활동적 반려견 건강 수명 연장"
+    "ko": "임상 제품 브리프: 활동적 반려견 건강 수명 연장",
+    "ja": "クリニカル・プロダクト・ブリーフ：高齢犬のアクティブ健康寿命の延伸"
   },
   "Modern canine companions are living longer, yet their senior years are frequently marred by debilitating osteoarthritis, chronic joint inflammation, and progressive cognitive decline. Forever Young Dog was engineered by veterinary pharmacologists to decouple chronological aging from biological degeneration. By delivering concentrated undenatured type-II collagen (UC-II), high-molecular hyaluronic acid, and botanical curcuminoid micellar emulsions in daily fresh-sealed sachets, the brand restores pain-free mobility to senior dogs.": {
-    "ko": "현대 반려견의 기대 수명은 증가하고 있으나, 노령기는 쇠약성 골관절염, 만성 관절 염증, 점진적 인지 기능 저하로 저해되는 경우가 많습니다. Forever Young Dog은 시간적 노화와 생물학적 퇴행을 분리하기 위해 수의 약리학자들에 의해 정밀 설계되었습니다. 고농축 비변성 2형 콜라겐(UC-II), 고분자 히알루론산, 식물성 커큐미노이드 미셀 에멀전을 일일 밀봉 샤셰로 공급함으로써 노령견의 통증 없는 이동성을 복원합니다."
+    "ko": "현대 반려견의 기대 수명은 증가하고 있으나, 노령기는 쇠약성 골관절염, 만성 관절 염증, 점진적 인지 기능 저하로 저해되는 경우가 많습니다. Forever Young Dog은 시간적 노화와 생물학적 퇴행을 분리하기 위해 수의 약리학자들에 의해 정밀 설계되었습니다. 고농축 비변성 2형 콜라겐(UC-II), 고분자 히알루론산, 식물성 커큐미노이드 미셀 에멀전을 일일 밀봉 샤셰로 공급함으로써 노령견의 통증 없는 이동성을 복원합니다.",
+    "ja": "現代の愛犬は長寿化している一方、高齢期には消耗性の変形性関節症、慢性関節炎、進行性の認知機能低下が頻発します。Forever Young Dogは、暦年齢と生物学的退行を切り離すべく獣医薬理学者によって設計されました。高濃度の非変性II型コラーゲン（UC-II）、高分子ヒアルロン酸、植物性クルクミノイドミセルエマルジョンを1日分ずつ個包装したパウチで供給することにより、シニア犬の無痛下での可動性を回復させます。"
   },
   "GERIATRIC PATHOPHYSIOLOGY": {
-    "ko": "노령기 병태생리학"
+    "ko": "노령기 병태생리학",
+    "ja": "老年病態生理学"
   },
   "BIOCHEMICAL REGENERATION": {
-    "ko": "생화학적 재생"
+    "ko": "생화학적 재생",
+    "ja": "生化学的再生"
   },
   "MOBILITY KINETICS": {
-    "ko": "운동역동학 (Mobility Kinetics)"
+    "ko": "운동역동학 (Mobility Kinetics)",
+    "ja": "モビリティ・キネティクス（運動機能動態）"
   },
   "BIO-ACTIVE INGREDIENT DOSSIER": {
-    "ko": "생리활성 성분 기술 문서(Dossier)"
+    "ko": "생리활성 성분 기술 문서(Dossier)",
+    "ja": "生理活性成分プロファイル資料（ドシエ）"
   },
   "CLINICAL TRIALS": {
-    "ko": "임상 시험"
+    "ko": "임상 시험",
+    "ja": "臨床試験"
   },
   "COMMERCIAL COMPARISON": {
-    "ko": "상업적 비교 분석"
+    "ko": "상업적 비교 분석",
+    "ja": "競合優位性および商業的比較"
   },
   "ETHICAL COMMITMENT": {
-    "ko": "윤리적 책무"
+    "ko": "윤리적 책무",
+    "ja": "倫理的コミットメント"
   },
   "MONOGRAPH BG-0203 • PHYTOMEDICINE NATURAL BOTANICAL SYNERGY • GUT MICROBIOME RESILIENCE": {
     "ko": "모노그래프 BG-0203 • 식물성의약품 천연 식물 시너지 • 장내 마이크로바이옴 회복탄력성"
   },
   "*SC — NBS: Natural Botanical Synergy & Companion Microbiome Therapeutics": {
-    "ko": "*SC — NBS: 천연 식물 시너지 및 반려동물 마이크로바이옴 치료학"
+    "ko": "*SC — NBS: 천연 식물 시너지 및 반려동물 마이크로바이옴 치료학",
+    "ja": "*SC — NBS: Natural Botanical Synergy & 伴侶動物マイクロバイオーム治療薬"
   },
   "NBS (Natural Botanical Synergy) is the veterinary phytotherapy and gut microbiome therapeutic brand within the SISPet galaxy. Fusing ancient Asian ethnobotanical pharmacology with cutting-edge postbiotic fermentation, NBS delivers standardized plant-based therapeutics for canine and feline chronic enteropathies, atopic dermatitis, and immune dysregulation.": {
-    "ko": "NBS(Natural Botanical Synergy)는 SISPet 생태계 내의 수의 식물요법 및 장내 마이크로바이옴 치료 전문 브랜드입니다. 고대 아시아 민족식물약리학과 첨단 포스트바이오틱스 발효 공학을 융합하여, NBS는 개와 고양이의 만성 장병증, 아토피 피부염, 면역 조절 장애를 위한 표준화된 식물 기반 치료제를 제공합니다."
+    "ko": "NBS(Natural Botanical Synergy)는 SISPet 생태계 내의 수의 식물요법 및 장내 마이크로바이옴 치료 전문 브랜드입니다. 고대 아시아 민족식물약리학과 첨단 포스트바이오틱스 발효 공학을 융합하여, NBS는 개와 고양이의 만성 장병증, 아토피 피부염, 면역 조절 장애를 위한 표준화된 식물 기반 치료제를 제공합니다.",
+    "ja": "NBS（Natural Botanical Synergy）は、SISPetギャラクシー傘下における獣医植物療法および腸内マイクロバイオーム治療ブランドです。アジアの伝統的民族植物薬理学と最先端のポストバイオティクス発酵技術を融合し、イヌおよびネコの慢性腸症、アトピー性皮膚炎、免疫調節不全に対する標準化された植物由来治療薬を提供します。"
   },
   "Standardized Active Phytochemicals": {
-    "ko": "표준화된 활성 파이토케미컬"
+    "ko": "표준화된 활성 파이토케미컬",
+    "ja": "規格化活性ファイトケミカル"
   },
   "Short-Chain Fatty Acid (SCFA) Production": {
-    "ko": "단쇄지방산(SCFA) 생성"
+    "ko": "단쇄지방산(SCFA) 생성",
+    "ja": "短鎖脂肪酸（SCFA）産生"
   },
   "In Chronic Canine Enteropathy Cases": {
-    "ko": "반려견 만성 장병증 임상 케이스"
+    "ko": "반려견 만성 장병증 임상 케이스",
+    "ja": "イヌ慢性腸症症例における適応"
   },
   "Non-Disruptive Microbiome Restoration": {
-    "ko": "비교란성 마이크로바이옴 복원"
+    "ko": "비교란성 마이크로바이옴 복원",
+    "ja": "菌叢非破壊型マイクロバイオーム修復"
   },
   "CHAPTER 01 PHYSIOLOGICAL MECHANISM": {
     "ko": "제01장 생리학적 메커니즘"
   },
   "1. The Gut-Immune Axis in Companion Animals": {
-    "ko": "1. 반려동물의 장-면역 축(Gut-Immune Axis)"
+    "ko": "1. 반려동물의 장-면역 축(Gut-Immune Axis)",
+    "ja": "1. 伴侶動物における腸内免疫軸（Gut-Immune Axis）"
   },
   "Over 70% of the mammalian immune system resides within the gut-associated lymphoid tissue (GALT). In dogs and cats exposed to commercial ultra-processed diets, chemical preservatives, and indiscriminate antibiotic rounds, the delicate mucosal barrier degrades. Tight-junction protein claudin-1 and zonula occludens-1 breakdown allows lipopolysaccharides (LPS) to enter portal circulation, triggering systemic chronic inflammation, food allergies, and pruritus.": {
-    "ko": "포유류 면역계의 70% 이상은 장관연관 림프조직(GALT) 내에 존재합니다. 시판 초가공 사료, 화학 방부제 및 무분별한 항생제 투여에 노출된 개와 고양이의 경우, 섬세한 점막 장벽이 손상됩니다. 밀착연접(Tight-junction) 단백질인 클라우딘-1(claudin-1)과 폐쇄소대-1(zonula occludens-1)의 붕괴는 지질다당류(LPS)의 간문맥 순환계 유입을 초래하여 전신성 만성 염증, 식품 알레르기 및 소양증을 유발합니다."
+    "ko": "포유류 면역계의 70% 이상은 장관연관 림프조직(GALT) 내에 존재합니다. 시판 초가공 사료, 화학 방부제 및 무분별한 항생제 투여에 노출된 개와 고양이의 경우, 섬세한 점막 장벽이 손상됩니다. 밀착연접(Tight-junction) 단백질인 클라우딘-1(claudin-1)과 폐쇄소대-1(zonula occludens-1)의 붕괴는 지질다당류(LPS)의 간문맥 순환계 유입을 초래하여 전신성 만성 염증, 식품 알레르기 및 소양증을 유발합니다.",
+    "ja": "哺乳類の免疫システムの70%以上は腸管関連リンパ組織（GALT）に局在しています。市販の超加工ペットフード、化学保存料、ならびに無差別な抗生物質投与プロトコルに曝露された犬や猫において、脆弱な粘膜バリア機能の破綻が生じます。タイトジャンクションタンパク質であるクローディン-1および閉鎖帯オクルディン-1（zonula occludens-1）の崩壊は、リポ多糖（LPS）の門脈循環への流入を許容し、全身性の慢性炎症、食物アレルギー、ならびに掻痒症を誘発します。"
   },
   "NBS was developed to repair the intestinal epithelial lining and re-establish microbial equilibrium. By delivering natural plant polyphenols, bio-active diterpenoids, and prebiotic fructo-oligosaccharides, NBS promotes the proliferation of beneficial Faecalibacterium and Bifidobacterium species while suppressing dysbiotic pathobionts.": {
-    "ko": "NBS는 장 상피 내벽을 복구하고 마이크로바이옴 균형을 재구축하기 위해 개발되었습니다. 천연 식물성 폴리페놀, 생체 활성 디테르페노이드, 프리바이오틱 프락토올리고당을 공급함으로써, NBS는 유익균인 페칼리박테리움(Faecalibacterium) 및 비피도박테리움(Bifidobacterium) 종의 증식을 촉진하는 동시에 미생물 불균형(dysbiosis)을 유발하는 병원성 세균을 억제합니다."
+    "ko": "NBS는 장 상피 내벽을 복구하고 마이크로바이옴 균형을 재구축하기 위해 개발되었습니다. 천연 식물성 폴리페놀, 생체 활성 디테르페노이드, 프리바이오틱 프락토올리고당을 공급함으로써, NBS는 유익균인 페칼리박테리움(Faecalibacterium) 및 비피도박테리움(Bifidobacterium) 종의 증식을 촉진하는 동시에 미생물 불균형(dysbiosis)을 유발하는 병원성 세균을 억제합니다.",
+    "ja": "NBSは、腸上皮粘膜を修復し、マイクロバイオームの恒常的平衡を再構築するために開発されました。天然植物ポリフェノール、生理活性ジテルペノイド、およびプレバイオティクスであるフラクトオリゴ糖を送達することにより、NBSはディスバイオシスを惹起する病原性共生菌（パソビオント）を抑制しつつ、有益なフィーカリバクテリウム属（Faecalibacterium）およびビフィドバクテリウム属（Bifidobacterium）の増殖を促進します。"
   },
   "Microbiome Sterilization & Relapse": {
-    "ko": "마이크로바이옴 박멸 및 재발"
+    "ko": "마이크로바이옴 박멸 및 재발",
+    "ja": "マイクロバイオーム滅菌と再発リスク"
   },
   "Antibiotic administration eradicates beneficial commensal bacteria along with pathogens, causing profound microbial depletion that increases vulnerability to future relapses.": {
-    "ko": "항생제 투여는 병원체뿐만 아니라 유익한 공생균까지 박멸하여, 심각한 미생물 고갈을 초래하고 향후 재발에 대한 취약성을 증가시킵니다."
+    "ko": "항생제 투여는 병원체뿐만 아니라 유익한 공생균까지 박멸하여, 심각한 미생물 고갈을 초래하고 향후 재발에 대한 취약성을 증가시킵니다.",
+    "ja": "抗生物質の投与は、病原菌のみならず有益な共生細菌群を死滅させ、将来的な疾患再発に対する脆弱性を高める深刻な菌叢枯渇を引き起こします。"
   },
   "Selective Antimicrobial & Mucosal Barrier Repair": {
-    "ko": "선택적 항균 및 점막 장벽 복구"
+    "ko": "선택적 항균 및 점막 장벽 복구",
+    "ja": "選択的抗菌作用および粘膜バリア機能修復"
   },
   "Standardized andrographolides selectively inhibit pathogenic biofilms while nourishing symbiotic anaerobic flora, stimulating mucin-2 (MUC2) secretion to seal gut junctions.": {
-    "ko": "표준화된 안드로그라폴라이드(andrographolide)는 공생 혐기성 균총을 배양하는 동시에 병원성 바이오필름을 선택적으로 억제하며, 뮤신-2(MUC2) 분비를 촉진하여 장 결합부를 밀폐합니다."
+    "ko": "표준화된 안드로그라폴라이드(andrographolide)는 공생 혐기성 균총을 배양하는 동시에 병원성 바이오필름을 선택적으로 억제하며, 뮤신-2(MUC2) 분비를 촉진하여 장 결합부를 밀폐합니다.",
+    "ja": "標準化されたアンドログラフォリドは、共生嫌気性菌叢を涵養しながら病原性バイオフィルムを選択的に阻害し、ムチン-2（MUC2）の分泌を促進して腸管接合部を分子レベルで封鎖（シーリング）します。"
   },
   "CHAPTER 02 BOTANICAL FORMULATION CASCADE": {
     "ko": "제02장 식물성 포뮬레이션 캐스케이드"
   },
   "2. The 3-Tier NBS Phytochemical Extraction & Fermentation Protocol": {
-    "ko": "2. 3단계 NBS 파이토케미컬 추출 및 발효 프로토콜"
+    "ko": "2. 3단계 NBS 파이토케미컬 추출 및 발효 프로토콜",
+    "ja": "2. 3段階NBSファイトケミカル抽出・発酵プロトコル"
   },
   "Raw botanicals exhibit extreme variability in active compound concentration. NBS guarantees pharmaceutical-grade potency through standardized supercritical CO2 extraction and proprietary solid-state probiotic fermentation.": {
-    "ko": "원물 생약재는 유효 성분 농도의 변동 폭이 극심합니다. NBS는 표준화된 초임계 CO2 추출 및 독자적인 프로바이오틱스 고체 발효를 통해 의약품 수준의 효능(pharmaceutical-grade potency)을 보장합니다."
+    "ko": "원물 생약재는 유효 성분 농도의 변동 폭이 극심합니다. NBS는 표준화된 초임계 CO2 추출 및 독자적인 프로바이오틱스 고체 발효를 통해 의약품 수준의 효능(pharmaceutical-grade potency)을 보장합니다.",
+    "ja": "未加工の植物原料は、有効成分濃度において極めて高い不均一性を示します。NBSは、標準化された超臨界CO2抽出技術および独自の固相プロバイオティクス発酵プロセスを通じて、医薬品グレードの力価を保証します。"
   },
   "CHAPTER 03 GUT BARRIER MATHEMATICS": {
     "ko": "제03장 장 장벽 수학적 모델링"
   },
   "3. Mathematical Modeling of Transepithelial Resistance (TEER)": {
-    "ko": "3. 경상피 전기 저항(TEER)의 수학적 모델링"
+    "ko": "3. 경상피 전기 저항(TEER)의 수학적 모델링",
+    "ja": "3. 経上皮電気抵抗（TEER）の数理モデリング"
   },
   "Intestinal epithelial barrier integrity is measured in vitro and in vivo via Transepithelial Electrical Resistance (TEER in $\\Omega \\cdot \\text{cm}^2$). Higher resistance correlates directly with intact tight-junction proteins and minimal macromolecular permeability.": {
-    "ko": "장 상피 장벽의 무결성은 경상피 전기 저항(TEER, $\\Omega \\cdot \\text{cm}^2$)을 통해 체외(in vitro) 및 생체 내(in vivo)에서 측정됩니다. 저항값이 높을수록 손상되지 않은 밀착연접 단백질 및 극소화된 고분자 투과성과 직접적인 상관관계를 나타냅니다."
+    "ko": "장 상피 장벽의 무결성은 경상피 전기 저항(TEER, $\\Omega \\cdot \\text{cm}^2$)을 통해 체외(in vitro) 및 생체 내(in vivo)에서 측정됩니다. 저항값이 높을수록 손상되지 않은 밀착연접 단백질 및 극소화된 고분자 투과성과 직접적인 상관관계를 나타냅니다.",
+    "ja": "腸上皮バリアの統合性は、経上皮電気抵抗（TEER: $\\Omega \\cdot \\text{cm}^2$）によりin vitroおよびin vivoで定量評価されます。抵抗値の上昇は、タイトジャンクションタンパク質の完全性、ならびに高分子透過性の極小化と直接的な相関関係にあります。"
   },
   "Where $[NBS]$ is the therapeutic concentration of bio-active andrographolides, $K_d$ is the receptor dissociation constant, $h \\approx 1.8$ is the Hill cooperativity coefficient, and $\\tau_{\\text{seal}} \\approx 36\\,\\text{hours}$. Under standard daily dosing, NBS elevates companion intestinal TEER from an inflamed baseline of $140\\,\\Omega\\cdot\\text{cm}^2$ to healthy physiological levels exceeding $420\\,\\Omega\\cdot\\text{cm}^2$.": {
-    "ko": "여기서 $[NBS]$는 생체 활성 안드로그라폴라이드의 치료 농도이며, $K_d$는 수용체 해리 상수, $h \\approx 1.8$은 힐 협동 계수(Hill cooperativity coefficient), $\\tau_{\\text{seal}} \\approx 36\\,\\text{hours}$입니다. 표준 일일 투여 조건 하에서 NBS는 반려동물의 장 TEER을 염증 상태의 기저치인 $140\\,\\Omega\\cdot\\text{cm}^2$에서 $420\\,\\Omega\\cdot\\text{cm}^2$를 상회하는 정상 생리학적 수준으로 향상시킵니다."
+    "ko": "여기서 $[NBS]$는 생체 활성 안드로그라폴라이드의 치료 농도이며, $K_d$는 수용체 해리 상수, $h \\approx 1.8$은 힐 협동 계수(Hill cooperativity coefficient), $\\tau_{\\text{seal}} \\approx 36\\,\\text{hours}$입니다. 표준 일일 투여 조건 하에서 NBS는 반려동물의 장 TEER을 염증 상태의 기저치인 $140\\,\\Omega\\cdot\\text{cm}^2$에서 $420\\,\\Omega\\cdot\\text{cm}^2$를 상회하는 정상 생리학적 수준으로 향상시킵니다.",
+    "ja": "ここで、$[NBS]$は生理活性アンドログラフォリドの治療濃度、$K_d$は受容体解離定数、$h \\approx 1.8$はヒルの協同係数、$\\tau_{\\text{seal}} \\approx 36\\,\\text{時間}$を示します。標準的な連日投与プロトコル下において、NBSは伴侶動物の腸管TEERを、炎症時のベースラインである$140\\,\\Omega\\cdot\\text{cm}^2$から、$420\\,\\Omega\\cdot\\text{cm}^2$を凌駕する健全な生理学的水準へと向上させます。"
   },
   "CHAPTER 04 CLINICAL INDICATION MATRIX": {
     "ko": "제04장 임상 적응증 매트릭스"
   },
   "4. Therapeutic Indications & Dosing Protocols": {
-    "ko": "4. 치료 적응증 및 투약 프로토콜"
+    "ko": "4. 치료 적응증 및 투약 프로토콜",
+    "ja": "4. 治療適応症および投与プロトコル"
   },
   "NBS therapeutics are packaged in palatable liquid emulsions and dissolvable single-dose micro-powders for easy mixing into companion meals.": {
-    "ko": "NBS 치료제는 기호성이 뛰어난 액상 에멀션 및 단일 용량 수용성 마이크로 분말로 제형화되어 반려동물의 사료에 손쉽게 혼합할 수 있습니다."
+    "ko": "NBS 치료제는 기호성이 뛰어난 액상 에멀션 및 단일 용량 수용성 마이크로 분말로 제형화되어 반려동물의 사료에 손쉽게 혼합할 수 있습니다.",
+    "ja": "NBS治療薬は、伴侶動物の日常的な食事への迅速な均一混合を可能にするため、嗜好性に優れた液状エマルションおよび単回投与型の可溶性マイクロパウダー形態でパッケージングされています。"
   },
   "Clinical Indication": {
-    "ko": "임상 적응증"
+    "ko": "임상 적응증",
+    "ja": "臨床適応症"
   },
   "Primary Botanical Active": {
-    "ko": "주요 식물성 활성 성분"
+    "ko": "주요 식물성 활성 성분",
+    "ja": "主活性植物成分"
   },
   "Daily Dose per 10kg Bodyweight": {
-    "ko": "체중 10kg당 일일 권장 투여량"
+    "ko": "체중 10kg당 일일 권장 투여량",
+    "ja": "体重10kgあたり1日投与量"
   },
   "Clinical Outcome Window": {
-    "ko": "임상 반응 도출 기간"
+    "ko": "임상 반응 도출 기간",
+    "ja": "臨床アウトカム発現ウィンドウ"
   },
   "Chronic Enteropathy / IBD": {
-    "ko": "만성 장병증 / 염증성 장질환(IBD)"
+    "ko": "만성 장병증 / 염증성 장질환(IBD)",
+    "ja": "慢性腸症（CE） / 炎症性腸疾患（IBD）"
   },
   "Andrographis paniculata + Fermented Moringa": {
-    "ko": "천심련(Andrographis paniculata) + 발효 모링가"
+    "ko": "천심련(Andrographis paniculata) + 발효 모링가",
+    "ja": "センシンレン（Andrographis paniculata）＋ 発酵モリンガ"
   },
   "1 sachet (5ml liquid paste)": {
-    "ko": "1포(5ml 액상 페이스트)"
+    "ko": "1포(5ml 액상 페이스트)",
+    "ja": "1包（5ml液状ペースト）"
   },
   "Normal stool form in 3-5 days": {
-    "ko": "3~5일 내 정상 변형 회복"
+    "ko": "3~5일 내 정상 변형 회복",
+    "ja": "3〜5日以内における正常な便性状への回復"
   },
   "Antibiotic-Associated Dysbiosis": {
-    "ko": "항생제 유발 마이크로바이옴 불균형(Dysbiosis)"
+    "ko": "항생제 유발 마이크로바이옴 불균형(Dysbiosis)",
+    "ja": "抗生物質起因性ディスバイオシス（菌叢破綻）"
   },
   "Postbiotic SCFA Complex + FOS Prebiotic": {
-    "ko": "포스트바이오틱 단쇄지방산(SCFA) 복합체 + FOS 프리바이오틱스"
+    "ko": "포스트바이오틱 단쇄지방산(SCFA) 복합체 + FOS 프리바이오틱스",
+    "ja": "ポストバイオティクスSCFA複合体 ＋ FOSプレバイオティクス"
   },
   "1 sachet daily with meals": {
-    "ko": "식사와 함께 1일 1포"
+    "ko": "식사와 함께 1일 1포",
+    "ja": "1日1包（食事とともに投与）"
   },
   "Microbiome diversity restored in 10 days": {
-    "ko": "10일 이내 마이크로바이옴 다양성 회복"
+    "ko": "10일 이내 마이크로바이옴 다양성 회복",
+    "ja": "10日間でマイクロバイオームの多様性を回復"
   },
   "Atopic Dermatitis / Pruritus": {
-    "ko": "아토피 피부염 / 소양증"
+    "ko": "아토피 피부염 / 소양증",
+    "ja": "アトピー性皮膚炎／掻痒症"
   },
   "Standardized Gingerol & Curcuminoid Micelle": {
-    "ko": "표준화된 진저롤 및 커큐미노이드 미셀"
+    "ko": "표준화된 진저롤 및 커큐미노이드 미셀",
+    "ja": "規格化ジンゲロール＆クルクミノイドミセル"
   },
   "1 sachet twice daily": {
-    "ko": "1일 2회, 1회 1포"
+    "ko": "1일 2회, 1회 1포",
+    "ja": "1日2回、各1包投与"
   },
   "64% reduction in scratching within 14 days": {
-    "ko": "14일 이내 긁는 행동(소양증) 64% 감소"
+    "ko": "14일 이내 긁는 행동(소양증) 64% 감소",
+    "ja": "14日間で掻破行動を64%低減"
   },
   "Senior Vitality Decline": {
-    "ko": "노령견 활력 저하"
+    "ko": "노령견 활력 저하",
+    "ja": "加齢に伴う活力減退"
   },
   "Spirulina platensis + Panax Ginseng Extract": {
-    "ko": "스피룰리나 플라텐시스 + 인삼 추출물"
+    "ko": "스피룰리나 플라텐시스 + 인삼 추출물",
+    "ja": "スピルリナ・プラテンシス ＋ 高麗人参抽出物"
   },
   "1 sachet daily": {
-    "ko": "1일 1포"
+    "ko": "1일 1포",
+    "ja": "1日1包投与"
   },
   "Appetite and activity restoration in 7 days": {
-    "ko": "7일 이내 식욕 및 활동성 회복"
+    "ko": "7일 이내 식욕 및 활동성 회복",
+    "ja": "7日間で食欲および活動性を回復"
   },
   "CHAPTER 05 FIELD CLINICAL RESULTS": {
     "ko": "CHAPTER 05 현장 임상 결과"
   },
   "5. Field Efficacy Trials: Canine IBD Activity Index (CIBDAI)": {
-    "ko": "5. 현장 유효성 평가: 반려견 염증성 장질환 활성 지수(CIBDAI)"
+    "ko": "5. 현장 유효성 평가: 반려견 염증성 장질환 활성 지수(CIBDAI)",
+    "ja": "5. 臨床有効性実地試験：イヌ炎症性腸疾患活性指数（CIBDAI）"
   },
   "In a 60-day clinical evaluation across veterinary clinics in Indonesia and Korea, dogs presenting with severe chronic diarrhea and vomiting were evaluated using the standardized Canine Inflammatory Bowel Disease Activity Index (CIBDAI).": {
-    "ko": "인도네시아 및 한국의 수의학 임상 기관에서 60일간 진행된 임상 평가를 통해, 중증 만성 설사 및 구토 증상을 보이는 반려견을 표준화된 반려견 염증성 장질환 활성 지수(CIBDAI)를 기준으로 평가하였습니다."
+    "ko": "인도네시아 및 한국의 수의학 임상 기관에서 60일간 진행된 임상 평가를 통해, 중증 만성 설사 및 구토 증상을 보이는 반려견을 표준화된 반려견 염증성 장질환 활성 지수(CIBDAI)를 기준으로 평가하였습니다.",
+    "ja": "インドネシアおよび韓国の動物病院において実施された60日間の臨床評価では、重度の慢性下痢および嘔吐を呈する症例犬に対し、標準化されたイヌ炎症性腸疾患活動性指数（CIBDAI）を用いた定量的検証が行われました。"
   },
   "CHAPTER 06 PHARMACEUTICAL COMPARISON": {
     "ko": "CHAPTER 06 의약학적 비교 분석"
   },
   "6. Phytotherapy vs. Conventional Veterinary Pharmacology": {
-    "ko": "6. 식물요법(Phytotherapy) 대 기존 수의약리학 비교"
+    "ko": "6. 식물요법(Phytotherapy) 대 기존 수의약리학 비교",
+    "ja": "6. 植物療法（フィトセラピー） vs 従来の獣医薬理学"
   },
   "Veterinarians are increasingly seeking therapeutic alternatives that avoid the severe long-term side effects associated with immunosuppressive drugs.": {
-    "ko": "임상 수의사들은 면역억제제 사용에 수반되는 심각한 장기적 부작용을 배제할 수 있는 치료적 대안을 적극적으로 모색하고 있습니다."
+    "ko": "임상 수의사들은 면역억제제 사용에 수반되는 심각한 장기적 부작용을 배제할 수 있는 치료적 대안을 적극적으로 모색하고 있습니다.",
+    "ja": "獣医学の臨床現場においては、免疫抑制剤に伴う重篤な長期的副作用を回避可能な、新たな治療的選択肢に対する需要が急速に高まっています。"
   },
   "Attribute": {
-    "ko": "평가 항목"
+    "ko": "평가 항목",
+    "ja": "評価項目"
   },
   "Prednisolone (Corticosteroid)": {
-    "ko": "프레드니솔론(코르티코스테로이드)"
+    "ko": "프레드니솔론(코르티코스테로이드)",
+    "ja": "プレドニゾロン（副腎皮質ステロイド）"
   },
   "Cyclosporine (Immunosuppressant)": {
-    "ko": "사이클로스포린(면역억제제)"
+    "ko": "사이클로스포린(면역억제제)",
+    "ja": "シクロスポリン（免疫抑制剤）"
   },
   "Mechanism": {
-    "ko": "작용 기전"
+    "ko": "작용 기전",
+    "ja": "作用機序"
   },
   "Broad-spectrum immune suppression": {
-    "ko": "광범위 면역 억제"
+    "ko": "광범위 면역 억제",
+    "ja": "広範な免疫抑制"
   },
   "Calcineurin inhibitor": {
-    "ko": "칼시뉴린 억제제"
+    "ko": "칼시뉴린 억제제",
+    "ja": "カルシニューリン阻害剤"
   },
   "Selective NF-&kappa;B inhibition & mucosal repair": {
-    "ko": "선택적 NF-&kappa;B 억제 및 점막 재생"
+    "ko": "선택적 NF-&kappa;B 억제 및 점막 재생",
+    "ja": "選択的NF-κB阻害および粘膜修復"
   },
   "Side Effect Profile": {
-    "ko": "부작용 프로파일"
+    "ko": "부작용 프로파일",
+    "ja": "副作用プロファイル"
   },
   "Polyuria, polydipsia, muscle wasting, liver stress": {
-    "ko": "다음, 다뇨, 근육 소실, 간 스트레스"
+    "ko": "다음, 다뇨, 근육 소실, 간 스트레스",
+    "ja": "多尿、多飲、筋萎縮、肝機能負荷"
   },
   "Gingival hyperplasia, nephrotoxicity": {
-    "ko": "치은 증식증, 신독성"
+    "ko": "치은 증식증, 신독성",
+    "ja": "歯肉増殖、腎毒性"
   },
   "Zero documented adverse side effects": {
-    "ko": "보고된 유해 부작용 전무"
+    "ko": "보고된 유해 부작용 전무",
+    "ja": "確認された副作用報告ゼロ"
   },
   "Long-Term Suitability": {
-    "ko": "장기 투여 적합성"
+    "ko": "장기 투여 적합성",
+    "ja": "長期投与適合性"
   },
   "High risk; requires gradual tapering": {
-    "ko": "고위험; 단계적 감량(테이퍼링) 필수"
+    "ko": "고위험; 단계적 감량(테이퍼링) 필수",
+    "ja": "高リスク；段階的漸減投与が必須"
   },
   "Requires regular blood chemistry monitoring": {
-    "ko": "정기적인 혈액 화학 검사 모니터링 요구"
+    "ko": "정기적인 혈액 화학 검사 모니터링 요구",
+    "ja": "定期的な血液生化学モニタリングが必須"
   },
   "100% safe for lifelong maintenance": {
-    "ko": "생애 주기 전반에 걸친 유지 관리에 100% 안전"
+    "ko": "생애 주기 전반에 걸친 유지 관리에 100% 안전",
+    "ja": "生涯維持投与における完全な安全性"
   },
   "Average Daily Cost": {
-    "ko": "일일 평균 비용"
+    "ko": "일일 평균 비용",
+    "ja": "1日あたり平均コスト"
   },
   "CHAPTER 07 CONCLUSION & PHILOSOPHY": {
     "ko": "제07장 결론 및 철학"
   },
   "7. The Healing Wisdom of the Natural World": {
-    "ko": "7. 자연계의 치유적 지혜"
+    "ko": "7. 자연계의 치유적 지혜",
+    "ja": "7. 自然界がもたらす治癒の叡智"
   },
   "NBS bridges the divide between empirical ancestral herbal medicine and modern molecular pharmacology. By providing pets with the protective phytochemicals nature evolved to combat infection and inflammation, we restore companion vitality from the inside out.": {
-    "ko": "NBS는 경험적 전통 본초의학과 현대 분자약리학 간의 간극을 융합합니다. 감염 및 염증에 대응하도록 진화된 자연 본연의 방어적 파이토케미컬을 반려동물에게 공급함으로써, 체내 근본으로부터 생체 활력을 복원합니다."
+    "ko": "NBS는 경험적 전통 본초의학과 현대 분자약리학 간의 간극을 융합합니다. 감염 및 염증에 대응하도록 진화된 자연 본연의 방어적 파이토케미컬을 반려동물에게 공급함으로써, 체내 근본으로부터 생체 활력을 복원합니다.",
+    "ja": "NBSは、伝統的・経験的生薬医学と現代分子薬理学の断絶を架橋します。感染症や炎症に対抗すべく自然界が進化させてきた防御的ファイトケミカルを投与することで、伴侶動物の生体活力を生体内から根源的に再生します。"
   },
   "\"The gut is the soil of living health. When the soil is poisoned with synthetic chemicals, the organism withers. When nourished with pure botanical synergy, true vitality blooms.\"": {
-    "ko": "\"장(腸)은 생명 건강의 토양이다. 토양이 합성 화학물질로 오염되면 유기체는 쇠락한다. 순수한 식물학적 시너지로 영양을 공급할 때 진정한 생명력이 발현된다.\""
+    "ko": "\"장(腸)은 생명 건강의 토양이다. 토양이 합성 화학물질로 오염되면 유기체는 쇠락한다. 순수한 식물학적 시너지로 영양을 공급할 때 진정한 생명력이 발현된다.\"",
+    "ja": "「腸は、生命の健全性を司る土壌である。その土壌が合成化学物質によって汚染されれば、生体は衰亡する。純粋な植物性シナジーによって滋養されたとき、真の生命力が開花する。」"
   },
   "MONOGRAPH BG-0203 • PHYTOMEDICINE": {
-    "ko": "모노그래프 BG-0203 • 식물의약학"
+    "ko": "모노그래프 BG-0203 • 식물의약학",
+    "ja": "モノグラフ BG-0203 • 植物医薬品"
   },
   "NATURAL BOTANICAL SYNERGY • GUT MICROBIOME RESILIENCE": {
-    "ko": "천연 식물학적 시너지 • 장내 마이크로바이옴 회복탄력성"
+    "ko": "천연 식물학적 시너지 • 장내 마이크로바이옴 회복탄력성",
+    "ja": "天然植物シナジー • 腸内マイクロバイオーム・レジリエンス"
   },
   "Executive Brief: Antimicrobial-Free Intestinal Homeostasis": {
-    "ko": "익제큐티브 브리프: 항균제 무처방 장내 항상성 구축"
+    "ko": "익제큐티브 브리프: 항균제 무처방 장내 항상성 구축",
+    "ja": "エグゼクティブ・ブリーフ：抗菌薬非依存型腸内恒常性の確立"
   },
   "Over-reliance on synthetic antibiotics and corticosteroids in veterinary medicine has led to rampant dysbiosis, secondary fungal infections, and treatment-refractory canine inflammatory bowel disease (IBD). NBS establishes a new paradigm in companion gastrointestinal medicine. By harnessing standardized extracts of Andrographis paniculata, Zingiber officinale, and fermented Moringa oleifera, NBS seals the intestinal mucosal barrier and modulates mucosal immunity without antibiotic resistance.": {
-    "ko": "수의학계의 합성 항생제 및 코르티코스테로이드 과다 의존은 만연한 장내 균교대증(dysbiosis), 2차 진균 감염, 그리고 난치성 반려견 염증성 장질환(IBD)을 초래했습니다. NBS는 반려동물 위장관계 의학의 새로운 패러다임을 확립합니다. 안드로그라피스 파니쿨라타(Andrographis paniculata), 생강(Zingiber officinale), 발효 모링가(Moringa oleifera)의 표준화 추출물을 결합하여 항생제 내성 유발 없이 장 점막 장벽을 밀폐 복원하고 점막 면역을 정밀하게 조절합니다."
+    "ko": "수의학계의 합성 항생제 및 코르티코스테로이드 과다 의존은 만연한 장내 균교대증(dysbiosis), 2차 진균 감염, 그리고 난치성 반려견 염증성 장질환(IBD)을 초래했습니다. NBS는 반려동물 위장관계 의학의 새로운 패러다임을 확립합니다. 안드로그라피스 파니쿨라타(Andrographis paniculata), 생강(Zingiber officinale), 발효 모링가(Moringa oleifera)의 표준화 추출물을 결합하여 항생제 내성 유발 없이 장 점막 장벽을 밀폐 복원하고 점막 면역을 정밀하게 조절합니다.",
+    "ja": "獣医療における合成抗菌薬や副腎皮質ステロイドへの過度な依存は、深刻なディスバイオシス（腸内細菌叢破綻）、二次性真菌感染症、そして難治性イヌ炎症性腸疾患（IBD）の蔓延を招いています。NBSは、伴侶動物の消化器医療に新たなパラダイムを確立します。センシンレン（Andrographis paniculata）、ショウガ（Zingiber officinale）の規格化抽出物、および発酵モリンガ（Moringa oleifera）を活用することで、抗生物質耐性を誘発することなく腸粘膜バリアを密閉・再建し、粘膜免疫を精密に調整します。"
   },
   "PHYSIOLOGICAL MECHANISM": {
-    "ko": "생리학적 메커니즘"
+    "ko": "생리학적 메커니즘",
+    "ja": "生理学的機序"
   },
   "BOTANICAL FORMULATION CASCADE": {
-    "ko": "식물성 포뮬레이션 캐스케이드"
+    "ko": "식물성 포뮬레이션 캐스케이드",
+    "ja": "植物性フォーミュレーション・カスケード"
   },
   "GUT BARRIER MATHEMATICS": {
-    "ko": "장관 장벽 수리학"
+    "ko": "장관 장벽 수리학",
+    "ja": "腸管バリア機能の数理動態モデル"
   },
   "CLINICAL INDICATION MATRIX": {
-    "ko": "임상 적응증 매트릭스"
+    "ko": "임상 적응증 매트릭스",
+    "ja": "臨床適応症マトリクス"
   },
   "FIELD CLINICAL RESULTS": {
-    "ko": "현장 임상 결과"
+    "ko": "현장 임상 결과",
+    "ja": "実地臨床試験結果"
   },
   "PHARMACEUTICAL COMPARISON": {
-    "ko": "약학적 비교 분석"
+    "ko": "약학적 비교 분석",
+    "ja": "薬理学的比較分析"
   },
   "CONCLUSION & PHILOSOPHY": {
-    "ko": "결론 및 철학"
+    "ko": "결론 및 철학",
+    "ja": "総括および開発哲学"
   },
   "MONOGRAPH BG-0204 • DERMATOLOGICAL EPIDERMAL INTEGRITY • COAT CONDITIONING & ANTI-ALLERGENIC": {
     "ko": "모노그래프 BG-0204 • 피부 표피 완전성 • 피모 컨디셔닝 및 항알레르기"
   },
   "*SC — Dazzle: Clinical Dermatological Nutrition & Coat Conditioning": {
-    "ko": "*SC — Dazzle: 임상 피부과용 영양 및 피모 컨디셔닝"
+    "ko": "*SC — Dazzle: 임상 피부과용 영양 및 피모 컨디셔닝",
+    "ja": "*SC — Dazzle：臨床皮膚科栄養学および被毛コンディショニング"
   },
   "Dazzle is the specialized veterinary dermatological nutrition line of SISPet. Designed specifically for tropical and high-humidity climates where companion pets suffer from refractory atopic dermatitis, hot spots, and shedding, Dazzle rebuilds the stratum corneum barrier using marine krill phospholipids, bio-available zinc chelates, and pure botanical phytoceramides.": {
-    "ko": "Dazzle은 SISPet의 전문 수의학 피부 영양 솔루션 라인입니다. 난치성 아토피 피부염, 급성 습진(핫스팟), 과도한 털 빠짐에 노출되기 쉬운 열대 및 고습도 기후를 겨냥해 특화 설계되었으며, 해양 크릴 인지질, 고생체이용률 아연 킬레이트, 고순도 식물성 파이토세라마이드를 통해 각질층 장벽을 재구축합니다."
+    "ko": "Dazzle은 SISPet의 전문 수의학 피부 영양 솔루션 라인입니다. 난치성 아토피 피부염, 급성 습진(핫스팟), 과도한 털 빠짐에 노출되기 쉬운 열대 및 고습도 기후를 겨냥해 특화 설계되었으며, 해양 크릴 인지질, 고생체이용률 아연 킬레이트, 고순도 식물성 파이토세라마이드를 통해 각질층 장벽을 재구축합니다.",
+    "ja": "Dazzleは、SISPetが展開する獣医皮膚科学特化型ニュートリションラインです。難治性アトピー性皮膚炎、急性湿疹（ホットスポット）、および過度な脱毛に苦しむ熱帯・高湿度気候下の伴侶動物に特化して設計されており、海洋性クリルリン脂質、高生体利用効率の亜鉛キレート、高純度植物性フィトセラミドを駆使して角質層バリアを再構築します。"
   },
   "Optimal Omega-3:6 Ratio": {
-    "ko": "최적 오메가 3:6 비율"
+    "ko": "최적 오메가 3:6 비율",
+    "ja": "最適オメガ3:6比率"
   },
   "Antarctic Krill Bio-Availability": {
-    "ko": "남극 크릴 생체이용률"
+    "ko": "남극 크릴 생체이용률",
+    "ja": "南極オキアミ由来バイオアベイラビリティ（生体利用効率）"
   },
   "Pruritus Reduction in 14 Days": {
-    "ko": "14일 이내 소양증(가려움증) 완화"
+    "ko": "14일 이내 소양증(가려움증) 완화",
+    "ja": "14日間でのそう痒（掻痒）低減効果"
   },
   "Maximum Keratinocyte Retention": {
-    "ko": "각질형성세포 유지 극대화"
+    "ko": "각질형성세포 유지 극대화",
+    "ja": "角化細胞（ケラチノサイト）保持の最大化"
   },
   "CHAPTER 01 DERMATOLOGICAL PATHOLOGY": {
     "ko": "제01장 피부 병리학"
   },
   "1. The Tropical Dermatology Crisis: Humidity, Fleas, and Transepidermal Water Loss": {
-    "ko": "1. 열대 피부질환 위기: 습도, 벼룩 및 경표피 수분 손실(TEWL)"
+    "ko": "1. 열대 피부질환 위기: 습도, 벼룩 및 경표피 수분 손실(TEWL)",
+    "ja": "1. 熱帯環境における皮膚科領域の危機：湿度、ノミ、および経皮水分蒸散（TEWL）"
   },
   "In tropical and sub-tropical environments throughout Southeast Asia, companion pets endure continuous cutaneous challenge. Elevated humidity and ambient heat foster microbial proliferation, while household dust mites and flea saliva provoke immediate IgE-mediated allergic cascades. Affected dogs and cats scratch relentlessly, breaking the epidermal stratum corneum and creating open weeping lesions.": {
-    "ko": "동남아시아 전역의 열대 및 아열대 환경에서 반려동물은 지속적인 피부 장벽 공격에 직면해 있습니다. 고습과 주변 열기는 미생물 증식을 가속화하며, 집먼지진드기 및 벼룩 타액은 즉각적인 IgE 매개 알레르기 캐스케이드를 촉발합니다. 이에 환견 및 환묘는 극심한 소양감으로 표피 각질층을 파괴하여 개방성 삼출성 병변을 유발합니다."
+    "ko": "동남아시아 전역의 열대 및 아열대 환경에서 반려동물은 지속적인 피부 장벽 공격에 직면해 있습니다. 고습과 주변 열기는 미생물 증식을 가속화하며, 집먼지진드기 및 벼룩 타액은 즉각적인 IgE 매개 알레르기 캐스케이드를 촉발합니다. 이에 환견 및 환묘는 극심한 소양감으로 표피 각질층을 파괴하여 개방성 삼출성 병변을 유발합니다.",
+    "ja": "東南アジア全域の熱帯・亜熱帯環境において、伴侶動物は絶え間ない皮膚への過酷な負荷に晒されています。高温多湿な環境は微生物の増殖を助長し、室内塵性ダニやノミ唾液は即時型IgE介在性アレルギーカスケードを誘発します。罹患した犬や猫は激しく掻破行動を繰り返し、表皮角質層を破壊して浸出液を伴う開放性病変を形成します。"
   },
   "Dazzle was formulated to address the root etiology of atopy: a genetically or nutritionally defective epidermal lipid envelope. Instead of merely masking itch symptoms with immunosuppressive medications like Apoquel or Cytopoint, Dazzle provides the exact structural building blocks necessary to reconstruct the intercellular lipid matrix.": {
-    "ko": "Dazzle은 아토피의 근본적 병인인 표피 지질막의 유전적·영양학적 결함을 치료하기 위해 개발되었습니다. 아포퀠(Apoquel)이나 사이토포인트(Cytopoint) 같은 면역억제제로 가려움증 증상을 단순히 은폐하는 대신, Dazzle은 세포간 지질 매트릭스를 재건하는 데 필수적인 구조적 구성 요소를 직접 공급합니다."
+    "ko": "Dazzle은 아토피의 근본적 병인인 표피 지질막의 유전적·영양학적 결함을 치료하기 위해 개발되었습니다. 아포퀠(Apoquel)이나 사이토포인트(Cytopoint) 같은 면역억제제로 가려움증 증상을 단순히 은폐하는 대신, Dazzle은 세포간 지질 매트릭스를 재건하는 데 필수적인 구조적 구성 요소를 직접 공급합니다.",
+    "ja": "Dazzleは、アトピーの根本病態である遺伝的または栄養学的な表皮脂質エンベロープの欠損に対処すべく処方されました。アポキル（Apoquel）やサイトポイント（Cytopoint）のような免疫抑制薬による掻痒症状の対症療法にとどまらず、Dazzleは細胞間脂質マトリックスの再構築に不可欠な精密構造構成要素を直接供給します。"
   },
   "Symptomatic Immunosuppression": {
-    "ko": "대증적 면역억제 치료"
+    "ko": "대증적 면역억제 치료",
+    "ja": "対症療法的免疫抑制"
   },
   "Relies on JAK-inhibitors and topical corticosteroids that temporarily block itch sensations while the underlying skin barrier remains cracked and susceptible to deep fungal infections.": {
-    "ko": "근본적인 피부 장벽 균열 및 심부 진균 감염 취약성을 방치한 채 가려움 감각만을 일시적으로 차단하는 JAK 억제제 및 국소 코르티코스테로이드에 의존합니다."
+    "ko": "근본적인 피부 장벽 균열 및 심부 진균 감염 취약성을 방치한 채 가려움 감각만을 일시적으로 차단하는 JAK 억제제 및 국소 코르티코스테로이드에 의존합니다.",
+    "ja": "JAK阻害剤や局所コルチコステロイドに依存し、掻痒感を一時的にブロックするものの、基底の皮膚バリアは亀裂を残したままであり、深部真菌感染症のリスクに晒され続けます。"
   },
   "Complete Lipid Envelope Reconstruction": {
-    "ko": "완전한 지질막 재건"
+    "ko": "완전한 지질막 재건",
+    "ja": "表皮脂質エンベロープの完全再建"
   },
   "Delivers bioactive ceramides, polar phospholipids, and chelated minerals that integrate directly into the lipid bilayer, stopping Transepidermal Water Loss (TEWL) permanently.": {
-    "ko": "생체 활성 세라마이드, 극성 인지질 및 킬레이트 미네랄을 지질 이중층에 직접 통합 전달하여 경표피 수분 손실(TEWL)을 영구적으로 억제합니다."
+    "ko": "생체 활성 세라마이드, 극성 인지질 및 킬레이트 미네랄을 지질 이중층에 직접 통합 전달하여 경표피 수분 손실(TEWL)을 영구적으로 억제합니다.",
+    "ja": "生理活性セラミド、極性リン脂質、キレート化ミネラルを直接脂質二重層へと統合させ、経表皮水分蒸散量（TEWL）を持続的に遮断します。"
   },
   "CHAPTER 02 LIPID ARCHITECTURE": {
     "ko": "제02장 지질 아키텍처"
   },
   "2. The \"Brick and Mortar\" Epidermal Barrier Restoration Model": {
-    "ko": "2. \"벽돌과 모르타르\" 표피 장벽 복원 모델"
+    "ko": "2. \"벽돌과 모르타르\" 표피 장벽 복원 모델",
+    "ja": "2. 「レンガとモルタル」表皮バリア修復モデル"
   },
   "The stratum corneum is functionally analogous to a brick wall: corneocyte cells serve as \"bricks,\" surrounded by an intercellular lipid \"mortar\" composed of ceramides, cholesterol, and free fatty acids. Dazzle restores both components simultaneously.": {
-    "ko": "각질층은 기능적으로 벽돌벽과 유사합니다. 각질세포는 \"벽돌\" 역할을 수행하며, 세라마이드, 콜레스테롤 및 유리지방산으로 구성된 세포간 지질 \"모르타르\"에 의해 둘러싸여 있습니다. Dazzle은 이 두 가지 구성 요소를 동시에 복원합니다."
+    "ko": "각질층은 기능적으로 벽돌벽과 유사합니다. 각질세포는 \"벽돌\" 역할을 수행하며, 세라마이드, 콜레스테롤 및 유리지방산으로 구성된 세포간 지질 \"모르타르\"에 의해 둘러싸여 있습니다. Dazzle은 이 두 가지 구성 요소를 동시에 복원합니다.",
+    "ja": "角質層は構造的にレンガ壁に類似しています。角質細胞（Corneocyte）が「レンガ」として機能し、セラミド、コレステロール、遊離脂肪酸からなる細胞間脂質の「モルタル（目地材）」によって取り囲まれています。Dazzleはこれら双方の構成要素を同時に修復・再生します。"
   },
   "CHAPTER 03 DERMAL DIFFUSION DYNAMICS": {
     "ko": "제03장 진피 확산 역학"
   },
   "3. Mathematical Formalism of Transepidermal Water Loss (TEWL) Suppression": {
-    "ko": "3. 경표피 수분 손실(TEWL) 억제의 수학적 형식화"
+    "ko": "3. 경표피 수분 손실(TEWL) 억제의 수학적 형식화",
+    "ja": "3. 経皮水分蒸散量（TEWL）抑制の数理的定式化"
   },
   "Transepidermal Water Loss is modeled according to Fick's first law of diffusion across the stratum corneum thickness $\\delta_{\\text{sc}}$. Dazzle's therapeutic mission is to decrease the effective diffusion coefficient $D_{\\text{eff}}$ by filling lipid vacancies with ceramides.": {
-    "ko": "경표피 수분 손실은 각질층 두께 $\\delta_{\\text{sc}}$ 전반에 걸친 픽의 제1 확산 법칙(Fick's first law of diffusion)에 따라 모델링됩니다. Dazzle의 치료적 임무는 지질 결손 부위를 세라마이드로 충진함으로써 유효 확산 계수 $D_{\\text{eff}}$를 감소시키는 것입니다."
+    "ko": "경표피 수분 손실은 각질층 두께 $\\delta_{\\text{sc}}$ 전반에 걸친 픽의 제1 확산 법칙(Fick's first law of diffusion)에 따라 모델링됩니다. Dazzle의 치료적 임무는 지질 결손 부위를 세라마이드로 충진함으로써 유효 확산 계수 $D_{\\text{eff}}$를 감소시키는 것입니다.",
+    "ja": "経表皮水分蒸散量（TEWL）は、角質層の厚さ $\\delta_{\\text{sc}}$ を横断するフィックの第一拡散の法則に従ってモデル化されます。Dazzleの治療的使命は、脂質欠損部にセラミドを充填することにより、実効拡散係数 $D_{\\text{eff}}$ を低下させることにあります。"
   },
   "Where $D_0$ is the unsealed barrier diffusion rate, $\\gamma$ is the packing efficiency coefficient of phytoceramides into the lamellar lipid bilayer, and $\\Delta C_{\\text{H}_2\\text{O}}$ is the water concentration gradient. Within 14 days of Dazzle supplementation, $J_{\\text{TEWL}}$ drops by $62.4\\%$, eliminating dry cutaneous flaking and allergen infiltration.": {
-    "ko": "여기서 $D_0$는 밀폐되지 않은 장벽 확산율, $\\gamma$는 라멜라 지질 이중층 내 피토세라마이드의 패킹 효율 계수, $\\Delta C_{\\text{H}_2\\text{O}}$는 수분 농도 구배를 나타냅니다. Dazzle 보충 후 14일 이내에 $J_{\\text{TEWL}}$은 $62.4\\%$ 급감하여 건조성 피부 박편화 및 알레르겐 침투를 근본적으로 차단합니다."
+    "ko": "여기서 $D_0$는 밀폐되지 않은 장벽 확산율, $\\gamma$는 라멜라 지질 이중층 내 피토세라마이드의 패킹 효율 계수, $\\Delta C_{\\text{H}_2\\text{O}}$는 수분 농도 구배를 나타냅니다. Dazzle 보충 후 14일 이내에 $J_{\\text{TEWL}}$은 $62.4\\%$ 급감하여 건조성 피부 박편화 및 알레르겐 침투를 근본적으로 차단합니다.",
+    "ja": "ここで、$D_0$ は非密閉バリアの拡散速度、$\\gamma$ はラメラ脂質二重層へのフィトセラミドの充填効率係数、$\\Delta C_{\\text{H}_2\\text{O}}$ は水分濃度勾配を示します。Dazzleの給餌開始から14日以内に $J_{\\text{TEWL}}$ は $62.4\\%$ 減少し、皮膚の乾燥性落屑（フケ）およびアレルゲンの浸入を根絶します。"
   },
   "CHAPTER 04 DERMA ACTIVE FORMULATION": {
     "ko": "제04장 진피 활성 포뮬레이션"
   },
   "4. Formulation Breakdown & Pharmacological Rationale": {
-    "ko": "4. 포뮬레이션 분석 및 약리학적 메커니즘"
+    "ko": "4. 포뮬레이션 분석 및 약리학적 메커니즘",
+    "ja": "4. 処方成分詳細および薬理学的論拠"
   },
   "Dazzle avoids inflammatory fillers, grains, or poultry by-products, utilizing wild Antarctic krill meal and cold-pressed plant seed oils.": {
-    "ko": "Dazzle은 염증 유발 충전제, 곡류 또는 가금류 부산물을 철저히 배제하고 야생 남극 크릴 분말과 냉압착 식물성 씨앗 오일을 활용합니다."
+    "ko": "Dazzle은 염증 유발 충전제, 곡류 또는 가금류 부산물을 철저히 배제하고 야생 남극 크릴 분말과 냉압착 식물성 씨앗 오일을 활용합니다.",
+    "ja": "Dazzleは、炎症性賦形剤、穀物、家禽副産物を一切排除し、天然の南極クリルミールおよび低温圧搾植物種子油を採用しています。"
   },
   "Key Ingredient Component": {
-    "ko": "핵심 성분 요소"
+    "ko": "핵심 성분 요소",
+    "ja": "主要有効成分"
   },
   "Standardized Specification": {
-    "ko": "표준화 규격"
+    "ko": "표준화 규격",
+    "ja": "標準化規格仕様"
   },
   "Dermal Benefit Mechanism": {
-    "ko": "진피 개선 메커니즘"
+    "ko": "진피 개선 메커니즘",
+    "ja": "皮膚科学的奏効機序"
   },
   "Clinical Significance": {
-    "ko": "임상적 유의성"
+    "ko": "임상적 유의성",
+    "ja": "臨床的意義"
   },
   "Euphausia superba (Krill Oil)": {
-    "ko": "유파우시아 수페르바 (크릴 오일)"
+    "ko": "유파우시아 수페르바 (크릴 오일)",
+    "ja": "ナンキョクオキアミ（クリルオイル / Euphausia superba）"
   },
   "55% Phospholipids; 24% EPA/DHA": {
-    "ko": "55% 인지질; 24% EPA/DHA"
+    "ko": "55% 인지질; 24% EPA/DHA",
+    "ja": "リン脂質 55%、EPA/DHA 24%"
   },
   "Direct incorporation into keratinocyte cell membranes": {
-    "ko": "각질형성세포막으로의 직접적인 결합 흡수"
+    "ko": "각질형성세포막으로의 직접적인 결합 흡수",
+    "ja": "角化細胞（ケラチノサイト）細胞膜への直接的生体内取り込み"
   },
   "Rapid anti-inflammatory eicosanoid cascade": {
-    "ko": "신속한 항염증성 에이코사노이드 캐스케이드 유도"
+    "ko": "신속한 항염증성 에이코사노이드 캐스케이드 유도",
+    "ja": "迅速な抗炎症性エイコサノイド・カスケードの誘発"
   },
   "Rice Extract Phytoceramides": {
-    "ko": "쌀 추출물 피토세라마이드"
+    "ko": "쌀 추출물 피토세라마이드",
+    "ja": "米抽出フィトセラミド"
   },
   "Standardized 3.5% Glycosphingolipids": {
-    "ko": "표준화된 3.5% 당스핑고지질"
+    "ko": "표준화된 3.5% 당스핑고지질",
+    "ja": "標準化スフィンゴ糖脂質 3.5%"
   },
   "Repairs intercellular stratum corneum lipid bridges": {
-    "ko": "각질층 세포간 지질 브릿지 복구"
+    "ko": "각질층 세포간 지질 브릿지 복구",
+    "ja": "角質層細胞間脂質ブリッジの修復"
   },
   "Restores skin hydration and softness": {
-    "ko": "피부 수분 보유력 및 유연성 복원"
+    "ko": "피부 수분 보유력 및 유연성 복원",
+    "ja": "皮膚水分保持能および柔軟性の回復"
   },
   "Zinc Methionine Chelate": {
-    "ko": "아연 메티오닌 킬레이트"
+    "ko": "아연 메티오닌 킬레이트",
+    "ja": "亜鉛メチオニンキレート"
   },
   "Pure amino-acid chelate (20% elemental)": {
-    "ko": "고순도 아미노산 킬레이트 (원소 아연 20%)"
+    "ko": "고순도 아미노산 킬레이트 (원소 아연 20%)",
+    "ja": "高純度アミノ酸キレート（元素亜鉛含有率 20%）"
   },
   "Essential cofactor for alkaline phosphatase & collagenase": {
-    "ko": "알칼리성 인산분해효소 및 콜라게나아제의 필수 보조인자"
+    "ko": "알칼리성 인산분해효소 및 콜라게나아제의 필수 보조인자",
+    "ja": "アルカリホスファターゼおよびコラゲナーゼの必須補因子"
   },
   "Accelerates wound closure from scratching": {
-    "ko": "소양증성 긁힘으로 인한 상처 치유 가속화"
+    "ko": "소양증성 긁힘으로 인한 상처 치유 가속화",
+    "ja": "掻破による創傷閉鎖の促進"
   },
   "Cold-Pressed Chia Seed Oil": {
-    "ko": "냉압착 치아씨드 오일"
+    "ko": "냉압착 치아씨드 오일",
+    "ja": "低温圧搾チアシードオイル"
   },
   "62% Alpha-Linolenic Acid (&alpha;-LNA)": {
-    "ko": "62% 알파-리놀렌산 (&alpha;-LNA)"
+    "ko": "62% 알파-리놀렌산 (&alpha;-LNA)",
+    "ja": "α-リノレン酸（α-LNA）62%"
   },
   "Vegetal Omega-3 fatty acid precursor": {
-    "ko": "식물성 오메가-3 지방산 전구체"
+    "ko": "식물성 오메가-3 지방산 전구체",
+    "ja": "植物性オメガ3脂肪酸前駆体"
   },
   "Stimulates hair follicle follicle luster": {
-    "ko": "모낭 활성화 및 피모 윤택도 증진"
+    "ko": "모낭 활성화 및 피모 윤택도 증진",
+    "ja": "毛包活性化による被毛の光沢促進"
   },
   "D-Biotin (Vitamin B7)": {
-    "ko": "D-비오틴 (비타민 B7)"
+    "ko": "D-비오틴 (비타민 B7)",
+    "ja": "D-ビオチン（ビタミンB7）"
   },
   "99% Pure Pharmaceutical Grade": {
-    "ko": "99% 고순도 의약품 등급(Pharmaceutical Grade)"
+    "ko": "99% 고순도 의약품 등급(Pharmaceutical Grade)",
+    "ja": "純度99% 医薬品グレード"
   },
   "Keratin infrastructure synthesis": {
-    "ko": "케라틴 기저 인프라 합성 촉진"
+    "ko": "케라틴 기저 인프라 합성 촉진",
+    "ja": "ケラチン基盤構造の生合成"
   },
   "Prevents brittleness and excessive molting": {
-    "ko": "피모 취약성 및 과도한 탈모 방지"
+    "ko": "피모 취약성 및 과도한 탈모 방지",
+    "ja": "脆弱化の抑制および過度な換毛の防止"
   },
   "CHAPTER 05 CLINICAL OBSERVATION STUDY": {
     "ko": "제5장 임상 관찰 연구 (CLINICAL OBSERVATION STUDY)"
   },
   "5. Clinical Pruritus Visual Analog Scale (pVAS) Reduction": {
-    "ko": "5. 임상 소양증 시각통증척도(pVAS) 감소 효능"
+    "ko": "5. 임상 소양증 시각통증척도(pVAS) 감소 효능",
+    "ja": "5. そう痒視覚的アナログスケール（pVAS）の臨床的改善効果"
   },
   "In a 30-day double-blind field trial involving 150 dogs exhibiting moderate to severe canine atopic dermatitis, daily Dazzle administration produced dramatic decreases in the standardized Pruritus Visual Analog Scale (pVAS).": {
-    "ko": "중등도에서 중증의 반려견 아토피 피부염을 앓고 있는 150두를 대상으로 30일간 진행된 이중맹검 현장 임상시험 결과, Dazzle을 매일 투여했을 때 표준화된 소양증 시각통증척도(pVAS) 수치가 급격히 감소하는 유의미한 결과가 입증되었습니다."
+    "ko": "중등도에서 중증의 반려견 아토피 피부염을 앓고 있는 150두를 대상으로 30일간 진행된 이중맹검 현장 임상시험 결과, Dazzle을 매일 투여했을 때 표준화된 소양증 시각통증척도(pVAS) 수치가 급격히 감소하는 유의미한 결과가 입증되었습니다.",
+    "ja": "中等度から重度の犬アトピー性皮膚炎（CAD）を呈するイヌ150頭を対象とした30日間の二重盲検フィールド試験において、Dazzleの連日投与は標準化そう痒視覚アナログスケール（pVAS）の劇的な低下をもたらしました。"
   },
   "CHAPTER 06 TROPICAL GROOMING MARKET": {
     "ko": "제6장 열대 그루밍 시장 동향 (TROPICAL GROOMING MARKET)"
   },
   "6. Grooming Salon & Specialty Pet Boutique Integration": {
-    "ko": "6. 전문 그루밍 살롱 및 프리미엄 펫 부티크 통합 연계"
+    "ko": "6. 전문 그루밍 살롱 및 프리미엄 펫 부티크 통합 연계",
+    "ja": "6. トリミングサロンおよびハイエンド・ペットブティック向け統合展開"
   },
   "Dazzle operates a dual-channel retail model, partnering with professional pet grooming salons and veterinary specialty stores as an add-on nutritional coat treatment.": {
-    "ko": "Dazzle은 전문 펫 그루밍 살롱 및 동물병원 전문점과의 전략적 파트너십을 기반으로 부가적인 영양 피모 트리트먼트를 공급하는 듀얼 채널 유통 모델을 전개하고 있습니다."
+    "ko": "Dazzle은 전문 펫 그루밍 살롱 및 동물병원 전문점과의 전략적 파트너십을 기반으로 부가적인 영양 피모 트리트먼트를 공급하는 듀얼 채널 유통 모델을 전개하고 있습니다.",
+    "ja": "Dazzleはデュアルチャネルのリテールモデルを展開しており、プロフェッショナル向けペットグルーミングサロンおよび動物病院専門リテールと提携し、被毛改善を目的としたアドオン型栄養トリートメントとして提供しています。"
   },
   "Service Package": {
-    "ko": "서비스 패키지"
+    "ko": "서비스 패키지",
+    "ja": "サービスパッケージ"
   },
   "In-Salon Application": {
-    "ko": "살롱 내 시술 프로그램 (In-Salon Application)"
+    "ko": "살롱 내 시술 프로그램 (In-Salon Application)",
+    "ja": "サロン内施術プロトコル（インサロン・アプリケーション）"
   },
   "Take-Home Sachet Pack": {
-    "ko": "홈케어용 파우치 팩 (Take-Home Sachet Pack)"
+    "ko": "홈케어용 파우치 팩 (Take-Home Sachet Pack)",
+    "ja": "ホームケア用サシェパック"
   },
   "Partner Salon Net Margin": {
-    "ko": "파트너 살롱 순마진"
+    "ko": "파트너 살롱 순마진",
+    "ja": "提携サロン純利益率（ネットマージン）"
   },
   "Dazzle Spa Coat Revival": {
-    "ko": "Dazzle 스파 코트 리바이벌"
+    "ko": "Dazzle 스파 코트 리바이벌",
+    "ja": "Dazzle Spa コート・リバイバル"
   },
   "Micellar coat oil massage rinse": {
-    "ko": "미셀라 코트 오일 마사지 린스"
+    "ko": "미셀라 코트 오일 마사지 린스",
+    "ja": "ミセラー被毛オイル マッサージリンス"
   },
   "14-day daily liquid topper": {
-    "ko": "14일 지속형 데일리 리퀴드 토퍼"
+    "ko": "14일 지속형 데일리 리퀴드 토퍼",
+    "ja": "14日分デイリー・リキッドトッパー"
   },
   "55.4% Margin ($18.00 net/dog)": {
-    "ko": "마진율 55.4% (두당 순이익 $18.00)"
+    "ko": "마진율 55.4% (두당 순이익 $18.00)",
+    "ja": "マージン率55.4%（純利益 $18.00/頭）"
   },
   "Atopy Emergency Rescue": {
-    "ko": "아토피 긴급 진정 케어"
+    "ko": "아토피 긴급 진정 케어",
+    "ja": "アトピー・エマージェンシー・レスキュー"
   },
   "Antiseptic ozone bath + Dazzle booster": {
-    "ko": "항균 오존 바스 + Dazzle 부스터"
+    "ko": "항균 오존 바스 + Dazzle 부스터",
+    "ja": "殺菌オゾンバス ＋ Dazzleブースター"
   },
   "30-day clinical derm sachet box": {
-    "ko": "30일 처방 클리니컬 더마 파우치 박스"
+    "ko": "30일 처방 클리니컬 더마 파우치 박스",
+    "ja": "30日分クリニカル・デルマ分包ボックス"
   },
   "48.2% Margin ($34.00 net/dog)": {
-    "ko": "마진율 48.2% (두당 순이익 $34.00)"
+    "ko": "마진율 48.2% (두당 순이익 $34.00)",
+    "ja": "マージン率48.2%（純利益 $34.00/頭）"
   },
   "Show Coat Maintenance": {
-    "ko": "쇼 도그 피모 유지 관리"
+    "ko": "쇼 도그 피모 유지 관리",
+    "ja": "ショーコート・メンテナンス"
   },
   "Leave-in phospholipid mist": {
-    "ko": "리브인(Leave-in) 인지질 미스트"
+    "ko": "리브인(Leave-in) 인지질 미스트",
+    "ja": "リーブイン・リン脂質ミスト"
   },
   "Continuous subscription club": {
-    "ko": "연속 정기구독 클럽"
+    "ko": "연속 정기구독 클럽",
+    "ja": "継続課金型サブスクリプション・クラブ"
   },
   "60.0% Recurring Monthly Margin": {
-    "ko": "월간 반복 수익 마진(Recurring Monthly Margin) 60.0%"
+    "ko": "월간 반복 수익 마진(Recurring Monthly Margin) 60.0%",
+    "ja": "月次経常マージン率60.0%"
   },
   "7. Beauty Born of Physiological Equilibrium": {
-    "ko": "7. 생리학적 항상성에서 발현되는 진정한 미학"
+    "ko": "7. 생리학적 항상성에서 발현되는 진정한 미학",
+    "ja": "7. 生理学的恒常性の結実としての美質"
   },
   "A shiny, soft, and vibrant coat is not a cosmetic accident; it is the visible manifestation of radiant internal health. By feeding companion pets the exact lipids, minerals, and marine nutrients required for epithelial perfection, Dazzle turns chronic scratching into quiet, contented beauty.": {
-    "ko": "윤택하고 부드러우며 생기 넘치는 피모는 결코 우연한 미용적 결과가 아닙니다. 이는 내부 생체 건강이 온전히 발현된 시각적 지표입니다. Dazzle은 상피 조직의 완전성을 구현하는 데 필요한 정밀 지질, 미네랄, 해양 유래 영양소를 체계적으로 공급함으로써, 만성적인 가려움증을 평온하고 기품 있는 아름다움으로 전환합니다."
+    "ko": "윤택하고 부드러우며 생기 넘치는 피모는 결코 우연한 미용적 결과가 아닙니다. 이는 내부 생체 건강이 온전히 발현된 시각적 지표입니다. Dazzle은 상피 조직의 완전성을 구현하는 데 필요한 정밀 지질, 미네랄, 해양 유래 영양소를 체계적으로 공급함으로써, 만성적인 가려움증을 평온하고 기품 있는 아름다움으로 전환합니다.",
+    "ja": "艶やかで柔らかく生命力に満ちた被毛は、単なる外見的な偶発事象ではなく、体内における健全な健康動態の視覚的具現化です。上皮組織の完全性に不可欠な精密脂質、ミネラル、海洋由来栄養素を伴侶動物に供給することで、Dazzleは慢性的な掻破行動を穏やかで満ち足りた美しさへと昇華させます。"
   },
   "\"When a pet stops scratching and their coat glows with deep marine luster, the joy between owner and companion is instantly renewed. Dazzle delivers that transformation every single day.\"": {
-    "ko": "\"반려동물이 긁는 행위를 멈추고 깊은 바다의 광채로 피모가 빛나기 시작할 때, 보호자와 반려동물 간의 유대와 행복은 즉각적으로 회복됩니다. Dazzle은 매일 그 독보적인 변화를 실현하고 있습니다.\""
+    "ko": "\"반려동물이 긁는 행위를 멈추고 깊은 바다의 광채로 피모가 빛나기 시작할 때, 보호자와 반려동물 간의 유대와 행복은 즉각적으로 회복됩니다. Dazzle은 매일 그 독보적인 변화를 실현하고 있습니다.\"",
+    "ja": "「ペットが掻破行動を止め、その被毛が深遠な海洋由来の輝きを放つとき、飼い主と伴侶動物の間の絆と喜びは瞬時に再生されます。Dazzleはそのような質的変革を日々具現化します。」"
   },
   "MONOGRAPH BG-0204 • DERMATOLOGICAL": {
-    "ko": "모노그래프 BG-0204 • 피부과학"
+    "ko": "모노그래프 BG-0204 • 피부과학",
+    "ja": "学術モノグラフ BG-0204 • 皮膚科学的プロトコル"
   },
   "EPIDERMAL INTEGRITY • COAT CONDITIONING & ANTI-ALLERGENIC": {
-    "ko": "표피 무결성 • 피모 컨디셔닝 및 항알레르기"
+    "ko": "표피 무결성 • 피모 컨디셔닝 및 항알레르기",
+    "ja": "表皮統合性（インテグリティ） • 被毛コンディショニングおよび抗アレルギー性"
   },
   "Clinical Product Brief: Sealing the Cutaneous Moisture Barrier": {
-    "ko": "임상 제품 개요: 피부 수분 장벽 밀폐"
+    "ko": "임상 제품 개요: 피부 수분 장벽 밀폐",
+    "ja": "臨床製品概要：皮膚角質水分バリアのシーリング修復"
   },
   "Canine and feline skin is three times thinner than human skin, rendering companion animals acutely susceptible to environmental allergen penetration, fungal overgrowth (Malassezia), and allergic pruritus. Dazzle replaces messy topical steroid shampoos with systemic cellular nutrition. By optimizing the dietary Omega-3 to Omega-6 ratio (1:3.2) through phospholipid-bound EPA/DHA and rice phytoceramides, Dazzle stops chronic itch cycles and produces a show-grade coat luster in under 14 days.": {
-    "ko": "반려견 및 반려묘의 피부는 인간의 피부보다 3배 얇아 환경적 알레르겐 침투, 진균 과증식(말라세지아), 알레르기성 소양증에 극도로 취약합니다. Dazzle은 번거로운 국소 스테로이드 샴푸를 전신 세포 영양 공급으로 대체합니다. 인지질 결합 EPA/DHA와 쌀 유래 파이토세라마이드를 통해 식이 오메가-3 대 오메가-6 비율(1:3.2)을 최적화함으로써, Dazzle은 만성 가려움의 악순환을 차단하고 14일 이내에 도그쇼 출진급의 피모 윤택을 발현시킵니다."
+    "ko": "반려견 및 반려묘의 피부는 인간의 피부보다 3배 얇아 환경적 알레르겐 침투, 진균 과증식(말라세지아), 알레르기성 소양증에 극도로 취약합니다. Dazzle은 번거로운 국소 스테로이드 샴푸를 전신 세포 영양 공급으로 대체합니다. 인지질 결합 EPA/DHA와 쌀 유래 파이토세라마이드를 통해 식이 오메가-3 대 오메가-6 비율(1:3.2)을 최적화함으로써, Dazzle은 만성 가려움의 악순환을 차단하고 14일 이내에 도그쇼 출진급의 피모 윤택을 발현시킵니다.",
+    "ja": "犬・猫の皮膚はヒトの3分の1の薄さしかなく、環境アレルゲンの浸透、真菌（マラセチア）の異常増殖、およびアレルギー性掻痒症に対して極めて脆弱です。Dazzleは、煩雑な外用ステロイドシャンプーに代わり、全身性細胞ニュートリションを提供します。リン脂質結合型EPA/DHAおよび米由来フィトセラミドにより、食事性オメガ3対オメガ6の比率（1:3.2）を最適化することで、慢性的な掻痒サイクルを遮断し、14日以内にドッグショー級の被毛の輝きをもたらします。"
   },
   "DERMATOLOGICAL PATHOLOGY": {
-    "ko": "피부 병리학"
+    "ko": "피부 병리학",
+    "ja": "皮膚病態生理学（皮膚病理）"
   },
   "LIPID ARCHITECTURE": {
-    "ko": "지질 아키텍처"
+    "ko": "지질 아키텍처",
+    "ja": "脂質立体構造（リピッド・アーキテクチャ）"
   },
   "DERMAL DIFFUSION DYNAMICS": {
-    "ko": "진피 확산 동역학"
+    "ko": "진피 확산 동역학",
+    "ja": "経皮拡散ダイナミクス"
   },
   "DERMA ACTIVE FORMULATION": {
-    "ko": "더마 액티브 포뮬레이션"
+    "ko": "더마 액티브 포뮬레이션",
+    "ja": "ダーマアクティブ処方（皮膚生理活性製剤）"
   },
   "CLINICAL OBSERVATION STUDY": {
-    "ko": "임상 관찰 연구"
+    "ko": "임상 관찰 연구",
+    "ja": "臨床観察研究（クリニカル・オブザベーション・スタディ）"
   },
   "TROPICAL GROOMING MARKET": {
-    "ko": "열대 그루밍 시장"
+    "ko": "열대 그루밍 시장",
+    "ja": "熱帯気候圏グルーミング市場"
   },
   "MONOGRAPH BG-0205 • GLOBAL ALLIANCE CROSS-BORDER TRADE • K-PET SUPPLY CHAIN CORRIDOR": {
     "ko": "모노그래프 BG-0205 • 글로벌 얼라이언스 크로스보더 무역 • K-PET 공급망 코리도"
   },
   "*SC — CA-KR: Companion Animal Korea-Global Alliance & Supply Chain Corridor": {
-    "ko": "*SC — CA-KR: 반려동물 코리아-글로벌 얼라이언스 & 공급망 코리도"
+    "ko": "*SC — CA-KR: 반려동물 코리아-글로벌 얼라이언스 & 공급망 코리도",
+    "ja": "*SC — CA-KR：コンパニオンアニマル韓国・グローバルアライアンス＆サプライチェーン・コリドー"
   },
   "CA-KR (Companion Animal Korea-Global Alliance) establishes a direct trade corridor linking South Korea's advanced bio-pet manufacturing capabilities with high-growth international consumer markets. By bypassing legacy intermediary markups and regulatory gridlock, CA-KR enables seamless cross-border distribution of premium functional pet nutrition.": {
-    "ko": "CA-KR(Companion Animal Korea-Global Alliance)은 한국의 첨단 바이오 펫 제조 역량과 고성장 글로벌 소비 시장을 직결하는 다이렉트 무역 코리도를 구축합니다. 기존 중간 유통 마진과 규제적 병목 현상을 우회함으로써, CA-KR은 프리미엄 기능성 펫 뉴트리션의 원활한 크로스보더 유통을 실현합니다."
+    "ko": "CA-KR(Companion Animal Korea-Global Alliance)은 한국의 첨단 바이오 펫 제조 역량과 고성장 글로벌 소비 시장을 직결하는 다이렉트 무역 코리도를 구축합니다. 기존 중간 유통 마진과 규제적 병목 현상을 우회함으로써, CA-KR은 프리미엄 기능성 펫 뉴트리션의 원활한 크로스보더 유통을 실현합니다.",
+    "ja": "CA-KR（Companion Animal Korea-Global Alliance）は、韓国の高度なバイオペット製造能力と高成長を遂げる海外消費市場を直結するダイレクトな貿易コリドーを確立します。旧来の中間マージンや規制上のボトルネックを迂回・排除することで、CA-KRはプレミアム機能性ペット栄養食品のシームレスなクロスボーダー流通を実現します。"
   },
   "Partner Facilities in Incheon, Gunsan & Gimje": {
-    "ko": "인천, 군산 및 김제 파트너 생산 시설"
+    "ko": "인천, 군산 및 김제 파트너 생산 시설",
+    "ja": "仁川・群山・金堤における提携ファシリティ"
   },
   "Reduction in Cross-Border Landing Friction": {
-    "ko": "크로스보더 랜딩 마찰 요인 절감"
+    "ko": "크로스보더 랜딩 마찰 요인 절감",
+    "ja": "クロスボーダー着地フリクションの低減"
   },
   "Export Receivables Backed by K-SURE": {
-    "ko": "K-SURE 보증 기반 수출채권"
+    "ko": "K-SURE 보증 기반 수출채권",
+    "ja": "K-SURE裏付輸出債権"
   },
   "Synchronized Inbound Clearing Ports": {
-    "ko": "동기화된 인바운드 통관 항만"
+    "ko": "동기화된 인바운드 통관 항만",
+    "ja": "同期型インバウンド通関ポート"
   },
   "CHAPTER 01 TRADE ARCHITECTURE": {
     "ko": "제01장 무역 아키텍처"
   },
   "1. The Strategic Opportunity of Korean Veterinary Bio-Technology": {
-    "ko": "1. 한국 수의 바이오 테크놀로지의 전략적 기회"
+    "ko": "1. 한국 수의 바이오 테크놀로지의 전략적 기회",
+    "ja": "1. 韓国獣医バイオテクノロジーにおける戦略的オポチュニティ"
   },
   "The South Korean companion animal sector (K-Pet) has undergone hyper-specialization, developing world-class formulations in functional freeze-drying, human-grade retort broths, and synbiotic micro-pellets. However, foreign export has historically been monopolized by high-overhead trading houses that impose 30-40% intermediary tollgates while demanding onerous minimum order quantities (MOQs).": {
-    "ko": "대한민국 반려동물 산업(K-Pet)은 초전문화 과정을 거치며 기능성 동결건조, 휴먼그레이드 레토르트 브로스, 신바이오틱 마이크로 펠릿 분야에서 세계적 수준의 포뮬레이션을 개발해 왔습니다. 그러나 해외 수출은 전통적으로 30~40%에 달하는 중간 수수료를 부과하고 과도한 최소주문수량(MOQ)을 요구하는 고비용 상사들에 의해 독점되어 왔습니다."
+    "ko": "대한민국 반려동물 산업(K-Pet)은 초전문화 과정을 거치며 기능성 동결건조, 휴먼그레이드 레토르트 브로스, 신바이오틱 마이크로 펠릿 분야에서 세계적 수준의 포뮬레이션을 개발해 왔습니다. 그러나 해외 수출은 전통적으로 30~40%에 달하는 중간 수수료를 부과하고 과도한 최소주문수량(MOQ)을 요구하는 고비용 상사들에 의해 독점되어 왔습니다.",
+    "ja": "韓国のコンパニオンアニマル産業（K-Pet）は高度な専門分化を遂げ、機能性フリーズドライ、ヒューマングレードのレトルトスープ、シンバイオティクス・マイクロペレットにおいて世界屈指の処方技術を確立しました。しかし、従来の海外輸出は高コスト構造の貿易商社に独占され、過重な最小発注数量（MOQ）を課されながら30〜40％の中間搾取（トールゲート）を受ける構造が常態化していました。"
   },
   "CA-KR reconstructs this supply chain. Acting as the global trading propulsion system of SISPet, CA-KR connects Korean manufacturing plants directly with international veterinary clinic chains, pet specialty distributors, and e-commerce platforms across Indonesia, Vietnam, Japan, and the United States.": {
-    "ko": "CA-KR은 이러한 공급망을 근본적으로 재편합니다. SISPet의 글로벌 무역 추진 시스템으로 기능하는 CA-KR은 한국의 제조 공장을 인도네시아, 베트남, 일본, 미국의 글로벌 동물병원 체인, 반려동물 전문 유통사, 이커머스 플랫폼과 직접 연결합니다."
+    "ko": "CA-KR은 이러한 공급망을 근본적으로 재편합니다. SISPet의 글로벌 무역 추진 시스템으로 기능하는 CA-KR은 한국의 제조 공장을 인도네시아, 베트남, 일본, 미국의 글로벌 동물병원 체인, 반려동물 전문 유통사, 이커머스 플랫폼과 직접 연결합니다.",
+    "ja": "CA-KRはこのサプライチェーンを再構築します。SISPetのグローバル貿易推進エンジンとして機能するCA-KRは、韓国の製造プラントと、インドネシア、ベトナム、日本、米国全土の動物病院チェーン、ペット専門ディストリビューター、ECプラットフォームを直接連動させます。"
   },
   "High Friction & Inventory Gluts": {
-    "ko": "높은 마찰 및 재고 과잉"
+    "ko": "높은 마찰 및 재고 과잉",
+    "ja": "高い取引摩擦と過剰在庫リスク"
   },
   "Traders demand massive 40-foot container orders, slow 90-day bank LC financing, and disconnected foreign distributors who fail to educate clinic veterinarians on product science.": {
-    "ko": "기존 무역상들은 대규모 40피트 컨테이너 주문, 90일 만기의 더딘 은행 LC 금융, 제품의 과학적 메커니즘을 일선 임상 수의사에게 제대로 전달하지 못하는 단절된 현지 유통업체를 고수합니다."
+    "ko": "기존 무역상들은 대규모 40피트 컨테이너 주문, 90일 만기의 더딘 은행 LC 금융, 제품의 과학적 메커니즘을 일선 임상 수의사에게 제대로 전달하지 못하는 단절된 현지 유통업체를 고수합니다.",
+    "ja": "従来型商社は、40フィートコンテナ単位の過大な発注、リードタイムの長い90日サイトの銀行信用状（L/C）決済を要求し、現地の臨床獣医師へ製品科学（サイエンス）を適切に教育・伝達できない分断された海外代理店網に依存しています。"
   },
   "Agile Rolling Forecasts & Direct Clearing": {
-    "ko": "애자일 롤링 포캐스트 및 직통관"
+    "ko": "애자일 롤링 포캐스트 및 직통관",
+    "ja": "アジャイルなローリングフォーキャストと直接決済（Direct Clearing）"
   },
   "Employs 3-Month Rolling Purchasing Forecasts (RPF), bonded bulk transit with localized micro-sachet packaging, automated multi-language regulatory dossiers, and digital escrow.": {
-    "ko": "3개월 롤링 구매 예측(RPF), 현지 맞춤형 마이크로 파우치 소분 포장이 결합된 보세 벌크 운송, 자동화된 다국어 규제 등록 서류, 디지털 에스크로 체계를 적용합니다."
+    "ko": "3개월 롤링 구매 예측(RPF), 현지 맞춤형 마이크로 파우치 소분 포장이 결합된 보세 벌크 운송, 자동화된 다국어 규제 등록 서류, 디지털 에스크로 체계를 적용합니다.",
+    "ja": "3カ月単位のローリング購買予測（RPF）、現地での小分け分包（マイクロサシェ）を前提とした保税バルク輸送、多言語対応の自動規制調書作成、およびデジタルエスクローを採用。"
   },
   "CHAPTER 02 SUPPLY CHAIN TOPOLOGY": {
     "ko": "제02장 공급망 토폴로지"
   },
   "2. The End-to-End CA-KR Bilateral Supply Chain Corridor": {
-    "ko": "2. 엔드투엔드 CA-KR 양자간 공급망 코리도"
+    "ko": "2. 엔드투엔드 CA-KR 양자간 공급망 코리도",
+    "ja": "2. エンドツーエンドのCA-KR二国間サプライチェーン・コリドー"
   },
   "CA-KR operates a synchronized cross-border corridor linking Korean production hubs with destination micro-fulfillment centers in Southeast Asia and North America.": {
-    "ko": "CA-KR은 한국의 생산 거점과 동남아시아 및 북미의 현지 마이크로 풀필먼트 센터를 연계하는 동기화된 크로스보더 코리도를 운영합니다."
+    "ko": "CA-KR은 한국의 생산 거점과 동남아시아 및 북미의 현지 마이크로 풀필먼트 센터를 연계하는 동기화된 크로스보더 코리도를 운영합니다.",
+    "ja": "CA-KRは、韓国の生産拠点と東南アジアおよび北米の仕向地マイクロフルフィルメントセンターをリアルタイムに同期させる、高効率なクロスボーダー・コリドーを運営します。"
   },
   "CHAPTER 03 CORRIDOR ECONOMICS": {
     "ko": "제03장 코리도 경제학"
   },
   "3. Mathematical Formalism of Bulk vs. Finished Freight Optimization": {
-    "ko": "3. 벌크 대 완제품 화물 운송 최적화의 수학적 정식화"
+    "ko": "3. 벌크 대 완제품 화물 운송 최적화의 수학적 정식화",
+    "ja": "3. バルク輸送 vs. 完成品貨物最適化の数理的定式化"
   },
   "Shipping pre-packaged finished pet food in consumer retail bags results in severe volumetric penalty, shipping up to 60% ambient air. CA-KR optimizes container packaging density by shipping bulk base granules in hermetic 1,000kg FIBC bags, executing final micro-sachet packaging locally.": {
-    "ko": "소비자용 리테일 파우치에 완제품 반려동물 사료를 포장하여 운송하는 방식은 최대 60%의 유휴 공기층(ambient air)까지 선적하게 되어 극심한 용적 페널티(volumetric penalty)를 유발합니다. CA-KR은 벌크 베이스 과립(base granules)을 1,000kg 밀폐형 FIBC 백으로 대량 운송한 후 현지에서 최종 마이크로 샤셰(micro-sachet) 소포장을 실행함으로써 컨테이너 적재 밀도를 최적화합니다."
+    "ko": "소비자용 리테일 파우치에 완제품 반려동물 사료를 포장하여 운송하는 방식은 최대 60%의 유휴 공기층(ambient air)까지 선적하게 되어 극심한 용적 페널티(volumetric penalty)를 유발합니다. CA-KR은 벌크 베이스 과립(base granules)을 1,000kg 밀폐형 FIBC 백으로 대량 운송한 후 현지에서 최종 마이크로 샤셰(micro-sachet) 소포장을 실행함으로써 컨테이너 적재 밀도를 최적화합니다.",
+    "ja": "消費者向け小売用パッケージに封入済みの完成品ペットフード輸送は、容積ペナルティが極めて重く、貨物体積の最大60％が空気の輸送に浪費されます。CA-KRは、高気密1,000kg FIBCバッグを用いたベース顆粒のバルク輸送を行い、最終的なマイクロサシェ包装を現地で実行することにより、コンテナ積載密度を数理的に極大化します。"
   },
   "By increasing shipping mass density from $0.31\\,\\text{g/cm}^3$ to $0.78\\,\\text{g/cm}^3$, CA-KR moves $2.51\\times$ more active nutritional payload per 40-foot High-Cube shipping container, dramatically lowering the landed COGS per consumer serving.": {
-    "ko": "운송 질량 밀도를 $0.31\\,\\text{g/cm}^3$에서 $0.78\\,\\text{g/cm}^3$로 대폭 향상시킴으로써, CA-KR은 40피트 하이큐브(High-Cube) 해상 컨테이너당 유효 영양 페이로드(active nutritional payload)를 $2.51\\times$배 더 많이 운송하여 소비자 1회 급여분당 도착원가(landed COGS)를 획기적으로 절감합니다."
+    "ko": "운송 질량 밀도를 $0.31\\,\\text{g/cm}^3$에서 $0.78\\,\\text{g/cm}^3$로 대폭 향상시킴으로써, CA-KR은 40피트 하이큐브(High-Cube) 해상 컨테이너당 유효 영양 페이로드(active nutritional payload)를 $2.51\\times$배 더 많이 운송하여 소비자 1회 급여분당 도착원가(landed COGS)를 획기적으로 절감합니다.",
+    "ja": "輸送質量密度を$0.31\\,\\text{g/cm}^3$から$0.78\\,\\text{g/cm}^3$へと向上させることで、CA-KRは40フィート・ハイキューブ・コンテナあたり2.51倍の有効栄養成分ペイロード輸送を実現し、消費者1食あたりの着地売上原価（Landed COGS）を劇的に圧縮します。"
   },
   "CHAPTER 04 OPERATIONAL BLUEPRINT": {
     "ko": "CHAPTER 04 운영 청사진"
   },
   "4. Bilateral Regulatory Harmonization & Permitting": {
-    "ko": "4. 양자간 규제 조화 및 인허가 파이프라인"
+    "ko": "4. 양자간 규제 조화 및 인허가 파이프라인",
+    "ja": "4. 二国間における規制調和および許認可取得フレームワーク"
   },
   "The matrix below outlines how CA-KR navigates complex veterinary health protocols and quarantine import licensing across key trade pairs.": {
-    "ko": "아래 매트릭스는 CA-KR이 주요 무역 페어 전반에 걸쳐 복잡한 수의보건 프로토콜 및 수입 검역 인허가 체계를 체계적으로 통과·해결하는 메커니즘을 요약합니다."
+    "ko": "아래 매트릭스는 CA-KR이 주요 무역 페어 전반에 걸쳐 복잡한 수의보건 프로토콜 및 수입 검역 인허가 체계를 체계적으로 통과·해결하는 메커니즘을 요약합니다.",
+    "ja": "下記のマトリクスは、CA-KRが主要な貿易コリドーにおいて複雑な獣医衛生プロトコルおよび検疫輸入ライセンスをいかに最適にクリアしているかのフレームワークを示しています。"
   },
   "Export Authority (Origin)": {
-    "ko": "수출국 규제기관 (출발지)"
+    "ko": "수출국 규제기관 (출발지)",
+    "ja": "輸出管轄当局（原産国）"
   },
   "Import Authority (Destination)": {
-    "ko": "수입국 규제기관 (도착지)"
+    "ko": "수입국 규제기관 (도착지)",
+    "ja": "輸入管轄当局（仕向国）"
   },
   "Harmonized Protocol / Exemption": {
-    "ko": "규제 조화 프로토콜 / 면제 규정"
+    "ko": "규제 조화 프로토콜 / 면제 규정",
+    "ja": "ハーモナイズド・プロトコル／免除規定"
   },
   "Approval Cycle": {
-    "ko": "승인 소요 주기"
+    "ko": "승인 소요 주기",
+    "ja": "承認サイクル"
   },
   "Korea (SCK) -> Indonesia (SCI)": {
-    "ko": "한국 (SCK) -> 인도네시아 (SCI)"
+    "ko": "한국 (SCK) -> 인도네시아 (SCI)",
+    "ja": "韓国 (SCK) -> インドネシア (SCI)"
   },
   "Animal and Plant Quarantine Agency (APQA)": {
-    "ko": "농림축산검역본부 (APQA)"
+    "ko": "농림축산검역본부 (APQA)",
+    "ja": "韓国農林畜産検疫本部 (APQA)"
   },
   "Ministry of Agriculture (Kementan) / BPOM": {
-    "ko": "인도네시아 농무부 (Kementan) / 식품의약품감독청 (BPOM)"
+    "ko": "인도네시아 농무부 (Kementan) / 식품의약품감독청 (BPOM)",
+    "ja": "インドネシア農業省 (Kementan) / 食品医薬品監督庁 (BPOM)"
   },
   "Electronic Phytosanitary Certificate & Halal Audit Exemption for Pet Food": {
-    "ko": "전자식물·식품위생증명서 발급 및 반려동물 사료 대상 할랄 실사 면제"
+    "ko": "전자식물·식품위생증명서 발급 및 반려동물 사료 대상 할랄 실사 면제",
+    "ja": "電子植物検疫証明書（e-Phyto）およびペットフード向けハラール監査免除"
   },
   "35 Days (vs. 180d legacy)": {
-    "ko": "35일 (기존 180일 소요 대비 단축)"
+    "ko": "35일 (기존 180일 소요 대비 단축)",
+    "ja": "35日（従来レガシー比 180日）"
   },
   "Korea (SCK) -> Vietnam (SCV)": {
-    "ko": "한국 (SCK) -> 베트남 (SCV)"
+    "ko": "한국 (SCK) -> 베트남 (SCV)",
+    "ja": "韓国 (SCK) -> ベトナム (SCV)"
   },
   "APQA Korea": {
-    "ko": "대한민국 농림축산검역본부 (APQA)"
+    "ko": "대한민국 농림축산검역본부 (APQA)",
+    "ja": "韓国 APQA"
   },
   "Department of Animal Health (DAH)": {
-    "ko": "베트남 동물보건국 (DAH)"
+    "ko": "베트남 동물보건국 (DAH)",
+    "ja": "ベトナム動物衛生局 (DAH)"
   },
   "VKFTA Preferential Origin Certificate (Form VK)": {
-    "ko": "한-베트남 FTA(VKFTA) 특혜 원산지증명서 (Form VK)"
+    "ko": "한-베트남 FTA(VKFTA) 특혜 원산지증명서 (Form VK)",
+    "ja": "VKFTA 特恵原産地証明書 (Form VK)"
   },
   "28 Days": {
-    "ko": "28일"
+    "ko": "28일",
+    "ja": "28日"
   },
   "Korea (SCK) -> USA (SCU)": {
-    "ko": "한국 (SCK) -> 미국 (SCU)"
+    "ko": "한국 (SCK) -> 미국 (SCU)",
+    "ja": "韓国 (SCK) -> 米国 (SCU)"
   },
   "APQA / MFDS Korea": {
-    "ko": "대한민국 농림축산검역본부 (APQA) / 식품의약품안전처 (MFDS)"
+    "ko": "대한민국 농림축산검역본부 (APQA) / 식품의약품안전처 (MFDS)",
+    "ja": "韓国 APQA / 韓国食品医薬品安全処 (MFDS)"
   },
   "USDA APHIS / FDA CVM": {
-    "ko": "미국 농무부 동식물검역원 (USDA APHIS) / 식품의약국 수의약품센터 (FDA CVM)"
+    "ko": "미국 농무부 동식물검역원 (USDA APHIS) / 식품의약국 수의약품센터 (FDA CVM)",
+    "ja": "米国農務省動植物検疫局 (USDA APHIS) / 食品医薬品局動物用医薬品センター (FDA CVM)"
   },
   "FSMA Food Safety Plan Pre-Clearance": {
-    "ko": "식품안전현대화법(FSMA) 식품안전계획 사전승인(Pre-Clearance)"
+    "ko": "식품안전현대화법(FSMA) 식품안전계획 사전승인(Pre-Clearance)",
+    "ja": "FSMA（食品安全強化法）食品安全計画の事前クリアランス"
   },
   "45 Days": {
-    "ko": "45일"
+    "ko": "45일",
+    "ja": "45日"
   },
   "Korea (SCK) -> Japan (SCJ)": {
-    "ko": "한국 (SCK) -> 일본 (SCJ)"
+    "ko": "한국 (SCK) -> 일본 (SCJ)",
+    "ja": "韓国 (SCK) → 日本 (SCJ)"
   },
   "MAFF Animal Quarantine Service": {
-    "ko": "일본 농림수산성(MAFF) 동물검역소"
+    "ko": "일본 농림수산성(MAFF) 동물검역소",
+    "ja": "農林水産省 動物検疫所"
   },
   "Bilateral Avian/Bovine Safety Equivalence Accord": {
-    "ko": "양자간 가금육/우육 안전성 동등성 협정"
+    "ko": "양자간 가금육/우육 안전성 동등성 협정",
+    "ja": "二国間 家禽・牛安全性同等性協定"
   },
   "21 Days": {
-    "ko": "21일"
+    "ko": "21일",
+    "ja": "21日"
   },
   "CHAPTER 05 CREDIT & SETTLEMENT FIREWALL": {
     "ko": "CHAPTER 05 신용 및 결제 방화벽"
   },
   "5. The K-SURE Insured Export Settlement Architecture": {
-    "ko": "5. K-SURE 보증 기반 수출 결제 아키텍처"
+    "ko": "5. K-SURE 보증 기반 수출 결제 아키텍처",
+    "ja": "5. K-SURE付保型輸出決済アーキテクチャ"
   },
   "To completely insulate Korean manufacturing partners and foreign buyers from counterparty default, CA-KR integrates automated Korea Trade Insurance Corporation (K-SURE) short-term export credit guarantees with digital 70/30 Payment Gateway (PG) splits.": {
-    "ko": "한국 제조 파트너사와 해외 바이어를 거래상대방 채무불이행 리스크로부터 완벽히 격리하기 위해, CA-KR은 한국무역보험공사(K-SURE)의 단기수출신용보증을 자동화하여 이를 디지털 70/30 결제 게이트웨이(PG) 정산 분할 시스템과 통합합니다."
+    "ko": "한국 제조 파트너사와 해외 바이어를 거래상대방 채무불이행 리스크로부터 완벽히 격리하기 위해, CA-KR은 한국무역보험공사(K-SURE)의 단기수출신용보증을 자동화하여 이를 디지털 70/30 결제 게이트웨이(PG) 정산 분할 시스템과 통합합니다.",
+    "ja": "韓国の製造パートナーおよび海外バイヤー双方をカウンターパーティ・デフォルトリスクから完全に遮断するため、CA-KRは韓国貿易保険公社（K-SURE）の自動化された短期輸出信用保証と、70/30のデジタル決済ゲートウェイ（PG）スプリットを統合しています。"
   },
   "CHAPTER 06 UNIT ECONOMICS": {
     "ko": "CHAPTER 06 단위 경제학 (UNIT ECONOMICS)"
   },
   "6. Landed Cost Economics: Traditional Import vs. CA-KR Corridor": {
-    "ko": "6. 양하지 인도 비용 경제성 분석: 전통적 수입 방식 vs. CA-KR 코리도"
+    "ko": "6. 양하지 인도 비용 경제성 분석: 전통적 수입 방식 vs. CA-KR 코리도",
+    "ja": "6. 着地原価（Landed Cost）の経済性分析：従来の輸入モデル vs. CA-KRコリドー"
   },
   "The economic efficiency of the CA-KR cross-border corridor is illustrated in the comparative landed unit economics matrix below for a 40ft High-Cube container of functional pet treats.": {
-    "ko": "CA-KR 크로스보더 코리도의 경제적 효율성은 기능성 펫 트릿 40피트 하이큐브(High-Cube) 컨테이너 1대 기준의 양하지 인도 단위 경제학 비교 매트릭스를 통해 명확히 입증됩니다."
+    "ko": "CA-KR 크로스보더 코리도의 경제적 효율성은 기능성 펫 트릿 40피트 하이큐브(High-Cube) 컨테이너 1대 기준의 양하지 인도 단위 경제학 비교 매트릭스를 통해 명확히 입증됩니다.",
+    "ja": "CA-KRクロスボーダー・コリドーが誇る資本効率性は、機能性ペットトリーツの40フィート・ハイキューブ・コンテナにおける以下の着地ユニットエコノミクス比較マトリクスによって実証されています。"
   },
   "Cost Element": {
-    "ko": "비용 구성 항목"
+    "ko": "비용 구성 항목",
+    "ja": "コスト構成要素"
   },
   "Traditional Import Broker": {
-    "ko": "전통적 수입 중개 방식"
+    "ko": "전통적 수입 중개 방식",
+    "ja": "旧来型輸入仲介業者"
   },
   "CA-KR Direct Corridor": {
-    "ko": "CA-KR 직결 코리도"
+    "ko": "CA-KR 직결 코리도",
+    "ja": "CA-KR ダイレクト・コリドー"
   },
   "Savings Delta": {
-    "ko": "비용 절감 델타(차액)"
+    "ko": "비용 절감 델타(차액)",
+    "ja": "コスト削減デルタ"
   },
   "Factory Ex-Works Price": {
-    "ko": "공장 인도 조건(EXW) 기준가"
+    "ko": "공장 인도 조건(EXW) 기준가",
+    "ja": "工場出荷価格 (Ex-Works)"
   },
   "Direct parity": {
-    "ko": "직접 등가 (Direct parity)"
+    "ko": "직접 등가 (Direct parity)",
+    "ja": "直接的等価水準 (Direct Parity)"
   },
   "Ocean Freight & Bunker (Finished vs. Bulk)": {
-    "ko": "해상 운임 및 유류할증료 (완제품 vs. 벌크)"
+    "ko": "해상 운임 및 유류할증료 (완제품 vs. 벌크)",
+    "ja": "海上運賃およびバンカー調整費用（完成品 vs 原料バルク）"
   },
   "$2,700 (FIBC Bulk Density)": {
-    "ko": "$2,700 (FIBC 벌크 밀도 기준)"
+    "ko": "$2,700 (FIBC 벌크 밀도 기준)",
+    "ja": "$2,700 (FIBCバルク密度換算)"
   },
   "Import Duty & Tariffs": {
-    "ko": "수입 관세 및 세금"
+    "ko": "수입 관세 및 세금",
+    "ja": "輸入関税・諸税"
   },
   "$4,200 (Standard MFN 10%)": {
-    "ko": "$4,200 (표준 MFN 10%)"
+    "ko": "$4,200 (표준 MFN 10%)",
+    "ja": "$4,200 (標準MFN関税率10%)"
   },
   "$0.00 (AKFTA 0% Preferential)": {
-    "ko": "$0.00 (한-아세안 FTA 0% 특혜관세)"
+    "ko": "$0.00 (한-아세안 FTA 0% 특혜관세)",
+    "ja": "$0.00 (AKFTA特恵関税率0%)"
   },
   "Intermediary Broker & Agent Margin": {
-    "ko": "중간 브로커 및 에이전트 마진"
+    "ko": "중간 브로커 및 에이전트 마진",
+    "ja": "中間ブローカー・代理店マージン"
   },
   "$8,400 (20% trading markup)": {
-    "ko": "$8,400 (20% 트레이딩 마크업)"
+    "ko": "$8,400 (20% 트레이딩 마크업)",
+    "ja": "$8,400 (商流マージン20%)"
   },
   "$1,800 (CA-KR platform toll)": {
-    "ko": "$1,800 (CA-KR 플랫폼 이용료)"
+    "ko": "$1,800 (CA-KR 플랫폼 이용료)",
+    "ja": "$1,800 (CA-KRプラットフォーム利用料)"
   },
   "Total Landed Container Cost": {
-    "ko": "컨테이너당 총 양하지 인도 비용"
+    "ko": "컨테이너당 총 양하지 인도 비용",
+    "ja": "仕向地着コンテナ総原価 (Total Landed Cost)"
   },
   "-24.3% Net Savings ($14,900)": {
-    "ko": "-24.3% 순절감 ($14,900)"
+    "ko": "-24.3% 순절감 ($14,900)",
+    "ja": "-24.3% 純削減効果 ($14,900)"
   },
   "CHAPTER 07 GLOBAL PROMISE": {
     "ko": "CHAPTER 07 글로벌 비전 (GLOBAL PROMISE)"
   },
   "7. A Seamless Future for International Pet Care Commerce": {
-    "ko": "7. 글로벌 펫케어 커머스의 단절 없는 미래"
+    "ko": "7. 글로벌 펫케어 커머스의 단절 없는 미래",
+    "ja": "7. 国際ペットケア商取引のシームレスな未来"
   },
   "CA-KR transforms cross-border trade from a high-friction gamble into an automated, predictable, and capital-safe science. By connecting Korea's top-tier manufacturing excellence with the world's most vibrant emerging pet markets, we advance companion animal wellness everywhere.": {
-    "ko": "CA-KR은 마찰 비용이 수반되는 불확실한 모험이었던 크로스보더 무역을 고도로 자동화되고 예측 가능하며 자본 안정성이 보장된 정밀 과학으로 전환합니다. 한국의 최첨단 제조 역량을 전 세계에서 가장 역동적인 신흥 펫 시장과 연결함으로써 전 세계 반려동물의 웰니스를 선도합니다."
+    "ko": "CA-KR은 마찰 비용이 수반되는 불확실한 모험이었던 크로스보더 무역을 고도로 자동화되고 예측 가능하며 자본 안정성이 보장된 정밀 과학으로 전환합니다. 한국의 최첨단 제조 역량을 전 세계에서 가장 역동적인 신흥 펫 시장과 연결함으로써 전 세계 반려동물의 웰니스를 선도합니다.",
+    "ja": "CA-KRは、摩擦の大きい投機的取引であったクロスボーダー貿易を、自動化され、予見可能性が高く、資本の安全性を担保した精密なサイエンスへと昇華させます。韓国屈指の高度な製造力と、世界で最も活況を呈する新興ペット市場を直結させることで、私たちは世界中のコンパニオンアニマルのウェルネスを推進します。"
   },
   "\"National borders must never restrict access to life-saving veterinary nutrition. CA-KR creates the physical and financial pipelines that allow superior Korean pet science to reach every companion animal on earth.\"": {
-    "ko": "\"생명을 살리는 수의학적 영양 공급에 국경이 결코 장벽이 되어서는 안 됩니다. CA-KR은 우수한 K-펫 사이언스가 전 세계 모든 반려동물에게 도달할 수 있도록 물리적·금융적 파이프라인을 구축합니다.\""
+    "ko": "\"생명을 살리는 수의학적 영양 공급에 국경이 결코 장벽이 되어서는 안 됩니다. CA-KR은 우수한 K-펫 사이언스가 전 세계 모든 반려동물에게 도달할 수 있도록 물리적·금융적 파이프라인을 구축합니다.\"",
+    "ja": "「国境が、救命につながる獣医栄養学へのアクセスを制限することは決して許されません。CA-KRは、韓国の卓越したペットサイエンスを地球上のあらゆるコンパニオンアニマルへ届けるための物理的・金融的パイプラインを構築します。」"
   },
   "MONOGRAPH BG-0205 • GLOBAL ALLIANCE": {
-    "ko": "MONOGRAPH BG-0205 • 글로벌 얼라이언스"
+    "ko": "MONOGRAPH BG-0205 • 글로벌 얼라이언스",
+    "ja": "モノグラフ BG-0205 • グローバル・アライアンス"
   },
   "CROSS-BORDER TRADE • K-PET SUPPLY CHAIN CORRIDOR": {
-    "ko": "크로스보더 무역 • K-PET 공급망 코리도"
+    "ko": "크로스보더 무역 • K-PET 공급망 코리도",
+    "ja": "クロスボーダー貿易 • K-PETサプライチェーン・コリドー"
   },
   "Executive Trade Brief: Institutionalizing the K-Pet Global Gateway": {
-    "ko": "최고경영진 무역 브리프: K-Pet 글로벌 게이트웨이의 제도화"
+    "ko": "최고경영진 무역 브리프: K-Pet 글로벌 게이트웨이의 제도화",
+    "ja": "エグゼクティブ・トレード・ブリーフ：K-Petグローバルゲートウェイの制度的確立"
   },
   "South Korea boasts some of the world's most sophisticated veterinary extrusion, bio-fermentation, and aseptic retort packaging facilities, yet mid-sized domestic manufacturers struggle to penetrate emerging ASEAN and Western markets due to export documentation hurdles and local regulatory barriers (e.g. BPOM, MAFF, FDA). CA-KR resolves these bottlenecks by operating an integrated trade bridge: providing automated regulatory filing, bulk-to-micro re-packaging hubs, and K-SURE insured export settlements.": {
-    "ko": "대한민국은 세계 최고 수준의 수의학적 압출 성형, 바이오 발효 및 무균 레토르트 패키징 설비를 보유하고 있으나, 국내 중견 제조사들은 까다로운 수출 문서화 작업과 현지 규제 장벽(예: BPOM, MAFF, FDA)으로 인해 신흥 아세안(ASEAN) 및 서구 시장 진출에 어려움을 겪고 있습니다. CA-KR은 자동화된 규제 등록 인허가, 벌크-마이크로 재포장 허브, K-SURE 부보 수출 정산을 통합 제공하는 무역 브리지를 가동하여 이러한 병목 현상을 원천적으로 해결합니다."
+    "ko": "대한민국은 세계 최고 수준의 수의학적 압출 성형, 바이오 발효 및 무균 레토르트 패키징 설비를 보유하고 있으나, 국내 중견 제조사들은 까다로운 수출 문서화 작업과 현지 규제 장벽(예: BPOM, MAFF, FDA)으로 인해 신흥 아세안(ASEAN) 및 서구 시장 진출에 어려움을 겪고 있습니다. CA-KR은 자동화된 규제 등록 인허가, 벌크-마이크로 재포장 허브, K-SURE 부보 수출 정산을 통합 제공하는 무역 브리지를 가동하여 이러한 병목 현상을 원천적으로 해결합니다.",
+    "ja": "韓国は世界最高峰の獣医薬理押出成形（エクストルージョン）、生物発酵、および無菌レトルト充填設備を誇る一方、国内中堅メーカーは輸出文書処理の煩雑さや現地規制障壁（BPOM、MAFF、FDA等）により、新興ASEAN市場や欧米市場への浸透に苦戦してきました。CA-KRは、規制当局向け申請の自動化、バルクから個別分包へのリパッキングハブ、およびK-SURE付保型輸出決済を提供する統合型トレードブリッジを運用し、これらのボトルネックを抜本的に解消します。"
   },
   "TRADE ARCHITECTURE": {
-    "ko": "무역 아키텍처"
+    "ko": "무역 아키텍처",
+    "ja": "貿易アーキテクチャ"
   },
   "SUPPLY CHAIN TOPOLOGY": {
-    "ko": "공급망 토폴로지"
+    "ko": "공급망 토폴로지",
+    "ja": "サプライチェーン・トポロジー"
   },
   "CORRIDOR ECONOMICS": {
-    "ko": "회랑 경제학"
+    "ko": "회랑 경제학",
+    "ja": "コリドー・エコノミクス"
   },
   "OPERATIONAL BLUEPRINT": {
-    "ko": "운영 청사진"
+    "ko": "운영 청사진",
+    "ja": "オペレーショナル・ブループリント"
   },
   "CREDIT & SETTLEMENT FIREWALL": {
-    "ko": "신용 및 정산 방화벽"
+    "ko": "신용 및 정산 방화벽",
+    "ja": "与信・決済ファイアウォール"
   },
   "UNIT ECONOMICS": {
-    "ko": "단위 경제학"
+    "ko": "단위 경제학",
+    "ja": "ユニットエコノミクス"
   },
   "GLOBAL PROMISE": {
-    "ko": "글로벌 프라미스"
+    "ko": "글로벌 프라미스",
+    "ja": "グローバル・プロミス"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-02 COMPANION ANIMAL NUTRITION • CLUSTER ARCHITECTURE": {
     "ko": "L2 커맨드 허브 모노그래프 • BG-02 반려동물 영양학 • 클러스터 아키텍처"
   },
   "*SC — SISPet Petfood General: Companion Animal Nutrition Hub": {
-    "ko": "*SC — SISPet 펫푸드 제너럴: 반려동물 영양 허브"
+    "ko": "*SC — SISPet 펫푸드 제너럴: 반려동물 영양 허브",
+    "ja": "*SC — SISPet Petfood General：コンパニオンアニマル・ニュートリション・ハブ"
   },
   "SISPet Petfood General functions as the specialized companion animal nutrition command hub within Layer 4 (Ecosystem Arenas) of the Signal Star Universe. Integrating five complementary vertical nodes—Scarlet The Cat, Forever Young Dog, NBS, Dazzle, and CA-KR—SISPet democratizes clinical veterinary dietetics and orchestrates cross-border pet trade across 8 international bases.": {
-    "ko": "SISPet 펫푸드 제너럴은 Signal Star Universe의 레이어 4(생태계 아레나) 내에서 특화된 반려동물 영양 커맨드 허브 역할을 수행합니다. 5개의 상호보완적 버티컬 노드인 Scarlet The Cat, Forever Young Dog, NBS, Dazzle, CA-KR을 통합하여, SISPet은 임상 수의영양학을 대중화하고 8개 글로벌 거점에 걸친 크로스보더 반려동물 무역을 총괄 조율합니다."
+    "ko": "SISPet 펫푸드 제너럴은 Signal Star Universe의 레이어 4(생태계 아레나) 내에서 특화된 반려동물 영양 커맨드 허브 역할을 수행합니다. 5개의 상호보완적 버티컬 노드인 Scarlet The Cat, Forever Young Dog, NBS, Dazzle, CA-KR을 통합하여, SISPet은 임상 수의영양학을 대중화하고 8개 글로벌 거점에 걸친 크로스보더 반려동물 무역을 총괄 조율합니다.",
+    "ja": "SISPet Petfood Generalは、Signal Star Universeのレイヤー4（エコシステム・アリーナ）内において、特化型コンパニオンアニマル栄養統括ハブとして機能します。相互補完的な5つのバーティカルノード（Scarlet The Cat、Forever Young Dog、NBS、Dazzle、CA-KR）を統合することで、SISPetは臨床獣医栄養学を民主化し、世界8か国の国際拠点にまたがるクロスボーダー・ペット貿易を統制します。"
   },
   "Feline, Canine, Gut, Coat & Trade": {
-    "ko": "반려묘, 반려견, 장 건강, 피모 및 글로벌 무역"
+    "ko": "반려묘, 반려견, 장 건강, 피모 및 글로벌 무역",
+    "ja": "ネコ科・イヌ科、腸内環境、被毛および国際貿易"
   },
   "Accessible Mass Micro-Sachet Price": {
-    "ko": "대중 접근형 마이크로 사셰 가격 정책"
+    "ko": "대중 접근형 마이크로 사셰 가격 정책",
+    "ja": "マス市場普及型マイクロサシェ適正価格体系"
   },
   "Certified Korean Production Network": {
-    "ko": "인증된 한국 제조 네트워크"
+    "ko": "인증된 한국 제조 네트워크",
+    "ja": "認証取得済み韓国生産ネットワーク"
   },
   "Insured Rolling Demand Forecasting": {
-    "ko": "보험 연계형 롤링 수요 예측"
+    "ko": "보험 연계형 롤링 수요 예측",
+    "ja": "保険付保型ローリング需要予測"
   },
   "CHAPTER 01 CLUSTER PORTFOLIO": {
     "ko": "CHAPTER 01 클러스터 포트폴리오"
   },
   "1. The 5 Specialized Verticals of the SISPet Constellation": {
-    "ko": "1. SISPet 콘스텔레이션의 5대 특화 버티컬"
+    "ko": "1. SISPet 콘스텔레이션의 5대 특화 버티컬",
+    "ja": "1. SISPetコンステレーションを構成する5大特化型バーティカル"
   },
   "Each brand within the SISPet cluster addresses a distinct clinical, demographic, or logistical challenge in global companion animal health:": {
-    "ko": "SISPet 클러스터 내 각 브랜드는 글로벌 반려동물 건강 분야의 고유한 임상적, 인구통계학적 또는 물류적 과제를 해결합니다:"
+    "ko": "SISPet 클러스터 내 각 브랜드는 글로벌 반려동물 건강 분야의 고유한 임상적, 인구통계학적 또는 물류적 과제를 해결합니다:",
+    "ja": "SISPetクラスター内の各ブランドは、グローバルなコンパニオンアニマル・ヘルスケアにおける固有の臨床的、人口動態的、またはロジスティクス上の課題を解決します："
   },
   "Feline Clinical & FLUTD Care": {
-    "ko": "반려묘 임상 및 FLUTD 케어"
+    "ko": "반려묘 임상 및 FLUTD 케어",
+    "ja": "猫科臨床およびFLUTD（猫下部尿路疾患）ケア"
   },
   "Strict urinary pH modulation (6.2 - 6.5) and low magnesium ash formulations that dissolve struvite stones and eliminate chronic feline idiopathic cystitis.": {
-    "ko": "스트루바이트 결석을 용해하고 만성 고양이 특발성 방광염을 근원적으로 제어하는 정밀 요로 pH 조절(6.2 - 6.5) 및 저마그네슘 조회분 포뮬러."
+    "ko": "스트루바이트 결석을 용해하고 만성 고양이 특발성 방광염을 근원적으로 제어하는 정밀 요로 pH 조절(6.2 - 6.5) 및 저마그네슘 조회분 포뮬러.",
+    "ja": "厳格な尿中pH調整（6.2〜6.5）および低マグネシウム灰分処方により、ストルバイト結石を溶解し、慢性的な猫特発性膀胱炎を根絶。"
   },
   "Senior Canine Orthopedic Mobility": {
-    "ko": "노령견 정형외과적 관절 가동성"
+    "ko": "노령견 정형외과적 관절 가동성",
+    "ja": "高齢犬の整形外科学的運動機能管理"
   },
   "Geriatric longevity nutrition integrating undenatured type-II collagen (UC-II), MCT neuro-ketones, and anti-senescent plant polyphenols.": {
-    "ko": "비변성 2형 콜라겐(UC-II), MCT 뉴로 케톤, 항노화 식물성 폴리페놀을 결합한 노령견 장수 영양 솔루션."
+    "ko": "비변성 2형 콜라겐(UC-II), MCT 뉴로 케톤, 항노화 식물성 폴리페놀을 결합한 노령견 장수 영양 솔루션.",
+    "ja": "非変性II型コラーゲン（UC-II）、MCTニューロケトン、および抗老化植物性ポリフェノールを統合した高齢動物向け長寿栄養学。"
   },
   "Phytomedicine & Gut Microbiome": {
-    "ko": "식물성의약품 및 장내 마이크로바이옴"
+    "ko": "식물성의약품 및 장내 마이크로바이옴",
+    "ja": "植物性医薬および腸内マイクロバイオーム"
   },
   "Antibiotic-free intestinal therapeutics utilizing standardized Andrographis, Moringa postbiotics, and prebiotic SCFAs for canine and feline IBD.": {
-    "ko": "표준화된 안드로그라피스, 모링가 포스트바이오틱스, 프리바이오틱 단쇄지방산(SCFA)을 활용한 반려견 및 반려묘 염증성 장질환(IBD) 무항생제 장내 치료 솔루션."
+    "ko": "표준화된 안드로그라피스, 모링가 포스트바이오틱스, 프리바이오틱 단쇄지방산(SCFA)을 활용한 반려견 및 반려묘 염증성 장질환(IBD) 무항생제 장내 치료 솔루션.",
+    "ja": "規格化アンドログラフィス、モリンガポストバイオティクス、プレバイオティクスSCFAを活用し、犬・猫のIBD（炎症性腸疾患）に対応する抗生物質フリーの腸内治療製剤。"
   },
   "Dermatological Coat Conditioning": {
-    "ko": "피부과적 피모 컨디셔닝"
+    "ko": "피부과적 피모 컨디셔닝",
+    "ja": "皮膚科学的被毛コンディショニング"
   },
   "Krill phospholipid EPA/DHA, rice phytoceramides, and zinc chelates that seal the stratum corneum barrier and eliminate atopic pruritus.": {
-    "ko": "각질층 장벽을 강화하고 아토피성 소양증을 근절하는 크릴 인지질 EPA/DHA, 쌀 추출 피토세라마이드 및 아연 킬레이트 복합체."
+    "ko": "각질층 장벽을 강화하고 아토피성 소양증을 근절하는 크릴 인지질 EPA/DHA, 쌀 추출 피토세라마이드 및 아연 킬레이트 복합체.",
+    "ja": "角質層バリアを密閉しアトピー性掻痒症を抑制する、クリルリン脂質結合型EPA/DHA、米由来フィトセラミド、および亜鉛キレート製剤。"
   },
   "Cross-Border K-Pet Trade Corridor & Supply Chain": {
-    "ko": "크로스보더 K-Pet 무역 회랑 및 공급망"
+    "ko": "크로스보더 K-Pet 무역 회랑 및 공급망",
+    "ja": "クロスボーダーK-Pet貿易回廊およびサプライチェーン"
   },
   "The bilateral export backbone connecting 12 Korean certified extrusion/retort plants with high-growth destination hubs via bulk super-sack ocean freight, localized micro-packaging, and K-SURE credit insurance.": {
-    "ko": "벌크 슈퍼색(Super-sack) 해상 운송, 현지화된 마이크로 패키징, K-SURE 무역보험을 결합하여 한국의 12개 공인 익스트루전/레토르트 제조 시설과 고성장 대상 허브를 연결하는 양방향 수출 백본."
+    "ko": "벌크 슈퍼색(Super-sack) 해상 운송, 현지화된 마이크로 패키징, K-SURE 무역보험을 결합하여 한국의 12개 공인 익스트루전/레토르트 제조 시설과 고성장 대상 허브를 연결하는 양방향 수출 백본.",
+    "ja": "認証を取得した韓国の12のエクストルージョン／レトルト製造拠点と高成長仕向地ハブを、バルクスーパーサック海上輸送、現地マイクロパッケージング、およびK-SURE貿易保険によって直結する二国間輸出バックボーン。"
   },
   "CHAPTER 02 HUB TOPOLOGY": {
     "ko": "CHAPTER 02 허브 토폴로지"
   },
   "2. SISPet Integrated Industrial & Clinical Pipeline": {
-    "ko": "2. SISPet 통합 산업 및 임상 파이프라인"
+    "ko": "2. SISPet 통합 산업 및 임상 파이프라인",
+    "ja": "2. SISPet 統合産業・臨床パイプライン"
   },
   "The diagram below models the operational synchronization between Korean advanced formulation R&D, bulk international shipping, localized micro-packaging, and multi-tier clinical dispensary distribution.": {
-    "ko": "아래 다이어그램은 한국의 첨단 포뮬레이션 R&D, 대규모 국제 해상 운송, 현지 맞춤형 소포장(마이크로 패키징), 다단계 임상 전문 유통 간의 운영 동기화를 모델링합니다."
+    "ko": "아래 다이어그램은 한국의 첨단 포뮬레이션 R&D, 대규모 국제 해상 운송, 현지 맞춤형 소포장(마이크로 패키징), 다단계 임상 전문 유통 간의 운영 동기화를 모델링합니다.",
+    "ja": "下図は、韓国の先端製剤R&D、国際バルク輸送、現地マイクロパッケージング、および多層型クリニック調剤流通ネットワーク間のオペレーション同期モデルを示す。"
   },
   "3. Mathematical Modeling of Micro-Sachet Market Penetration Velocity": {
-    "ko": "3. 마이크로 사셰 시장 침투 속도의 수학적 모델링"
+    "ko": "3. 마이크로 사셰 시장 침투 속도의 수학적 모델링",
+    "ja": "3. マイクロサシェ市場浸透速度の数理モデリング"
   },
   "The consumer adoption rate $A(t)$ for clinical micro-sachets across developing emerging markets is governed by a modified Bass diffusion equation incorporating the price elasticity factor $\\Psi_{\\text{sachet}}$.": {
-    "ko": "신흥 개발도상국 시장 전반에 걸친 임상용 마이크로 사셰의 소비자 수용률 $A(t)$는 가격 탄력성 계수 $\\Psi_{\\text{sachet}}$를 결합한 수정된 배스 확산(Bass diffusion) 방정식에 의해 규정됩니다."
+    "ko": "신흥 개발도상국 시장 전반에 걸친 임상용 마이크로 사셰의 소비자 수용률 $A(t)$는 가격 탄력성 계수 $\\Psi_{\\text{sachet}}$를 결합한 수정된 배스 확산(Bass diffusion) 방정식에 의해 규정됩니다.",
+    "ja": "新興国市場における臨床用マイクロサシェの消費者普及率 $A(t)$ は、価格弾力性ファクター $\\Psi_{\\text{sachet}}$ を組み込んだ修正バス普及モデルによって規定される。"
   },
   "Where $p \\approx 0.042$ is the veterinary innovation coefficient, $q \\approx 0.38$ is the peer clinic imitation coefficient, $M$ is the total addressable urban companion animal population, and $\\epsilon \\approx 1.65$ is the empirical emerging-market daily affordability elasticity. Because $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ represents <1.5% of daily household discretionary spend, adoption velocity accelerates by $4.2\\times$ over traditional bulk kibble bags.": {
-    "ko": "여기서 $p \\approx 0.042$는 수의학 혁신 계수, $q \\approx 0.38$은 동료 클리닉 모방 계수, $M$은 총 유효 도시 반려동물 개체수(TAM), $\\epsilon \\approx 1.65$는 신흥 시장의 일일 구매력 탄력성 실증치입니다. $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$은 일일 가계 재량 지출의 1.5% 미만에 불과하므로, 도입 속도는 기존 대용량 건식 사료(벌크 키블) 대비 $4.2\\times$ 가속화됩니다."
+    "ko": "여기서 $p \\approx 0.042$는 수의학 혁신 계수, $q \\approx 0.38$은 동료 클리닉 모방 계수, $M$은 총 유효 도시 반려동물 개체수(TAM), $\\epsilon \\approx 1.65$는 신흥 시장의 일일 구매력 탄력성 실증치입니다. $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$은 일일 가계 재량 지출의 1.5% 미만에 불과하므로, 도입 속도는 기존 대용량 건식 사료(벌크 키블) 대비 $4.2\\times$ 가속화됩니다.",
+    "ja": "ここで、$p \\approx 0.042$ は獣医イノベーション係数、$q \\approx 0.38$ は同業者クリニック模倣係数、$M$ は都市部におけるコンパニオンアニマルの総獲得可能母集団（TAM）、$\\epsilon \\approx 1.65$ は新興国市場の実証的一日当たり購買力弾力性を表す。$\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ は一日当たりの世帯裁量支出の1.5%未満に相当するため、普及速度は従来のバルクドライフード（大袋）と比較して $4.2\\times$ 加速する。"
   },
   "CHAPTER 04 PORTFOLIO MATRIX": {
     "ko": "제04장 포트폴리오 매트릭스"
   },
   "4. Comprehensive SISPet Clinical Portfolio Matrix": {
-    "ko": "4. SISPet 종합 임상 포트폴리오 매트릭스"
+    "ko": "4. SISPet 종합 임상 포트폴리오 매트릭스",
+    "ja": "4. SISPet包括的臨床ポートフォリオ・マトリクス"
   },
   "The matrix below summarizes the clinical indications, formulation highlights, and delivery formats of the SISPet brand constellation.": {
-    "ko": "하기 매트릭스는 SISPet 브랜드 콘스텔레이션의 임상 적응증, 핵심 포뮬레이션 유효성분 및 급여 포맷을 요약한 것입니다."
+    "ko": "하기 매트릭스는 SISPet 브랜드 콘스텔레이션의 임상 적응증, 핵심 포뮬레이션 유효성분 및 급여 포맷을 요약한 것입니다.",
+    "ja": "下表のマトリクスは、SISPet ブランドポートフォリオの臨床適応症、製剤の優位性、および提供フォーマットを総括したものである。"
   },
   "Brand Vertical": {
-    "ko": "브랜드 버티컬"
+    "ko": "브랜드 버티컬",
+    "ja": "ブランドバーティカル"
   },
   "Target Species": {
-    "ko": "대상 축종"
+    "ko": "대상 축종",
+    "ja": "対象動物種"
   },
   "Core Therapeutic Indication": {
-    "ko": "핵심 치료 적응증"
+    "ko": "핵심 치료 적응증",
+    "ja": "中核治療適応症"
   },
   "Primary Formulation Active": {
-    "ko": "주요 제형 유효성분"
+    "ko": "주요 제형 유효성분",
+    "ja": "主要製剤有効成分"
   },
   "Feline": {
-    "ko": "고양이(Feline)"
+    "ko": "고양이(Feline)",
+    "ja": "猫（Feline）"
   },
   "FLUTD, Struvite Crystals, Cystitis": {
-    "ko": "FLUTD(고양이 하부요로 질환), 스트루바이트 결석, 방광염"
+    "ko": "FLUTD(고양이 하부요로 질환), 스트루바이트 결석, 방광염",
+    "ja": "FLUTD（猫下部尿路疾患）、ストルバイト結石、膀胱炎"
   },
   "pH 6.2 Target, DL-Methionine, Cranberry PACs": {
-    "ko": "pH 6.2 타깃, DL-메티오닌, 크랜베리 PACs"
+    "ko": "pH 6.2 타깃, DL-메티오닌, 크랜베리 PACs",
+    "ja": "目標pH 6.2設定処方、DL-メチオニン、クランベリーPACs（プロアントシアニジン）"
   },
   "20g Single-Serve Gravy Sachet": {
-    "ko": "20g 1회 제공량 그레이비 사셰"
+    "ko": "20g 1회 제공량 그레이비 사셰",
+    "ja": "20g 単回投与用グレービーサシェ"
   },
   "Canine (Senior)": {
-    "ko": "반려견(노령견)"
+    "ko": "반려견(노령견)",
+    "ja": "犬（高齢期・シニア）"
   },
   "Osteoarthritis, Sarcopenia, Cognitive Decline": {
-    "ko": "골관절염, 근감소증, 인지기능 저하"
+    "ko": "골관절염, 근감소증, 인지기능 저하",
+    "ja": "変形性関節症、サルコペニア、認知機能低下"
   },
   "UC-II Collagen, C8/C10 MCT Oil, Astaxanthin": {
-    "ko": "UC-II 콜라겐, C8/C10 MCT 오일, 아스타잔틴"
+    "ko": "UC-II 콜라겐, C8/C10 MCT 오일, 아스타잔틴",
+    "ja": "UC-IIコラーゲン、C8/C10 MCTオイル、アスタキサンチン"
   },
   "30g Functional Longevity Sachet": {
-    "ko": "30g 롱제비티 기능성 사셰"
+    "ko": "30g 롱제비티 기능성 사셰",
+    "ja": "30g 機能性ロンジェビティ・サシェ"
   },
   "Canine & Feline": {
-    "ko": "반려견 및 반려묘"
+    "ko": "반려견 및 반려묘",
+    "ja": "犬・猫用（Canine & Feline）"
   },
   "Chronic Enteropathy, IBD, Dysbiosis": {
-    "ko": "만성 장병증, IBD(염증성 장질환), 장내 미생물 불균형(Dysbiosis)"
+    "ko": "만성 장병증, IBD(염증성 장질환), 장내 미생물 불균형(Dysbiosis)",
+    "ja": "慢性腸症、IBD（炎症性腸疾患）、ディスバイオーシス"
   },
   "Andrographolides, Fermented Moringa, Postbiotics": {
-    "ko": "안드로그라폴라이드, 발효 모링가, 포스트바이오틱스"
+    "ko": "안드로그라폴라이드, 발효 모링가, 포스트바이오틱스",
+    "ja": "アンドログラフォリド、発酵モリンガ、ポストバイオティクス"
   },
   "5ml Liquid Emulsion Sachet": {
-    "ko": "5ml 액상 에멀전 사셰"
+    "ko": "5ml 액상 에멀전 사셰",
+    "ja": "5ml リキッドエマルジョン・サシェ"
   },
   "Atopic Pruritus, Dry Coat, Malassezia": {
-    "ko": "아토피성 소양증, 피모 건조, 말라세지아"
+    "ko": "아토피성 소양증, 피모 건조, 말라세지아",
+    "ja": "アトピー性掻痒症、被毛乾燥、マラセチア症"
   },
   "Krill Phospholipids, Phytoceramides, Zinc-Met": {
-    "ko": "크릴 인지질, 파이토세라마이드, 아연-메티오닌(Zinc-Met)"
+    "ko": "크릴 인지질, 파이토세라마이드, 아연-메티오닌(Zinc-Met)",
+    "ja": "クリル由来リン脂質、フィトセラミド、亜鉛メチオニン（Zinc-Met）"
   },
   "15g Bioactive Paste Sachet": {
-    "ko": "15g 생체활성 페이스트 사셰"
+    "ko": "15g 생체활성 페이스트 사셰",
+    "ja": "15g バイオアクティブペースト・サシェ"
   },
   "CA-KR Trade Alliance": {
-    "ko": "CA-KR 무역 동맹"
+    "ko": "CA-KR 무역 동맹",
+    "ja": "カナダ・韓国（CA-KR）貿易アライアンス"
   },
   "B2B Infrastructure": {
-    "ko": "B2B 인프라"
+    "ko": "B2B 인프라",
+    "ja": "B2Bインフラストラクチャ"
   },
   "Cross-Border Supply Chain Optimization": {
-    "ko": "크로스보더 공급망 최적화"
+    "ko": "크로스보더 공급망 최적화",
+    "ja": "クロスボーダー・サプライチェーン最適化"
   },
   "Bulk FIBC Super-Sacks + K-SURE Insured Clearing": {
-    "ko": "벌크 FIBC 수퍼색(Super-Sacks) + K-SURE 부보 통관"
+    "ko": "벌크 FIBC 수퍼색(Super-Sacks) + K-SURE 부보 통관",
+    "ja": "FIBC大型バルクフレコン ＋ K-SURE付保通関"
   },
   "1,000kg Bulk Container Cargo": {
-    "ko": "1,000kg 벌크 컨테이너 화물"
+    "ko": "1,000kg 벌크 컨테이너 화물",
+    "ja": "1,000kg バルクコンテナ貨物"
   },
   "CHAPTER 05 RE-PACKAGING HUBS": {
     "ko": "제5장 재포장 허브"
   },
   "5. Local Micro-Packaging & Employment Co-Creation": {
-    "ko": "5. 현지 마이크로 패키징 및 고용 공동 창출"
+    "ko": "5. 현지 마이크로 패키징 및 고용 공동 창출",
+    "ja": "5. 現地マイクロパッケージングおよび雇用の共創"
   },
   "In alignment with the *SC constitutional ethos (\"One Spark, Infinite Galaxifying\"), SISPet establishes localized packaging cleanrooms in destination markets. These micro-factories utilize high-precision rotary multi-head weighing and Nitrogen-flushed sachet packaging machinery, providing local jobs and training while eliminating import duties on finished packaged goods.": {
-    "ko": "*SC 헌법적 기조(\"One Spark, Infinite Galaxifying\")에 부합하도록, SISPet은 목적국 현지 시장에 특화된 패키징 클린룸을 구축합니다. 본 마이크로 팩토리는 고정밀 로터리 멀티헤드 계량기 및 질소 충전 소포장 사셰(sachet) 패키징 설비를 운용하여, 현지 일자리 창출 및 전문 교육을 제공하는 동시에 완제품 수입 관세를 원천적으로 절감합니다."
+    "ko": "*SC 헌법적 기조(\"One Spark, Infinite Galaxifying\")에 부합하도록, SISPet은 목적국 현지 시장에 특화된 패키징 클린룸을 구축합니다. 본 마이크로 팩토리는 고정밀 로터리 멀티헤드 계량기 및 질소 충전 소포장 사셰(sachet) 패키징 설비를 운용하여, 현지 일자리 창출 및 전문 교육을 제공하는 동시에 완제품 수입 관세를 원천적으로 절감합니다.",
+    "ja": "*SC の根本理念（「One Spark, Infinite Galaxifying」）に準拠し、SISPet は進出先市場に現地パッケージングクリーンルームを構築する。これらのマイクロファクトリーは高精度ロータリー式マルチヘッド計量機および窒素充填サシェ包装機械を導入し、最終包装製品への輸入関税を撤廃すると同時に、現地での雇用創出と技術移転を実現する。"
   },
   "CHAPTER 06 FINANCIAL ARCHITECTURE": {
     "ko": "제6장 재무 아키텍처"
   },
   "6. Consolidated Cluster Unit Economics": {
-    "ko": "6. 통합 클러스터 단위 경제학(Unit Economics)"
+    "ko": "6. 통합 클러스터 단위 경제학(Unit Economics)",
+    "ja": "6. 連結クラスター・ユニットエコノミクス"
   },
   "Through its unified manufacturing and distribution architecture, SISPet generates strong gross margins while passing structural savings directly to clinic partners and pet owners.": {
-    "ko": "통합 제조·유통 아키텍처를 바탕으로, SISPet은 견고한 매출총이익률을 달성하는 동시에 구조적 원가 절감 효과를 동물병원 파트너와 반려동물 보호자에게 직간접적으로 환원합니다."
+    "ko": "통합 제조·유통 아키텍처를 바탕으로, SISPet은 견고한 매출총이익률을 달성하는 동시에 구조적 원가 절감 효과를 동물병원 파트너와 반려동물 보호자에게 직간접적으로 환원합니다.",
+    "ja": "統合された製造・流通アーキテクチャを通じて、SISPet は強固な売上総利益率（Gross Margin）を創出しつつ、構造的コスト削減の果実をパートナー動物病院およびペットオーナーへ直接還元する。"
   },
   "Operational Metric": {
-    "ko": "운영 지표"
+    "ko": "운영 지표",
+    "ja": "オペレーショナル指標"
   },
   "Traditional Multi-Tier Importer": {
-    "ko": "전통적 다단계 수입업체"
+    "ko": "전통적 다단계 수입업체",
+    "ja": "従来の多層構造型輸入業者"
   },
   "SISPet Integrated Cluster": {
-    "ko": "SISPet 통합 클러스터"
+    "ko": "SISPet 통합 클러스터",
+    "ja": "SISPet 統合クラスター"
   },
   "Strategic Benefit": {
-    "ko": "전략적 이점"
+    "ko": "전략적 이점",
+    "ja": "戦略的ベネフィット"
   },
   "Landed Finished Unit Cost": {
-    "ko": "도착 인도 기준 완제품 단위 원가"
+    "ko": "도착 인도 기준 완제품 단위 원가",
+    "ja": "着値完成品ユニット原価（Landed Finished Unit Cost）"
   },
   "$1.85 / 100g equivalent": {
-    "ko": "100g 상당액 기준 $1.85"
+    "ko": "100g 상당액 기준 $1.85",
+    "ja": "100g換算 $1.85"
   },
   "$0.62 / 100g equivalent": {
-    "ko": "100g 상당액 기준 $0.62"
+    "ko": "100g 상당액 기준 $0.62",
+    "ja": "100g換算 $0.62"
   },
   "-66.5% cost reduction": {
-    "ko": "-66.5% 원가 절감"
+    "ko": "-66.5% 원가 절감",
+    "ja": "コスト削減率 -66.5%"
   },
   "Working Capital Lockup": {
-    "ko": "운전자본 묶임(Lockup) 주기"
+    "ko": "운전자본 묶임(Lockup) 주기",
+    "ja": "運転資本の固定化（資金拘束期間）"
   },
   "120 days (Container orders)": {
-    "ko": "120일 (컨테이너 발주 기준)"
+    "ko": "120일 (컨테이너 발주 기준)",
+    "ja": "120日（コンテナ発注ベース）"
   },
   "24 days (Agile 3-mo RPF)": {
-    "ko": "24일 (애자일 3개월 RPF 기준)"
+    "ko": "24일 (애자일 3개월 RPF 기준)",
+    "ja": "24日（アジャイル型3ヶ月RPF）"
   },
   "5x faster capital recycling": {
-    "ko": "자본 회전율 5배 개선"
+    "ko": "자본 회전율 5배 개선",
+    "ja": "資本回転速度の5倍高速化"
   },
   "Partner Clinic Gross Margin": {
-    "ko": "파트너 동물병원 매출총이익률"
+    "ko": "파트너 동물병원 매출총이익률",
+    "ja": "提携クリニック粗利益率（Gross Margin）"
   },
   "Substantially higher clinic revenue": {
-    "ko": "병원 순수익의 획기적 증대"
+    "ko": "병원 순수익의 획기적 증대",
+    "ja": "クリニック収益の大幅な拡大"
   },
   "Pet Owner Daily Outlay": {
-    "ko": "반려동물 보호자 일일 지출액"
+    "ko": "반려동물 보호자 일일 지출액",
+    "ja": "ペットオーナーの1日あたり支出負担"
   },
   "$2.40 / day": {
-    "ko": "일일 $2.40"
+    "ko": "일일 $2.40",
+    "ja": "2.40ドル／日"
   },
   "Rp 1,320 (~$0.08) - $0.45 / day": {
-    "ko": "일일 Rp 1,320 (약 $0.08) - $0.45"
+    "ko": "일일 Rp 1,320 (약 $0.08) - $0.45",
+    "ja": "Rp 1,320（約0.08ドル）〜 0.45ドル／日"
   },
   "True mass-market affordability": {
-    "ko": "진정한 매스마켓 가격 접근성 확보"
+    "ko": "진정한 매스마켓 가격 접근성 확보",
+    "ja": "真のマス市場向けアフォーダビリティ（価格受容性）"
   },
   "CHAPTER 07 CONSTITUTIONAL MISSION": {
     "ko": "제7장 헌법적 사명"
   },
   "7. The Sovereign Future of Companion Animal Wellness": {
-    "ko": "7. 반려동물 웰니스의 자주적 미래"
+    "ko": "7. 반려동물 웰니스의 자주적 미래",
+    "ja": "7. コンパニオンアニマル・ウェルネスの主権的未来"
   },
   "The SISPet Petfood General cluster demonstrates that superior veterinary bio-technology and compassionate mass accessibility are not mutually exclusive. By aligning Korean manufacturing precision, algorithmic supply chain routing, and localized micro-sachet packaging, we ensure that every companion dog and cat receives the clinical nourishment they need to thrive.": {
-    "ko": "SISPet 펫푸드 제너럴 클러스터는 탁월한 수의학 바이오 테크놀로지와 대중적 가격 접근성이 결코 상호 배타적이지 않음을 입증합니다. 대한민국의 정밀 제조 역량, 알고리즘 기반 공급망 라우팅, 현지화된 마이크로 사셰 패키징을 유기적으로 연계함으로써, 우리는 모든 반려견과 반려묘가 건강하게 번영하는 데 필요한 임상 영양을 안정적으로 공급받을 수 있도록 보장합니다."
+    "ko": "SISPet 펫푸드 제너럴 클러스터는 탁월한 수의학 바이오 테크놀로지와 대중적 가격 접근성이 결코 상호 배타적이지 않음을 입증합니다. 대한민국의 정밀 제조 역량, 알고리즘 기반 공급망 라우팅, 현지화된 마이크로 사셰 패키징을 유기적으로 연계함으로써, 우리는 모든 반려견과 반려묘가 건강하게 번영하는 데 필요한 임상 영양을 안정적으로 공급받을 수 있도록 보장합니다.",
+    "ja": "SISPet Petfood General クラスターは、卓越した獣医バイオテクノロジーと、誰もが享受可能な高いアクセシビリティが両立可能であることを実証している。韓国の精密製造技術、アルゴリズムに基づくサプライチェーンルーティング、そして現地マイクロサシェ包装を統合することで、すべてのコンパニオンアニマル（犬・猫）が生を全うするために不可欠な臨床栄養を確実に享受できる体制を担保する。"
   },
   "\"Every pet deserves a healthy, pain-free life by their human's side. SISPet unites world-class veterinary science with radical economic accessibility to protect companion animals across every corner of the Biz Galaxy.\"": {
-    "ko": "\"모든 반려동물은 반려인의 곁에서 고통 없이 건강한 삶을 누릴 권리가 있습니다. SISPet은 세계 정상급 수의과학 기술과 혁신적인 경제적 접근성을 융합하여, 비즈 갤럭Wrapper 모든 거점의 반려동물을 수호합니다.\""
+    "ko": "\"모든 반려동물은 반려인의 곁에서 고통 없이 건강한 삶을 누릴 권리가 있습니다. SISPet은 세계 정상급 수의과학 기술과 혁신적인 경제적 접근성을 융합하여, 비즈 갤럭Wrapper 모든 거점의 반려동물을 수호합니다.\"",
+    "ja": "「すべてのペットは、飼い主の傍らで健やかかつ苦痛のない生涯を送る権利を有する。SISPet は、世界最高水準の獣医生理学と徹底した経済的アクセシビリティを融合させ、Biz Galaxy の隅々に至るまでコンパニオンアニマルを保護する。」"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-02": {
     "ko": "L2 커맨드 허브 모노그래프 • BG-02"
   },
   "COMPANION ANIMAL NUTRITION • CLUSTER ARCHITECTURE": {
-    "ko": "반려동물 영양학 • 클러스터 아키텍처"
+    "ko": "반려동물 영양학 • 클러스터 아키텍처",
+    "ja": "伴侶動物栄養科学 • クラスターアーキテクチャ"
   },
   "Cluster Command Brief: Industrializing Precision Pet Care": {
-    "ko": "클러스터 커맨드 브리프: 정밀 펫케어의 산업화"
+    "ko": "클러스터 커맨드 브리프: 정밀 펫케어의 산업화",
+    "ja": "クラスター統括ブリーフ：高精度ペットケアの産業化"
   },
   "The companion animal health market is polarizing: premium clinical prescription diets are increasingly unaffordable for ordinary pet parents, while low-cost commercial foods cause widespread urinary, renal, and inflammatory chronic disease. SISPet breaks this false dichotomy. By coupling Korean bio-pharmaceutical manufacturing with localized Rp 1,320 micro-sachet packaging, SISPet delivers clinical-grade veterinary prevention to millions of pets worldwide.": {
-    "ko": "반려동물 헬스케어 시장은 양극화되고 있습니다. 프리미엄 임상 처방식은 일반 반려인들이 감당하기 어려운 수준에 이르렀으며, 저가 상업용 사료는 요로계, 신장계 및 염증성 만성 질환을 광범위하게 유발하고 있습니다. SISPet은 이러한 거짓된 이분법을 타파합니다. 한국의 바이오 제약 제조 역량과 현지화된 Rp 1,320 마이크로 파우치 패키징을 결합함으로써, SISPet은 전 세계 수백만 마리의 반려동물에게 임상 등급의 수의학적 예방 솔루션을 제공합니다."
+    "ko": "반려동물 헬스케어 시장은 양극화되고 있습니다. 프리미엄 임상 처방식은 일반 반려인들이 감당하기 어려운 수준에 이르렀으며, 저가 상업용 사료는 요로계, 신장계 및 염증성 만성 질환을 광범위하게 유발하고 있습니다. SISPet은 이러한 거짓된 이분법을 타파합니다. 한국의 바이오 제약 제조 역량과 현지화된 Rp 1,320 마이크로 파우치 패키징을 결합함으로써, SISPet은 전 세계 수백만 마리의 반려동물에게 임상 등급의 수의학적 예방 솔루션을 제공합니다.",
+    "ja": "コンパニオンアニマルのヘルスケア市場は二極化しています。プレミアム臨床処方食は一般的な飼い主にとって価格的障壁が高まる一方、低価格な市販フードは尿路疾患、腎疾患、慢性炎症性疾患の蔓延を招いています。SISPetはこの誤った二者択一を打破します。韓国のバイオ医薬製造技術と現地化された1,320ルピアのマイクロサシェ包装を連携させることで、SISPetは世界数百万頭のペットに臨床グレードの獣医学的予防ソリューションを提供します。"
   },
   "CLUSTER PORTFOLIO": {
-    "ko": "클러스터 포트폴리오"
+    "ko": "클러스터 포트폴리오",
+    "ja": "クラスターポートフォリオ"
   },
   "HUB TOPOLOGY": {
-    "ko": "허브 토폴로지"
+    "ko": "허브 토폴로지",
+    "ja": "ハブ・トポロジー"
   },
   "PORTFOLIO MATRIX": {
-    "ko": "포트폴리오 매트릭스"
+    "ko": "포트폴리오 매트릭스",
+    "ja": "ポートフォリオ・マトリクス"
   },
   "RE-PACKAGING HUBS": {
-    "ko": "리패키징 허브"
+    "ko": "리패키징 허브",
+    "ja": "リパッケージング・ハブ"
   },
   "FINANCIAL ARCHITECTURE": {
-    "ko": "파이낸셜 아키텍처"
+    "ko": "파이낸셜 아키텍처",
+    "ja": "財務アーキテクチャ"
   },
   "CONSTITUTIONAL MISSION": {
-    "ko": "헌장적 핵심 미션"
+    "ko": "헌장적 핵심 미션",
+    "ja": "憲章的ミッション"
   },
   "MONOGRAPH BG-0301 • ORTHOPEDIC SPECIALTY CANINE HIP DYSPLASIA • NON-SURGICAL PROTOCOLS": {
     "ko": "모노그래프 BG-0301 • 정형외과 전문: 개 고관절 이형성증 • 비수술적 프로토콜"
   },
   "*SC — CHD: Canine Hip Dysplasia Clinical Orthopedic Protocols": {
-    "ko": "*SC — CHD: 개 고관절 이형성증 임상 정형외과 프로토콜"
+    "ko": "*SC — CHD: 개 고관절 이형성증 임상 정형외과 프로토콜",
+    "ja": "*SC — CHD：犬股関節形成不全 臨床整形外科プロトコル"
   },
   "CHD represents the specialized veterinary orthopedic management vertical under SISTAR MedIX. Designed to address Canine Hip Dysplasia (CHD) and secondary coxofemoral osteoarthritis, the protocol couples AI-assisted PennHIP distraction index scoring with precision non-surgical multimodal rehabilitation, targeted intra-articular hyaluronic supplementation, and chondro-regenerative medical dietetics.": {
-    "ko": "CHD는 SISTAR MedIX 산하의 전문 수의정형외과 관리 버티컬을 대표합니다. 개 고관절 이형성증(CHD) 및 이차성 고관절 골관절염에 대응하도록 설계된 본 프로토콜은 AI 지원 PennHIP 신연 지수(Distraction Index) 스코어링과 정밀 비수술 다원적 재활, 표적 관절강 내 히알루론산 보충, 연골 재생형 메디컬 식이요법을 결합합니다."
+    "ko": "CHD는 SISTAR MedIX 산하의 전문 수의정형외과 관리 버티컬을 대표합니다. 개 고관절 이형성증(CHD) 및 이차성 고관절 골관절염에 대응하도록 설계된 본 프로토콜은 AI 지원 PennHIP 신연 지수(Distraction Index) 스코어링과 정밀 비수술 다원적 재활, 표적 관절강 내 히알루론산 보충, 연골 재생형 메디컬 식이요법을 결합합니다.",
+    "ja": "CHDは、SISTAR MedIXの傘下における獣医整形外科管理の特化型バーティカルです。犬の股関節形成不全（CHD）および二次性股関節炎へのアプローチとして設計された本プロトコルは、AI支援によるPennHIP伸張指数（DI）スコアリングと、精密な非外科的マルチモーダル・リハビリテーション、標的型関節内ヒアルロン酸補填療法、ならびに軟骨再生型メディカル・ニュートリションを統合しています。"
   },
   "PennHIP Distraction Goal Index": {
-    "ko": "PennHIP 신연 목표 지수"
+    "ko": "PennHIP 신연 목표 지수",
+    "ja": "PennHIP ディストラクション目標指数（DI）"
   },
   "In Documented Grade-3 CHD Patients": {
-    "ko": "확진된 Grade-3 CHD 환견 대상"
+    "ko": "확진된 Grade-3 CHD 환견 대상",
+    "ja": "確定診断済みGrade-3 CHD症例において"
   },
   "Multimodal Functional Rehabilitation": {
-    "ko": "다원적 기능 재활"
+    "ko": "다원적 기능 재활",
+    "ja": "マルチモーダル機能リハビリテーション"
   },
   "Relative to Total Hip Replacement (THR)": {
-    "ko": "인공 고관절 전치환술(THR) 대비"
+    "ko": "인공 고관절 전치환술(THR) 대비",
+    "ja": "全人工股関節置換術（THR）対比"
   },
   "CHAPTER 01 BIOMECHANICAL PATHOLOGY": {
     "ko": "제01장 생체역학적 병리학"
   },
   "1. The Biomechanical Etiology of Coxofemoral Joint Laxity": {
-    "ko": "1. 고관절 이완증의 생체역학적 병인론"
+    "ko": "1. 고관절 이완증의 생체역학적 병인론",
+    "ja": "1. 股関節弛緩性における生体力学的病因論"
   },
   "Canine Hip Dysplasia is primarily characterized by passive joint laxity: the femoral head fails to seat snugly within the acetabulum during skeletal growth. As the dog bears weight, subluxation induces focal stress concentrations on the dorsal acetabular rim, causing micro-fractures, synovitis, and enzymatic degradation of articular hyaline cartilage by matrix metalloproteinases (MMPs).": {
-    "ko": "개 고관절 이형성증은 주로 수동적 관절 이완을 특징으로 합니다. 골격 성장 과정에서 대퇴골두가 비구 내에 안정적으로 안착하지 못하면서 발생합니다. 환견이 체중을 지탱함에 따라 아탈구가 등쪽 비구연에 국소 응력 집중을 유발하고, 이는 미세 골절, 활막염 및 기질 메탈로프로테아제(MMP)에 의한 관절 초자연골의 효소적 분해로 이어집니다."
+    "ko": "개 고관절 이형성증은 주로 수동적 관절 이완을 특징으로 합니다. 골격 성장 과정에서 대퇴골두가 비구 내에 안정적으로 안착하지 못하면서 발생합니다. 환견이 체중을 지탱함에 따라 아탈구가 등쪽 비구연에 국소 응력 집중을 유발하고, 이는 미세 골절, 활막염 및 기질 메탈로프로테아제(MMP)에 의한 관절 초자연골의 효소적 분해로 이어집니다.",
+    "ja": "犬の股関節形成不全の本質的特徴は受動的関節弛緩性にあります。骨格成長期において大腿骨頭が寛骨臼内に完全に適合しない状態が生じます。荷重負荷に伴い、亜脱臼が寛骨臼背側縁に局所的な応力集中を引き起こし、微小骨折、滑膜炎、さらにはマトリックスメタロプロテアーゼ（MMP）による関節硝子軟骨の酵素的分解を誘発します。"
   },
   "Left unmanaged, the hip capsule thickens fibrotically, osteophytes proliferate around the femoral neck, and severe muscle atrophy sets in across the gluteal and quadriceps groups. The SISTAR MedIX CHD protocol intercepts this cycle through mechanical joint unloading, targeted anti-inflammatory nutrition, and proprioceptive neuromuscular facilitation.": {
-    "ko": "이를 방치할 경우 관절낭은 섬유성 비후를 겪고, 대퇴경부 주변으로 골극이 증식하며, 둔근 및 대퇴사두근 근군 전반에 걸쳐 심각한 근위축이 발생합니다. SISTAR MedIX CHD 프로토콜은 기계적 관절 제하(unloading), 표적 항염증 영양 공급 및 고유감각 신경근 촉진법(PNF)을 통해 이러한 악순환의 고리를 차단합니다."
+    "ko": "이를 방치할 경우 관절낭은 섬유성 비후를 겪고, 대퇴경부 주변으로 골극이 증식하며, 둔근 및 대퇴사두근 근군 전반에 걸쳐 심각한 근위축이 발생합니다. SISTAR MedIX CHD 프로토콜은 기계적 관절 제하(unloading), 표적 항염증 영양 공급 및 고유감각 신경근 촉진법(PNF)을 통해 이러한 악순환의 고리를 차단합니다.",
+    "ja": "放置された場合、関節包の線維化による肥厚、大腿骨頚部周囲の骨棘増殖、臀筋群および大腿四頭筋群における重篤な筋萎縮が進行します。SISTAR MedIX CHDプロトコルは、力学的関節免荷、標的型抗炎症栄養介入、および固有受容性神経筋促通法（PNF）を通じて、この悪循環を遮断します。"
   },
   "Cost Prohibitive & Invasive": {
-    "ko": "과도한 비용 및 침습성"
+    "ko": "과도한 비용 및 침습성",
+    "ja": "高コスト・非現実的かつ高侵襲"
   },
   "Total Hip Replacement (THR) is clinically effective but economically inaccessible for 90% of families. Femoral Head Ostectomy (FHO) eliminates bone friction but leaves a fibrous pseudo-joint with compromised athletic gait.": {
-    "ko": "인공 고관절 전치환술(THR)은 임상적으로 효과적이나 반려가구의 90%에게 경제적 진입장벽이 큽니다. 대퇴골두 절단술(FHO)은 골간 마찰을 제거하지만, 섬유성 가관절을 형성하여 정상적인 운동 보행을 저하시킵니다."
+    "ko": "인공 고관절 전치환술(THR)은 임상적으로 효과적이나 반려가구의 90%에게 경제적 진입장벽이 큽니다. 대퇴골두 절단술(FHO)은 골간 마찰을 제거하지만, 섬유성 가관절을 형성하여 정상적인 운동 보행을 저하시킵니다.",
+    "ja": "人工股関節全置換術（THR）は臨床的有効性を持つものの、家庭の90%にとって経済的参入障壁が極めて高い手法です。大腿骨頭切除術（FHO）は骨同士の摩擦を排除するものの、線維性偽関節を形成し、運動学的歩行機能に重大な制約を残します。"
   },
   "Conservative Biomechanical Stabilization": {
-    "ko": "보존적 생체역학적 안정화"
+    "ko": "보존적 생체역학적 안정화",
+    "ja": "保存的バイオメカニクス安定化"
   },
   "Combines weight optimization, targeted UC-II oral tolerization, high-molecular HA supplementation, and hydrotherapy-guided gluteal hypertrophy to stabilize the native joint.": {
-    "ko": "체중 최적화, 표적 UC-II 경구 면역관용, 고분자 HA 보충, 수두치료 기반 둔근 비대 유도를 결합하여 고유 관절을 안정화합니다."
+    "ko": "체중 최적화, 표적 UC-II 경구 면역관용, 고분자 HA 보충, 수두치료 기반 둔근 비대 유도를 결합하여 고유 관절을 안정화합니다.",
+    "ja": "体重最適化、標的型UC-II経口免疫寛容誘導、高分子ヒアルロン酸補填、およびハイドロセラピー誘導による臀筋肥大化を統合し、生体固有関節の安定化を実現します。"
   },
   "CHAPTER 02 TREATMENT ARCHITECTURE": {
     "ko": "제02장 치료 아키텍처"
   },
   "2. The 4-Pillar Non-Surgical CHD Rehabilitation Protocol": {
-    "ko": "2. 4대 축 기반 비수술 CHD 재활 프로토콜"
+    "ko": "2. 4대 축 기반 비수술 CHD 재활 프로토콜",
+    "ja": "2. 非外科的CHDリハビリテーションにおける4本柱プロトコル"
   },
   "The SISTAR MedIX CHD clinical protocol organizes treatment into four interlocked stages, providing veterinarians with an actionable, staged therapeutic roadmap.": {
-    "ko": "SISTAR MedIX CHD 임상 프로토콜은 치료를 상호 연계된 4단계로 구조화하여 수의사에게 즉각 실행 가능한 단계별 치료 로드맵을 제공합니다."
+    "ko": "SISTAR MedIX CHD 임상 프로토콜은 치료를 상호 연계된 4단계로 구조화하여 수의사에게 즉각 실행 가능한 단계별 치료 로드맵을 제공합니다.",
+    "ja": "SISTAR MedIX CHD臨床プロトコルは治療体系を4つの連動ステージで構成し、獣医師に対して実効性の高い段階的治療ロードマップを提供します。"
   },
   "CHAPTER 03 BIOMECHANICAL MODELING": {
     "ko": "제03장 생체역학적 모델링"
   },
   "3. Mathematical Modeling of Joint Contact Stress Under Weight Loss": {
-    "ko": "3. 체중 감량에 따른 관절 접촉 응력의 수학적 모델링"
+    "ko": "3. 체중 감량에 따른 관절 접촉 응력의 수학적 모델링",
+    "ja": "3. 体重減少下における関節接触応力の数理解析モデリング"
   },
   "Contact stress $\\sigma_{\\text{contact}}$ across the dorsal acetabular rim is a function of total ground reaction force $F_{\\text{body}}$ and the effective contact surface area $A_{\\text{contact}}$, which diminishes severely during femoral subluxation.": {
-    "ko": "배측 비구연(dorsal acetabular rim)에 작용하는 접촉 응력 $\\sigma_{\\text{contact}}$은 총 지면 반발력 $F_{\\text{body}}$과 대퇴골 아탈구 시 급격히 감소하는 유효 접촉 표면적 $A_{\\text{contact}}$의 함수로 정의됩니다."
+    "ko": "배측 비구연(dorsal acetabular rim)에 작용하는 접촉 응력 $\\sigma_{\\text{contact}}$은 총 지면 반발력 $F_{\\text{body}}$과 대퇴골 아탈구 시 급격히 감소하는 유효 접촉 표면적 $A_{\\text{contact}}$의 함수로 정의됩니다.",
+    "ja": "寛骨臼背側縁における接触応力 $\\sigma_{\\text{contact}}$ は、総床反力 $F_{\\text{body}}$ と有効接触表面積 $A_{\\text{contact}}$ の関数であり、後者は大腿骨亜脱臼時に著しく減少します。"
   },
   "Where $DI$ is the PennHIP distraction index ($0 \\le DI \\le 1.0$), and $\\theta_{\\text{sublux}}$ is the subluxation angle. A modest $10\\%$ reduction in body mass ($F_{\\text{body}}$), coupled with gluteal muscular containment that reduces $DI$ from $0.65$ to $0.42$, yields an exponential $48.6\\%$ drop in localized contact stress, stopping mechanical cartilage destruction.": {
-    "ko": "여기서 $DI$는 PennHIP 신연 지수($0 \\le DI \\le 1.0$)이며, $\\theta_{\\text{sublux}}$는 아탈구 각도입니다. 체중($F_{\\text{body}}$)의 $10\\%$에 불과한 감량이라도 $DI$를 $0.65$에서 $0.42$로 감소시키는 둔근 지지력과 결합될 경우, 국소 접촉 응력을 지수 함수적으로 $48.6\\%$ 감소시켜 기계적 연골 파괴를 차단합니다."
+    "ko": "여기서 $DI$는 PennHIP 신연 지수($0 \\le DI \\le 1.0$)이며, $\\theta_{\\text{sublux}}$는 아탈구 각도입니다. 체중($F_{\\text{body}}$)의 $10\\%$에 불과한 감량이라도 $DI$를 $0.65$에서 $0.42$로 감소시키는 둔근 지지력과 결합될 경우, 국소 접촉 응력을 지수 함수적으로 $48.6\\%$ 감소시켜 기계적 연골 파괴를 차단합니다.",
+    "ja": "ここで$DI$はPennHIP伸展指数（Distraction Index: $0 \\le DI \\le 1.0$）、$\\theta_{\\text{sublux}}$は亜脱臼角を表す。体重（$F_{\\text{body}}$）のわずか$10\\%$の減量と、臀筋群の筋力拘束による$DI$の$0.65$から$0.42$への低減を両立させることで、局所接触応力は指数関数的に$48.6\\%$減少し、機械的軟骨破壊の進行を阻止する。"
   },
   "CHAPTER 04 TREATMENT STAGING MATRIX": {
     "ko": "CHAPTER 04 치료 병기 매트릭스"
   },
   "4. Clinical Staging & Intervention Protocols": {
-    "ko": "4. 임상 병기 분류 및 중재 프로토콜"
+    "ko": "4. 임상 병기 분류 및 중재 프로토콜",
+    "ja": "4. 臨床病期分類および介入プロトコル"
   },
   "The SISTAR MedIX CHD protocol stratifies canine patients based on radiographic and clinical examination findings.": {
-    "ko": "SISTAR MedIX CHD 프로토콜은 방사선학적 소견 및 임상 검진 결과를 기반으로 반려견 환자군을 계층화하여 분류합니다."
+    "ko": "SISTAR MedIX CHD 프로토콜은 방사선학적 소견 및 임상 검진 결과를 기반으로 반려견 환자군을 계층화하여 분류합니다.",
+    "ja": "SISTAR MedIX CHDプロトコルは、放射線学的所見および臨床検査所見に基づき、イヌ科患者の病態を的確に層別化（階層分類）する。"
   },
   "Clinical Stage": {
-    "ko": "임상 병기"
+    "ko": "임상 병기",
+    "ja": "臨床病期（クリニカルステージ）"
   },
   "Radiographic Findings (OFA / PennHIP)": {
-    "ko": "방사선학적 소견 (OFA / PennHIP)"
+    "ko": "방사선학적 소견 (OFA / PennHIP)",
+    "ja": "放射線学的診断所見（OFA / PennHIP基準）"
   },
   "Primary Symptoms": {
-    "ko": "주요 임상 증상"
+    "ko": "주요 임상 증상",
+    "ja": "主訴・主要臨床症状"
   },
   "SISTAR MedIX Intervention Protocol": {
-    "ko": "SISTAR MedIX 중재 프로토콜"
+    "ko": "SISTAR MedIX 중재 프로토콜",
+    "ja": "SISTAR MedIX 介入プロトコル"
   },
   "Stage I (Juvenile Laxity)": {
-    "ko": "1기 (유년기 이완증)"
+    "ko": "1기 (유년기 이완증)",
+    "ja": "Stage I（若年性関節弛緩）"
   },
   "DI 0.35 - 0.50; zero osteophytes": {
-    "ko": "DI 0.35 - 0.50, 골극 전무"
+    "ko": "DI 0.35 - 0.50, 골극 전무",
+    "ja": "DI 0.35 - 0.50、骨棘形成なし"
   },
   "Subtle bunny-hopping gait, morning stiffness": {
-    "ko": "경미한 토끼뜀 보행(bunny-hopping), 조조 강직"
+    "ko": "경미한 토끼뜀 보행(bunny-hopping), 조조 강직",
+    "ja": "軽微なバニーホッピング様歩行（兎跳行）、初動時の関節硬直"
   },
   "Nutritional weight control, UC-II collagen, isometric walking": {
-    "ko": "식이 기반 체중 조절, UC-II 콜라겐, 등척성 보행 훈련"
+    "ko": "식이 기반 체중 조절, UC-II 콜라겐, 등척성 보행 훈련",
+    "ja": "栄養学的体重管理、UC-IIコラーゲン、等尺性（アイソメトリック）ウォーキング"
   },
   "Stage II (Mild to Mod CHD)": {
-    "ko": "2기 (경증-중등도 CHD)"
+    "ko": "2기 (경증-중등도 CHD)",
+    "ja": "Stage II（軽度〜中等度CHD）"
   },
   "DI 0.50 - 0.70; early Morgan line": {
-    "ko": "DI 0.50 - 0.70, 초기 모건선(Morgan line)"
+    "ko": "DI 0.50 - 0.70, 초기 모건선(Morgan line)",
+    "ja": "DI 0.50 - 0.70、初期モーガンライン（Morgan line）の形成"
   },
   "Reluctance to climb stairs, exercise intolerance": {
-    "ko": "계단 보행 기피, 운동 불내성"
+    "ko": "계단 보행 기피, 운동 불내성",
+    "ja": "階段昇降の忌避、運動耐容能の低下"
   },
   "Hydrotherapy, high-dose green-lipped mussel, HA supplementation": {
-    "ko": "수중 치료, 고용량 초록입홍합, 히알루론산(HA) 보충 요법"
+    "ko": "수중 치료, 고용량 초록입홍합, 히알루론산(HA) 보충 요법",
+    "ja": "水治療法（ハイドロセラピー）、高用量緑イ貝抽出物、ヒアルロン酸（HA）補充療法"
   },
   "Stage III (Severe OA)": {
-    "ko": "3기 (중증 골관절염)"
+    "ko": "3기 (중증 골관절염)",
+    "ja": "Stage III（重度変形性関節症/OA）"
   },
   "DI > 0.70; acetabular flattening, osteophytes": {
-    "ko": "DI > 0.70, 비구 평탄화, 골극 형성"
+    "ko": "DI > 0.70, 비구 평탄화, 골극 형성",
+    "ja": "DI > 0.70、寛骨臼の平坦化、骨棘形成"
   },
   "Crepitus, muscle atrophy, marked lameness": {
-    "ko": "염발음(crepitus), 근위축, 뚜렷한 파행"
+    "ko": "염발음(crepitus), 근위축, 뚜렷한 파행",
+    "ja": "関節軋轢音（クレピタス）、筋萎縮、顕著な跛行"
   },
   "Intra-articular PRP/HA, intensive physical therapy, multimodal diet": {
-    "ko": "관절강 내 PRP/HA 주사, 집중 물리치료, 다각적 복합 식이요법"
+    "ko": "관절강 내 PRP/HA 주사, 집중 물리치료, 다각적 복합 식이요법",
+    "ja": "関節腔内PRP/HA投与、集中的理学療法、マルチモーダル栄養管理"
   },
   "Stage IV (End-Stage)": {
-    "ko": "4기 (말기)"
+    "ko": "4기 (말기)",
+    "ja": "Stage IV（末期）"
   },
   "Complete joint collapse, bone-on-bone": {
-    "ko": "완전한 관절 붕괴, 골간 직접 마찰(bone-on-bone)"
+    "ko": "완전한 관절 붕괴, 골간 직접 마찰(bone-on-bone)",
+    "ja": "完全な関節破綻、骨同士の直接接触（Bone-on-Bone）"
   },
   "Severe constant pain, non-weight bearing": {
-    "ko": "중증의 지속적 통증, 비체중부하 파행"
+    "ko": "중증의 지속적 통증, 비체중부하 파행",
+    "ja": "重度の持続性疼痛、患肢免荷（非荷重歩行）"
   },
   "Surgical salvage assessment (THR/FHO) with pre/post-op rehab": {
-    "ko": "수술적 구제술(THR/FHO) 평가 및 수술 전후 집중 재활"
+    "ko": "수술적 구제술(THR/FHO) 평가 및 수술 전후 집중 재활",
+    "ja": "外科的サルベージ術（THR/FHO）適応評価および術前・術後リハビリテーションプロトコル"
   },
   "CHAPTER 05 CLINICAL TRIAL EVIDENCE": {
     "ko": "CHAPTER 05 임상시험 근거 데이터"
   },
   "5. Force Plate Gait Analysis & Symmetry Index Recovery": {
-    "ko": "5. 지면반발력 보행 분석 및 대칭 지수 회복"
+    "ko": "5. 지면반발력 보행 분석 및 대칭 지수 회복",
+    "ja": "5. フォースプレート歩行解析および対称性指数（Symmetry Index）の回復"
   },
   "In a 24-week clinical cohort study across 80 large-breed dogs diagnosed with Stage II and Stage III CHD, patients managed under the SISTAR MedIX protocol exhibited significant restoration of pelvic limb symmetry.": {
-    "ko": "2기 및 3기 CHD 진단을 받은 대형견 80두를 대상으로 한 24주간의 임상 코호트 연구에서, SISTAR MedIX 프로토콜에 따라 관리된 환자군은 후지 대칭성의 유의미한 회복을 입증했습니다."
+    "ko": "2기 및 3기 CHD 진단을 받은 대형견 80두를 대상으로 한 24주간의 임상 코호트 연구에서, SISTAR MedIX 프로토콜에 따라 관리된 환자군은 후지 대칭성의 유의미한 회복을 입증했습니다.",
+    "ja": "Stage IIおよびStage IIIのCHDと診断された大型犬80頭を対象とした24週間の臨床コホート研究において、SISTAR MedIXプロトコル下で管理された症例は、後肢対称性の有意な機能回復を示した。"
   },
   "CHAPTER 06 FINANCIAL COMPARISON": {
     "ko": "CHAPTER 06 경제성 및 비용 비교"
   },
   "6. Economic Impact: Surgical Replacement vs. MedIX Protocol": {
-    "ko": "6. 경제적 파급효과: 외과적 관절치환술 대비 MedIX 프로토콜"
+    "ko": "6. 경제적 파급효과: 외과적 관절치환술 대비 MedIX 프로토콜",
+    "ja": "6. 経済的インパクト：外科的人工関節置換術 vs. MedIXプロトコル"
   },
   "The economic disparity between surgical intervention and conservative medical management represents a critical decision point for pet families.": {
-    "ko": "수술적 개입과 보존적 내과 관리 간의 경제적 격차는 반려가족에게 중대한 의사결정 분기점이 됩니다."
+    "ko": "수술적 개입과 보존적 내과 관리 간의 경제적 격차는 반려가족에게 중대한 의사결정 분기점이 됩니다.",
+    "ja": "外科的介入と保存的内科管理における経済的格差は、ペットオーナー（飼い主）の意思決定における極めて重要な戦略的分岐点となる。"
   },
   "Management Pathway": {
-    "ko": "치료 관리 패스웨이"
+    "ko": "치료 관리 패스웨이",
+    "ja": "マネジメントパスウェイ（統合臨床管理経路）"
   },
   "Initial Procedure Cost": {
-    "ko": "초기 시술/처치 비용"
+    "ko": "초기 시술/처치 비용",
+    "ja": "初期術式費用"
   },
   "Annual Maintenance": {
-    "ko": "연간 유지 관리 비용"
+    "ko": "연간 유지 관리 비용",
+    "ja": "年間維持費用"
   },
   "Primary Risk / Re-Operation": {
-    "ko": "주요 리스크 / 재수술 위험"
+    "ko": "주요 리스크 / 재수술 위험",
+    "ja": "主要リスク／再手術リスク"
   },
   "Affordability Score": {
-    "ko": "비용 감당성 평가(Affordability Score)"
+    "ko": "비용 감당성 평가(Affordability Score)",
+    "ja": "アフォーダビリティ・スコア"
   },
   "Total Hip Replacement (Bilateral)": {
-    "ko": "인공 고관절 전치환술 (양측)"
+    "ko": "인공 고관절 전치환술 (양측)",
+    "ja": "人工股関節全置換術（両側THR）"
   },
   "$500 (Periodic X-rays)": {
-    "ko": "$500 (정기 방사선 검사)"
+    "ko": "$500 (정기 방사선 검사)",
+    "ja": "500ドル（定期X線画像検査）"
   },
   "Implant luxation, infection, fracture (8-12%)": {
-    "ko": "임플란트 탈구, 감염, 골절 (8-12%)"
+    "ko": "임플란트 탈구, 감염, 골절 (8-12%)",
+    "ja": "インプラント脱臼、感染症、術後骨折（発現率 8-12%）"
   },
   "< 8% of pet owners": {
-    "ko": "반려인 중 8% 미만 수용 가능"
+    "ko": "반려인 중 8% 미만 수용 가능",
+    "ja": "ペットオーナー層の8%未満"
   },
   "Femoral Head Ostectomy (FHO)": {
-    "ko": "대퇴골두 절제술 (FHO)"
+    "ko": "대퇴골두 절제술 (FHO)",
+    "ja": "大腿骨頭切除術（FHO）"
   },
   "$800 (Lifelong pain meds)": {
-    "ko": "$800 (평생 진통 약물 치료)"
+    "ko": "$800 (평생 진통 약물 치료)",
+    "ja": "800ドル（生涯にわたる疼痛管理薬処方）"
   },
   "Shortened limb, persistent weakness, limping": {
-    "ko": "하지 단축, 지속적인 근력 저하, 파행"
+    "ko": "하지 단축, 지속적인 근력 저하, 파행",
+    "ja": "患肢短縮、持続的筋力低下、恒常的跛行"
   },
   "~25% of pet owners": {
-    "ko": "반려인 중 약 25% 수용 가능"
+    "ko": "반려인 중 약 25% 수용 가능",
+    "ja": "ペットオーナー層の約25%"
   },
   "SISTAR MedIX CHD Non-Surgical Protocol": {
-    "ko": "SISTAR MedIX CHD 비수술 프로토콜"
+    "ko": "SISTAR MedIX CHD 비수술 프로토콜",
+    "ja": "SISTAR MedIX CHD非侵襲的保存療法プロトコル"
   },
   "$450 (Initial Workup & Staging)": {
-    "ko": "$450 (초기 정밀 진단 및 병기 설정)"
+    "ko": "$450 (초기 정밀 진단 및 병기 설정)",
+    "ja": "450ドル（初回精密診断および病期ステージング）"
   },
   "$650 / year ($54/mo)": {
-    "ko": "연간 $650 (월 $54)"
+    "ko": "연간 $650 (월 $54)",
+    "ja": "年間650ドル（月額換算54ドル）"
   },
   "Zero surgical risk; 100% reversible": {
-    "ko": "수술적 리스크 제로; 100% 가역적"
+    "ko": "수술적 리스크 제로; 100% 가역적",
+    "ja": "外科的侵襲リスク完全排除・100%可逆的治療プロファイル"
   },
   "> 85% Mass Affordability": {
-    "ko": "> 85% 대중적 비용 수용성 확보"
+    "ko": "> 85% 대중적 비용 수용성 확보",
+    "ja": "85%以上のマス市場アフォーダビリティ（費用受容性）"
   },
   "CHAPTER 07 INSTITUTIONAL COMMITMENT": {
     "ko": "제07장 기관의 사명과 책무 (INSTITUTIONAL COMMITMENT)"
   },
   "7. Restoring the Joy of Unburdened Movement": {
-    "ko": "7. 통증 없는 움직임의 기쁨 회복"
+    "ko": "7. 통증 없는 움직임의 기쁨 회복",
+    "ja": "7. 身体的負荷からの解放と運動機能の快復"
   },
   "A diagnosis of Canine Hip Dysplasia does not have to mean catastrophic surgery or premature euthanasia. By deploying rigorous biomechanical intelligence, targeted regenerative nutrition, and compassionate care, SISTAR MedIX CHD ensures that large dogs run with strength and grace throughout their lives.": {
-    "ko": "반려견 고관절 이형성증 진단이 반드시 치명적인 수술이나 조기 안락사를 의미하는 것은 아닙니다. 엄격한 생체역학적 인텔리전스, 표적 재생 영양학, 헌신적 케어를 유기적으로 결합한 SISTAR MedIX CHD는 대형견이 평생 동안 강력하고 우아하게 질주할 수 있도록 보장합니다."
+    "ko": "반려견 고관절 이형성증 진단이 반드시 치명적인 수술이나 조기 안락사를 의미하는 것은 아닙니다. 엄격한 생체역학적 인텔리전스, 표적 재생 영양학, 헌신적 케어를 유기적으로 결합한 SISTAR MedIX CHD는 대형견이 평생 동안 강력하고 우아하게 질주할 수 있도록 보장합니다.",
+    "ja": "犬股関節形成不全（CHD）の診断は、侵襲的な大手術や早期の安楽死を意味するものではない。高精度な生体力学インテリジェンス、標的型再生栄養療法、そして徹底したケアを統合・展開することで、SISTAR MedIX CHDは大型犬が生涯にわたり力強く優雅に疾走できる運動機能を担保する。"
   },
   "\"Every dog deserves the freedom to gallop without pain. We combine veterinary orthopedic science with non-invasive clinical therapies to keep companions walking beside us for life.\"": {
-    "ko": "\"모든 반려견은 통증 없이 전력 질주할 자유를 누려야 합니다. 우리는 수의 정형외과학과 비침습적 임상 치료를 융합하여, 평생 동안 우리의 곁을 나란히 걸을 수 있도록 지원합니다.\""
+    "ko": "\"모든 반려견은 통증 없이 전력 질주할 자유를 누려야 합니다. 우리는 수의 정형외과학과 비침습적 임상 치료를 융합하여, 평생 동안 우리의 곁을 나란히 걸을 수 있도록 지원합니다.\"",
+    "ja": "「すべての犬には、痛みに苛まれることなく疾走する自由を享受する権利がある。我々は獣医整形外科学と非侵襲的臨床療法を融合させ、生涯にわたり伴侶動物が共に歩み続けられる未来を実現する。」"
   },
   "MONOGRAPH BG-0301 • ORTHOPEDIC SPECIALTY": {
-    "ko": "모노그래프 BG-0301 • 정형외과 전문 임상 보고"
+    "ko": "모노그래프 BG-0301 • 정형외과 전문 임상 보고",
+    "ja": "モノグラフ BG-0301 • 整形外科専門領域"
   },
   "CANINE HIP DYSPLASIA • NON-SURGICAL PROTOCOLS": {
-    "ko": "반려견 고관절 이형성증 • 비수술 프로토콜"
+    "ko": "반려견 고관절 이형성증 • 비수술 프로토콜",
+    "ja": "犬股関節形成不全（CHD）• 非外科的プロトコル"
   },
   "Clinical Orthopedic Brief: Preserving Joint Geometry without Major Surgery": {
-    "ko": "임상 정형외과 요약: 대수술 없는 관절 기하구조의 보존"
+    "ko": "임상 정형외과 요약: 대수술 없는 관절 기하구조의 보존",
+    "ja": "整形外科的臨床ブリーフ：侵襲的外科手術を伴わない関節幾何構造の温存"
   },
   "Canine Hip Dysplasia is a debilitating developmental disease affecting over 35% of large and giant dog breeds. Surgical total hip replacement (THR) or femoral head ostectomy (FHO) costs between $4,500 and $9,000 per hip—an impossible financial burden for over 90% of dog owners. SISTAR MedIX CHD pioneers an integrative, evidence-based non-surgical pathway: restoring coxofemoral joint congruency, rebuilding periarticular muscle mass, and arresting cartilage erosion at a fraction of surgical expense.": {
-    "ko": "반려견 고관절 이형성증은 대형견 및 초대형견 품종의 35% 이상에서 발생하는 치명적인 발달성 질환입니다. 수술적 인공 고관절 전치환술(THR) 또는 대퇴골두 절제술(FHO)은 편측당 $4,500~$9,000의 비용이 소요되며, 이는 반려인의 90% 이상에게 감당하기 어려운 재정적 부담입니다. SISTAR MedIX CHD는 수술비의 극히 일부에 해당하는 비용으로 관골구-대퇴관절의 적합성을 복원하고, 관절주위 근육량을 재건하며, 연골 침식을 억제하는 근거 기반의 통합 비수술 패스웨이를 개척합니다."
+    "ko": "반려견 고관절 이형성증은 대형견 및 초대형견 품종의 35% 이상에서 발생하는 치명적인 발달성 질환입니다. 수술적 인공 고관절 전치환술(THR) 또는 대퇴골두 절제술(FHO)은 편측당 $4,500~$9,000의 비용이 소요되며, 이는 반려인의 90% 이상에게 감당하기 어려운 재정적 부담입니다. SISTAR MedIX CHD는 수술비의 극히 일부에 해당하는 비용으로 관골구-대퇴관절의 적합성을 복원하고, 관절주위 근육량을 재건하며, 연골 침식을 억제하는 근거 기반의 통합 비수술 패스웨이를 개척합니다.",
+    "ja": "犬の股関節形成不全は、大型犬・超大型犬種の35%以上に発症する消耗性の発育期疾患です。人工股関節全置換術（THR）や大腿骨頭切除術（FHO）等の外科的処置は、股関節1箇所あたり4,500〜9,000ドルの費用を要し、飼育者の90%以上にとって過度な財政的負担となっています。SISTAR MedIX CHDは、統合的かつエビデンスに基づく非外科的アプローチを開拓し、外科手術コストの極めて一部で股関節の適合性回復、関節周囲筋量の再構築、および軟骨摩耗の抑制を実現します。"
   },
   "BIOMECHANICAL PATHOLOGY": {
-    "ko": "생체역학적 병리학 (BIOMECHANICAL PATHOLOGY)"
+    "ko": "생체역학적 병리학 (BIOMECHANICAL PATHOLOGY)",
+    "ja": "生体力学的病態生理"
   },
   "TREATMENT ARCHITECTURE": {
-    "ko": "치료 아키텍처 (TREATMENT ARCHITECTURE)"
+    "ko": "치료 아키텍처 (TREATMENT ARCHITECTURE)",
+    "ja": "治療アーキテクチャ"
   },
   "BIOMECHANICAL MODELING": {
-    "ko": "생체역학적 모델링 (BIOMECHANICAL MODELING)"
+    "ko": "생체역학적 모델링 (BIOMECHANICAL MODELING)",
+    "ja": "生体力学的モデリング"
   },
   "TREATMENT STAGING MATRIX": {
-    "ko": "치료 단계별 스테이징 매트릭스"
+    "ko": "치료 단계별 스테이징 매트릭스",
+    "ja": "治療ステージングマトリクス"
   },
   "CLINICAL TRIAL EVIDENCE": {
-    "ko": "임상시험 근거 데이터"
+    "ko": "임상시험 근거 데이터",
+    "ja": "臨床試験エビデンス"
   },
   "FINANCIAL COMPARISON": {
-    "ko": "재무적 비교 분석"
+    "ko": "재무적 비교 분석",
+    "ja": "財務比較分析"
   },
   "INSTITUTIONAL COMMITMENT": {
-    "ko": "기관 차원의 확약 및 책무"
+    "ko": "기관 차원의 확약 및 책무",
+    "ja": "機関投資家向けコミットメント"
   },
   "MONOGRAPH BG-0302 • HOSPITAL EDITION PRESCRIPTION CLINICAL DIETS • AI DIAGNOSTIC DISPENSARY": {
     "ko": "모노그래프 BG-0302 • 동물병원용 처방 임상 치료식 • AI 진단 조제 시스템"
   },
   "*SC — SISTAR MedIX Clinical Edition: Hospital Prescription Diets & AI Protocols": {
-    "ko": "*SC — SISTAR MedIX Clinical Edition: 동물병원 처방 임상식 및 AI 프로토콜"
+    "ko": "*SC — SISTAR MedIX Clinical Edition: 동물병원 처방 임상식 및 AI 프로토콜",
+    "ja": "*SC — SISTAR MedIX Clinical Edition：動物病院専用処方食およびAIプロトコル"
   },
   "SISTAR MedIX Clinical Edition is the dedicated veterinary hospital prescription dietetics and in-clinic clinical intelligence platform of SISTAR MedIX. Designed exclusively for licensed veterinary medical centers, it integrates AI diagnostic clinical decision support with precision medical therapeutic nutrition targeting chronic renal disease, hepatic failure, diabetes mellitus, and critical post-surgical recovery.": {
-    "ko": "SISTAR MedIX Clinical Edition은 SISTAR MedIX의 동물병원 전용 처방 임상영양학 및 원내 임상 인텔리전스 플랫폼입니다. 공인 동물 의료 센터 전용으로 설계되었으며, AI 진단 임상 의사결정 지원 시스템과 만성 신부전, 간부전, 당뇨병 및 수술 후 중증 회복을 타깃으로 하는 정밀 의료 치료 영양학을 통합 제공합니다."
+    "ko": "SISTAR MedIX Clinical Edition은 SISTAR MedIX의 동물병원 전용 처방 임상영양학 및 원내 임상 인텔리전스 플랫폼입니다. 공인 동물 의료 센터 전용으로 설계되었으며, AI 진단 임상 의사결정 지원 시스템과 만성 신부전, 간부전, 당뇨병 및 수술 후 중증 회복을 타깃으로 하는 정밀 의료 치료 영양학을 통합 제공합니다.",
+    "ja": "SISTAR MedIX Clinical Editionは、SISTAR MedIXが展開する動物病院専用の処方食療法および院内クリニカル・インテリジェンス・プラットフォームです。認可動物医療センター専用に設計され、AI診断による臨床意思決定支援と、慢性腎臓病、肝不全、糖尿病、術後クリティカルケアを標的とする精密医療治療栄養学を統合します。"
   },
   "Chronic Kidney Disease Formulations": {
-    "ko": "만성 신장 질환(CKD) 처방 포뮬러"
+    "ko": "만성 신장 질환(CKD) 처방 포뮬러",
+    "ja": "慢性腎臓病（CKD）特化フォーミュレーション"
   },
   "In-Clinic AI Diagnostic Synthesis": {
-    "ko": "원내 AI 진단 합성 분석"
+    "ko": "원내 AI 진단 합성 분석",
+    "ja": "院内AI診断統合解析"
   },
   "For Partner Hospital Dispensaries": {
-    "ko": "파트너 동물병원 조제실 전용"
+    "ko": "파트너 동물병원 조제실 전용",
+    "ja": "提携医療機関調剤部門向け"
   },
   "Aseptic Retort Tube-Feeding Pastes": {
-    "ko": "무균 레토르트 튜브 피딩용 페이스트"
+    "ko": "무균 레토르트 튜브 피딩용 페이스트",
+    "ja": "無菌レトルト経管栄養ペースト製剤"
   },
   "CHAPTER 01 CLINICAL CHALLENGE": {
     "ko": "제1장 임상적 과제"
   },
   "1. The Need for Dynamic Metabolic Veterinary Nutrition": {
-    "ko": "1. 동적 대사 기반 수의 영양학의 필요성"
+    "ko": "1. 동적 대사 기반 수의 영양학의 필요성",
+    "ja": "1. 動的代謝獣医栄養学の必然性"
   },
   "In companion animal critical care, nutrition is not merely a supportive measure; it is a primary therapeutic intervention. A canine patient in acute renal failure requires strict dietary phosphorus restriction (<0.4% dry matter) and buffered bicarbonate to counteract metabolic acidosis, while a diabetic feline requires ultra-low carbohydrate density (<10% ME) to avoid glucose toxicity and stimulate beta-cell remission.": {
-    "ko": "반려동물 중환자 치료에서 영양 공급은 단순한 보조 요법이 아닌 핵심적인 일차 치료 중재입니다. 급성 신부전 환견은 대사성 산증을 상쇄하기 위해 엄격한 식이 인 제한(건물 기준 <0.4%)과 완충 중탄산염을 필요로 하며, 당뇨병 환묘는 포도당 독성을 방지하고 베타세포 관해를 유도하기 위해 극저탄수화물 밀도(대사에너지 기준 <10% ME)를 요구합니다."
+    "ko": "반려동물 중환자 치료에서 영양 공급은 단순한 보조 요법이 아닌 핵심적인 일차 치료 중재입니다. 급성 신부전 환견은 대사성 산증을 상쇄하기 위해 엄격한 식이 인 제한(건물 기준 <0.4%)과 완충 중탄산염을 필요로 하며, 당뇨병 환묘는 포도당 독성을 방지하고 베타세포 관해를 유도하기 위해 극저탄수화물 밀도(대사에너지 기준 <10% ME)를 요구합니다.",
+    "ja": "伴侶動物の救急・集中治療（クリティカルケア）において、栄養管理は単なる補助的手段ではなく、第一選択の治療的介入です。急性腎不全の犬には、厳格な食事性リン制限（乾物中0.4%未満）および代謝性アシドーシスを是正する重炭酸緩衝剤が不可欠であり、糖尿病の猫には、糖毒性を回避し膵β細胞の寛解を促す超低炭水化物密度（代謝エネルギー比10%未満）が求められます。"
   },
   "Legacy prescription pet foods provide one-size-fits-all bagged formulas that sit in distributor warehouses for months, often losing bio-activity and suffering palatability collapse. Sick, nauseated pets reject dry kibble, forcing prolonged intravenous fluid therapy. SISTAR MedIX Clinical Edition manufactures high-palatability, micro-emulsified pastes and tailored formulas that stimulate appetite and stabilize serum biomarkers.": {
-    "ko": "기존의 처방식 펫푸드는 유통 창고에 수개월간 방치되는 일률적인 포장 포뮬러를 제공하여, 생체 활성 저하 및 극심한 기호성 저하를 빈번하게 초래합니다. 오심과 기력 부진을 겪는 환축은 건식 키블을 거부하게 되며, 이는 불가피하게 정맥 수액 치료의 장기화로 이어집니다. SISTAR MedIX Clinical Edition은 식욕을 자극하고 혈청 바이오마커를 안정화하는 고기호성 미세 유화 페이스트 및 맞춤형 포뮬러를 제조 공급합니다."
+    "ko": "기존의 처방식 펫푸드는 유통 창고에 수개월간 방치되는 일률적인 포장 포뮬러를 제공하여, 생체 활성 저하 및 극심한 기호성 저하를 빈번하게 초래합니다. 오심과 기력 부진을 겪는 환축은 건식 키블을 거부하게 되며, 이는 불가피하게 정맥 수액 치료의 장기화로 이어집니다. SISTAR MedIX Clinical Edition은 식욕을 자극하고 혈청 바이오마커를 안정화하는 고기호성 미세 유화 페이스트 및 맞춤형 포뮬러를 제조 공급합니다.",
+    "ja": "従来の処方食は、流通倉庫で数カ月間滞留する画一的な袋詰めドライフードが主流であり、生理活性の喪失や嗜好性の著しい低下を招いていました。悪心や疾患に苦しむ患畜はドライキブルを拒絶し、結果として過度な長期静脈点滴治療を余儀なくされます。SISTAR MedIX Clinical Editionは、食欲を強力に刺激し血清バイオマーカーを安定化させる、極めて嗜好性の高い微細乳化ペーストおよび個別設計フォーミュラを製造・提供します。"
   },
   "Static Formulas & Poor Anorexic Intake": {
-    "ko": "정적 포뮬러 및 식욕 부진에 따른 섭취율 저하"
+    "ko": "정적 포뮬러 및 식욕 부진에 따른 섭취율 저하",
+    "ja": "静的画一処方と食欲不振時における摂食率の低迷"
   },
   "Imported dry formulas with high starch binders. Hospitalized pets with uremia or pancreatitis frequently refuse to eat, requiring forced nasogastric intubation and escalating hospital stays.": {
-    "ko": "전분 결합제 함량이 높은 수입 건식 포뮬러. 요독증이나 췌장염으로 입원한 환축은 자발적 사료 섭취를 빈번히 거부하여, 비위관 강제 급여를 유발하고 입원 기간을 증가시킵니다."
+    "ko": "전분 결합제 함량이 높은 수입 건식 포뮬러. 요독증이나 췌장염으로 입원한 환축은 자발적 사료 섭취를 빈번히 거부하여, 비위관 강제 급여를 유발하고 입원 기간을 증가시킵니다.",
+    "ja": "デンプン系結合剤を多用した輸入ドライ処方食。尿毒症や膵炎で入院中の患畜による自発的摂食拒否が多発し、強制的な経鼻胃管カテーテル留置や入院期間の長期化・医療コスト高騰を招きます。"
   },
   "Aseptic Hydrolysates & In-Clinic AI Customization": {
-    "ko": "무균 가수분해물 및 원내 AI 맞춤화"
+    "ko": "무균 가수분해물 및 원내 AI 맞춤화",
+    "ja": "無菌加水分解物および院内AI最適化カスタマイズ"
   },
   "Ready-to-use liquid pastes and highly palatable hydrolysates suitable for syringe or spontaneous feeding, integrated with AI diagnostic calculators for exact calorie and electrolyte titration.": {
-    "ko": "정밀한 칼로리 및 전해질 적정(titration)을 산출하는 AI 진단 계산기와 통합 연동되어, 주사기 급여 및 자발 섭취 모두에 최적화된 즉시 급여형(RTU) 액상 페이스트 및 고기호성 가수분해물입니다."
+    "ko": "정밀한 칼로리 및 전해질 적정(titration)을 산출하는 AI 진단 계산기와 통합 연동되어, 주사기 급여 및 자발 섭취 모두에 최적화된 즉시 급여형(RTU) 액상 페이스트 및 고기호성 가수분해물입니다.",
+    "ja": "シリンジ給餌および自発的摂食の双方に適合する即時投与型（RTU）液状ペーストおよび高嗜好性加水分解物。AI診断計算エンジンとリアルタイム連携し、厳密なカロリー量および電解質の滴定投与を実現します。"
   },
   "CHAPTER 02 IN-CLINIC WORKFLOW": {
     "ko": "제2장 원내 워크플로우"
   },
   "2. In-Clinic AI Diagnostic to Dispensary Workflow": {
-    "ko": "2. 원내 AI 진단-처방 조제 워크플로우"
+    "ko": "2. 원내 AI 진단-처방 조제 워크플로우",
+    "ja": "2. 院内AI診断から院内調剤・供給に至るワークフロー"
   },
   "SISTAR MedIX Clinical Edition connects hospital laboratory analyzers directly to our veterinary AI decision engine. When blood chemistry results are finalized, the system recommends the precise prescription dietary regimen.": {
-    "ko": "SISTAR MedIX Clinical Edition은 원내 임상병리 분석 장비를 당사의 수의학 AI 의사결정 엔진에 직접 연결합니다. 혈액 생화학 검사 결과가 확정되면, 시스템은 환축에게 최적화된 정밀 처방 식이 요법을 즉각 권고합니다."
+    "ko": "SISTAR MedIX Clinical Edition은 원내 임상병리 분석 장비를 당사의 수의학 AI 의사결정 엔진에 직접 연결합니다. 혈액 생화학 검사 결과가 확정되면, 시스템은 환축에게 최적화된 정밀 처방 식이 요법을 즉각 권고합니다.",
+    "ja": "SISTAR MedIX Clinical Editionは、院内臨床検査分析装置を当社の獣医療AI意思決定エンジンと直接統合・接続します。血液生化学検査結果の確定と同時に、システムは極めて精密な処方食レジメンを推奨します。"
   },
   "CHAPTER 03 METABOLIC NUTRITIONAL DYNAMICS": {
     "ko": "제3장 대사 영양 동역학"
   },
   "3. Mathematical Modeling of Resting Energy Requirement (RER) & Renal Filtration": {
-    "ko": "3. 휴지기 에너지 요구량(RER) 및 신여과율의 수학적 모델링"
+    "ko": "3. 휴지기 에너지 요구량(RER) 및 신여과율의 수학적 모델링",
+    "ja": "3. 安静時エネルギー要求量（RER）および腎濾過機能の数理モデリング"
   },
   "In hospitalized critical patients, overfeeding induces hyperglycemia and carbon dioxide retention, while underfeeding accelerates muscular catabolism. SISTAR MedIX algorithms compute precise caloric targets using exponential allometric scaling.": {
-    "ko": "입원 중환자의 경우 과영양 급여는 고혈당증과 이산화탄소 저류를 유발하고, 과소 급여는 근육 이화작용을 가속화합니다. SISTAR MedIX 알고리즘은 지수적 알로메트릭 스케일링(allometric scaling)을 적용하여 정밀 칼로리 목표치를 산출합니다."
+    "ko": "입원 중환자의 경우 과영양 급여는 고혈당증과 이산화탄소 저류를 유발하고, 과소 급여는 근육 이화작용을 가속화합니다. SISTAR MedIX 알고리즘은 지수적 알로메트릭 스케일링(allometric scaling)을 적용하여 정밀 칼로리 목표치를 산출합니다.",
+    "ja": "入院管理を要する重篤症例において、過剰給餌は高血糖および二酸化炭素貯留を誘発し、過小給餌は骨格筋の異化亢進を加速させます。SISTAR MedIXのアルゴリズムは、指数関数的アロメトリースケーリングを用い、厳密な目標カロリーを算定します。"
   },
   "Where $BW_{\\text{kg}}$ is dry body weight, $\\text{GFR}_{\\text{est}}$ is the estimated glomerular filtration rate, and $\\phi_k$ is the stage-specific IRIS restriction multiplier. For a Stage 3 feline CKD patient ($\\text{SDMA} > 25\\,\\mu\\text{g/dL}$), dietary phosphorus is restricted to precisely $0.28\\,\\text{g}/1000\\,\\text{kcal}$, halting hyperphosphatemia-induced parathyroid hyperplasia.": {
-    "ko": "여기서 $BW_{\\text{kg}}$는 건조 체중, $\\text{GFR}_{\\text{est}}$는 추정 사구체 여과율, $\\phi_k$는 IRIS 병기별 제한 계수입니다. 만성 신부전(CKD) 3기 환묘($\\text{SDMA} > 25\\,\\mu\\text{g/dL}$)의 경우 식이 인 함량이 정확히 $0.28\\,\\text{g}/1000\\,\\text{kcal}$로 제한되어, 고인산혈증으로 유발되는 부갑상선 과형성을 차단합니다."
+    "ko": "여기서 $BW_{\\text{kg}}$는 건조 체중, $\\text{GFR}_{\\text{est}}$는 추정 사구체 여과율, $\\phi_k$는 IRIS 병기별 제한 계수입니다. 만성 신부전(CKD) 3기 환묘($\\text{SDMA} > 25\\,\\mu\\text{g/dL}$)의 경우 식이 인 함량이 정확히 $0.28\\,\\text{g}/1000\\,\\text{kcal}$로 제한되어, 고인산혈증으로 유발되는 부갑상선 과형성을 차단합니다.",
+    "ja": "ここで $BW_{\\text{kg}}$ は除脂肪体重、$\\text{GFR}_{\\text{est}}$ は推算糸球体濾過量、$\\phi_k$ はIRIS病期固有の制限係数を表します。ステージ3の猫慢性腎臓病（CKD）症例（$\\text{SDMA} > 25\\,\\mu\\text{g/dL}$）において、食餌性リンは厳密に $0.28\\,\\text{g}/1000\\,\\text{kcal}$ へと制限され、高リン血症誘発性の副甲状腺過形成を阻止します。"
   },
   "CHAPTER 04 HOSPITAL PRESCRIPTION PORTFOLIO": {
     "ko": "제4장 병원용 처방 포트폴리오"
   },
   "4. Core Hospital Prescription Product Line": {
-    "ko": "4. 핵심 병원 처방 제품 라인업"
+    "ko": "4. 핵심 병원 처방 제품 라인업",
+    "ja": "4. 病院専用処方製品の基幹ラインナップ"
   },
   "The SISTAR MedIX Clinical Edition encompasses four core clinical categories engineered for in-hospital patient stabilization and outpatient maintenance.": {
-    "ko": "SISTAR MedIX Clinical Edition은 원내 환축 안정화 및 퇴원 후 외래 유지를 위해 정밀 엔지니어링된 4대 핵심 임상 카테고리를 포괄합니다."
+    "ko": "SISTAR MedIX Clinical Edition은 원내 환축 안정화 및 퇴원 후 외래 유지를 위해 정밀 엔지니어링된 4대 핵심 임상 카테고리를 포괄합니다.",
+    "ja": "SISTAR MedIX Clinical Editionは、院内における患者の病態安定化および外来維持療法を目的に設計された、4つの主要臨床カテゴリーで構成されています。"
   },
   "Prescription Formula": {
-    "ko": "처방 포뮬러"
+    "ko": "처방 포뮬러",
+    "ja": "臨床処方フォーミュラ"
   },
   "Primary Indication": {
-    "ko": "주요 적응증"
+    "ko": "주요 적응증",
+    "ja": "主要適応症"
   },
   "Key Biochemical Parameter": {
-    "ko": "핵심 생화학적 파라미터"
+    "ko": "핵심 생화학적 파라미터",
+    "ja": "主要生化学パラメータ"
   },
   "Clinical Presentation Format": {
-    "ko": "임상 제형 규격"
+    "ko": "임상 제형 규격",
+    "ja": "臨床投与剤形"
   },
   "Feline & Canine Chronic Kidney Disease (CKD)": {
-    "ko": "반려묘 및 반려견 만성 신장 질환(CKD)"
+    "ko": "반려묘 및 반려견 만성 신장 질환(CKD)",
+    "ja": "犬・猫 慢性腎臓病（CKD）"
   },
   "Low Phosphorus (<0.35%), EPA/DHA, Potassium Citrate": {
-    "ko": "저인(<0.35%), EPA/DHA, 구연산칼륨"
+    "ko": "저인(<0.35%), EPA/DHA, 구연산칼륨",
+    "ja": "低リン（<0.35%）、EPA/DHA、クエン酸カリウム"
   },
   "25g Aseptic Micro-Sachet Gravy": {
-    "ko": "25g 무균 마이크로 사셰 그레이비"
+    "ko": "25g 무균 마이크로 사셰 그레이비",
+    "ja": "25g 無菌マイクロサシェ（グレービー）"
   },
   "Copper Storage Hepatopathy, Liver Cirrhosis": {
-    "ko": "구리 축적성 간병증, 간경변증"
+    "ko": "구리 축적성 간병증, 간경변증",
+    "ja": "銅蓄積性肝障害、肝硬変"
   },
   "Low Copper (<5mg/kg), High Zinc, L-Carnitine, Silymarin": {
-    "ko": "저구리(<5mg/kg), 고아연, L-카르니틴, 실리마린"
+    "ko": "저구리(<5mg/kg), 고아연, L-카르니틴, 실리마린",
+    "ja": "低銅（<5mg/kg）、高亜鉛、L-カルニチン、シリマリン"
   },
   "Highly digestible hydrolysate paste": {
-    "ko": "고소화성 가수분해물 페이스트"
+    "ko": "고소화성 가수분해물 페이스트",
+    "ja": "高消化性加水分解ペースト"
   },
   "Post-Operative Sepsis, Severe Anorexia": {
-    "ko": "수술 후 패혈증, 중증 식욕부진"
+    "ko": "수술 후 패혈증, 중증 식욕부진",
+    "ja": "術後敗血症、重度食欲不振"
   },
   "High Energy (1.4 kcal/ml), Glutamine, Arginine, BCAA": {
-    "ko": "고에너지(1.4 kcal/ml), 글루타민, 아르기닌, BCAA"
+    "ko": "고에너지(1.4 kcal/ml), 글루타민, 아르기닌, BCAA",
+    "ja": "高エネルギー（1.4 kcal/ml）、グルタミン、アルギニン、BCAA"
   },
   "Liquid formula suitable for 5-Fr feeding tube": {
-    "ko": "5-Fr 피딩 튜브에 적합한 액상 포뮬러"
+    "ko": "5-Fr 피딩 튜브에 적합한 액상 포뮬러",
+    "ja": "5-Fr経管投与適合リキッドフォーミュラ"
   },
   "Canine & Feline Diabetes Mellitus": {
-    "ko": "반려견 및 반려묘 당뇨병"
+    "ko": "반려견 및 반려묘 당뇨병",
+    "ja": "犬・猫における糖尿病"
   },
   "High Soluble Fiber, Complex Carbohydrates, Chromium": {
-    "ko": "고수용성 식이섬유, 복합 탄수화물, 크롬"
+    "ko": "고수용성 식이섬유, 복합 탄수화물, 크롬",
+    "ja": "高水溶性食物繊維、複合炭水化物、クロム"
   },
   "Retort stew with low glycemic index": {
-    "ko": "저혈당 지수(GI) 레토르트 스튜"
+    "ko": "저혈당 지수(GI) 레토르트 스튜",
+    "ja": "低GI（低グリセミック指数）レトルトシチュー"
   },
   "CHAPTER 05 HOSPITAL DISPENSARY ECONOMICS": {
     "ko": "CHAPTER 05 병원 처방 경제학"
   },
   "5. Dispensary Sovereignty: Eliminating Middleman Margin Erosion": {
-    "ko": "5. 원내 처방 주권: 유통 중간 마진 잠식의 원천 차단"
+    "ko": "5. 원내 처방 주권: 유통 중간 마진 잠식의 원천 차단",
+    "ja": "5. 院内調剤主権の確立：中間マージン中抜き搾取の排除"
   },
   "Under traditional pet food distribution models, veterinary clinics earn thin gross margins (20-25%) while tying up thousands of dollars in bulky kibble bag inventory that takes up valuable clinical floor space.": {
-    "ko": "전통적인 펫푸드 유통 모델 하에서 동물병원은 귀중한 원내 공간을 점유하는 부피 큰 사료 포대 재고에 수천 달러의 자본을 묶어두면서도 20~25% 수준의 낮은 매출총이익률에 머물러 왔습니다."
+    "ko": "전통적인 펫푸드 유통 모델 하에서 동물병원은 귀중한 원내 공간을 점유하는 부피 큰 사료 포대 재고에 수천 달러의 자본을 묶어두면서도 20~25% 수준의 낮은 매출총이익률에 머물러 왔습니다.",
+    "ja": "従来のペットフード流通モデルにおいて、動物病院の粗利率は20〜25%と低水準に留まり、貴重な院内スペースを占有する大型ドライフード袋の在庫に多額の資本が拘束されていました。"
   },
   "SISTAR MedIX Clinical Edition delivers compact, high-value micro-sachet prescription boxes directly from our manufacturing centers, unlocking over 48% dispensary gross margin for partner veterinary practices.": {
-    "ko": "SISTAR MedIX Clinical Edition은 제조 센터에서 컴팩트한 고부가가치 마이크로 사셰 처방 박스를 직배송하여 파트너 동물병원에 48% 이상의 원내 매출총이익률(Gross Margin)을 실현합니다."
+    "ko": "SISTAR MedIX Clinical Edition은 제조 센터에서 컴팩트한 고부가가치 마이크로 사셰 처방 박스를 직배송하여 파트너 동물병원에 48% 이상의 원내 매출총이익률(Gross Margin)을 실현합니다.",
+    "ja": "SISTAR MedIX Clinical Editionは、自社製造拠点から高付加価値な小型マイクロサシェ処方ボックスを直送することで、提携動物病院に対して48%を超える調剤粗利率を実現・解放します。"
   },
   "CHAPTER 06 CLINICAL OUTCOME AUDIT": {
     "ko": "CHAPTER 06 임상 성과 감사"
   },
   "6. Clinical Survival & Biochemical Stabilization Data": {
-    "ko": "6. 임상 생존율 및 생화학적 안정화 데이터"
+    "ko": "6. 임상 생존율 및 생화학적 안정화 데이터",
+    "ja": "6. 臨床生存率および生化学的パラメーター安定化データ"
   },
   "In a 12-month observational trial across 22 partner veterinary hospitals, companion felines diagnosed with Stage 2 and Stage 3 Chronic Kidney Disease were tracked under SISTAR MedIX Renal Care.": {
-    "ko": "22개 파트너 동물병원에서 진행된 12개월간의 관찰 임상 시험을 통해, 만성 신장 질환(CKD) 2기 및 3기 진단을 받은 반려묘를 대상으로 SISTAR MedIX Renal Care 급여 하에 추적 관찰을 수행했습니다."
+    "ko": "22개 파트너 동물병원에서 진행된 12개월간의 관찰 임상 시험을 통해, 만성 신장 질환(CKD) 2기 및 3기 진단을 받은 반려묘를 대상으로 SISTAR MedIX Renal Care 급여 하에 추적 관찰을 수행했습니다.",
+    "ja": "提携動物病院22施設における12か月間の観察研究において、ステージ2およびステージ3の慢性腎臓病と診断された伴侶猫を対象に、SISTAR MedIX Renal Careによる臨床追跡調査を実施しました。"
   },
   "Clinical Biomarker": {
-    "ko": "임상 바이오마커"
+    "ko": "임상 바이오마커",
+    "ja": "臨床バイオマーカー"
   },
   "Baseline Day 0": {
-    "ko": "기준 시점 (Day 0)"
+    "ko": "기준 시점 (Day 0)",
+    "ja": "ベースライン（Day 0）"
   },
   "Day 90 on MedIX": {
-    "ko": "MedIX 급여 90일차"
+    "ko": "MedIX 급여 90일차",
+    "ja": "MedIX投与後90日（Day 90）"
   },
   "Day 180 on MedIX": {
-    "ko": "MedIX 급여 180일차"
+    "ko": "MedIX 급여 180일차",
+    "ja": "MedIX投与後180日（Day 180）"
   },
   "Serum Creatinine (mg/dL)": {
-    "ko": "혈청 크레아티닌 (mg/dL)"
+    "ko": "혈청 크레아티닌 (mg/dL)",
+    "ja": "血清クレアチニン（mg/dL）"
   },
   "Statistically significant glomerular stabilization": {
-    "ko": "통계적으로 유의미한 사구체 안정화"
+    "ko": "통계적으로 유의미한 사구체 안정화",
+    "ja": "統計学的に有意な糸球体機能の安定化"
   },
   "Serum Phosphorus (mg/dL)": {
-    "ko": "혈청 인 (mg/dL)"
+    "ko": "혈청 인 (mg/dL)",
+    "ja": "血清リン（mg/dL）"
   },
   "Complete normalization to IRIS target ranges": {
-    "ko": "IRIS 목표 범위로의 완전한 정상화"
+    "ko": "IRIS 목표 범위로의 완전한 정상화",
+    "ja": "IRIS目標基準値への完全な正常化"
   },
   "Blood Urea Nitrogen (BUN)": {
-    "ko": "혈액요소질소 (BUN)"
+    "ko": "혈액요소질소 (BUN)",
+    "ja": "血中尿素窒素（BUN）"
   },
   "Elimination of clinical uremic nausea": {
-    "ko": "임상적 요독성 구역 증상 소실"
+    "ko": "임상적 요독성 구역 증상 소실",
+    "ja": "臨床的尿毒症性悪心の消失"
   },
   "Median Survival Time (Days)": {
-    "ko": "중앙 생존 기간 (일)"
+    "ko": "중앙 생존 기간 (일)",
+    "ja": "生存期間中央値（日数）"
   },
   "Historical: 280d": {
-    "ko": "과거 대조군: 280일"
+    "ko": "과거 대조군: 280일",
+    "ja": "ヒストリカル対照群：280日"
   },
   "Tracked: 640+ days": {
-    "ko": "추적 관찰: 640일 이상"
+    "ko": "추적 관찰: 640일 이상",
+    "ja": "追跡実績値：640日超"
   },
   "Over 2.2x extension in high-quality lifespan": {
-    "ko": "질적 기대 수명 2.2배 이상 연장"
+    "ko": "질적 기대 수명 2.2배 이상 연장",
+    "ja": "高QOL生存期間の2.2倍超の延伸"
   },
   "CHAPTER 07 INSTITUTIONAL PARTNERSHIP": {
     "ko": "CHAPTER 07 기관 파트너십"
   },
   "7. Empowering the Healers of Companion Animals": {
-    "ko": "7. 반려동물 임상의를 위한 전문 권한 강화"
+    "ko": "7. 반려동물 임상의를 위한 전문 권한 강화",
+    "ja": "7. 伴侶動物医療の最前線を担う獣医師へのエンパワーメント"
   },
   "Veterinary clinicians dedicate their lives to diagnosing disease and alleviating animal suffering. SISTAR MedIX Clinical Edition ensures they possess the biochemical tools, AI intelligence, and economic sovereignty necessary to fulfill that noble calling.": {
-    "ko": "수의 임상의들은 질병을 진단하고 동물의 고통을 경감하는 데 평생을 헌신합니다. SISTAR MedIX Clinical Edition은 임상의들이 이러한 숭고한 소명을 완수할 수 있도록 필수 생화학 툴, AI 인텔리전스, 그리고 경제적 주권을 확고히 보장합니다."
+    "ko": "수의 임상의들은 질병을 진단하고 동물의 고통을 경감하는 데 평생을 헌신합니다. SISTAR MedIX Clinical Edition은 임상의들이 이러한 숭고한 소명을 완수할 수 있도록 필수 생화학 툴, AI 인텔리전스, 그리고 경제적 주권을 확고히 보장합니다.",
+    "ja": "獣医臨床医は、疾病の診断と動物の苦痛緩和に生涯を捧げています。SISTAR MedIX Clinical Editionは、その崇高な使命を果たすために不可欠な生化学ツール、AIインテリジェンス、そして経済的主権を確実に提供します。"
   },
   "\"Clinical veterinary medicine must be governed by scientific truth and animal welfare, not the profit quotas of commercial pet food conglomerates. We put clinical prescription mastery back into the hands of the veterinarian.\"": {
-    "ko": "\"임상 수의학은 상업적 펫푸드 독과점 대기업의 이윤 할당량이 아닌, 과학적 진실과 동물 복지에 의해 주도되어야 합니다. 당사는 임상 처방의 통제권을 수의사의 손으로 되돌려 놓습니다.\""
+    "ko": "\"임상 수의학은 상업적 펫푸드 독과점 대기업의 이윤 할당량이 아닌, 과학적 진실과 동물 복지에 의해 주도되어야 합니다. 당사는 임상 처방의 통제권을 수의사의 손으로 되돌려 놓습니다.\"",
+    "ja": "「獣医臨床医学は、巨大商業ペットフード複合企業の利益ノルマではなく、科学的真実と動物福祉によって統率されなければなりません。私たちは、臨床処方の主導権を獣医師の手に取り戻します。」"
   },
   "MONOGRAPH BG-0302 • HOSPITAL EDITION": {
-    "ko": "모노그래프 BG-0302 • 병원용 에디션"
+    "ko": "모노그래프 BG-0302 • 병원용 에디션",
+    "ja": "学術モノグラフ BG-0302 • 医療機関専用版"
   },
   "PRESCRIPTION CLINICAL DIETS • AI DIAGNOSTIC DISPENSARY": {
-    "ko": "처방용 임상 다이어트 • AI 진단 조제 시스템"
+    "ko": "처방용 임상 다이어트 • AI 진단 조제 시스템",
+    "ja": "処方臨床栄養食 • AI診断調剤システム"
   },
   "Executive Brief: Hospital-Grade Therapeutic Nutrition": {
-    "ko": "경영진 브리프: 원내 등급 치료 영양학"
+    "ko": "경영진 브리프: 원내 등급 치료 영양학",
+    "ja": "エグゼクティブ・サマリー：院内医療グレード治療栄養食"
   },
   "Veterinary hospitals have historically been dependent on a small oligopoly of multi-national pet food conglomerates that control prescription diet supply lines, dictate exorbitant wholesale pricing, and restrict clinic inventory margins. SISTAR MedIX Clinical Edition restores clinical sovereignty to veterinarians. By uniting advanced South Korean pharmaceutical extrusion with our proprietary Auto-Formulator AI engine, we deliver custom clinical diets formulated to precise serum biomarker parameters (BUN, Creatinine, ALT, Blood Glucose) directly to hospital dispensaries.": {
-    "ko": "역사적으로 동물병원은 처방식 공급망을 장악하고 과도한 도매가를 강요하며 병원 재고 마진을 제한해 온 소수 다국적 펫푸드 과점 기업에 의존해 왔습니다. SISTAR MedIX Clinical Edition은 수의사에게 임상 주권을 되찾아 줍니다. 한국의 첨단 제약급 압출 가공 기술과 독자적인 Auto-Formulator AI 엔진을 결합하여, 정밀 혈청 바이오마커 파라미터(BUN, 크레아티닌, ALT, 혈당)에 맞춰 맞춤 설계된 임상 처방식을 원내 조제처로 직접 공급합니다."
+    "ko": "역사적으로 동물병원은 처방식 공급망을 장악하고 과도한 도매가를 강요하며 병원 재고 마진을 제한해 온 소수 다국적 펫푸드 과점 기업에 의존해 왔습니다. SISTAR MedIX Clinical Edition은 수의사에게 임상 주권을 되찾아 줍니다. 한국의 첨단 제약급 압출 가공 기술과 독자적인 Auto-Formulator AI 엔진을 결합하여, 정밀 혈청 바이오마커 파라미터(BUN, 크레아티닌, ALT, 혈당)에 맞춰 맞춤 설계된 임상 처방식을 원내 조제처로 직접 공급합니다.",
+    "ja": "従来、動物病院は処方食の供給網を寡占支配する少数の多国籍ペットフード・コングロマリットに依存を強いられ、法外な卸価格の押し付けと病院側の在庫マージン圧迫に直面してきました。SISTAR MedIX Clinical Editionは、獣医師に臨床の主権を取り戻します。韓国の高度な医薬品グレード押出成型技術と、独自開発のAuto-Formulator AIエンジンを融合させることで、血清バイオマーカー値（BUN、クレアチニン、ALT、血糖値等）に厳密に適合させたカスタム臨床処方食を、病院の調剤部門へダイレクトに供給します。"
   },
   "CLINICAL CHALLENGE": {
-    "ko": "임상적 과제"
+    "ko": "임상적 과제",
+    "ja": "臨床上の重要課題"
   },
   "IN-CLINIC WORKFLOW": {
-    "ko": "원내 워크플로우"
+    "ko": "원내 워크플로우",
+    "ja": "院内臨床ワークフロー"
   },
   "METABOLIC NUTRITIONAL DYNAMICS": {
-    "ko": "대사 영양 역학"
+    "ko": "대사 영양 역학",
+    "ja": "代謝栄養動態（メタボリック・ニュートリショナル・ダイナミクス）"
   },
   "HOSPITAL PRESCRIPTION PORTFOLIO": {
-    "ko": "병원 처방 포트폴리오"
+    "ko": "병원 처방 포트폴리오",
+    "ja": "院内処方ポートフォリオ"
   },
   "HOSPITAL DISPENSARY ECONOMICS": {
-    "ko": "병원 원내 조제 경제성 분석"
+    "ko": "병원 원내 조제 경제성 분석",
+    "ja": "院内調剤エコノミクス（収益構造分析）"
   },
   "CLINICAL OUTCOME AUDIT": {
-    "ko": "임상 치료 결과 감사(Audit)"
+    "ko": "임상 치료 결과 감사(Audit)",
+    "ja": "臨床アウトカム監査"
   },
   "INSTITUTIONAL PARTNERSHIP": {
-    "ko": "기관 간 전략적 파트너십"
+    "ko": "기관 간 전략적 파트너십",
+    "ja": "インスティテューショナル・パートナーシップ（機関・法人提携）"
   },
   "MONOGRAPH BG-0303 • PHYTOMEDICINE SPECIALTY INTEGRATIVE PHYTOTHERAPY • CLINICAL BOTANICAL FORMULATIONS": {
     "ko": "모노그래프 BG-0303 • 식물의학 전문 통합 식물요법 • 임상 식물 추출 제형"
   },
   "*SC — SISTAR MedIX Botanical Edition: Integrative Veterinary Phytomedicine": {
-    "ko": "*SC — SISTAR MedIX Botanical Edition: 통합 수의 식물의학"
+    "ko": "*SC — SISTAR MedIX Botanical Edition: 통합 수의 식물의학",
+    "ja": "*SC — SISTAR MedIX Botanical Edition: 統合獣医植物薬医学"
   },
   "SISTAR MedIX Botanical Edition provides standardized, evidence-based phytopharmacological therapeutics for clinical veterinary practice. By integrating standardized plant bio-actives—including ginsenosides, boswellic acids, silymarin, and berberine—it delivers gentle yet potent organoprotection, oncology adjuvant support, and systemic inflammation control.": {
-    "ko": "SISTAR MedIX Botanical Edition은 수의 임상 현장을 위해 표준화된 근거 기반 식물약리학적 치료제를 제공합니다. 진세노사이드, 보스웰산, 실리마린, 베르베린 등 표준화된 식물 유래 생리활성 물질을 융합함으로써, 온화하면서도 강력한 장기 보호, 종양 보조 치료 및 전신 염증 제어를 실현합니다."
+    "ko": "SISTAR MedIX Botanical Edition은 수의 임상 현장을 위해 표준화된 근거 기반 식물약리학적 치료제를 제공합니다. 진세노사이드, 보스웰산, 실리마린, 베르베린 등 표준화된 식물 유래 생리활성 물질을 융합함으로써, 온화하면서도 강력한 장기 보호, 종양 보조 치료 및 전신 염증 제어를 실현합니다.",
+    "ja": "SISTAR MedIX Botanical Editionは、獣医臨床現場向けに標準化されたエビデンスベースの植物薬理学的治療薬を提供します。ジンセノサイド、ボスウェリア酸、シリマリン、ベルベリンをはじめとする標準化された植物性生体活性物質を統合することで、生体に低負荷でありながら強力な臓器保護、腫瘍性疾患に対するアジュバント（補助）療法支援、および全身性炎症の制御を実現します。"
   },
   "Guaranteed Bio-Active Assay Potency": {
-    "ko": "생리활성 분석 역가 보증"
+    "ko": "생리활성 분석 역가 보증",
+    "ja": "保証バイオアッセイ力価"
   },
   "Non-Steroidal Immune Modulation": {
-    "ko": "비스테로이드성 면역 조절"
+    "ko": "비스테로이드성 면역 조절",
+    "ja": "非ステロイド性免疫調節"
   },
   "Concentrated Silybum Marianum Complex": {
-    "ko": "고농축 밀크씨슬(Silybum Marianum) 복합체"
+    "ko": "고농축 밀크씨슬(Silybum Marianum) 복합체",
+    "ja": "高濃度マリアアザミ（Silybum Marianum）複合体"
   },
   "Cleanroom Supercritical Extraction": {
-    "ko": "클린룸 초임계 추출 공정"
+    "ko": "클린룸 초임계 추출 공정",
+    "ja": "クリーンルーム規格 超臨界流体抽出"
   },
   "CHAPTER 01 PHARMACOLOGICAL RATIONALE": {
     "ko": "제01장 약리학적 근거"
   },
   "1. The Therapeutic Renaissance of Veterinary Pharmacognosy": {
-    "ko": "1. 수의 생약학의 치료학적 르네상스"
+    "ko": "1. 수의 생약학의 치료학적 르네상스",
+    "ja": "1. 獣医薬用植物学（生薬学）の治療的ルネサンス"
   },
   "For decades, natural botanicals were dismissed in conventional veterinary hospitals due to lack of standardization, variable soil contaminant profiles, and unquantified dosage metrics. However, single-target synthetic pharmaceuticals frequently induce severe secondary organ damage when administered for chronic conditions—such as NSAID-induced gastric ulceration or corticosteroid-induced iatrogenic Cushing's syndrome.": {
-    "ko": "수십 년간 천연 식물 추출물은 표준화 결여, 토양 오염물질 프로파일의 불균일성, 정량화되지 않은 투약 지표로 인해 기존 동물병원에서 배제되어 왔습니다. 그러나 단일 타깃 합성 화학의약품은 만성 질환 치료 시 NSAID 유발성 위궤양이나 코르티코스테로이드 유발성 의원성 쿠싱 증후군과 같은 심각한 이차 장기 손상을 빈번히 초래합니다."
+    "ko": "수십 년간 천연 식물 추출물은 표준화 결여, 토양 오염물질 프로파일의 불균일성, 정량화되지 않은 투약 지표로 인해 기존 동물병원에서 배제되어 왔습니다. 그러나 단일 타깃 합성 화학의약품은 만성 질환 치료 시 NSAID 유발성 위궤양이나 코르티코스테로이드 유발성 의원성 쿠싱 증후군과 같은 심각한 이차 장기 손상을 빈번히 초래합니다.",
+    "ja": "従来、天然ボタニカル素材は、標準化の欠如、土壌由来汚染物質プロファイルのばらつき、そして定量化されていない投与設計を理由に、一般的な動物病院から敬遠されてきました。しかし、単一標的型の合成医薬品を慢性疾患に対して長期投与した場合、NSAIDs誘発性胃潰瘍やコルチコステロイド誘発性医原性クッシング症候群など、重篤な二次的臓器障害を頻繁に引き起こします。"
   },
   "SISTAR MedIX Botanical Edition overcomes historical limitations by treating botanicals with the same pharmacological rigor as synthetic small molecules. By standardizing extract ratios and identifying molecular mechanisms of action (such as NF-&kappa;B inhibition, Nrf2 pathway activation, and p53 upregulation), MedIX Botanical provides clinicians with reliable adjuvant tools.": {
-    "ko": "SISTAR MedIX Botanical Edition은 합성 저분자 화합물과 동등한 약리학적 엄격성을 식물 추출물에 적용함으로써 기존의 한계를 극복합니다. 추출 비율을 표준화하고 분자 작용 기전(예: NF-κB 억제, Nrf2 경로 활성화, p53 상향 조절)을 규명함으로써, MedIX Botanical은 임상의에게 신뢰할 수 있는 보조 치료 툴을 제공합니다."
+    "ko": "SISTAR MedIX Botanical Edition은 합성 저분자 화합물과 동등한 약리학적 엄격성을 식물 추출물에 적용함으로써 기존의 한계를 극복합니다. 추출 비율을 표준화하고 분자 작용 기전(예: NF-κB 억제, Nrf2 경로 활성화, p53 상향 조절)을 규명함으로써, MedIX Botanical은 임상의에게 신뢰할 수 있는 보조 치료 툴을 제공합니다.",
+    "ja": "SISTAR MedIX Botanical Editionは、合成低分子化合物と同等の薬理学的厳密さをもってボタニカルを扱うことで、従来の制約を克服します。抽出比率の標準化と分子標的作用機序（NF-κB阻害、Nrf2経路の活性化、p53の上方制御など）の解明により、MedIX Botanicalは獣医師に対し、極めて信頼性の高いアジュバントツールを提供します。"
   },
   "Variable Potency & Contamination Risks": {
-    "ko": "역가 변동성 및 오염 리스크"
+    "ko": "역가 변동성 및 오염 리스크",
+    "ja": "力価の変動性およびコンタミネーション（混入・汚染）リスク"
   },
   "Raw powders exhibit wild batch-to-batch fluctuations in active molecules, potential fungal aflatoxins, pesticide residues, and uncharacterized metabolic breakdown products.": {
-    "ko": "가공되지 않은 원말은 유효 분자의 배치(Batch) 간 심각한 편차, 잠재적 진균성 아플라톡신, 잔류 농약 및 미확인 대사 분해 산물을 내포합니다."
+    "ko": "가공되지 않은 원말은 유효 분자의 배치(Batch) 간 심각한 편차, 잠재적 진균성 아플라톡신, 잔류 농약 및 미확인 대사 분해 산물을 내포합니다.",
+    "ja": "未加工の生薬粉末は、活性分子のバッチ間変動が極めて大きく、真菌性アフラトキシン、残留農薬、未同定の代謝分解物などの潜在的混入リスクを内包しています。"
   },
   "Chromatographic Fingerprinting & Purity": {
-    "ko": "크로마토그래피 핑거프린팅 및 순도 검증"
+    "ko": "크로마토그래피 핑거프린팅 및 순도 검증",
+    "ja": "クロマトグラフィー・フィンガープリント解析および純度評価"
   },
   "Supercritical CO2 extracted, HPLC-validated active thresholds, tested for heavy metals (<0.1 ppm), with documented pharmacokinetic half-lives in canine and feline models.": {
-    "ko": "초임계 이산화탄소(CO2) 추출 및 HPLC 검증 활성 임계치 적용, 중금속 정밀 검사(<0.1 ppm) 완료, 개 및 고양이 모델 대상 약동학적 반감기 데이터 규명."
+    "ko": "초임계 이산화탄소(CO2) 추출 및 HPLC 검증 활성 임계치 적용, 중금속 정밀 검사(<0.1 ppm) 완료, 개 및 고양이 모델 대상 약동학적 반감기 데이터 규명.",
+    "ja": "超臨界CO2抽出プロセスを採用し、HPLC検証済みの活性閾値を担保。重金属試験（0.1 ppm未満）をクリアし、イヌおよびネコモデルにおける薬物動態学的血中半減期が実証・文書化されています。"
   },
   "CHAPTER 02 PHYTOMEDICINE PIPELINE": {
     "ko": "제02장 식물의약 파이프라인"
   },
   "2. Standardized Botanical Extraction & Quality Gauntlet": {
-    "ko": "2. 표준화된 식물 추출 공정 및 품질 검증 관문"
+    "ko": "2. 표준화된 식물 추출 공정 및 품질 검증 관문",
+    "ja": "2. 標準化植物抽出および厳格な品質検証プロセス（品質ガントレット）"
   },
   "Every botanical therapeutic under SISTAR MedIX Botanical Edition is subjected to a rigorous 4-step refinement pipeline prior to clinical packaging.": {
-    "ko": "SISTAR MedIX Botanical Edition의 모든 식물 치료제는 임상 패키징 이전에 엄격한 4단계 정제 파이프라인을 거칩니다."
+    "ko": "SISTAR MedIX Botanical Edition의 모든 식물 치료제는 임상 패키징 이전에 엄격한 4단계 정제 파이프라인을 거칩니다.",
+    "ja": "SISTAR MedIX Botanical Editionのすべての植物治療薬は、臨床向け製品化の前に、厳格な4段階の精製パイプラインに付されます。"
   },
   "CHAPTER 03 PHARMACOKINETIC MODELING": {
     "ko": "제03장 약동학적 모델링"
   },
   "3. Mathematical Modeling of Phytosome Bioavailability Enhancement": {
-    "ko": "3. 파이토솜(Phytosome) 생체이용률 증대의 수학적 모델링"
+    "ko": "3. 파이토솜(Phytosome) 생체이용률 증대의 수학적 모델링",
+    "ja": "3. フィトソームによる生体利用率（バイオアベイラビリティ）向上の数理モデリング"
   },
   "Standard botanical polyphenols and triterpenes exhibit poor oral absorption (<5% bioavailability) due to low water solubility and rapid hepatic glucuronidation. MedIX complexation with phosphatidylcholine molecules creates a lipophilic phytosome vehicle that shields the molecule during intestinal transport.": {
-    "ko": "표준 식물성 폴리페놀 및 트리테르펜은 낮은 수용성과 신속한 간 글루쿠론산 포합으로 인해 경구 흡수율이 저조합니다(생체이용률 <5%). MedIX의 포스파티딜콜린 분자 복합체화 기술은 지용성 파이토솜 전달체를 형성하여 장관 수송 중 해당 분자를 보호합니다."
+    "ko": "표준 식물성 폴리페놀 및 트리테르펜은 낮은 수용성과 신속한 간 글루쿠론산 포합으로 인해 경구 흡수율이 저조합니다(생체이용률 <5%). MedIX의 포스파티딜콜린 분자 복합체화 기술은 지용성 파이토솜 전달체를 형성하여 장관 수송 중 해당 분자를 보호합니다.",
+    "ja": "一般的な植物性ポリフェノールおよびトリテルペンは、低い水溶性と肝臓での急速なグルクロン酸抱合により、経口吸収性が極めて低く（生物学的利用能／バイオアベイラビリティ < 5%）留まります。MedIXによるホスファチジルコリン分子との複合体形成（フィトソーム化）は親油性ビークルを構築し、腸管輸送過程において活性分子を保護します。"
   },
   "Where $F_{\\text{phyt}}$ is the enhanced fractional bioavailability, $D$ is dose, $V_d$ is distribution volume, and $k_e$ is elimination rate. The $6.42\\times$ increase in plasma AUC permits therapeutic efficacy at lower oral doses, completely preventing gastric upset or nausea in delicate veterinary oncology patients.": {
-    "ko": "여기서 $F_{\\text{phyt}}$는 증대된 분획 생체이용률, $D$는 투여 용량, $V_d$는 분포 용적, $k_e$는 소실률을 의미합니다. 혈장 AUC의 6.42배 증가는 보다 낮은 경구 용량에서도 치료 효능을 발휘하게 하여, 취약한 수의 종양 환자군에서 위장 장애나 오심을 완벽히 차단합니다."
+    "ko": "여기서 $F_{\\text{phyt}}$는 증대된 분획 생체이용률, $D$는 투여 용량, $V_d$는 분포 용적, $k_e$는 소실률을 의미합니다. 혈장 AUC의 6.42배 증가는 보다 낮은 경구 용량에서도 치료 효능을 발휘하게 하여, 취약한 수의 종양 환자군에서 위장 장애나 오심을 완벽히 차단합니다.",
+    "ja": "ここで、$F_{\\text{phyt}}$ は向上したバイオアベイラビリティ分率、$D$ は投与量、$V_d$ は分布容積、$k_e$ は消失速度定数を示します。血漿中AUCが6.42倍に向上することで、低用量の経口投与でも十分な治療有効性を発揮し、デリケートな状態にある獣医腫瘍患者における胃部不快感や悪心を完全に防ぎます。"
   },
   "CHAPTER 04 CLINICAL FORMULATION MATRIX": {
     "ko": "제04장 임상 제형 매트릭스"
   },
   "4. Standardized Botanical Therapeutics Portfolio": {
-    "ko": "4. 표준화된 식물 치료제 포트폴리오"
+    "ko": "4. 표준화된 식물 치료제 포트폴리오",
+    "ja": "4. 標準化植物由来治療薬ポートフォリオ"
   },
   "The SISTAR MedIX Botanical Edition features targeted clinical formulations designed to co-administer alongside conventional therapies without competitive metabolic inhibition.": {
-    "ko": "SISTAR MedIX Botanical Edition은 경쟁적 대사 억제 없이 표준 치료법과 병용 투여할 수 있도록 정밀 설계된 표적 임상 제형을 제공합니다."
+    "ko": "SISTAR MedIX Botanical Edition은 경쟁적 대사 억제 없이 표준 치료법과 병용 투여할 수 있도록 정밀 설계된 표적 임상 제형을 제공합니다.",
+    "ja": "SISTAR MedIX Botanical Editionは、代謝における競合的阻害を起こすことなく、標準治療と安全に併用（併用投与）できるよう設計された標的型臨床処方を特徴としています。"
   },
   "Product Name": {
-    "ko": "제품명"
+    "ko": "제품명",
+    "ja": "製品名"
   },
   "Primary Standardized Active": {
-    "ko": "주요 표준화 유효성분"
+    "ko": "주요 표준화 유효성분",
+    "ja": "主要標準化有効成分"
   },
   "Therapeutic Indication": {
-    "ko": "치료 적응증"
+    "ko": "치료 적응증",
+    "ja": "治療適応症"
   },
   "Clinical Mechanism": {
-    "ko": "임상 작용 기전"
+    "ko": "임상 작용 기전",
+    "ja": "臨床作用機序"
   },
   "Ginsenoside Rg3 / Rh2 + Coriolus versicolor PSK": {
-    "ko": "진세노사이드 Rg3 / Rh2 + 운지버섯(Coriolus versicolor) PSK"
+    "ko": "진세노사이드 Rg3 / Rh2 + 운지버섯(Coriolus versicolor) PSK",
+    "ja": "ジンセノサイド Rg3 / Rh2 ＋ カワラタケ由来多糖クレスチン（PSK）"
   },
   "Canine Lymphoma / Hemangiosarcoma": {
-    "ko": "반려견 림프종 / 혈관육종"
+    "ko": "반려견 림프종 / 혈관육종",
+    "ja": "犬のリンパ腫 / 血管肉腫"
   },
   "Inhibition of tumor angiogenesis (VEGF) & NK-cell stimulation": {
-    "ko": "종양 혈관신생(VEGF) 억제 및 NK세포 활성화"
+    "ko": "종양 혈관신생(VEGF) 억제 및 NK세포 활성화",
+    "ja": "腫瘍血管新生（VEGF）の阻害およびNK細胞の活性化"
   },
   "Phospholipid-Bound Silymarin (85%)": {
-    "ko": "인지질 결합형 실리마린 (85%)"
+    "ko": "인지질 결합형 실리마린 (85%)",
+    "ja": "リン脂質結合型シリマリン（85%）"
   },
   "Toxic Hepatitis, Elevated ALT/AST": {
-    "ko": "독성 간염, ALT/AST 수치 상승"
+    "ko": "독성 간염, ALT/AST 수치 상승",
+    "ja": "中毒性肝炎、ALT/AST値上昇"
   },
   "Stabilizes hepatocyte cell membranes; boosts intracellular glutathione": {
-    "ko": "간세포막 안정화 및 세포 내 글루타치온 증대"
+    "ko": "간세포막 안정화 및 세포 내 글루타치온 증대",
+    "ja": "肝細胞膜の安定化、細胞内グルタチオンの産生促進"
   },
   "3-O-Acetyl-11-Keto-&beta;-Boswellic Acid (AKBA 30%)": {
-    "ko": "3-O-아세틸-11-케토-&beta;-보스웰릭산 (AKBA 30%)"
+    "ko": "3-O-아세틸-11-케토-&beta;-보스웰릭산 (AKBA 30%)",
+    "ja": "3-O-アセチル-11-ケト-β-ボスウェル酸（AKBA 30%）"
   },
   "Brain Tumors, Intervertebral Disc Disease (IVDD)": {
-    "ko": "뇌종양, 추간판 질환(IVDD)"
+    "ko": "뇌종양, 추간판 질환(IVDD)",
+    "ja": "脳腫瘍、椎間板疾患（IVDD）"
   },
   "Selective 5-LOX inhibition without gastric mucosal injury": {
-    "ko": "위점막 손상 없는 선택적 5-LOX 억제"
+    "ko": "위점막 손상 없는 선택적 5-LOX 억제",
+    "ja": "胃粘膜障害を伴わない選択的5-LOX阻害"
   },
   "Berberine HCl (98%) + Cinnamon Polyphenols": {
-    "ko": "베르베린 염산염(98%) + 계피 폴리페놀"
+    "ko": "베르베린 염산염(98%) + 계피 폴리페놀",
+    "ja": "塩酸ベルベリン（98%）＋ シナモンポリフェノール"
   },
   "Canine Metabolic Syndrome & Insulin Resistance": {
-    "ko": "반려견 대사증후군 및 인슐린 저항성"
+    "ko": "반려견 대사증후군 및 인슐린 저항성",
+    "ja": "犬のメタボリックシンドロームおよびインスリン抵抗性"
   },
   "Activates AMP-activated protein kinase (AMPK); lowers fasting glucose": {
-    "ko": "AMP 활성화 단백질 키나아제(AMPK) 활성화 및 공복 혈당 강하"
+    "ko": "AMP 활성화 단백질 키나아제(AMPK) 활성화 및 공복 혈당 강하",
+    "ja": "AMP活性化プロテインキナーゼ（AMPK）の活性化、空腹時血糖値の低下"
   },
   "CHAPTER 05 MULTI-CENTER CLINICAL DATA": {
     "ko": "CHAPTER 05 다기관 임상 데이터"
   },
   "5. Clinical Oncology Adjuvant Evidence: Quality-of-Life Index": {
-    "ko": "5. 종양 보조 요법의 임상적 근거: 삶의 질(QoL) 지표"
+    "ko": "5. 종양 보조 요법의 임상적 근거: 삶의 질(QoL) 지표",
+    "ja": "5. 臨床腫瘍アジュバントのエビデンス：QOL（生活の質）指標"
   },
   "In a 180-day clinical multi-center trial involving 65 dogs undergoing standard CHOP chemotherapy for multicentric lymphoma, the co-administration of MedIX Onco-Adjuvant resulted in marked improvements in the validated Canine Health-Related Quality of Life (HRQoL) score.": {
-    "ko": "다발성 림프종으로 표준 CHOP 화학요법을 받는 환견 65두를 대상으로 한 180일간의 다기관 임상시험에서, MedIX Onco-Adjuvant의 병용 투여는 검증된 반려견 건강 관련 삶의 질(HRQoL) 지표의 현저한 개선을 도출했습니다."
+    "ko": "다발성 림프종으로 표준 CHOP 화학요법을 받는 환견 65두를 대상으로 한 180일간의 다기관 임상시험에서, MedIX Onco-Adjuvant의 병용 투여는 검증된 반려견 건강 관련 삶의 질(HRQoL) 지표의 현저한 개선을 도출했습니다.",
+    "ja": "多中心型リンパ腫に対して標準的なCHOP化学療法プロトコルを施行中の犬65頭を対象とした180日間の多施設共同臨床試験において、MedIX Onco-Adjuvantの併用投与は、妥当性が検証された犬の健康関連QOL（Canine HRQoL）スコアの顕著な改善をもたらしました。"
   },
   "CHAPTER 06 SAFETY AUDIT & DRUG INTERACTIONS": {
     "ko": "CHAPTER 06 안전성 평가 및 약물 상호작용"
   },
   "6. Cytochrome P450 Safety & Herb-Drug Compatibility": {
-    "ko": "6. 시토크롬 P450 안전성 및 천연물-의약품 병용 적합성"
+    "ko": "6. 시토크롬 P450 안전성 및 천연물-의약품 병용 적합성",
+    "ja": "6. シトクロムP450（CYP）安全性および薬物・ハーブ相互適合性"
   },
   "A critical responsibility in integrative veterinary phytomedicine is ensuring botanical compounds do not inhibit hepatic Cytochrome P450 (CYP) enzymes, which could unpredictably elevate circulating pharmaceutical blood levels.": {
-    "ko": "통합 수의 식물의학(Veterinary Phytomedicine)의 핵심적 책무는 식물성 활성 물질이 간의 시토크롬 P450(CYP) 효소를 억제하여 순환기 내 처방 약물 농도를 비정상적으로 상승시키지 않도록 통제하는 것입니다."
+    "ko": "통합 수의 식물의학(Veterinary Phytomedicine)의 핵심적 책무는 식물성 활성 물질이 간의 시토크롬 P450(CYP) 효소를 억제하여 순환기 내 처방 약물 농도를 비정상적으로 상승시키지 않도록 통제하는 것입니다.",
+    "ja": "統合獣医植物薬理学における極めて重要な責務は、植物由来化合物が肝臓のシトクロムP450（CYP）酵素を阻害せず、循環血中における医薬品濃度の予期せぬ上昇を招かないことを保証することにあります。"
   },
   "Botanical Active": {
-    "ko": "식물성 유효성분"
+    "ko": "식물성 유효성분",
+    "ja": "植物由来生理活性成分"
   },
   "Major CYP Isoform Tested": {
-    "ko": "시험 대상 주요 CYP 동종효소"
+    "ko": "시험 대상 주요 CYP 동종효소",
+    "ja": "検証済み主要CYPアイソフォーム"
   },
   "In Vitro Inhibitory Constant (IC50)": {
-    "ko": "In Vitro 억제 상수(IC50)"
+    "ko": "In Vitro 억제 상수(IC50)",
+    "ja": "In Vitro 阻害定数（IC50）"
   },
   "Compatibility with Standard Veterinary Rx": {
-    "ko": "표준 수의 처방의약품과의 병용 적합성"
+    "ko": "표준 수의 처방의약품과의 병용 적합성",
+    "ja": "標準獣医処方薬との相互適合性"
   },
   "Rg3/Rh2 Ginsenosides": {
-    "ko": "Rg3/Rh2 진세노사이드"
+    "ko": "Rg3/Rh2 진세노사이드",
+    "ja": "Rg3/Rh2 ジンセノサイド"
   },
   "> 100 &mu;M (Negligible inhibition)": {
-    "ko": "> 100 &mu;M (무시할 수 있는 수준의 억제 작용)"
+    "ko": "> 100 &mu;M (무시할 수 있는 수준의 억제 작용)",
+    "ja": "> 100 &mu;M（無視し得る阻害）"
   },
   "Safe with Chemotherapy (Doxorubicin, Vincristine)": {
-    "ko": "항암화학요법(독소루비신, 빈크리스틴) 병용 안전성 확보"
+    "ko": "항암화학요법(독소루비신, 빈크리스틴) 병용 안전성 확보",
+    "ja": "化学療法剤（ドキソルビシン、ビンクリスチン）併用時の安全性確立"
   },
   "Silybin Phosphatidylcholine": {
-    "ko": "실리빈 포스파티딜콜린"
+    "ko": "실리빈 포스파티딜콜린",
+    "ja": "シリビン・ホスファチジルコリン複合体"
   },
   "> 75 &mu;M (Protective down-regulation)": {
-    "ko": "> 75 &mu;M (보호적 하향 조절)"
+    "ko": "> 75 &mu;M (보호적 하향 조절)",
+    "ja": "> 75 &mu;M（保護的ダウンレギュレーション）"
   },
   "Safe with Antibiotics & NSAIDs (Protects liver)": {
-    "ko": "항생제 및 NSAID 병용 안전 (간 보호 작용)"
+    "ko": "항생제 및 NSAID 병용 안전 (간 보호 작용)",
+    "ja": "抗菌薬およびNSAIDs併用時の安全性確立（肝保護作用）"
   },
   "AKBA Boswellic Acid": {
-    "ko": "AKBA 보스웰리아산"
+    "ko": "AKBA 보스웰리아산",
+    "ja": "AKBA ボスウェリア酸"
   },
   "> 50 &mu;M (Non-competitive)": {
-    "ko": "> 50 &mu;M (비경쟁적 억제)"
+    "ko": "> 50 &mu;M (비경쟁적 억제)",
+    "ja": "> 50 &mu;M（非競合的阻害）"
   },
   "Safe with Prednisolone & Gabapentin": {
-    "ko": "프레드니솔론 및 가바펜틴 병용 안전"
+    "ko": "프레드니솔론 및 가바펜틴 병용 안전",
+    "ja": "プレドニゾロンおよびガバペンチン併用時の安全性確立"
   },
   "Berberine Phytosome": {
-    "ko": "베르베린 파이토솜"
+    "ko": "베르베린 파이토솜",
+    "ja": "ベルベリン・フィトソーム"
   },
   "Monitored titration recommended": {
-    "ko": "모니터링 하의 용량 적정 권장"
+    "ko": "모니터링 하의 용량 적정 권장",
+    "ja": "モニタリング下での用量漸増（タイトレーション）を推奨"
   },
   "Separate dosing by 2 hours from Cardiac Glycosides": {
-    "ko": "강심배당체 투약 시 2시간 간격 유지"
+    "ko": "강심배당체 투약 시 2시간 간격 유지",
+    "ja": "強心配糖体との投与間隔を2時間以上分離"
   },
   "CHAPTER 07 INTEGRATIVE HORIZONS": {
     "ko": "제07장 통합적 지평 (CHAPTER 07 INTEGRATIVE HORIZONS)"
   },
   "7. The Harmony of Ancient Botanicals and Modern Clinical Medicine": {
-    "ko": "7. 고대 식물성 의약과 현대 임상의학의 조화"
+    "ko": "7. 고대 식물성 의약과 현대 임상의학의 조화",
+    "ja": "7. 伝統的生薬・植物薬と現代臨床医学の高度な調和"
   },
   "SISTAR MedIX Botanical Edition proves that veterinary medicine does not need to choose between cold synthetic pharmacology and unverified folklore. By subjecting traditional botanical healers to the highest standards of chromatography, cellular assays, and clinical trials, we provide pets with the safest and most holistic healing possible.": {
-    "ko": "SISTAR MedIX Botanical Edition은 수의학이 인위적인 합성 약리학과 과학적으로 입증되지 않은 민간요법 사이에서 양자택일할 필요가 없음을 증명합니다. 당사는 전통 식물 치유제를 최고 기준의 크로마토그래피, 세포 분석 및 임상시험을 거쳐 정밀 검증함으로써, 반려동물에게 가장 안전하고 전인적인 치료 솔루션을 제공합니다."
+    "ko": "SISTAR MedIX Botanical Edition은 수의학이 인위적인 합성 약리학과 과학적으로 입증되지 않은 민간요법 사이에서 양자택일할 필요가 없음을 증명합니다. 당사는 전통 식물 치유제를 최고 기준의 크로마토그래피, 세포 분석 및 임상시험을 거쳐 정밀 검증함으로써, 반려동물에게 가장 안전하고 전인적인 치료 솔루션을 제공합니다.",
+    "ja": "SISTAR MedIX Botanical Editionは、獣医療が無機質な合成薬理学と科学的検証を欠いた民間伝承の二者択一を迫られる必要がないことを実証しています。伝統的な植物療法成分をクロマトグラフィー、細胞アッセイ、そして厳格な臨床試験の最高水準で検証することにより、コンパニオンアニマルに極めて安全かつ包括的なホリスティック・治癒効果を提供します。"
   },
   "\"Nature is the ultimate organic chemist. When standardized with molecular precision, botanical medicine offers powerful, non-toxic healing that honors the biological resilience of every living creature.\"": {
-    "ko": "\"자연은 궁극의 유기화학자입니다. 분자 수준의 정밀성으로 표준화될 때, 식물성 의약은 모든 생명체의 생물학적 회복력을 극대화하는 강력하고 무독성의 치유를 제공합니다.\""
+    "ko": "\"자연은 궁극의 유기화학자입니다. 분자 수준의 정밀성으로 표준화될 때, 식물성 의약은 모든 생명체의 생물학적 회복력을 극대화하는 강력하고 무독성의 치유를 제공합니다.\"",
+    "ja": "「自然こそが究極の有機化学者である。分子レベルの精密さで標準化された植物医薬品は、あらゆる生命の生物学的レジリエンスを尊重し、強力かつ毒性のない治癒をもたらす。」"
   },
   "MONOGRAPH BG-0303 • PHYTOMEDICINE SPECIALTY": {
-    "ko": "모노그래프 BG-0303 • 식물성의학 전문 분야"
+    "ko": "모노그래프 BG-0303 • 식물성의학 전문 분야",
+    "ja": "モノグラフ BG-0303 • 植物医薬（ファイトメディシン）専門領域"
   },
   "INTEGRATIVE PHYTOTHERAPY • CLINICAL BOTANICAL FORMULATIONS": {
-    "ko": "통합 식물요법 • 임상 식물 제형"
+    "ko": "통합 식물요법 • 임상 식물 제형",
+    "ja": "統合的植物療法 • 臨床用植物製剤設計"
   },
   "Clinical Product Brief: Standardized Botanical Oncology & Organ Defense": {
-    "ko": "임상 제품 개요: 표준화된 식물성 종양 치료 및 장기 보호 제형"
+    "ko": "임상 제품 개요: 표준화된 식물성 종양 치료 및 장기 보호 제형",
+    "ja": "臨床製品概要：標準化植物由来オンコロジー＆臓器防護"
   },
   "Modern veterinary medicine frequently exhausts synthetic pharmaceutical options when treating chronic geriatric multi-organ disease, cancer cachexia, or refractory autoimmune conditions. SISTAR MedIX Botanical Edition bridges Western clinical rigor with Eastern pharmacognosy. Each formula is standardized via High-Performance Liquid Chromatography (HPLC) to guarantee exact milligram active biomarker delivery without toxic residual solvents, heavy metals, or herb-drug interactions.": {
-    "ko": "현대 수의학은 만성 노령성 다발성 장기 질환, 암 악액질, 또는 난치성 자가면역 질환 치료 시 합성 의약품의 한계에 빈번하게 봉착합니다. SISTAR MedIX Botanical Edition은 서양의학의 임상적 엄격성과 동양 생약학을 유기적으로 통합합니다. 모든 포뮬러는 고성능 액체 크로마토그래피(HPLC)를 통해 표준화되어 잔류 유독 용매, 중금속 또는 약물 상호작용 위험 없이 정확한 밀리그램 단위의 활성 바이오마커 전달을 보장합니다."
+    "ko": "현대 수의학은 만성 노령성 다발성 장기 질환, 암 악액질, 또는 난치성 자가면역 질환 치료 시 합성 의약품의 한계에 빈번하게 봉착합니다. SISTAR MedIX Botanical Edition은 서양의학의 임상적 엄격성과 동양 생약학을 유기적으로 통합합니다. 모든 포뮬러는 고성능 액체 크로마토그래피(HPLC)를 통해 표준화되어 잔류 유독 용매, 중금속 또는 약물 상호작용 위험 없이 정확한 밀리그램 단위의 활성 바이오마커 전달을 보장합니다.",
+    "ja": "現代の獣医療において、高齢動物の慢性多臓器疾患、がん悪液質、難治性自己免疫疾患の治療過程では、合成医薬品の選択肢が枯渇するケースが頻発しています。SISTAR MedIX Botanical Editionは、西洋医学の厳格な臨床基準と東洋の生薬学を高度に融合させます。各処方は高速液体クロマトグラフィー（HPLC）によって標準化されており、毒性残留溶媒、重金属、薬物相互作用を完全に排除しつつ、ミリグラム単位での正確な活性バイオマーカー送達を保証します。"
   },
   "PHARMACOLOGICAL RATIONALE": {
-    "ko": "약리학적 근거"
+    "ko": "약리학적 근거",
+    "ja": "薬理学的根拠（ラショナーレ）"
   },
   "PHYTOMEDICINE PIPELINE": {
-    "ko": "식물성의약 파이프라인"
+    "ko": "식물성의약 파이프라인",
+    "ja": "植物医薬品開発パイプライン"
   },
   "PHARMACOKINETIC MODELING": {
-    "ko": "약동학 모델링"
+    "ko": "약동학 모델링",
+    "ja": "薬物動態（PK）モデリング"
   },
   "CLINICAL FORMULATION MATRIX": {
-    "ko": "임상 제형 매트릭스"
+    "ko": "임상 제형 매트릭스",
+    "ja": "臨床製剤マトリクス"
   },
   "MULTI-CENTER CLINICAL DATA": {
-    "ko": "다기관 임상 데이터"
+    "ko": "다기관 임상 데이터",
+    "ja": "多施設共同臨床試験データ"
   },
   "SAFETY AUDIT & DRUG INTERACTIONS": {
-    "ko": "안전성 감사 및 약물 상호작용"
+    "ko": "안전성 감사 및 약물 상호작용",
+    "ja": "安全性監査および薬物相互作用"
   },
   "INTEGRATIVE HORIZONS": {
-    "ko": "통합적 지평"
+    "ko": "통합적 지평",
+    "ja": "統合的ホライズン"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-03 VETERINARY CLINICAL SPECIALTIES • CLUSTER ARCHITECTURE": {
     "ko": "L2 커맨드 허브 모노그래프 • BG-03 수의 임상 전문 분야 • 클러스터 아키텍처"
   },
   "*SC — SISTAR MedIX Petclinic: Veterinary Specialty Command Hub": {
-    "ko": "*SC — SISTAR MedIX Petclinic: 수의 전문 임상 커맨드 허브"
+    "ko": "*SC — SISTAR MedIX Petclinic: 수의 전문 임상 커맨드 허브",
+    "ja": "*SC — SISTAR MedIX Petclinic：高度獣医専門医療コマンドハブ"
   },
   "The SISTAR MedIX Petclinic cluster serves as the institutional clinical veterinary medicine command hub of the Signal Star Universe. Integrating specialized orthopedic non-surgical management (CHD), hospital-grade prescription dietetics (Clinical Edition), and standardized phytomedicine (Botanical Edition), the cluster empowers independent veterinary hospitals across 8 international bases with sovereign diagnostic, therapeutic, and economic capabilities.": {
-    "ko": "SISTAR MedIX Petclinic 클러스터는 Signal Star Universe의 기관급 수의 임상 의학 커맨드 허브 역할을 수행합니다. 정형외과 비수술적 관리(CHD), 원내 처방식 임상 영양학(Clinical Edition), 표준화된 식물성 생약 치료(Botanical Edition)를 통합하여, 8개 글로벌 거점의 독립 동물병원에 독자적인 진단·치료 및 경제적 역량을 부여합니다."
+    "ko": "SISTAR MedIX Petclinic 클러스터는 Signal Star Universe의 기관급 수의 임상 의학 커맨드 허브 역할을 수행합니다. 정형외과 비수술적 관리(CHD), 원내 처방식 임상 영양학(Clinical Edition), 표준화된 식물성 생약 치료(Botanical Edition)를 통합하여, 8개 글로벌 거점의 독립 동물병원에 독자적인 진단·치료 및 경제적 역량을 부여합니다.",
+    "ja": "SISTAR MedIX Petclinic クラスターは、Signal Star Universe における機関投資家水準の獣医臨床医療コマンドハブとして機能します。整形外科領域における非外科的マネジメント（CHD）、病院グレードの処方食療法（Clinical Edition）、および標準化された植物医療（Botanical Edition）を統合することで、本クラスターは世界8拠点に展開する独立系動物病院に対し、主権的な診断・治療・経済的ケイパビリティを付与します。"
   },
   "Orthopedics, Hospital Rx & Botanicals": {
-    "ko": "정형외과, 원내 처방(Rx) 및 식물의약품"
+    "ko": "정형외과, 원내 처방(Rx) 및 식물의약품",
+    "ja": "整形外科、院内処方薬（Rx）および植物薬製剤"
   },
   "Partner Network Across East & SE Asia": {
-    "ko": "동아시아 및 동남아시아 전역의 파트너 네트워크"
+    "ko": "동아시아 및 동남아시아 전역의 파트너 네트워크",
+    "ja": "東アジアおよび東南アジア全域のパートナーネットワーク"
   },
   "Retained by Partner Hospital Dispensaries": {
-    "ko": "파트너 병원 조제실 귀속 수익"
+    "ko": "파트너 병원 조제실 귀속 수익",
+    "ja": "提携先病院調剤所における留保収益"
   },
   "Direct Factory-to-Dispensary Pipeline": {
-    "ko": "제조 공장 직송 원내 조제실 파이프라인"
+    "ko": "제조 공장 직송 원내 조제실 파이프라인",
+    "ja": "工場直結型調剤パイプライン"
   },
   "CHAPTER 01 CLUSTER ARCHITECTURE": {
     "ko": "CHAPTER 01 클러스터 아키텍처"
   },
   "1. The 3 Clinical Pillars of the SISTAR MedIX Cluster": {
-    "ko": "1. SISTAR MedIX 클러스터의 3대 임상 축"
+    "ko": "1. SISTAR MedIX 클러스터의 3대 임상 축",
+    "ja": "1. SISTAR MedIX クラスターにおける3つの臨床ピラー"
   },
   "The SISTAR MedIX Petclinic cluster unites three focused clinical domains into a synergistic ecosystem:": {
-    "ko": "SISTAR MedIX Petclinic 클러스터는 3가지 핵심 임상 영역을 결합하여 시너지 생태계를 구축합니다:"
+    "ko": "SISTAR MedIX Petclinic 클러스터는 3가지 핵심 임상 영역을 결합하여 시너지 생태계를 구축합니다:",
+    "ja": "SISTAR MedIX Petclinic クラスターは、3つの特化型臨床ドメインを統合し、シナジーあふれるエコシステムを構築します："
   },
   "Non-Surgical Hip Dysplasia": {
-    "ko": "비수술적 고관절 이형성증(CHD) 관리"
+    "ko": "비수술적 고관절 이형성증(CHD) 관리",
+    "ja": "非外科的股関節形成不全（CHD）マネジメント"
   },
   "AI PennHIP scoring, joint unloading biomechanics, UC-II oral tolerization, and intensive hydrotherapy protocols that avoid $9,000 surgical hip replacements in 82% of patients.": {
-    "ko": "환자의 82%에서 9,000달러 규모의 고관절 전치환술을 방지하는 AI PennHIP 스코어링, 관절 하중 분산 생체역학, UC-II 경구 면역관용 유도 및 집중 수두요법 프로토콜."
+    "ko": "환자의 82%에서 9,000달러 규모의 고관절 전치환술을 방지하는 AI PennHIP 스코어링, 관절 하중 분산 생체역학, UC-II 경구 면역관용 유도 및 집중 수두요법 프로토콜.",
+    "ja": "AI PennHIP スコアリング、関節免荷バイオメカニクス、UC-II 経口免疫寛容誘導、および集中水治療法プロトコルにより、患者の82％において9,000ドル規模の外科的股関節置換術の回避を実現します。"
   },
   "Hospital Prescription Diets": {
-    "ko": "원내 임상 처방식"
+    "ko": "원내 임상 처방식",
+    "ja": "院内処方食ポートフォリオ"
   },
   "Stage-specific IRIS renal diets, hepatic support pastes, critical recovery tube-feeding emulsions, and diabetic glycemic controls delivered straight to clinic dispensaries.": {
-    "ko": "단계별 IRIS 신장 질환 처방식, 간 기능 보조 페이스트, 중환자 회복용 튜브 급여 에멀젼 및 당뇨 혈당 제어식을 동물병원 조제실로 직접 공급."
+    "ko": "단계별 IRIS 신장 질환 처방식, 간 기능 보조 페이스트, 중환자 회복용 튜브 급여 에멀젼 및 당뇨 혈당 제어식을 동물병원 조제실로 직접 공급.",
+    "ja": "IRISステージ別腎臓病食、肝機能サポートペースト、重症回復期用経管栄養エマルジョン、および糖尿病血糖コントロール製剤を、クリニックの院内調剤室へダイレクトに供給します。"
   },
   "Integrative Phytomedicine": {
-    "ko": "통합 식물의학(Phytomedicine)"
+    "ko": "통합 식물의학(Phytomedicine)",
+    "ja": "統合植物医療（ファイトメディスン）"
   },
   "HPLC-standardized botanical extracts (ginsenosides, silymarin, boswellic acids) for gentle, non-steroidal organ protection, oncology adjuvant therapy, and chronic pain modulation.": {
-    "ko": "비침습적·비스테로이드성 장기 보호, 종양 보조 치료 및 만성 통증 조절을 위한 HPLC 표준화 식물 추출물(진세노사이드, 실리마린, 보스웰산)."
+    "ko": "비침습적·비스테로이드성 장기 보호, 종양 보조 치료 및 만성 통증 조절을 위한 HPLC 표준화 식물 추출물(진세노사이드, 실리마린, 보스웰산).",
+    "ja": "HPLC標準化植物抽出物（ジンセノサイド、シリマリン、ボスウェリア酸）による、非ステロイド性の穏やかな臓器保護、腫瘍科補助療法、および慢性疼痛調節。"
   },
   "CHAPTER 02 INTEGRATED CLINICAL LOOP": {
     "ko": "CHAPTER 02 통합 임상 루프"
   },
   "2. Unified Patient Journey & Clinical Decision Pipeline": {
-    "ko": "2. 통합 환자 여정 및 임상 의사결정 파이프라인"
+    "ko": "2. 통합 환자 여정 및 임상 의사결정 파이프라인",
+    "ja": "2. 統合ペイシェントジャーニー＆臨床意思決定パイプライン"
   },
   "The diagram below demonstrates how the SISTAR MedIX Petclinic cluster orchestrates in-hospital patient intake, AI diagnostic interpretation, staged multimodal treatment, and chronic outpatient home maintenance.": {
-    "ko": "아래 다이어그램은 SISTAR MedIX Petclinic 클러스터가 원내 환자 접수, AI 진단 판독, 단계별 다중 모달 치료 및 만성 외래 환자 재택 관리를 어떻게 유기적으로 오케스트레이션하는지 보여줍니다."
+    "ko": "아래 다이어그램은 SISTAR MedIX Petclinic 클러스터가 원내 환자 접수, AI 진단 판독, 단계별 다중 모달 치료 및 만성 외래 환자 재택 관리를 어떻게 유기적으로 오케스트레이션하는지 보여줍니다.",
+    "ja": "下図は、SISTAR MedIX Petclinicクラスターが院内患者受け入れ、AI診断解釈、段階的マルチモーダル治療、そして外来慢性期における在宅維持管理をいかに統合オーケストレーションするかを示しています。"
   },
   "3. Mathematical Formalism of Multi-Modal Clinical Efficacy (MMCE)": {
-    "ko": "3. 다중 모달 임상 효능(MMCE)의 수학적 정식화"
+    "ko": "3. 다중 모달 임상 효능(MMCE)의 수학적 정식화",
+    "ja": "3. マルチモーダル臨床有効性（MMCE）の数学的定式化"
   },
   "In complex veterinary multi-organ disease, monotherapy consistently fails due to compensatory pathological pathways. SISTAR MedIX models therapeutic success through a Multi-Modal Clinical Efficacy (MMCE) index that calculates the multiplicative synergy of nutrition, phytotherapy, and mechanical unloading.": {
-    "ko": "복합적인 수의 다발성 장기 질환에서 단일 요법은 보상적 병리 경로로 인해 지속적인 한계에 직면합니다. SISTAR MedIX는 영양학, 식물 치료 및 역학적 하중 분산의 승법적 시너지를 산출하는 다중 모달 임상 효능(MMCE) 지표를 통해 치료적 성공을 모델링합니다."
+    "ko": "복합적인 수의 다발성 장기 질환에서 단일 요법은 보상적 병리 경로로 인해 지속적인 한계에 직면합니다. SISTAR MedIX는 영양학, 식물 치료 및 역학적 하중 분산의 승법적 시너지를 산출하는 다중 모달 임상 효능(MMCE) 지표를 통해 치료적 성공을 모델링합니다.",
+    "ja": "獣医療における複雑な多臓器疾患では、代償性病理経路の存在により単剤療法は恒常的に奏功しません。SISTAR MedIXは、栄養学的介入、植物療法、および力学的負荷免荷の相乗的乗数効果を算出する多峰性臨床有効性（MMCE: Multi-Modal Clinical Efficacy）指標に基づき、治療成果をモデル化しています。"
   },
   "Where $\\epsilon_{\\text{Diet}} \\approx 0.52$ (biochemical substrate correction), $\\epsilon_{\\text{Phyto}} \\approx 0.44$ (inflammatory pathway blockade), and $\\epsilon_{\\text{Biomech}} \\approx 0.48$ (stress unloading). While any single modality yields moderate response ($\\sim 45\\%$), their entangled combination achieves an $\\text{MMCE} \\approx 86.1\\%$, transforming previously intractable chronic cases into stabilized clinical remissions.": {
-    "ko": "여기서 $\\epsilon_{\\text{Diet}} \\approx 0.52$(생화학적 기질 교정), $\\epsilon_{\\text{Phyto}} \\approx 0.44$(염증 경로 차단), $\\epsilon_{\\text{Biomech}} \\approx 0.48$(응력 부하 분산)입니다. 단일 모달리티는 중간 수준의 반응($\\sim 45\\%$)에 그치지만, 상호 결합된 접근법은 $\\text{MMCE} \\approx 86.1\\%$를 달성하여 기존에 치료 불가능했던 만성 질환을 안정적인 임상적 관해 상태로 전환합니다."
+    "ko": "여기서 $\\epsilon_{\\text{Diet}} \\approx 0.52$(생화학적 기질 교정), $\\epsilon_{\\text{Phyto}} \\approx 0.44$(염증 경로 차단), $\\epsilon_{\\text{Biomech}} \\approx 0.48$(응력 부하 분산)입니다. 단일 모달리티는 중간 수준의 반응($\\sim 45\\%$)에 그치지만, 상호 결합된 접근법은 $\\text{MMCE} \\approx 86.1\\%$를 달성하여 기존에 치료 불가능했던 만성 질환을 안정적인 임상적 관해 상태로 전환합니다.",
+    "ja": "ここで、$\\epsilon_{\\text{Diet}} \\approx 0.52$（生化学的基質補正）、$\\epsilon_{\\text{Phyto}} \\approx 0.44$（炎症経路遮断）、$\\epsilon_{\\text{Biomech}} \\approx 0.48$（応力免荷）と定義されます。単一モダリティでは奏効率が中程度（$\\sim 45\\%$）にとどまる一方、それらを統合的に結合（entangled combination）させることで$\\text{MMCE} \\approx 86.1\\%$を達成し、従来難治性とされた慢性症例を安定した臨床的寛解へと導きます。"
   },
   "CHAPTER 04 DISPENSARY COMPARISON MATRIX": {
     "ko": "CHAPTER 04 조제실 비교 매트릭스"
   },
   "4. Veterinary Hospital Economics: Legacy vs. SISTAR MedIX": {
-    "ko": "4. 동물병원 경제성 분석: 레거시 vs. SISTAR MedIX"
+    "ko": "4. 동물병원 경제성 분석: 레거시 vs. SISTAR MedIX",
+    "ja": "4. 動物病院エコノミクス：レガシー vs. SISTAR MedIX"
   },
   "The matrix below illustrates the systemic transformation experienced by veterinary hospitals adopting the integrated SISTAR MedIX dispensary platform.": {
-    "ko": "아래 매트릭스는 통합 SISTAR MedIX 조제실 플랫폼을 도입한 동물병원이 경험하는 구조적 전환을 보여줍니다."
+    "ko": "아래 매트릭스는 통합 SISTAR MedIX 조제실 플랫폼을 도입한 동물병원이 경험하는 구조적 전환을 보여줍니다.",
+    "ja": "下記のマトリクスは、統合型SISTAR MedIX調剤プラットフォームを導入した動物病院が経験する構造的変革を示しています。"
   },
   "Hospital Operating Dimension": {
-    "ko": "병원 운영 차원"
+    "ko": "병원 운영 차원",
+    "ja": "病院運営ディメンション"
   },
   "Legacy Multinational Petfood Importer": {
-    "ko": "기존 다국적 펫푸드 수입업체"
+    "ko": "기존 다국적 펫푸드 수입업체",
+    "ja": "従来型グローバル・ペットフード輸入商社"
   },
   "SISTAR MedIX Petclinic Network": {
-    "ko": "SISTAR MedIX Petclinic 네트워크"
+    "ko": "SISTAR MedIX Petclinic 네트워크",
+    "ja": "SISTAR MedIX ペットクリニック・ネットワーク"
   },
   "Net Clinical / Financial Delta": {
-    "ko": "임상적 / 재무적 순수 변화치(Delta)"
+    "ko": "임상적 / 재무적 순수 변화치(Delta)",
+    "ja": "臨床・財務上の純増効果（ネット・デルタ）"
   },
   "Dispensary Gross Margin": {
-    "ko": "조제실 매출총이익률(Gross Margin)"
+    "ko": "조제실 매출총이익률(Gross Margin)",
+    "ja": "院内調剤粗利益率"
   },
   "+25.5% Direct Margin Gain": {
-    "ko": "+25.5% 직접 마진 개선"
+    "ko": "+25.5% 직접 마진 개선",
+    "ja": "+25.5% 直接マージン向上"
   },
   "Inventory Working Capital": {
-    "ko": "재고 운전자본"
+    "ko": "재고 운전자본",
+    "ja": "在庫運転資本"
   },
   "$8,000 - $12,000 (Bulky dry bags)": {
-    "ko": "$8,000 - $12,000 (대용량 건식 백)"
+    "ko": "$8,000 - $12,000 (대용량 건식 백)",
+    "ja": "8,000ドル - 12,000ドル（かさばるドライフード大袋）"
   },
   "$1,500 - $2,500 (Compact sachets)": {
-    "ko": "$1,500 - $2,500 (컴팩트 사셰)"
+    "ko": "$1,500 - $2,500 (컴팩트 사셰)",
+    "ja": "1,500ドル - 2,500ドル（コンパクト分包サシェ）"
   },
   "78% reduction in tied-up cash": {
-    "ko": "묶인 현금 자산 78% 절감"
+    "ko": "묶인 현금 자산 78% 절감",
+    "ja": "棚卸拘束資本の78%削減"
   },
   "Client E-Commerce Leakage": {
-    "ko": "고객 이커머스 이탈"
+    "ko": "고객 이커머스 이탈",
+    "ja": "顧客の外部EC流出率"
   },
   "High (>60% buy online after Rx)": {
-    "ko": "높음 (처방 후 60% 이상 온라인 구매)"
+    "ko": "높음 (처방 후 60% 이상 온라인 구매)",
+    "ja": "高（処方後60%以上がオンライン購入）"
   },
   "Zero (Exclusive clinic dispensary code)": {
-    "ko": "전무 (병원 전용 조제 코드 적용)"
+    "ko": "전무 (병원 전용 조제 코드 적용)",
+    "ja": "ゼロ（クリニック専用調剤コード管理）"
   },
   "100% recurring client retention": {
-    "ko": "100% 지속 고객 유지율"
+    "ko": "100% 지속 고객 유지율",
+    "ja": "100%のリカーリング顧客リテンション"
   },
   "Diagnostic Integration": {
-    "ko": "진단 시스템 연동"
+    "ko": "진단 시스템 연동",
+    "ja": "診断インテグレーション"
   },
   "None (Manual brochure cross-check)": {
-    "ko": "전무 (브로슈어 수기 대조)"
+    "ko": "전무 (브로슈어 수기 대조)",
+    "ja": "なし（カタログの手動照合・突合）"
   },
   "Real-time AI Analyzer API Link": {
-    "ko": "실시간 AI 분석기 API 연동"
+    "ko": "실시간 AI 분석기 API 연동",
+    "ja": "リアルタイムAIアナライザーAPI連携"
   },
   "Instant personalized prescription generation": {
-    "ko": "맞춤형 처방 즉시 생성"
+    "ko": "맞춤형 처방 즉시 생성",
+    "ja": "パーソナライズ処方箋の即時自動生成"
   },
   "CHAPTER 05 REGIONAL LOGISTICS NETWORK": {
     "ko": "CHAPTER 05 권역별 물류 네트워크"
   },
   "5. Factory-to-Clinic Aseptic Supply Chain": {
-    "ko": "5. 제조공장-병원 직결 무균 공급망"
+    "ko": "5. 제조공장-병원 직결 무균 공급망",
+    "ja": "5. Factory-to-Clinic（製造施設直結型）無菌サプライチェーン"
   },
   "SISTAR MedIX eliminates multiple tiers of speculative brokers, shipping directly from pharmaceutical-grade retort plants in South Korea to bonded veterinary distribution depots across Southeast Asia.": {
-    "ko": "SISTAR MedIX는 다단계 투기성 중개인을 배제하고, 대한민국의 제약 등급 레토르트 제조 시설에서 동남아시아 전역의 동물병원 보세 물류 허브로 직배송합니다."
+    "ko": "SISTAR MedIX는 다단계 투기성 중개인을 배제하고, 대한민국의 제약 등급 레토르트 제조 시설에서 동남아시아 전역의 동물병원 보세 물류 허브로 직배송합니다.",
+    "ja": "SISTAR MedIXは多層化された投機的仲介業者を完全に排除し、韓国の医薬品グレードのレトルト製造拠点から東南アジア全域の保税獣医流通デポへとダイレクトに直送供給します。"
   },
   "CHAPTER 06 PARTNERSHIP ONBOARDING": {
     "ko": "CHAPTER 06 파트너십 온보딩"
   },
   "6. The SISTAR MedIX Hospital Alliance Framework": {
-    "ko": "6. SISTAR MedIX 동물병원 얼라이언스 프레임워크"
+    "ko": "6. SISTAR MedIX 동물병원 얼라이언스 프레임워크",
+    "ja": "6. SISTAR MedIX 病院アライアンス・フレームワーク"
   },
   "Veterinary medical centers join the SISTAR MedIX alliance through a structured 3-phase accreditation program, gaining access to wholesale pricing, proprietary AI diagnostic software, and clinical continuing education seminars.": {
-    "ko": "동물의료센터는 체계화된 3단계 인증 프로그램을 통해 SISTAR MedIX 얼라이언스에 합류하며, 도매가 공급 혜택, 독자적인 AI 진단 소프트웨어 및 임상 보수교육 세미나 접근 권한을 부여받습니다."
+    "ko": "동물의료센터는 체계화된 3단계 인증 프로그램을 통해 SISTAR MedIX 얼라이언스에 합류하며, 도매가 공급 혜택, 독자적인 AI 진단 소프트웨어 및 임상 보수교육 세미나 접근 권한을 부여받습니다.",
+    "ja": "獣医療センターは体系化された3段階の認定プログラムを経てSISTAR MedIXアライアンスに参画し、ホールセール価格、独自のAI診断ソフトウェア、ならびに臨床継続教育セミナーへのアクセス権を獲得します。"
   },
   "Alliance Tier": {
-    "ko": "얼라이언스 티어"
+    "ko": "얼라이언스 티어",
+    "ja": "アライアンス・ティア"
   },
   "Hospital Eligibility": {
-    "ko": "병원 자격 요건"
+    "ko": "병원 자격 요건",
+    "ja": "提携医療機関 適格基準"
   },
   "Included Technology & Tooling": {
-    "ko": "제공 기술 및 툴"
+    "ko": "제공 기술 및 툴",
+    "ja": "内包テクノロジーおよび提供ツール群"
   },
   "Commercial Term": {
-    "ko": "상업 조건"
+    "ko": "상업 조건",
+    "ja": "商業取引条件"
   },
   "Tier 1: Clinical Partner": {
-    "ko": "티어 1: 클리니컬 파트너"
+    "ko": "티어 1: 클리니컬 파트너",
+    "ja": "Tier 1: 臨床パートナー"
   },
   "Licensed private veterinary clinics": {
-    "ko": "면허를 보유한 로컬 동물병원"
+    "ko": "면허를 보유한 로컬 동물병원",
+    "ja": "許認可取得済みの民間動物病院"
   },
   "Prescription dispensary starter pack, AI dosing calculator web app": {
-    "ko": "처방 조제 스타터 팩, AI 투약량 계산기 웹 앱"
+    "ko": "처방 조제 스타터 팩, AI 투약량 계산기 웹 앱",
+    "ja": "処方調剤スターターキット、AI投薬量計算Webアプリケーション"
   },
   "45% Wholesale Margin • No MOQ": {
-    "ko": "45% 도매 마진 • 최소주문수량(MOQ) 없음"
+    "ko": "45% 도매 마진 • 최소주문수량(MOQ) 없음",
+    "ja": "卸売マージン45% • MOQ（最低発注数量）なし"
   },
   "Tier 2: Specialty Center": {
-    "ko": "티어 2: 전문 의료 센터"
+    "ko": "티어 2: 전문 의료 센터",
+    "ja": "Tier 2: 専門医療センター"
   },
   "Hospitals with in-house ultrasound & lab analyzers": {
-    "ko": "원내 초음파 및 랩 분석 장비를 보유한 병원"
+    "ko": "원내 초음파 및 랩 분석 장비를 보유한 병원",
+    "ja": "院内超音波診断装置および検査分析機器を保有する動物病院"
   },
   "Full API integration with IDEXX/VetScan, PennHIP AI Distraction module": {
-    "ko": "IDEXX/VetScan과의 완전한 API 연동, PennHIP AI Distraction 모듈"
+    "ko": "IDEXX/VetScan과의 완전한 API 연동, PennHIP AI Distraction 모듈",
+    "ja": "IDEXX/VetScanとのフルAPI連携、PennHIP AIディストラクション・モジュール"
   },
   "48% Margin • 30-Day Open Credit": {
-    "ko": "48% 마진율 • 30일 외상매출 신용 결제(Open Credit)"
+    "ko": "48% 마진율 • 30일 외상매출 신용 결제(Open Credit)",
+    "ja": "マージン48% • 30日売掛信用取引（オープンクレジット）"
   },
   "Tier 3: University / Teaching": {
-    "ko": "티어 3: 대학 / 교육 연구기관"
+    "ko": "티어 3: 대학 / 교육 연구기관",
+    "ja": "Tier 3: 大学・教育研究機関"
   },
   "Veterinary medical schools & referral hospitals": {
-    "ko": "수의과대학 및 2차 연계 전문병원"
+    "ko": "수의과대학 및 2차 연계 전문병원",
+    "ja": "獣医科大学および二次診療専門病院"
   },
   "Clinical trial research grants, custom batch formulation co-development": {
-    "ko": "임상시험 연구 보조금, 커스텀 배치 포뮬레이션 공동 개발"
+    "ko": "임상시험 연구 보조금, 커스텀 배치 포뮬레이션 공동 개발",
+    "ja": "治験・臨床研究助成金、カスタムバッチ製剤の共同開発"
   },
   "52% Margin • Direct ODM partnership": {
-    "ko": "52% 마진율 • 직접 ODM 파트너십"
+    "ko": "52% 마진율 • 직접 ODM 파트너십",
+    "ja": "マージン52% • ダイレクトODMパートナーシップ"
   },
   "CHAPTER 07 CONSTITUTIONAL DESTINY": {
     "ko": "CHAPTER 07 헌법적 소명(CONSTITUTIONAL DESTINY)"
   },
   "7. The Sovereign Destiny of Veterinary Medicine": {
-    "ko": "7. 수의학의 주권적 미래와 필연적 진로"
+    "ko": "7. 수의학의 주권적 미래와 필연적 진로",
+    "ja": "7. 獣医療の主権的宿命"
   },
   "The SISTAR MedIX Petclinic cluster establishes a new gold standard in companion animal healthcare. By uniting orthopedic precision, hospital prescription dietetics, and standardized phytomedicine into a sovereign clinical ecosystem, we ensure that veterinary hospitals lead the future of healing.": {
-    "ko": "SISTAR MedIX Petclinic 클러스터는 반려동물 헬스케어의 새로운 글로벌 표준(Gold Standard)을 수립합니다. 정형외과적 정밀성, 원내 처방 식이지도학, 표준화된 식물성 의약 바이오 솔루션을 단일 주권 임상 생태계로 결합함으로써, 수의 병원이 진정한 치유의 미래를 선도하도록 보장합니다."
+    "ko": "SISTAR MedIX Petclinic 클러스터는 반려동물 헬스케어의 새로운 글로벌 표준(Gold Standard)을 수립합니다. 정형외과적 정밀성, 원내 처방 식이지도학, 표준화된 식물성 의약 바이오 솔루션을 단일 주권 임상 생태계로 결합함으로써, 수의 병원이 진정한 치유의 미래를 선도하도록 보장합니다.",
+    "ja": "SISTAR MedIX Petclinicクラスターは、伴侶動物医療における新たなゴールドスタンダードを確立します。整形外科的精密技術、院内処方栄養学、そして標準化植物医薬品を主権的臨床エコシステムへと統合することにより、動物病院が未来の治癒を牽引することを保証します。"
   },
   "\"The veterinary clinic is the sacred sanctuary of healing. We provide the clinical tools, biochemical science, and economic independence necessary for veterinary practitioners to heal without compromise.\"": {
-    "ko": "\"수의 병원은 생명을 치유하는 성스러운 안식처입니다. 당사는 수의 임상의들이 어떠한 타협도 없이 치유에 전념할 수 있도록 필수 임상 도구, 생화학적 사이언스, 그리고 경제적 자립성을 완벽히 지원합니다.\""
+    "ko": "\"수의 병원은 생명을 치유하는 성스러운 안식처입니다. 당사는 수의 임상의들이 어떠한 타협도 없이 치유에 전념할 수 있도록 필수 임상 도구, 생화학적 사이언스, 그리고 경제적 자립성을 완벽히 지원합니다.\"",
+    "ja": "「動物病院は、治癒の神聖なるサンクチュアリである。我々は、獣医師が一切の妥協なく治癒に専念できるよう、不可欠な臨床ツール、生化学的科学的根拠、そして経済的自立性を提供する。」"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-03": {
-    "ko": "L2 지위 본부 모노그래프 • BG-03"
+    "ko": "L2 지위 본부 모노그래프 • BG-03",
+    "ja": "L2 コマンドハブ・モノグラフ • BG-03"
   },
   "VETERINARY CLINICAL SPECIALTIES • CLUSTER ARCHITECTURE": {
-    "ko": "수의 임상 전문과목 • 클러스터 아키텍처"
+    "ko": "수의 임상 전문과목 • 클러스터 아키텍처",
+    "ja": "獣医臨床専門領域 • クラスターアーキテクチャ"
   },
   "Cluster Command Brief: Sovereign Veterinary Clinical Excellence": {
-    "ko": "클러스터 커맨드 브리프: 주권적 수의 임상 수월성"
+    "ko": "클러스터 커맨드 브리프: 주권적 수의 임상 수월성",
+    "ja": "クラスター・コマンド・ブリーフ：主権的獣医臨床エクセレンス"
   },
   "Independent veterinary practices face mounting commercial pressure from multinational corporate clinic consolidators and pet food conglomerate monopolies. SISTAR MedIX Petclinic delivers an integrated clinical defense: combining AI-driven diagnostic decision support, proprietary hospital-grade prescription therapeutics, and direct dispensary margins that restore economic sovereignty to independent veterinary surgeons.": {
-    "ko": "독립 수의 병원은 다국적 대기업의 클리닉 체인 통합화와 글로벌 펫푸드 독점 기업들로부터 가중되는 상업적 압박에 직면해 있습니다. SISTAR MedIX Petclinic은 AI 기반 진단 의사결정 지원, 독자적인 원내 전용 처방 치료제, 직접 조제 마진 체계를 통합하여 독립 수의사들의 경제적 주권을 근본적으로 회복하는 강력한 통합 임상 방어 체계를 제공합니다."
+    "ko": "독립 수의 병원은 다국적 대기업의 클리닉 체인 통합화와 글로벌 펫푸드 독점 기업들로부터 가중되는 상업적 압박에 직면해 있습니다. SISTAR MedIX Petclinic은 AI 기반 진단 의사결정 지원, 독자적인 원내 전용 처방 치료제, 직접 조제 마진 체계를 통합하여 독립 수의사들의 경제적 주권을 근본적으로 회복하는 강력한 통합 임상 방어 체계를 제공합니다.",
+    "ja": "独立系動物病院は現在、多国籍コーポレートによる買収・集約（クリニック・コンソリデーター）や、ペットフードコングロマリットによる寡占化から生じる増大する商業的圧力に直面しています。SISTAR MedIX Petclinic は統合的な臨床ディフェンスを提供します。すなわち、AI駆動型の診断意思決定支援、独自開発の院内グレード処方治療薬、そして院内調剤マージンの直接確保を融合させることで、独立系獣医師の経済的主権を回復させます。"
   },
   "CLUSTER ARCHITECTURE": {
-    "ko": "클러스터 아키텍처"
+    "ko": "클러스터 아키텍처",
+    "ja": "クラスターアーキテクチャ"
   },
   "INTEGRATED CLINICAL LOOP": {
-    "ko": "통합 임상 루프 (INTEGRATED CLINICAL LOOP)"
+    "ko": "통합 임상 루프 (INTEGRATED CLINICAL LOOP)",
+    "ja": "統合臨床ループ"
   },
   "DISPENSARY COMPARISON MATRIX": {
-    "ko": "원내 조제 비교 매트릭스"
+    "ko": "원내 조제 비교 매트릭스",
+    "ja": "院内調剤比較マトリクス"
   },
   "REGIONAL LOGISTICS NETWORK": {
-    "ko": "권역별 물류 네트워크"
+    "ko": "권역별 물류 네트워크",
+    "ja": "広域物流ネットワーク"
   },
   "PARTNERSHIP ONBOARDING": {
-    "ko": "파트너십 온보딩"
+    "ko": "파트너십 온보딩",
+    "ja": "パートナーシップ・オンボーディング"
   },
   "CONSTITUTIONAL DESTINY": {
-    "ko": "헌법적 소명 (CONSTITUTIONAL DESTINY)"
+    "ko": "헌법적 소명 (CONSTITUTIONAL DESTINY)",
+    "ja": "理念的宿命（CONSTITUTIONAL DESTINY）"
   },
   "MONOGRAPH BG-0401 • MARINE AQUACULTURE REEF LIFE SUPPORT • CORAL MICRO-PLANKTON NUTRITION": {
     "ko": "모노그래프 BG-0401 • 해양 양식 리프 라이프 서포트 • 산호 마이크로 플랑크톤 영양학"
   },
   "*SC — SIS Marine: Marine Bio-Aquaculture & Reef Life Support Systems": {
-    "ko": "*SC — SIS Marine: 해양 바이오 양식 & 산호초 생명 유지 시스템(Reef Life Support Systems)"
+    "ko": "*SC — SIS Marine: 해양 바이오 양식 & 산호초 생명 유지 시스템(Reef Life Support Systems)",
+    "ja": "*SC — SIS Marine：海洋バイオ水産養殖およびリーフ生命維持システム"
   },
   "SIS Marine is the specialized marine bio-aquaculture and reef life support systems vertical under Aquasis. Operating closed-loop marine recirculating aquaculture systems (RAS), SIS Marine engineers ultra-pure bio-active micro-plankton pastes, photosynthetic zooxanthellae stimulants, and probiotic bacterial consortiums that sustain delicate stony corals (SPS/LPS) and exotic marine livestock.": {
-    "ko": "SIS Marine은 Aquasis 산하의 해양 바이오 양식 및 산호초 생명 유지 시스템 특화 수직계열화 조직입니다. 폐쇄 순환 여과 양식 시스템(RAS)을 가동하는 SIS Marine은 초고순도 생체 활성 마이크로 플랑크톤 페이스트, 광합성 와편모충(zooxanthellae) 활성 자극제, 프로바이오틱 박테리아 컨소시엄을 엔지니어링하여 연약한 경산호(SPS/LPS) 및 특수 해양 생물의 생명 유지를 지원합니다."
+    "ko": "SIS Marine은 Aquasis 산하의 해양 바이오 양식 및 산호초 생명 유지 시스템 특화 수직계열화 조직입니다. 폐쇄 순환 여과 양식 시스템(RAS)을 가동하는 SIS Marine은 초고순도 생체 활성 마이크로 플랑크톤 페이스트, 광합성 와편모충(zooxanthellae) 활성 자극제, 프로바이오틱 박테리아 컨소시엄을 엔지니어링하여 연약한 경산호(SPS/LPS) 및 특수 해양 생물의 생명 유지를 지원합니다.",
+    "ja": "SIS Marineは、Aquasis傘下の海洋バイオ水産養殖およびリーフ生命維持システムに特化した事業部門です。閉鎖循環式陸上養殖システム（RAS）を運用し、超高純度の生理活性マイクロプランクトンペースト、光合成褐虫藻活性化剤、およびプロバイオティクス細菌複合体を設計・製造することで、繊細な造礁サンゴ（SPS/LPS）や希少海洋生物の持続的育成を実現しています。"
   },
   "Redfield Ratio Bio-Balancing": {
-    "ko": "레드필드 비(Redfield Ratio) 생물학적 밸런싱"
+    "ko": "레드필드 비(Redfield Ratio) 생물학적 밸런싱",
+    "ja": "レッドフィールド比バイオバランシング"
   },
   "Ultra-Low Phosphate Baseline Control": {
-    "ko": "극저 인산염 기준치(Ultra-Low Phosphate Baseline) 제어"
+    "ko": "극저 인산염 기준치(Ultra-Low Phosphate Baseline) 제어",
+    "ja": "超低リン酸塩ベースライン精密制御"
   },
   "Sustainable Captive-Bred Corals": {
-    "ko": "지속가능한 인공증식(Captive-Bred) 산호"
+    "ko": "지속가능한 인공증식(Captive-Bred) 산호",
+    "ja": "持続可能型人工繁殖サンゴ"
   },
   "Trans-Pacific Live Export Loss Rate": {
-    "ko": "환태평양 활어 수출 폐사율(Loss Rate)"
+    "ko": "환태평양 활어 수출 폐사율(Loss Rate)",
+    "ja": "環太平洋生体輸出損耗率"
   },
   "CHAPTER 01 ECOLOGICAL EQUILIBRIUM": {
     "ko": "CHAPTER 01 생태계 평형 (ECOLOGICAL EQUILIBRIUM)"
   },
   "1. The Biological Paradox of Captive Reef Systems": {
-    "ko": "1. 인공 리프 시스템의 생물학적 역설"
+    "ko": "1. 인공 리프 시스템의 생물학적 역설",
+    "ja": "1. 閉鎖系サンゴ礁システムにおける生物学的パラドックス"
   },
   "In wild coral reefs, thousands of cubic meters of pristine oceanic water flush over stony coral polyps hourly, delivering microscopic bacterioplankton and picoplankton while carrying away metabolic waste. In captive closed-loop systems, feeding corals often causes nutrient spikes: nitrate and phosphate accumulate, fueling nuisance benthic dinoflagellates and cyanobacteria that choke out symbiotic zooxanthellae.": {
-    "ko": "자연 산호초에서는 시간당 수천 입방미터의 청정 해수가 경산호 폴립을 관류하며 미세 세균플랑크톤과 피코플랑크톤을 공급하는 동시에 대사 노폐물을 지속적으로 배출합니다. 반면 폐쇄 순환 인공 시스템에서는 산호 급이가 필연적으로 영양염 스파이크를 촉발합니다. 축적된 질산염과 인산염은 유해성 저서 와편모조류와 시아노박테리아의 번식을 유도하여 공생 와편모충을 질식시킵니다."
+    "ko": "자연 산호초에서는 시간당 수천 입방미터의 청정 해수가 경산호 폴립을 관류하며 미세 세균플랑크톤과 피코플랑크톤을 공급하는 동시에 대사 노폐물을 지속적으로 배출합니다. 반면 폐쇄 순환 인공 시스템에서는 산호 급이가 필연적으로 영양염 스파이크를 촉발합니다. 축적된 질산염과 인산염은 유해성 저서 와편모조류와 시아노박테리아의 번식을 유도하여 공생 와편모충을 질식시킵니다.",
+    "ja": "自然界のサンゴ礁では、毎時数千立方メートルもの原生海水が造礁サンゴのポリプを洗い流し、微小なバクテリオプランクトンやピコプランクトンを供給すると同時に代謝老廃物を速やかに希釈・排出します。一方、閉鎖循環型システム内での給餌は栄養塩スパイクを誘発しやすく、蓄積した硝酸塩やリン酸塩が有害な底生渦鞭毛藻やシアノバクテリアの異常増殖を招き、共生褐虫藻を窒息・死滅させる要因となります。"
   },
   "SIS Marine resolves this ecological dilemma. Acting as the biotechnological core of Aquasis, it formulates concentrated micro-encapsulated feeds that are bio-available exclusively to coral polyps (10 - 50 microns) without leaching dissolved nutrients into the surrounding water column.": {
-    "ko": "SIS Marine은 이러한 생태학적 딜레마를 혁신적으로 해결합니다. Aquasis의 생명공학적 코어 역할을 수행하며, 주변 수체 내에 용존 영양염을 용출시키지 않고 오직 산호 폴립(10 - 50 마이크론)에만 선택적으로 생체 흡수되는 고농축 마이크로 캡슐화 사료를 조제합니다."
+    "ko": "SIS Marine은 이러한 생태학적 딜레마를 혁신적으로 해결합니다. Aquasis의 생명공학적 코어 역할을 수행하며, 주변 수체 내에 용존 영양염을 용출시키지 않고 오직 산호 폴립(10 - 50 마이크론)에만 선택적으로 생체 흡수되는 고농축 마이크로 캡슐화 사료를 조제합니다.",
+    "ja": "SIS Marineはこの生態学的ジレンマを根本から解決します。Aquasisのバイオテクノロジー中核機能として、周囲の水柱へ溶存栄養塩を溶出させることなく、サンゴポリプのみが生体利用可能な精密粒径（10〜50ミクロン）に濃縮マイクロカプセル化した飼料を設計・供給しています。"
   },
   "Nutrient Pollution & Rapid RTN": {
-    "ko": "영양염류 오염 및 급성 조직 괴사(RTN)"
+    "ko": "영양염류 오염 및 급성 조직 괴사(RTN)",
+    "ja": "栄養塩汚染と急速組織壊死（RTN）"
   },
   "Frozen mysis and unrefined broadcast feeds decay in sand beds, driving phosphate levels above 0.15 ppm. Rapid Tissue Necrosis (RTN) ensues, devastating delicate Acropora and Montipora colonies.": {
-    "ko": "냉동 마이시스 및 비정제 살포용 사료는 모래층(샌드베드) 내에서 부패하여 인산염 농도를 0.15 ppm 이상으로 급증시킵니다. 이에 수반되는 급성 조직 괴사(RTN, Rapid Tissue Necrosis)는 취약한 아크로포라(Acropora) 및 몬티포라(Montipora) 군락을 괴멸시킵니다."
+    "ko": "냉동 마이시스 및 비정제 살포용 사료는 모래층(샌드베드) 내에서 부패하여 인산염 농도를 0.15 ppm 이상으로 급증시킵니다. 이에 수반되는 급성 조직 괴사(RTN, Rapid Tissue Necrosis)는 취약한 아크로포라(Acropora) 및 몬티포라(Montipora) 군락을 괴멸시킵니다.",
+    "ja": "冷凍イサザアミや未精製の拡散給餌は底砂層で腐敗し、リン酸塩濃度を0.15 ppm超へと急上昇させます。その結果、急速組織壊死（RTN: Rapid Tissue Necrosis）が誘発され、繊細なミドリイシ（Acropora）やコモンサンゴ（Montipora）のコロニーに壊滅的な被害をもたらします。"
   },
   "Polyp-Targeted Bio-Active Pastes": {
-    "ko": "폴립 표적형 생체 활성 페이스트"
+    "ko": "폴립 표적형 생체 활성 페이스트",
+    "ja": "ポリプ標的型生理活性バイオペースト"
   },
   "Lipid-membrane encapsulated phytoplankton and copepod eggs that remain intact until ingested by coral tentacles. Paired with Bacillus consortia that convert excess organics into harmless nitrogen gas.": {
-    "ko": "산호의 촉수에 포식될 때까지 온전한 상태를 유지하는 지질막 캡슐화 식물성 플랑크톤 및 요각류 알. 잉여 유기물을 무해한 질소 가스로 전환하는 바실러스(Bacillus) 컨소시엄과 결합되어 있습니다."
+    "ko": "산호의 촉수에 포식될 때까지 온전한 상태를 유지하는 지질막 캡슐화 식물성 플랑크톤 및 요각류 알. 잉여 유기물을 무해한 질소 가스로 전환하는 바실러스(Bacillus) 컨소시엄과 결합되어 있습니다.",
+    "ja": "脂質二重層膜でカプセル化された植物プランクトンおよびカイアシ類（コペポーダ）の卵は、サンゴの触手により捕食・摂取されるまで構造的完全性を維持します。さらに、過剰な有機物を無害な窒素ガスへと変換・気化させるバチルス菌コンソーシアムと連動しています。"
   },
   "CHAPTER 02 RAS LIFE SUPPORT ARCHITECTURE": {
     "ko": "CHAPTER 02 순환여과양식(RAS) 생명유지 아키텍처"
   },
   "2. Closed-Loop Recirculating Aquaculture Life Support (RAS)": {
-    "ko": "2. 폐쇄 루프 순환여과양식 생명유지 시스템(RAS)"
+    "ko": "2. 폐쇄 루프 순환여과양식 생명유지 시스템(RAS)",
+    "ja": "2. 閉鎖循環式陸上養殖（RAS）生命維持システム"
   },
   "SIS Marine designs and operates modular Recirculating Aquaculture Systems (RAS) that combine physical protein fractionation, fluidized moving bed biofilm reactors (MBBR), and catalytic ozone oxidation.": {
-    "ko": "SIS Marine은 물리적 단백질 분획(Protein Fractionation), 유동상 생물막 반응기(MBBR), 촉매 오존 산화 공정을 통합한 모듈형 순환여과양식시스템(RAS)을 설계 및 운영합니다."
+    "ko": "SIS Marine은 물리적 단백질 분획(Protein Fractionation), 유동상 생물막 반응기(MBBR), 촉매 오존 산화 공정을 통합한 모듈형 순환여과양식시스템(RAS)을 설계 및 운영합니다.",
+    "ja": "SIS Marineは、物理的タンパク質分画（プロテインスキミング）、流動担体生物膜反応器（MBBR）、および触媒オゾン酸化を統合したモジュール型閉鎖循環式陸上養殖システム（RAS）を設計・運用しています。"
   },
   "CHAPTER 03 CALCIFICATION KINETICS": {
     "ko": "CHAPTER 03 석회화 반응역학"
   },
   "3. Mathematical Modeling of Aragonite Saturation State (&Omega;arag)": {
-    "ko": "3. 아라고나이트 포화도(&Omega;arag)의 수학적 모델링"
+    "ko": "3. 아라고나이트 포화도(&Omega;arag)의 수학적 모델링",
+    "ja": "3. アラゴナイト飽和度（Ωarag）の数理モデリング"
   },
   "Stony coral calcification and skeletal extension depend directly on the aragonite saturation state $\\Omega_{\\text{arag}}$ of seawater. When $\\Omega_{\\text{arag}} > 4.0$, calcifying scleractinian polyps deposit calcium carbonate skeleton at peak velocity.": {
-    "ko": "경산호의 석회화 및 골격 신장은 해수의 아라고나이트 포화도 $\\Omega_{\\text{arag}}$에 직접적으로 의존합니다. $\\Omega_{\\text{arag}} > 4.0$ 조건에서 석회화 돌산호류 폴립은 최대 속도로 탄산칼슘 골격을 침착시킵니다."
+    "ko": "경산호의 석회화 및 골격 신장은 해수의 아라고나이트 포화도 $\\Omega_{\\text{arag}}$에 직접적으로 의존합니다. $\\Omega_{\\text{arag}} > 4.0$ 조건에서 석회화 돌산호류 폴립은 최대 속도로 탄산칼슘 골격을 침착시킵니다.",
+    "ja": "造礁サンゴの石灰化および骨格伸長は、海水中のアラゴナイト飽和度 $\\Omega_{\\text{arag}}$ に直接依存します。$\\Omega_{\\text{arag}} > 4.0$ の条件下において、石灰化イシサンゴ目ポリプは最大速度で炭酸カルシウム骨格を沈着・形成します。"
   },
   "Where $K_{\\text{sp}}^*$ is the stoichiometric solubility product at salinity $S=35\\,\\text{ppt}$ and temperature $T=25.5^\\circ\\text{C}$, and $G_{\\text{calc}}$ is the net skeletal accretion rate. By maintaining $[\\text{Ca}^{2+}] \\approx 430\\,\\text{mg/L}$ and carbonate alkalinity at $8.4\\,\\text{dKH}$, SIS Marine locks in $\\Omega_{\\text{arag}} \\approx 4.35$, yielding coral calcification growth rates exceeding $2.8\\,\\text{mm/month}$ in captive mariculture.": {
-    "ko": "여기서 $K_{\\text{sp}}^*$는 염분 $S=35\\,\\text{ppt}$ 및 온도 $T=25.5^\\circ\\text{C}$에서의 화학량론적 용해도곱이며, $G_{\\text{calc}}$는 순 골격 축적률입니다. SIS Marine은 $[\\text{Ca}^{2+}] \\approx 430\\,\\text{mg/L}$ 및 탄산염 알칼리도 $8.4\\,\\text{dKH}$를 정밀 유지하여 $\\Omega_{\\text{arag}} \\approx 4.35$를 확정(lock-in)함으로써, 폐쇄형 해양양식 환경에서 월 $2.8\\,\\text{mm}$를 초과하는 산호 석회화 성장률을 달성합니다."
+    "ko": "여기서 $K_{\\text{sp}}^*$는 염분 $S=35\\,\\text{ppt}$ 및 온도 $T=25.5^\\circ\\text{C}$에서의 화학량론적 용해도곱이며, $G_{\\text{calc}}$는 순 골격 축적률입니다. SIS Marine은 $[\\text{Ca}^{2+}] \\approx 430\\,\\text{mg/L}$ 및 탄산염 알칼리도 $8.4\\,\\text{dKH}$를 정밀 유지하여 $\\Omega_{\\text{arag}} \\approx 4.35$를 확정(lock-in)함으로써, 폐쇄형 해양양식 환경에서 월 $2.8\\,\\text{mm}$를 초과하는 산호 석회화 성장률을 달성합니다.",
+    "ja": "ここで $K_{\\text{sp}}^*$ は塩分濃度 $S=35\\,\\text{ppt}$、水温 $T=25.5^\\circ\\text{C}$ における化学量論的溶解度積であり、$G_{\\text{calc}}$ は正味の骨格成長速度を示します。SIS Marineは、$[\\text{Ca}^{2+}] \\approx 430\\,\\text{mg/L}$ および炭酸塩アルカリ度 $8.4\\,\\text{dKH}$ を精緻に維持することで $\\Omega_{\\text{arag}} \\approx 4.35$ を固定化し、閉鎖環境型海水養殖において月間 $2.8\\,\\text{mm}$ を超えるサンゴ石灰化成長速度を実現します。"
   },
   "CHAPTER 04 MARINE NUTRITIONAL PORTFOLIO": {
     "ko": "CHAPTER 04 해양 영양 포트폴리오"
   },
   "4. Coral Nutrition & Reef Chemistry Products": {
-    "ko": "4. 산호 영양 및 리프 케미스트리(Reef Chemistry) 제품군"
+    "ko": "4. 산호 영양 및 리프 케미스트리(Reef Chemistry) 제품군",
+    "ja": "4. サンゴ栄養学およびリーフケミストリー製剤"
   },
   "SIS Marine manufactures specialized bio-pastes, live plankton boosters, and pharmaceutical-grade ionic buffers for public aquariums and commercial aquaculture.": {
-    "ko": "SIS Marine은 공공 아쿠아리움 및 상업적 해양양식 시설을 위한 특수 바이오 페이스트, 활 플랑크톤 부스터, 의약품 등급의 이온 버퍼를 제조합니다."
+    "ko": "SIS Marine은 공공 아쿠아리움 및 상업적 해양양식 시설을 위한 특수 바이오 페이스트, 활 플랑크톤 부스터, 의약품 등급의 이온 버퍼를 제조합니다.",
+    "ja": "SIS Marineは、公共水族館および商業養殖施設向けに、高度に特化したバイオペースト、生体プランクトンブースター、医薬品グレードのイオン緩衝剤（バッファー）を製造・供給しています。"
   },
   "Active Composition": {
-    "ko": "유효 성분"
+    "ko": "유효 성분",
+    "ja": "有効成分組成"
   },
   "Particle Size": {
-    "ko": "입자 크기"
+    "ko": "입자 크기",
+    "ja": "粒子径（粒度分布）"
   },
   "Target Marine Organism": {
-    "ko": "대상 해양 생물"
+    "ko": "대상 해양 생물",
+    "ja": "対象海洋生物"
   },
   "Polyp-Boost Micro-Paste": {
-    "ko": "폴립-부스트 마이크로 페이스트"
+    "ko": "폴립-부스트 마이크로 페이스트",
+    "ja": "Polyp-Boost マイクロペースト"
   },
   "Isochrysis galbana + Marine Copepod Lipids": {
-    "ko": "Isochrysis galbana + 해양 요각류 지질"
+    "ko": "Isochrysis galbana + 해양 요각류 지질",
+    "ja": "イソクリシス（Isochrysis galbana）＋ 海洋性カイアシ類脂質"
   },
   "SPS Stony Corals (Acropora, Montipora)": {
-    "ko": "SPS 경산호(Acropora, Montipora)"
+    "ko": "SPS 경산호(Acropora, Montipora)",
+    "ja": "SPS骨格サンゴ（ミドリイシ／Acropora、コモンサンゴ／Montipora）"
   },
   "LPS Coral Plump": {
     "ko": "LPS 코랄 플럼프"
   },
   "Calanus finmarchicus + Marine Taurine": {
-    "ko": "Calanus finmarchicus + 해양 타우린"
+    "ko": "Calanus finmarchicus + 해양 타우린",
+    "ja": "カラヌス（Calanus finmarchicus）＋ 海洋性タウリン"
   },
   "LPS Corals (Euphyllia, Scolymia, Acantho)": {
-    "ko": "LPS 연골산호(Euphyllia, Scolymia, Acantho)"
+    "ko": "LPS 연골산호(Euphyllia, Scolymia, Acantho)",
+    "ja": "LPSサンゴ（ハナサンゴ／Euphyllia、スコリミア／Scolymia、アカンソ／Acanthastrea）"
   },
   "Bacterio-Clean Bio-Consortium": {
-    "ko": "박테리오-클린 바이오 컨소시엄"
+    "ko": "박테리오-클린 바이오 컨소시엄",
+    "ja": "Bacterio-Clean バイオコンソーシアム"
   },
   "Nitrifying Nitrosomonas & Bacillus subtilis": {
-    "ko": "질화균 Nitrosomonas 및 Bacillus subtilis"
+    "ko": "질화균 Nitrosomonas 및 Bacillus subtilis",
+    "ja": "硝化細菌ニトロソモナス（Nitrosomonas）＆ 枯草菌（Bacillus subtilis）"
   },
   "Cellular": {
-    "ko": "세포 단위"
+    "ko": "세포 단위",
+    "ja": "細胞サイズ（Cellular）"
   },
   "Nitrification & Organic Sludge Elimination": {
-    "ko": "질화 작용 및 유기 슬러지 제거"
+    "ko": "질화 작용 및 유기 슬러지 제거",
+    "ja": "硝化作用の促進および有機スラッジの完全除去"
   },
   "Ionic-Balance Macro Buffers": {
-    "ko": "이온 균형 매크로 버퍼"
+    "ko": "이온 균형 매크로 버퍼",
+    "ja": "イオンバランス型マクロバッファー"
   },
   "High-purity CaCl2, NaHCO3, MgCl2-6H2O": {
-    "ko": "고순도 CaCl2, NaHCO3, MgCl2-6H2O"
+    "ko": "고순도 CaCl2, NaHCO3, MgCl2-6H2O",
+    "ja": "高純度 CaCl2、NaHCO3、MgCl2·6H2O"
   },
   "Dissolved Ions": {
-    "ko": "용존 이온"
+    "ko": "용존 이온",
+    "ja": "溶存イオン"
   },
   "CHAPTER 05 LIVE EXPORT PROTOCOLS": {
     "ko": "CHAPTER 05 생체 수출 프로토콜"
   },
   "5. Trans-Pacific Live Marine Export Survival Architecture": {
-    "ko": "5. 환태평양 해양 생체 수출 생존 아키텍처"
+    "ko": "5. 환태평양 해양 생체 수출 생존 아키텍처",
+    "ja": "5. 太平洋横断生体海洋生物輸送における生残率最適化アーキテクチャ"
   },
   "Shipping living corals and marine ornamental fish across international borders requires hyper-engineered packaging. Traditional bag shipping experiences 8-15% transit mortality due to ammonia toxicity and thermal shock.": {
-    "ko": "살아있는 산호 및 해양 관상어를 국경 너머로 운송하기 위해서는 초정밀 엔지니어링 패키징이 필수적입니다. 기존 비닐백 기반 운송은 암모니아 독성 및 열 충격으로 인해 8~15%의 운송 중 폐사율을 유발합니다."
+    "ko": "살아있는 산호 및 해양 관상어를 국경 너머로 운송하기 위해서는 초정밀 엔지니어링 패키징이 필수적입니다. 기존 비닐백 기반 운송은 암모니아 독성 및 열 충격으로 인해 8~15%의 운송 중 폐사율을 유발합니다.",
+    "ja": "生きたサンゴや海洋観賞魚の国境を越えた輸送には、極めて高度なエンジニアリング・パッケージングが不可欠です。従来のパッキング輸送では、アンモニア毒性および温度ショックに起因し、8〜15%の輸送中へい死率が発生していました。"
   },
   "SIS Marine utilizes pressurized pure O2, zeolite ammonia-scavengers, and phase-change thermal gel blankets, maintaining mortality below 0.4% across 48-hour trans-Pacific flights.": {
-    "ko": "SIS Marine은 고압 순수 산소(O2), 제올라이트 암모니아 흡착제, 상변화 물질(PCM) 기반 서멀 젤 블랭킷을 도입하여, 48시간의 환태평양 항공 운송 전반에 걸쳐 폐사율을 0.4% 미만으로 통제합니다."
+    "ko": "SIS Marine은 고압 순수 산소(O2), 제올라이트 암모니아 흡착제, 상변화 물질(PCM) 기반 서멀 젤 블랭킷을 도입하여, 48시간의 환태평양 항공 운송 전반에 걸쳐 폐사율을 0.4% 미만으로 통제합니다.",
+    "ja": "SIS Marineは、加圧高純度酸素、ゼオライト系アンモニア吸着剤、および潜熱蓄熱材（相変化ゲルブランケット）を採用することで、48時間に及ぶ太平洋横断輸送においてもへい死率を0.4%未満に抑制します。"
   },
   "6. Commercial Coral Reef Aquaculture vs. Wild Harvesting": {
-    "ko": "6. 상업용 산호초 양식 대 자연산 채집 비교"
+    "ko": "6. 상업용 산호초 양식 대 자연산 채집 비교",
+    "ja": "6. 商業的サンゴ礁養殖と天然採取（ワイルドハーベスティング）の比較優位性"
   },
   "Global environmental regulations (CITES) are rightfully restricting wild collection of coral reefs. SIS Marine provides sustainable, captive mariculture alternatives that protect fragile wild reefs while delivering superior hardiness.": {
-    "ko": "글로벌 환경 규제(CITES)는 야생 산호초 채취를 엄격히 제한하고 있습니다. SIS Marine은 취약한 자연 산호초 군락을 보호하는 동시에 탁월한 생체 내구성을 제공하는 지속 가능한 인공 해양양식(Captive Mariculture) 대안을 제시합니다."
+    "ko": "글로벌 환경 규제(CITES)는 야생 산호초 채취를 엄격히 제한하고 있습니다. SIS Marine은 취약한 자연 산호초 군락을 보호하는 동시에 탁월한 생체 내구성을 제공하는 지속 가능한 인공 해양양식(Captive Mariculture) 대안을 제시합니다.",
+    "ja": "国際的な環境規制（CITES：ワシントン条約）により、天然サンゴ礁の採取に対する制限が厳格化しています。SIS Marineは、脆弱な天然生態系を保護しつつ、極めて優れた環境適応力・生残性を備えた持続可能な閉鎖型人工海水養殖（完全養殖）の代替ソリューションを提供します。"
   },
   "Wild Sourced Coral Reefs": {
-    "ko": "자연 채집 산호초"
+    "ko": "자연 채집 산호초",
+    "ja": "天然採取型サンゴ"
   },
   "SIS Marine Captive Aquaculture": {
-    "ko": "SIS Marine 인공 양식"
+    "ko": "SIS Marine 인공 양식",
+    "ja": "SIS Marine 人工環境下完全養殖"
   },
   "Environmental & Commercial Delta": {
-    "ko": "환경적 및 상업적 델타(Delta)"
+    "ko": "환경적 및 상업적 델타(Delta)",
+    "ja": "環境的・商業的付加価値格差（デルタ）"
   },
   "Wild Reef Destruction": {
-    "ko": "자연 산호초 파괴"
+    "ko": "자연 산호초 파괴",
+    "ja": "天然サンゴ礁生態系の破壊"
   },
   "High (Direct extraction damages ocean)": {
-    "ko": "높음 (직접 채취로 인한 해양 생태계 훼손)"
+    "ko": "높음 (직접 채취로 인한 해양 생태계 훼손)",
+    "ja": "極めて高い（直接採取による海洋環境への破壊的負荷）"
   },
   "Zero (100% propagated frags)": {
-    "ko": "전무(Zero) (100% 인공 증식 프랙)"
+    "ko": "전무(Zero) (100% 인공 증식 프랙)",
+    "ja": "ゼロ（100%人工増殖フラグ）"
   },
   "Fully sustainable marine conservation": {
-    "ko": "완전한 지속 가능 해양 보존"
+    "ko": "완전한 지속 가능 해양 보존",
+    "ja": "完全持続可能な海洋生態系保全"
   },
   "Transit Mortality Rate": {
-    "ko": "운송 중 폐사율"
+    "ko": "운송 중 폐사율",
+    "ja": "輸送時斃死率"
   },
   "Under 0.4%": {
-    "ko": "0.4% 미만"
+    "ko": "0.4% 미만",
+    "ja": "0.4%未満"
   },
   "Over 30x higher livability": {
-    "ko": "30배 이상의 생존율 향상"
+    "ko": "30배 이상의 생존율 향상",
+    "ja": "従来比30倍以上の高生存率"
   },
   "CITES Export Permit Complexity": {
-    "ko": "CITES 수출 허가 복잡성"
+    "ko": "CITES 수출 허가 복잡성",
+    "ja": "CITES輸出許可プロセスの複雑性・遅延リスク"
   },
   "Slow, unpredictable quota allocations": {
-    "ko": "지연되고 불확실한 쿼터 할당"
+    "ko": "지연되고 불확실한 쿼터 할당",
+    "ja": "低速かつ不透明な割当枠（クォータ）配分"
   },
   "Pre-Certified Sustainable Aquaculture": {
-    "ko": "사전 인증된 지속 가능 양식"
+    "ko": "사전 인증된 지속 가능 양식",
+    "ja": "事前認証取得済みの持続可能型養殖"
   },
   "Fast-track customs clearance": {
-    "ko": "신속 통관(Fast-track) 처리"
+    "ko": "신속 통관(Fast-track) 처리",
+    "ja": "ファストトラック（優先迅速）通関体制"
   },
   "Aquarium Hardiness": {
-    "ko": "수조 환경 적응력(Hardiness)"
+    "ko": "수조 환경 적응력(Hardiness)",
+    "ja": "水槽環境適応耐性"
   },
   "Poor (Wild stress, brownout bleaching)": {
-    "ko": "취약함 (야생 환경 스트레스, 브라운아웃 및 백화 현상)"
+    "ko": "취약함 (야생 환경 스트레스, 브라운아웃 및 백화 현상)",
+    "ja": "著しく劣る（野生採取ストレス、褐色化・白化現象）"
   },
   "Acclimated to artificial lighting & RAS": {
-    "ko": "인공 조명 및 RAS(순환여과양식시스템) 적응 완료"
+    "ko": "인공 조명 및 RAS(순환여과양식시스템) 적응 완료",
+    "ja": "人工照明およびRAS（閉鎖循環式養殖システム）への完全順化"
   },
   "Immediate polyp extension upon placement": {
-    "ko": "수조 투입 즉시 폴립 확장"
+    "ko": "수조 투입 즉시 폴립 확장",
+    "ja": "導入直後の即時ポリプ伸長"
   },
   "CHAPTER 07 OCEANIC STEWARDSHIP": {
     "ko": "CHAPTER 07 해양 스튜어드십"
   },
   "7. Preserving the Living Jewels of the Ocean": {
-    "ko": "7. 바다의 살아있는 보석 보존"
+    "ko": "7. 바다의 살아있는 보석 보존",
+    "ja": "7. 海洋の生ける宝石（サンゴ生態系）の保全"
   },
   "Coral reefs represent the most biodiverse, enchanting ecosystems on Earth. SIS Marine combines deep bio-aquaculture engineering with passionate ecological stewardship, ensuring that the wonder of living coral reefs can be studied, preserved, and cherished for generations to come.": {
-    "ko": "산호초는 지구상에서 가장 풍부한 생물 다양성을 자랑하는 매혹적인 생태계입니다. SIS Marine은 첨단 바이오 양식 엔지니어링과 헌신적인 생태 스튜어드십을 결합하여, 살아있는 산호초의 경이로움이 미래 세대까지 연구되고 보존되며 향유될 수 있도록 보장합니다."
+    "ko": "산호초는 지구상에서 가장 풍부한 생물 다양성을 자랑하는 매혹적인 생태계입니다. SIS Marine은 첨단 바이오 양식 엔지니어링과 헌신적인 생태 스튜어드십을 결합하여, 살아있는 산호초의 경이로움이 미래 세대까지 연구되고 보존되며 향유될 수 있도록 보장합니다.",
+    "ja": "サンゴ礁は地球上で最も生物多様性に富み、類まれな価値を有する生態系です。SIS Marineは、高度なバイオ水産エンジニアリングと徹底した環境スチュワードシップを融合させ、生きたサンゴ礁の神秘を次世代にわたり研究、保全、享受できる基盤を確立します。"
   },
   "\"The ocean sustains all life on earth. Through closed-loop aquaculture science and advanced marine biology, we protect wild coral reefs while bringing the dazzling beauty of the sea into harmony with human curiosity.\"": {
-    "ko": "“해양은 지구상의 모든 생명을 지탱합니다. 폐쇄 순환형 양식 과학과 첨단 해양생물학을 통해, 우리는 야생 산호초를 보전하는 동시에 바다의 찬란한 아름다움을 인류의 지적 호기심과 완벽한 조화로 이끌어냅니다.”"
+    "ko": "“해양은 지구상의 모든 생명을 지탱합니다. 폐쇄 순환형 양식 과학과 첨단 해양생물학을 통해, 우리는 야생 산호초를 보전하는 동시에 바다의 찬란한 아름다움을 인류의 지적 호기심과 완벽한 조화로 이끌어냅니다.”",
+    "ja": "「海洋は地球上の全生命の礎です。私たちは閉鎖循環式養殖科学と先端海洋生物学を通じて、天然のサンゴ礁を保護すると同時に、海の眩い美しさと人類の知的好奇心との調和ある共生を実現します。」"
   },
   "MONOGRAPH BG-0401 • MARINE AQUACULTURE": {
-    "ko": "모노그래프 BG-0401 • 해양 양식학"
+    "ko": "모노그래프 BG-0401 • 해양 양식학",
+    "ja": "モノグラフ BG-0401 • 海洋水産養殖"
   },
   "REEF LIFE SUPPORT • CORAL MICRO-PLANKTON NUTRITION": {
-    "ko": "산호초 생명 유지 시스템 • 산호 마이크로 플랑크톤 영양학"
+    "ko": "산호초 생명 유지 시스템 • 산호 마이크로 플랑크톤 영양학",
+    "ja": "サンゴ礁生命維持システム • サンゴ微小プランクトン栄養動態"
   },
   "Executive Brief: Closed-Loop Marine Ecosystem Engineering": {
-    "ko": "경영 브리프: 폐쇄 순환형 해양 생태계 엔지니어링"
+    "ko": "경영 브리프: 폐쇄 순환형 해양 생태계 엔지니어링",
+    "ja": "エグゼクティブ・ブリーフ：閉鎖循環型海洋生態系エンジニアリング"
   },
   "Maintaining captive marine coral reef ecosystems requires exquisite chemical balance: dissolved organic carbon, nitrate-to-phosphate Redfield ratios, and trace trace element availability must mimic pristine oceanic environments. SIS Marine replaces chemical coagulants and unrefined frozen foods with clean, shelf-stable marine bio-pastes and nitrifying bacterial consortia, enabling public aquariums and commercial reef aquaculture facilities to achieve zero-mortality closed-loop stability.": {
-    "ko": "인공 사육 환경에서 해양 산호초 생태계를 유지하려면 정교한 화학적 균형이 필수적입니다. 용존 유기 탄소, 질산염 대 인산염의 레드필드 비율(Redfield ratio), 그리고 미량 원소의 가용성이 태고의 청정 해양 환경을 정밀하게 모사해야 합니다. SIS Marine은 화학 응집제와 미정제 냉동 사료를 고순도의 상온 보관 가능한 해양 바이오 페이스트 및 질화 세균 컨소시엄으로 대체함으로써, 대형 아쿠아리움과 상업용 산호 양식 시설이 폐사율 0%의 폐쇄 루프 안정성을 달성할 수 있도록 지원합니다."
+    "ko": "인공 사육 환경에서 해양 산호초 생태계를 유지하려면 정교한 화학적 균형이 필수적입니다. 용존 유기 탄소, 질산염 대 인산염의 레드필드 비율(Redfield ratio), 그리고 미량 원소의 가용성이 태고의 청정 해양 환경을 정밀하게 모사해야 합니다. SIS Marine은 화학 응집제와 미정제 냉동 사료를 고순도의 상온 보관 가능한 해양 바이오 페이스트 및 질화 세균 컨소시엄으로 대체함으로써, 대형 아쿠아리움과 상업용 산호 양식 시설이 폐사율 0%의 폐쇄 루프 안정성을 달성할 수 있도록 지원합니다.",
+    "ja": "閉鎖環境下における海洋サンゴ礁生態系の維持には、極めて精緻な化学的均衡が要求されます。溶存有機炭素（DOC）、硝酸塩対リン酸塩のレッドフィールド比、そして微量元素の生体利用効率を、原生自然の海洋環境と等価に再現しなければなりません。SIS Marineは、従来の化学凝集剤や未精製の冷凍飼料を排除し、清浄で保存安定性に優れた海洋バイオペーストおよび硝化細菌コンソーシアムを提供することで、公立水族館や商業サンゴ養殖施設における「斃死率ゼロ（Zero-Mortality）」の閉鎖循環安定性を確立します。"
   },
   "ECOLOGICAL EQUILIBRIUM": {
-    "ko": "생태학적 평형"
+    "ko": "생태학적 평형",
+    "ja": "生態学的平衡（エコロジカル・エクイリブリアム）"
   },
   "RAS LIFE SUPPORT ARCHITECTURE": {
-    "ko": "RAS 생명 유지 아키텍처"
+    "ko": "RAS 생명 유지 아키텍처",
+    "ja": "RAS（閉鎖循環式陸上養殖）生命維持アーキテクチャ"
   },
   "CALCIFICATION KINETICS": {
-    "ko": "석회화 동역학"
+    "ko": "석회화 동역학",
+    "ja": "石灰化反応速度論（カイネティクス）"
   },
   "MARINE NUTRITIONAL PORTFOLIO": {
-    "ko": "해양 영양 포트폴리오"
+    "ko": "해양 영양 포트폴리오",
+    "ja": "海洋栄養ポートフォリオ"
   },
   "LIVE EXPORT PROTOCOLS": {
-    "ko": "생체 수출 프로토콜"
+    "ko": "생체 수출 프로토콜",
+    "ja": "生体輸出プロトコル"
   },
   "OCEANIC STEWARDSHIP": {
-    "ko": "해양 환경 스튜어드십"
+    "ko": "해양 환경 스튜어드십",
+    "ja": "海洋スチュワードシップ"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-04 MARINE BIO-SYSTEMS • PUBLIC AQUARIUM ENGINEERING": {
     "ko": "L2 커맨드 허브 모노그래프 • BG-04 해양 바이오 시스템 • 대형 아쿠아리움 엔지니어링"
   },
   "*SC — Aquasis Marine Aquarium: Oceanic Bio-Systems Command Hub": {
-    "ko": "*SC — Aquasis Marine Aquarium: 해양 바이오 시스템 커맨드 허브"
+    "ko": "*SC — Aquasis Marine Aquarium: 해양 바이오 시스템 커맨드 허브",
+    "ja": "*SC — Aquasis Marine Aquarium：海洋バイオシステム統合司令ハブ"
   },
   "The Aquasis Marine Aquarium cluster operates as the institutional marine biotechnology, closed-loop aquaculture, and public aquarium engineering command hub of the Signal Star Universe. Fusing advanced marine biological life support systems (RAS), captive coral reef propagation, and automated aquatic water chemistry governance, Aquasis sets the global benchmark for sustainable marine life conservation.": {
-    "ko": "Aquasis Marine Aquarium 클러스터는 Signal Star Universe의 공공 해양 생명공학, 폐쇄 순환형 양식, 대형 수족관 엔지니어링 커맨드 허브 역할을 수행합니다. 첨단 해양생물 순환여과 양식 시스템(RAS), 인공 산호초 증식 기술, 자동화된 수질 화학 거버넌스를 융합하여, Aquasis는 지속 가능한 해양 생명 보전의 글로벌 벤치마크를 수립합니다."
+    "ko": "Aquasis Marine Aquarium 클러스터는 Signal Star Universe의 공공 해양 생명공학, 폐쇄 순환형 양식, 대형 수족관 엔지니어링 커맨드 허브 역할을 수행합니다. 첨단 해양생물 순환여과 양식 시스템(RAS), 인공 산호초 증식 기술, 자동화된 수질 화학 거버넌스를 융합하여, Aquasis는 지속 가능한 해양 생명 보전의 글로벌 벤치마크를 수립합니다.",
+    "ja": "Aquasis Marine Aquarium クラスターは、Signal Star Universe における機関投資家水準の海洋バイオテクノロジー、完全閉鎖循環式養殖（RAS）、および公共水族館エンジニアリングの統合司令ハブとして機能します。最先端の海洋生物生命維持システム（RAS）、飼育下サンゴ礁増殖技術、自律型水質化学ガバナンスを融合させ、Aquasis は持続可能な海洋生態系保全の世界的ベンチマークを確立します。"
   },
   "Zero-Pollution Recirculating Systems": {
-    "ko": "무공해 순환 여과 시스템"
+    "ko": "무공해 순환 여과 시스템",
+    "ja": "完全ゼロ汚染型閉鎖循環システム"
   },
   "Captive Propagated Coral & Marine Fauna": {
-    "ko": "인공 증식 산호 및 해양 동물상"
+    "ko": "인공 증식 산호 및 해양 동물상",
+    "ja": "閉鎖環境人工繁殖サンゴおよび海洋動物相"
   },
   "Real-Time Salinity, ORP & pH Radar": {
-    "ko": "실시간 염도·ORP·pH 레이더"
+    "ko": "실시간 염도·ORP·pH 레이더",
+    "ja": "リアルタイム塩分濃度・ORP・pHモニタリングレーダー"
   },
   "Sustainable Captive Export Accreditation": {
-    "ko": "지속 가능한 인공 사육 수출 인증"
+    "ko": "지속 가능한 인공 사육 수출 인증",
+    "ja": "持続可能飼育繁殖生体輸出認証"
   },
   "CHAPTER 01 CLUSTER DOMAINS": {
     "ko": "CHAPTER 01 클러스터 도메인"
   },
   "1. The Integrated Arenas of Aquasis Marine Architecture": {
-    "ko": "1. Aquasis 해양 아키텍처의 통합 영역"
+    "ko": "1. Aquasis 해양 아키텍처의 통합 영역",
+    "ja": "1. Aquasis 海洋アーキテクチャの統合事業領域"
   },
   "The Aquasis cluster orchestrates marine bio-technology across three core operational sectors:": {
-    "ko": "Aquasis 클러스터는 세 가지 핵심 운영 섹터를 중심으로 해양 생명공학을 오케스트레이션합니다:"
+    "ko": "Aquasis 클러스터는 세 가지 핵심 운영 섹터를 중심으로 해양 생명공학을 오케스트레이션합니다:",
+    "ja": "Aquasis クラスターは、以下の3大中核事業セクターにわたり海洋バイオテクノロジーを展開・統括します："
   },
   "Coral Mariculture & Pastes": {
-    "ko": "산호 해양 양식 및 바이오 페이스트"
+    "ko": "산호 해양 양식 및 바이오 페이스트",
+    "ja": "サンゴ養殖（マリカルチャー）＆ペースト栄養体"
   },
   "Propagates captive stony corals (SPS/LPS) using micro-encapsulated feeds, lipid plankton pastes, and nitrifying bacterial consortia, reducing transit mortality to <0.4%.": {
-    "ko": "마이크로 캡슐화 사료, 지질 플랑크톤 페이스트, 질화 세균 컨소시엄을 활용하여 인공 경산호(SPS/LPS)를 증식시키며, 운송 폐사율을 0.4% 미만으로 억제합니다."
+    "ko": "마이크로 캡슐화 사료, 지질 플랑크톤 페이스트, 질화 세균 컨소시엄을 활용하여 인공 경산호(SPS/LPS)를 증식시키며, 운송 폐사율을 0.4% 미만으로 억제합니다.",
+    "ja": "微細カプセル化飼料、高脂質プランクトンペースト、および複合硝化細菌コンソーシアを活用して飼育下イシサンゴ（SPS/LPS）を増殖・育成し、輸送時の死亡率を0.4%未満に抑制。"
   },
   "Life Support Systems (LSS)": {
-    "ko": "생명 유지 시스템 (LSS)"
+    "ko": "생명 유지 시스템 (LSS)",
+    "ja": "生命維持システム（LSS）"
   },
   "Designs massive commercial protein fractionators, moving bed biofilm reactors (MBBR), catalytic ozone loops, and titanium heat-exchange chillers for public aquariums.": {
-    "ko": "대형 아쿠아리움을 위한 대규모 상업용 단백질 분획기, 이동상 생물막 반응기(MBBR), 촉매 오존 루프, 티타늄 열교환 칠러를 설계합니다."
+    "ko": "대형 아쿠아리움을 위한 대규모 상업용 단백질 분획기, 이동상 생물막 반응기(MBBR), 촉매 오존 루프, 티타늄 열교환 칠러를 설계합니다.",
+    "ja": "公共水族館向けの大規模商用プロテインフラクショネーター、流動床生物膜反応器（MBBR）、触媒オゾンループ、およびチタン製熱交換チラーの設計・開発。"
   },
   "Synthetic Ocean Salts & Buffers": {
-    "ko": "합성 인공 해수염 및 완충제"
+    "ko": "합성 인공 해수염 및 완충제",
+    "ja": "人工海水塩＆高機能バッファー剤"
   },
   "Produces pharmaceutical-purity synthetic sea salts, macro-ionic balance buffers (Ca, Alk, Mg), and trace element complexes maintaining precise Redfield stoichiometry.": {
-    "ko": "의약품급 순도의 합성 해수염, 거대 이온 균형 완충제(Ca, Alk, Mg), 정밀한 레드필드 화학량론을 유지하는 미량 원소 복합체를 생산합니다."
+    "ko": "의약품급 순도의 합성 해수염, 거대 이온 균형 완충제(Ca, Alk, Mg), 정밀한 레드필드 화학량론을 유지하는 미량 원소 복합체를 생산합니다.",
+    "ja": "医薬品グレードの高純度人工海水塩、主要イオンバランス緩衝剤（Ca、Alk、Mg）、および厳密なレッドフィールド比（化学量論）を維持する微量元素複合体の製造。"
   },
   "CHAPTER 02 SYSTEM TOPOLOGY": {
     "ko": "CHAPTER 02 시스템 토폴로지"
   },
   "2. Industrial-Scale Recirculating Life Support Architecture": {
-    "ko": "2. 산업 규모의 순환형 생명 유지 아키텍처"
+    "ko": "2. 산업 규모의 순환형 생명 유지 아키텍처",
+    "ja": "2. 産業規模の循環式生命維持（RAS）アーキテクチャ"
   },
   "The diagram below details the commercial life support systems (LSS) engineered by Aquasis for public aquaria and large-scale coral propagation facilities.": {
-    "ko": "아래 다이어그램은 Aquasis가 대형 아쿠아리움 및 대규모 산호 증식 시설을 위해 엔지니어링한 상업용 생명 유지 시스템(LSS)의 상세 구조를 제시합니다."
+    "ko": "아래 다이어그램은 Aquasis가 대형 아쿠아리움 및 대규모 산호 증식 시설을 위해 엔지니어링한 상업용 생명 유지 시스템(LSS)의 상세 구조를 제시합니다.",
+    "ja": "下記の構成図は、Aquasisが公共水族館および大規模サンゴ増殖施設向けにエンジニアリングを手掛けた商用生命維持システム（LSS）の詳細を示しています。"
   },
   "CHAPTER 03 WATER CHEMISTRY DYNAMICS": {
     "ko": "CHAPTER 03 수질 화학 동역학"
   },
   "3. Mathematical Formalism of Nitrification Kinetics in MBBR Systems": {
-    "ko": "3. MBBR 시스템 내 질산화 반응속도론의 수학적 형식화"
+    "ko": "3. MBBR 시스템 내 질산화 반응속도론의 수학적 형식화",
+    "ja": "3. MBBRシステムにおける硝化反応速度論の数理モデル"
   },
   "Biological ammonia oxidation in Aquasis moving bed biofilm reactors (MBBR) is modeled using Monod enzymatic saturation kinetics, ensuring total bio-safety even during sudden biomass feeding spikes.": {
-    "ko": "Aquasis 이동상 생물막 반응기(MBBR)의 생물학적 암모니아 산화는 모노(Monod) 효소 포화 반응속도론을 기반으로 모델링되어, 급격한 바이오매스 급이 부하 급증 시에도 완전한 생물학적 안전성을 보장합니다."
+    "ko": "Aquasis 이동상 생물막 반응기(MBBR)의 생물학적 암모니아 산화는 모노(Monod) 효소 포화 반응속도론을 기반으로 모델링되어, 급격한 바이오매스 급이 부하 급증 시에도 완전한 생물학적 안전성을 보장합니다.",
+    "ja": "Aquasisの流動床生物膜反応器（MBBR）における生物学的アンモニア酸化反応は、モノー型酵素飽和速度論モデルに基づいて構築されており、バイオマス給餌の急激なスパイク発生時においても完全なバイオセーフティを担保します。"
   },
   "Where $[\\text{TAN}]$ is total ammonia nitrogen concentration, $[\\text{DO}]$ is dissolved oxygen, $A_{\\text{carrier}} \\ge 850\\,\\text{m}^2/\\text{m}^3$ is the protected specific surface area of the fluidized bio-carriers, and $\\theta \\approx 1.072$ is the Arrhenius temperature coefficient. Aquasis MBBR units achieve $R_{\\text{TAN}} \\ge 0.48\\,\\text{g TAN/m}^2\\cdot\\text{day}$, maintaining non-toxic ammonia thresholds below $0.01\\,\\text{ppm}$.": {
-    "ko": "여기서 $[\\text{TAN}]$은 총 암모니아성 질소 농도, $[\\text{DO}]$는 용존산소량, $A_{\\text{carrier}} \\ge 850\\,\\text{m}^2/\\text{m}^3$은 유동상 바이오 담체의 유효 비표면적이며, $\\theta \\approx 1.072$는 아레니우스(Arrhenius) 온도 계수입니다. Aquasis MBBR 유닛은 $R_{\\text{TAN}} \\ge 0.48\\,\\text{g TAN/m}^2\\cdot\\text{day}$를 달성하여 무독성 암모니아 임계치를 $0.01\\,\\text{ppm}$ 미만으로 제어·유지합니다."
+    "ko": "여기서 $[\\text{TAN}]$은 총 암모니아성 질소 농도, $[\\text{DO}]$는 용존산소량, $A_{\\text{carrier}} \\ge 850\\,\\text{m}^2/\\text{m}^3$은 유동상 바이오 담체의 유효 비표면적이며, $\\theta \\approx 1.072$는 아레니우스(Arrhenius) 온도 계수입니다. Aquasis MBBR 유닛은 $R_{\\text{TAN}} \\ge 0.48\\,\\text{g TAN/m}^2\\cdot\\text{day}$를 달성하여 무독성 암모니아 임계치를 $0.01\\,\\text{ppm}$ 미만으로 제어·유지합니다.",
+    "ja": "ここで $[\\text{TAN}]$ は全アンモニア態窒素濃度、$[\\text{DO}]$ は溶存酸素濃度、$A_{\\text{carrier}} \\ge 850\\,\\text{m}^2/\\text{m}^3$ は流動バイオ担体の保護比表面積、$\\theta \\approx 1.072$ はアレニウス温度係数を示します。AquasisのMBBRユニットは $R_{\\text{TAN}} \\ge 0.48\\,\\text{g TAN/m}^2\\cdot\\text{day}$ を達成し、無毒性アンモニア閾値を $0.01\\,\\text{ppm}$ 未満に維持します。"
   },
   "CHAPTER 04 SYSTEM SPECIFICATION MATRIX": {
     "ko": "CHAPTER 04 시스템 규격 매트릭스"
   },
   "4. Public Aquarium Life Support Engineering Specifications": {
-    "ko": "4. 대형 공공 수족관 생명유지시스템(LSS) 엔지니어링 사양"
+    "ko": "4. 대형 공공 수족관 생명유지시스템(LSS) 엔지니어링 사양",
+    "ja": "4. 公共水族館向け生命維持システム（LSS）エンジニアリング仕様"
   },
   "The matrix below details the technical specifications across Aquasis commercial life support system installations.": {
-    "ko": "본 매트릭스는 Aquasis 상업용 생명유지시스템 설치 라인업 전반의 세부 기술 사양을 제시합니다."
+    "ko": "본 매트릭스는 Aquasis 상업용 생명유지시스템 설치 라인업 전반의 세부 기술 사양을 제시합니다.",
+    "ja": "下記のマトリクスは、Aquasisの商用生命維持システム導入施設における技術仕様一覧を示しています。"
   },
   "System Tier": {
-    "ko": "시스템 티어"
+    "ko": "시스템 티어",
+    "ja": "システムティア"
   },
   "Water Volume Range": {
-    "ko": "수용 수량 범위"
+    "ko": "수용 수량 범위",
+    "ja": "対応水量レンジ"
   },
   "Primary Filtration Array": {
-    "ko": "주요 여과 어레이"
+    "ko": "주요 여과 어레이",
+    "ja": "基幹濾過アレイ"
   },
   "Target Marine Exhibition": {
-    "ko": "대상 해양 전시관"
+    "ko": "대상 해양 전시관",
+    "ja": "対象海洋展示"
   },
   "Compact venturi skimmer, fluidized bed, 55W UV": {
-    "ko": "소형 벤투리 스키머, 유동상 여과기, 55W UV"
+    "ko": "소형 벤투리 스키머, 유동상 여과기, 55W UV",
+    "ja": "小型ベンチュリ式スキマー、流動床フィルター、55W紫外線殺菌ユニット"
   },
   "Coral frag propagation, rare clownfish breeding": {
-    "ko": "산호 프랙 증식, 희귀 크라운피쉬 번식"
+    "ko": "산호 프랙 증식, 희귀 크라운피쉬 번식",
+    "ja": "サンゴフラグ増殖、希少クマノミ繁殖"
   },
   "Dual cone fractionators, ozone contact, MBBR, titanium chiller": {
-    "ko": "듀얼 콘 단백질 분획기, 오존 접촉조, MBBR, 티타늄 칠러"
+    "ko": "듀얼 콘 단백질 분획기, 오존 접촉조, MBBR, 티타늄 칠러",
+    "ja": "デュアルコーン式フラクショネーター、オゾン接触反応槽、MBBR、チタン製チラー"
   },
   "Commercial coral farming, retail display showrooms": {
-    "ko": "상업용 산호 양식, 리테일 디스플레이 쇼룸"
+    "ko": "상업용 산호 양식, 리테일 디스플레이 쇼룸",
+    "ja": "商用サンゴ養殖、リテール展示ショールーム"
   },
   "Pressurized sand array, high-redox O3 loops, auto Ca reactors": {
-    "ko": "가압식 모래 여과 어레이, 고산화환원전위 O3 루프, 자동 칼슘 리액터"
+    "ko": "가압식 모래 여과 어레이, 고산화환원전위 O3 루프, 자동 칼슘 리액터",
+    "ja": "加圧式砂ろ過アレイ、高ORPオゾンループ、自動カルシウムリアクター"
   },
   "Municipal public oceanariums, pelagic shark tunnels": {
-    "ko": "지자체 공공 오셔너리움, 원양 상어 터널 수조"
+    "ko": "지자체 공공 오셔너리움, 원양 상어 터널 수조",
+    "ja": "公共・自治体水族館、外洋性サメ展示トンネル"
   },
   "CHAPTER 05 IOT WATER RADAR": {
     "ko": "CHAPTER 05 IOT 수질 레이더"
   },
   "5. The Aquasis Autonomous Water Radar & Emergency Gating": {
-    "ko": "5. Aquasis 자율형 수질 레이더 및 비상 게이팅 제어"
+    "ko": "5. Aquasis 자율형 수질 레이더 및 비상 게이팅 제어",
+    "ja": "5. Aquasis 自律型水質レーダー＆緊急ゲーティングシステム"
   },
   "To guarantee complete security against sudden equipment failure or biological crashes, Aquasis facilities are linked to an autonomous IoT telemetry network. Probes monitor temperature, salinity, ORP, pH, and dissolved oxygen every 10 seconds.": {
-    "ko": "돌발적인 장비 장애 및 생물학적 붕괴(Biological Crash)를 선제적으로 차단하고 무결점 안전성을 확보하기 위해, Aquasis 설비는 자율형 IoT 원격 계측 네트워크와 동기화됩니다. 센서 프로브는 수온, 염도, 산화환원전위(ORP), pH, 용존산소를 10초 주기로 정밀 모니터링합니다."
+    "ko": "돌발적인 장비 장애 및 생물학적 붕괴(Biological Crash)를 선제적으로 차단하고 무결점 안전성을 확보하기 위해, Aquasis 설비는 자율형 IoT 원격 계측 네트워크와 동기화됩니다. 센서 프로브는 수온, 염도, 산화환원전위(ORP), pH, 용존산소를 10초 주기로 정밀 모니터링합니다.",
+    "ja": "突発的な機器障害や生物学的崩壊（バイオクラッシュ）に対する完全な安全性を担保するため、Aquasisの施設群は自律型IoTテレメトリーネットワークに統合されています。各種プローブが水温、塩分濃度、ORP、pH、溶存酸素（DO）を10秒ごとに継続監視します。"
   },
   "CHAPTER 06 COMMERCIAL IMPACT": {
     "ko": "CHAPTER 06 상업적 임팩트"
   },
   "6. Commercial Value Realization for Aquarium Operators": {
-    "ko": "6. 수족관 운영사를 위한 상업적 가치 실현"
+    "ko": "6. 수족관 운영사를 위한 상업적 가치 실현",
+    "ja": "6. 水族館運営事業者における商業的価値の具現化"
   },
   "Deploying the Aquasis life support platform delivers tangible capital and operating expenditure reductions while virtually eliminating catastrophic livestock mortality.": {
-    "ko": "Aquasis 생명유지 플랫폼의 도입은 재앙적인 생물 폐사 위험을 원천 차단하는 동시에 자본적 지출(CAPEX) 및 운영 비용(OPEX)의 실질적인 절감을 견인합니다."
+    "ko": "Aquasis 생명유지 플랫폼의 도입은 재앙적인 생물 폐사 위험을 원천 차단하는 동시에 자본적 지출(CAPEX) 및 운영 비용(OPEX)의 실질적인 절감을 견인합니다.",
+    "ja": "Aquasis生命維持プラットフォームの導入により、設備投資額（CapEx）および運用コスト（OpEx）の確実な削減を実現するとともに、生物資源の壊滅的へい死リスクを事実上完全に排除します。"
   },
   "Operating Dimension": {
-    "ko": "운영 지표"
+    "ko": "운영 지표",
+    "ja": "運用設置寸法"
   },
   "Traditional Public Aquarium": {
-    "ko": "기존 대형 수족관"
+    "ko": "기존 대형 수족관",
+    "ja": "従来型公共水族館"
   },
   "Aquasis Integrated Platform": {
-    "ko": "Aquasis 통합 플랫폼"
+    "ko": "Aquasis 통합 플랫폼",
+    "ja": "Aquasis統合プラットフォーム"
   },
   "Measured Operational Gain": {
-    "ko": "검증된 운영 성과"
+    "ko": "검증된 운영 성과",
+    "ja": "実測オペレーショナル・ゲイン"
   },
   "Annual Coral Mortality": {
-    "ko": "연간 산호 폐사율"
+    "ko": "연간 산호 폐사율",
+    "ja": "年間サンゴへい死率"
   },
   "18% - 25% (Requires wild replacement)": {
-    "ko": "18% - 25% (야생 채집 개체 교체 필수)"
+    "ko": "18% - 25% (야생 채집 개체 교체 필수)",
+    "ja": "18% - 25%（天然個体の補充調達を要す）"
   },
   "Under 1.2%": {
-    "ko": "1.2% 미만"
+    "ko": "1.2% 미만",
+    "ja": "1.2%未満"
   },
   "Saves $65,000+ annually in replacement costs": {
-    "ko": "연간 개체 교체 비용 65,000달러 이상 절감"
+    "ko": "연간 개체 교체 비용 65,000달러 이상 절감",
+    "ja": "個体補充コストを年間65,000ドル以上削減"
   },
   "Water Exchange Requirement": {
-    "ko": "환수 요구도"
+    "ko": "환수 요구도",
+    "ja": "換水要件"
   },
   "20% weekly artificial salt mix dump": {
-    "ko": "주간 20% 인공 해수염 혼합수 환수 배출"
+    "ko": "주간 20% 인공 해수염 혼합수 환수 배출",
+    "ja": "週次20%の人工海水排水・換水"
   },
   "5% monthly top-off (Closed Loop)": {
-    "ko": "월간 5% 보충수 주입 (폐쇄 루프)"
+    "ko": "월간 5% 보충수 주입 (폐쇄 루프)",
+    "ja": "月次5%の補水（完全閉鎖循環方式）"
   },
   "75% reduction in synthetic sea salt consumption": {
-    "ko": "합성 해수염 소비량 75% 감축"
+    "ko": "합성 해수염 소비량 75% 감축",
+    "ja": "人工海塩消費量を75%削減"
   },
   "Water Chemistry Labor": {
-    "ko": "수질 화학 분석 공수"
+    "ko": "수질 화학 분석 공수",
+    "ja": "水質化学分析工数"
   },
   "4 FTE technicians performing manual tests": {
-    "ko": "수동 검사를 수행하는 전임(FTE) 테크니션 4인"
+    "ko": "수동 검사를 수행하는 전임(FTE) 테크니션 4인",
+    "ja": "手動検査員4名（FTE常勤換算）"
   },
   "Automated IoT Telemetry + 1 Supervisor": {
-    "ko": "자동화된 IoT 텔레메트리 + 총괄 관리자 1인"
+    "ko": "자동화된 IoT 텔레메트리 + 총괄 관리자 1인",
+    "ja": "IoT自動テレメトリー ＋ 統括責任者1名"
   },
   "Eliminates 3 full-time manual lab salaries": {
-    "ko": "전임 수동 검사 인력 3인 인건비 완전 절감"
+    "ko": "전임 수동 검사 인력 3인 인건비 완전 절감",
+    "ja": "常勤分析員3名分の人件費を削減"
   },
   "Visitor Visual Clarity (NTU)": {
-    "ko": "관람객 시각적 투명도 (NTU)"
+    "ko": "관람객 시각적 투명도 (NTU)",
+    "ja": "展示視認透明度（NTU）"
   },
   "0.6 - 1.2 NTU (Slight turbidity)": {
-    "ko": "0.6 - 1.2 NTU (경미한 탁도 발생)"
+    "ko": "0.6 - 1.2 NTU (경미한 탁도 발생)",
+    "ja": "0.6 - 1.2 NTU（軽微な白濁）"
   },
   "< 0.08 NTU (Ultra-Pure Crystal Optical)": {
-    "ko": "< 0.08 NTU (초고순도 크리스탈 광학 투명도)"
+    "ko": "< 0.08 NTU (초고순도 크리스탈 광학 투명도)",
+    "ja": "< 0.08 NTU（超高純度クリスタル光学透明度）"
   },
   "Substantially enhanced visitor reviews & ticketing": {
-    "ko": "관람객 평가 및 티켓팅 매출의 획기적 제고"
+    "ko": "관람객 평가 및 티켓팅 매출의 획기적 제고",
+    "ja": "来場者レビュー評価およびチケット収益の大幅な向上"
   },
   "7. Championing the Living Ocean Future": {
-    "ko": "7. 살아 숨 쉬는 해양 미래의 선도"
+    "ko": "7. 살아 숨 쉬는 해양 미래의 선도",
+    "ja": "7. 持続可能な生きた海洋の未来を先導する"
   },
   "Aquasis Marine Aquarium demonstrates that human appreciation of oceanic wonders can be achieved in absolute harmony with ecological conservation. By engineering sovereign life support infrastructure, we bring the marvels of the deep sea to life while ensuring wild ocean reefs remain untouched and vibrant.": {
-    "ko": "Aquasis 해양 아쿠아리움은 해양의 경이에 대한 인류의 향유가 생태학적 보전과 완벽한 조화를 이루며 실현될 수 있음을 증명합니다. 독자적 생명 유지 인프라 엔지니어링을 통해 심해의 경이로움을 생생하게 구현하는 동시에, 야생 산호초 생태계를 온전하고 생동감 있게 보전합니다."
+    "ko": "Aquasis 해양 아쿠아리움은 해양의 경이에 대한 인류의 향유가 생태학적 보전과 완벽한 조화를 이루며 실현될 수 있음을 증명합니다. 독자적 생명 유지 인프라 엔지니어링을 통해 심해의 경이로움을 생생하게 구현하는 동시에, 야생 산호초 생태계를 온전하고 생동감 있게 보전합니다.",
+    "ja": "Aquasis Marine Aquariumは、海洋の神秘に対する人類の体験価値が、生態系保全と完全に調和し得ることを実証しています。自立型生命維持インフラストラクチャを構築することにより、天然のサンゴ礁を健全な未攪乱状態で維持しながら、深海の驚異を鮮やかに再現します。"
   },
   "\"The sea is our cradle and our inspiration. Aquasis proves that through advanced bio-engineering, human stewardship can nurture and sustain the most delicate living wonders of the marine world.\"": {
-    "ko": "\"바다는 우리의 요람이자 영감의 원천입니다. Aquasis는 고도화된 바이오 엔지니어링을 바탕으로 인류의 책임 있는 관리가 해양계에서 가장 섬세한 생명의 경이를 육성하고 지속시킬 수 있음을 입증합니다.\""
+    "ko": "\"바다는 우리의 요람이자 영감의 원천입니다. Aquasis는 고도화된 바이오 엔지니어링을 바탕으로 인류의 책임 있는 관리가 해양계에서 가장 섬세한 생명의 경이를 육성하고 지속시킬 수 있음을 입증합니다.\"",
+    "ja": "「海は我々の揺り籠であり、尽きることのないインスピレーションの源です。Aquasisは、高度なバイオエンジニアリングを通じて、人類の責任あるスチュワードシップが海洋生態系の最も繊細な生命の神秘を育み、持続させることができると証明しています。」"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-04": {
-    "ko": "L2 지휘 허브 모노그래프 • BG-04"
+    "ko": "L2 지휘 허브 모노그래프 • BG-04",
+    "ja": "L2 コマンドハブ モノグラフ • BG-04"
   },
   "MARINE BIO-SYSTEMS • PUBLIC AQUARIUM ENGINEERING": {
-    "ko": "해양 바이오 시스템 • 공공 아쿠아리움 엔지니어링"
+    "ko": "해양 바이오 시스템 • 공공 아쿠아리움 엔지니어링",
+    "ja": "海洋バイオシステム • 公共水族館エンジニアリング"
   },
   "Cluster Command Brief: Sovereign Oceanic Environmental Control": {
-    "ko": "클러스터 커맨드 브리프: 독자적 해양 환경 제어 체계"
+    "ko": "클러스터 커맨드 브리프: 독자적 해양 환경 제어 체계",
+    "ja": "クラスター統括ブリーフ：主権的海洋環境制御"
   },
   "Public aquariums, commercial mariculture ventures, and private reef displays have long suffered from high operational fragility: fragile biomes collapse upon minute temperature fluctuations or bio-load surges. Aquasis engineers closed-loop stability. By uniting automated IoT-driven water chemistry telemetry, synthetic oceanic salt formulations, and captive coral mariculture, the cluster eliminates wild reef extraction while unlocking resilient commercial aquarium operations.": {
-    "ko": "공공 아쿠아리움, 상업적 해양 양식 프로젝트 및 프라이빗 산호 전시는 미세한 수온 변동이나 바이오 로드 급증으로 취약한 바이옴이 붕괴되는 등 고질적인 운영 취약성을 겪어왔습니다. Aquasis는 폐쇄 루프 안정성을 구축합니다. 자동화된 IoT 기반 수질 화학 텔레메트리, 합성 해양염 포뮬레이션, 인공 증식 산호 양식을 결합하여 자연 산호초 채취를 배제하는 동시에 복원력 있는 상업적 아쿠아리움 운영을 구현합니다."
+    "ko": "공공 아쿠아리움, 상업적 해양 양식 프로젝트 및 프라이빗 산호 전시는 미세한 수온 변동이나 바이오 로드 급증으로 취약한 바이옴이 붕괴되는 등 고질적인 운영 취약성을 겪어왔습니다. Aquasis는 폐쇄 루프 안정성을 구축합니다. 자동화된 IoT 기반 수질 화학 텔레메트리, 합성 해양염 포뮬레이션, 인공 증식 산호 양식을 결합하여 자연 산호초 채취를 배제하는 동시에 복원력 있는 상업적 아쿠아리움 운영을 구현합니다.",
+    "ja": "公共水族館、商業型海洋養殖事業、および民間の大規模リーフ展示施設は、長年にわたり極めて脆弱な運用体制に苛まれてきました。微小な水温変動や生物負荷（バイオロード）の急増により、デリケートな生体群集は容易に崩壊に至ります。Aquasis は完全閉鎖循環型の安定性を工学的に実現します。IoT駆動型の水質遠隔測定（テレメトリー）、精密配合人工海水塩、飼育下サンゴ養殖技術を統合することで、天然サンゴ礁からの採取を根絶しつつ、極めて強靭な商業水族館オペレーションを実現します。"
   },
   "CLUSTER DOMAINS": {
-    "ko": "클러스터 도메인"
+    "ko": "클러스터 도메인",
+    "ja": "クラスタードメイン"
   },
   "SYSTEM TOPOLOGY": {
-    "ko": "시스템 토폴로지"
+    "ko": "시스템 토폴로지",
+    "ja": "システムトポロジー"
   },
   "WATER CHEMISTRY DYNAMICS": {
-    "ko": "수질 화학 역학"
+    "ko": "수질 화학 역학",
+    "ja": "水質化学ダイナミクス"
   },
   "SYSTEM SPECIFICATION MATRIX": {
-    "ko": "시스템 규격 매트릭스"
+    "ko": "시스템 규격 매트릭스",
+    "ja": "システム仕様マトリクス"
   },
   "IOT WATER RADAR": {
-    "ko": "IoT 수질 레이더"
+    "ko": "IoT 수질 레이더",
+    "ja": "IoT水質レーダー"
   },
   "COMMERCIAL IMPACT": {
-    "ko": "상업적 파급 효과"
+    "ko": "상업적 파급 효과",
+    "ja": "商業的インパクト"
   },
   "INSTITUTIONAL GUARANTEE": {
-    "ko": "제도적 품질 보증"
+    "ko": "제도적 품질 보증",
+    "ja": "機関投資家向け保証"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-05 AYURVEDIC BIO-PHARMACOGNOSY • STANDARDIZED BOTANICALS": {
     "ko": "L2 커맨드 허브 모노그래프 • BG-05 아유르베다 바이오 생약학 • 표준화 천연물 원료"
   },
   "*SC — SisAyurvedic Ayurveda: Classical Botanical Standardization Hub": {
-    "ko": "*SC — SisAyurvedic 아유르베다: 전통 천연물 표준화 허브"
+    "ko": "*SC — SisAyurvedic 아유르베다: 전통 천연물 표준화 허브",
+    "ja": "*SC — SisAyurvedic アーユルヴェーダ：伝統生薬標準化中核ハブ"
   },
   "SisAyurvedic Ayurveda represents the institutional botanical standardization, pharmacognosy, and cross-border bio-nutraceutical sourcing command hub of the Signal Star Universe. Bridging authentic 5,000-year-old Vedic healing wisdom with modern High-Performance Liquid Chromatography (HPLC) analytical chemistry, SisAyurvedic orchestrates direct sourcing corridors from India (SCIND) to Korea (SCK) and global wellness markets.": {
-    "ko": "SisAyurvedic 아유르베다는 Signal Star Universe의 공인 천연물 원료 표준화, 생약학 및 국경 간(cross-border) 바이오 뉴트라슈티컬 소싱을 총괄하는 커맨드 허브입니다. 5,000년 전통의 정통 베다(Vedic) 치유 지혜와 현대 고성능 액체 크로마토그래피(HPLC) 분석 화학을 융합하여, SisAyurvedic은 인도(SCIND)에서 한국(SCK) 및 글로벌 웰니스 시장으로 직결되는 다이렉트 소싱 코리도(corridor)를 지휘·구축합니다."
+    "ko": "SisAyurvedic 아유르베다는 Signal Star Universe의 공인 천연물 원료 표준화, 생약학 및 국경 간(cross-border) 바이오 뉴트라슈티컬 소싱을 총괄하는 커맨드 허브입니다. 5,000년 전통의 정통 베다(Vedic) 치유 지혜와 현대 고성능 액체 크로마토그래피(HPLC) 분석 화학을 융합하여, SisAyurvedic은 인도(SCIND)에서 한국(SCK) 및 글로벌 웰니스 시장으로 직결되는 다이렉트 소싱 코리도(corridor)를 지휘·구축합니다.",
+    "ja": "SisAyurvedic アーユルヴェーダは、Signal Star Universe における植物標準化、生薬学、およびクロスボーダー・バイオニュートラシューティカル調達を統括する司令塔ハブです。5,000年の歴史を持つ真正なヴェーダ治癒体系の英知と現代の高速液体クロマトグラフィー（HPLC）分析化学を架橋し、SisAyurvedic はインド（SCIND）から韓国（SCK）、そして世界のウェルネス市場へと至る直接調達回廊を構築・指揮しています。"
   },
   "Dual Certified Production Facilities": {
-    "ko": "이중 인증 생산 시설"
+    "ko": "이중 인증 생산 시설",
+    "ja": "デュアル認証取得製造施設"
   },
   "HPLC Ashwagandha Standardization": {
-    "ko": "HPLC 기반 아슈와간다 표준화"
+    "ko": "HPLC 기반 아슈와간다 표준화",
+    "ja": "HPLC アシュワガンダ標準化"
   },
   "Ultra-Pure Heavy Metal Testing": {
-    "ko": "초고순도 중금속 정밀 검사"
+    "ko": "초고순도 중금속 정밀 검사",
+    "ja": "超高精度重金属検査"
   },
   "Direct India-to-Korea Bio Corridor": {
-    "ko": "인도-한국 직결 바이오 코리도"
+    "ko": "인도-한국 직결 바이오 코리도",
+    "ja": "インド—韓国 直結バイオコリドー"
   },
   "CHAPTER 01 PHILOSOPHICAL & MOLECULAR CONVERGENCE": {
     "ko": "제01장 철학적 및 분자적 융합"
   },
   "1. Harmonizing Tri-Doshic Energetics with Modern Cellular Biology": {
-    "ko": "1. 삼도샤(Tri-Dosha) 에너지학과 현대 세포생물학의 조화"
+    "ko": "1. 삼도샤(Tri-Dosha) 에너지학과 현대 세포생물학의 조화",
+    "ja": "1. トリ・ドーシャ生体エネルギー理論と現代細胞生物学の調和・統合"
   },
   "Classical Ayurveda organizes human and mammalian physiology into three fundamental energetic archetypes or Doshas: Vata (kinetic, nervous, catabolic), Pitta (thermal, metabolic, transformative), and Kapha (structural, anabolic, lubricating). When external stressors disrupt doshic homeostasis, systemic inflammation and chronic degenerative disease manifest.": {
-    "ko": "전통 아유르베다는 인간 및 포유류의 생리적 기제를 세 가지 근본적인 에너지 원형이자 체질인 '도샤(Dosha)'로 체계화합니다: 바타(Vata: 운동성, 신경계, 이화작용), 피타(Pitta: 열성, 대사, 변환 작용), 카파(Kapha: 구조적, 동화작용, 윤활 작용). 외부 스트레스 요인이 도샤의 항상성을 붕괴시키면 전신 염증 및 만성 퇴행성 질환이 발현됩니다."
+    "ko": "전통 아유르베다는 인간 및 포유류의 생리적 기제를 세 가지 근본적인 에너지 원형이자 체질인 '도샤(Dosha)'로 체계화합니다: 바타(Vata: 운동성, 신경계, 이화작용), 피타(Pitta: 열성, 대사, 변환 작용), 카파(Kapha: 구조적, 동화작용, 윤활 작용). 외부 스트레스 요인이 도샤의 항상성을 붕괴시키면 전신 염증 및 만성 퇴행성 질환이 발현됩니다.",
+    "ja": "古典アーユルヴェーダは、ヒトおよび哺乳類の生理機能を3つの根本的な生体エネルギー類型（ドーシャ）に体系化しています。すなわち、ヴァータ（運動性・神経系・異化作用）、ピッタ（熱性・代謝系・変換作用）、カパ（構造性・同化作用・潤滑作用）です。外的ストレス要因がドーシャの恒常性を乱すことで、全身性の炎症や慢性変性疾患が顕在化します。"
   },
   "SisAyurvedic translates these ancient energetic principles into modern molecular biology. Vata imbalances correlate directly with autonomic nervous system hyperactivity and hypothalamic-pituitary-adrenal (HPA) axis dysregulation; Pitta flares correspond to pro-inflammatory cytokine expression (NF-&kappa;B, TNF-&alpha;, COX-2); and Kapha stagnation mirrors metabolic syndrome, dyslipidemia, and cellular insulin resistance. By mapping ancient herbal polyherbalism (Samyoga) to modern multi-target pharmacology, SisAyurvedic restores biological equilibrium.": {
-    "ko": "SisAyurvedic은 이러한 고대 에너지학적 원리를 현대 분자생물학으로 정밀 번역합니다. 바타의 불균형은 자율신경계 과활성화 및 시상하부-뇌하수체-부신(HPA) 축 조절 장애와 직결되며, 피타의 폭주는 전염증성 사이토카인 발현(NF-κB, TNF-α, COX-2)과 일치하고, 카파의 정체는 대사증후군, 이상지질혈증 및 세포 인슐린 저항성을 대변합니다. SisAyurvedic은 고대 복합 생약 처방술(Samyoga)을 현대의 다중 표적 약리학(multi-target pharmacology)에 정밀 매핑함으로써 생물학적 평형을 복원합니다."
+    "ko": "SisAyurvedic은 이러한 고대 에너지학적 원리를 현대 분자생물학으로 정밀 번역합니다. 바타의 불균형은 자율신경계 과활성화 및 시상하부-뇌하수체-부신(HPA) 축 조절 장애와 직결되며, 피타의 폭주는 전염증성 사이토카인 발현(NF-κB, TNF-α, COX-2)과 일치하고, 카파의 정체는 대사증후군, 이상지질혈증 및 세포 인슐린 저항성을 대변합니다. SisAyurvedic은 고대 복합 생약 처방술(Samyoga)을 현대의 다중 표적 약리학(multi-target pharmacology)에 정밀 매핑함으로써 생물학적 평형을 복원합니다.",
+    "ja": "SisAyurvedic は、これら古代のエネルギー原理を現代の分子生物学へと再定義します。ヴァータの不均衡は自律神経系の過剰亢進および視床下部-下垂体-副腎（HPA）軸の機能不全と直接連動し、ピッタの過剰は炎症性サイトカイン発現（NF-κB、TNF-α、COX-2）に対応し、カパの停滞はメタボリックシンドローム、脂質異常症、細胞レベルのインスリン抵抗性を反映します。古代の複合ハーブ処方論（サムヨーガ）を現代のマルチターゲット薬理学へとマッピングすることにより、SisAyurvedic は生体平衡を精密に回復させます。"
   },
   "Uncontrolled Quality & Heavy Metals": {
-    "ko": "비표준화 품질 및 중금속 오염 리스크"
+    "ko": "비표준화 품질 및 중금속 오염 리스크",
+    "ja": "管理不十分な品質および重金属リスク"
   },
   "Relies on open bazaar trading of wild-harvested roots containing lead, cadmium, and microbial spores, resulting in frequent export rejections by US FDA and European EFSA authorities.": {
-    "ko": "납, 카드뮴 및 미생물 포자가 함유된 야생 채취 근경의 노천 바자르 거래에 의존함으로써, 미국 FDA 및 유럽 EFSA 등 규제 당국으로부터 빈번한 수출 통관 거부를 초래합니다."
+    "ko": "납, 카드뮴 및 미생물 포자가 함유된 야생 채취 근경의 노천 바자르 거래에 의존함으로써, 미국 FDA 및 유럽 EFSA 등 규제 당국으로부터 빈번한 수출 통관 거부를 초래합니다.",
+    "ja": "鉛、カドミウム、微生物芽胞を含有する野生採取原料の開放型バザール取引に依存しており、米国FDAや欧州EFSA規制当局による輸出差戻しが頻発する要因となっています。"
   },
   "Full Chromatographic Fingerprinting": {
-    "ko": "전체 크로마토그래피 지문(Fingerprinting) 분석"
+    "ko": "전체 크로마토그래피 지문(Fingerprinting) 분석",
+    "ja": "完全クロマトグラフィー・フィンガープリンティング"
   },
   "Every batch is DNA-barcoded for botanical species authenticity, extracted with food-grade CO2, and certified to meet the world's most stringent pharmacopeia heavy metal thresholds.": {
-    "ko": "모든 배치는 식물 종의 진위성을 입증하기 위해 DNA 바코드 검증을 거치며, 식품 등급의 초임계 CO2로 추출되고, 전 세계에서 가장 엄격한 약전 중금속 기준치를 완벽히 충족하도록 인증됩니다."
+    "ko": "모든 배치는 식물 종의 진위성을 입증하기 위해 DNA 바코드 검증을 거치며, 식품 등급의 초임계 CO2로 추출되고, 전 세계에서 가장 엄격한 약전 중금속 기준치를 완벽히 충족하도록 인증됩니다.",
+    "ja": "すべてのロットに対して植物種の真正性を証明するDNAバーコード認証を実施し、食品グレードのCO2を用いて抽出を行い、世界で最も厳格な薬局方重金属基準をクリアしていることを認証・保証しています。"
   },
   "2. The SCIND-to-SCK Bilateral Bio-Nutraceutical Corridor": {
-    "ko": "2. SCIND-SCK 양자 바이오 뉴트라슈티컬 코리도"
+    "ko": "2. SCIND-SCK 양자 바이오 뉴트라슈티컬 코리도",
+    "ja": "2. SCIND–SCK間 二国間バイオ・ニュートラシューティカル回廊"
   },
   "SisAyurvedic operates a direct sovereign trade corridor connecting cultivation estates in Kerala, Karnataka, and Rajasthan with advanced processing laboratories in Incheon and Seoul.": {
-    "ko": "SisAyurvedic은 케랄라, 카르나타카, 라자스탄의 재배 에스테이트와 인천 및 서울의 첨단 가공 연구소를 직결하는 독점적 주권 무역 코리도를 운영합니다."
+    "ko": "SisAyurvedic은 케랄라, 카르나타카, 라자스탄의 재배 에스테이트와 인천 및 서울의 첨단 가공 연구소를 직결하는 독점적 주권 무역 코리도를 운영합니다.",
+    "ja": "SisAyurvedic は、ケーララ州、カルナータカ州、ラージャスターン州の栽培農園と仁川およびソウルの高度加工研究所を直結する、主権的かつダイレクトな通商回廊を運用しています。"
   },
   "CHAPTER 03 ADAPTOGENIC MATHEMATICS": {
     "ko": "제03장 어댑토젠 수학적 모델링"
   },
   "3. Mathematical Formalism of Cortisol Suppression Dynamics": {
-    "ko": "3. 코르티솔 억제 동역학의 수학적 정식화(Formalism)"
+    "ko": "3. 코르티솔 억제 동역학의 수학적 정식화(Formalism)",
+    "ja": "3. コルチゾール抑制ダイナミクスの数理的定式化"
   },
   "The adaptogenic efficacy of standardized Ashwagandha withanolides is quantified through serum cortisol suppression kinetics under standardized acute restraint stress.": {
-    "ko": "표준화된 아슈와간다 위다놀라이드(Withanolides)의 어댑토젠 효능은 표준화된 급성 구속 스트레스 조건 하에서 혈청 코르티솔 억제 동역학을 통해 정량화됩니다."
+    "ko": "표준화된 아슈와간다 위다놀라이드(Withanolides)의 어댑토젠 효능은 표준화된 급성 구속 스트레스 조건 하에서 혈청 코르티솔 억제 동역학을 통해 정량화됩니다.",
+    "ja": "標準化アシュワガンダ・ウィザノリドのアダプトゲン有効性は、標準化された急性拘束ストレス下における血清コルチゾール抑制動態を通じて定量化されます。"
   },
   "Where $[\\text{Witha-A}]$ is circulating Withaferin-A concentration, $k_{\\text{with}}$ is the adaptogenic clearance accelerator, and $K_m \\approx 4.2\\,\\text{ng/mL}$. Daily administration of SisAyurvedic standardized 5.0% Withanolide extract reduces baseline circulating cortisol by $34.2\\%$ within 21 days, restoring autonomic parasympathetic tone.": {
-    "ko": "여기서 $[\\text{Witha-A}]$는 순환 위다페린-A 농도, $k_{\\text{with}}$는 어댑토젠 제거 촉진 계수이며, $K_m \\approx 4.2\\,\\text{ng/mL}$입니다. SisAyurvedic의 표준화된 5.0% 위다놀라이드 추출물을 매일 투여하면 21일 이내에 기저 순환 코르티솔 수치가 $34.2\\%$ 감소하여 자율신경계 부교감 톤이 정상 복원됩니다."
+    "ko": "여기서 $[\\text{Witha-A}]$는 순환 위다페린-A 농도, $k_{\\text{with}}$는 어댑토젠 제거 촉진 계수이며, $K_m \\approx 4.2\\,\\text{ng/mL}$입니다. SisAyurvedic의 표준화된 5.0% 위다놀라이드 추출물을 매일 투여하면 21일 이내에 기저 순환 코르티솔 수치가 $34.2\\%$ 감소하여 자율신경계 부교감 톤이 정상 복원됩니다.",
+    "ja": "ここで$[\\text{Witha-A}]$は血中ウィザフェリンA濃度、$k_{\\text{with}}$はアダプトゲンクリアランス促進係数、そして$K_m \\approx 4.2\\,\\text{ng/mL}$です。SisAyurvedicの標準化5.0%ウィザノリド抽出物の連日投与は、21日以内にベースライン血中コルチゾールを$34.2\\%$低減させ、自律神経系の副交感神経トーンを回復させます。"
   },
   "CHAPTER 04 STANDARDIZED BOTANICAL REPOSITORY": {
     "ko": "제04장 표준화 천연물 레포지토리"
   },
   "4. SisAyurvedic Flagship Botanical Extract Portfolio": {
-    "ko": "4. SisAyurvedic 플래그십 천연물 추출물 포트폴리오"
+    "ko": "4. SisAyurvedic 플래그십 천연물 추출물 포트폴리오",
+    "ja": "4. SisAyurvedic フラッグシップ植物抽出エキスポートフォリオ"
   },
   "The matrix below details the standardized phytochemical benchmarks across SisAyurvedic's core botanical raw material catalogue.": {
-    "ko": "하기 매트릭스는 SisAyurvedic의 핵심 식물성 원료 카탈로그 전반에 걸친 표준화 파이토케미컬 벤치마크를 상술합니다."
+    "ko": "하기 매트릭스는 SisAyurvedic의 핵심 식물성 원료 카탈로그 전반에 걸친 표준화 파이토케미컬 벤치마크를 상술합니다.",
+    "ja": "以下のマトリクスは、SisAyurvedicの主要植物原料カタログにおける標準化フィトケミカルベンチマークの詳細を示しています。"
   },
   "Botanical Name": {
-    "ko": "식물학적 학명"
+    "ko": "식물학적 학명",
+    "ja": "植物学名"
   },
   "Sanskrit Name": {
-    "ko": "산스크리트어 명칭"
+    "ko": "산스크리트어 명칭",
+    "ja": "サンスクリット名"
   },
   "HPLC Standardized Marker": {
-    "ko": "HPLC 표준화 지표 성분"
+    "ko": "HPLC 표준화 지표 성분",
+    "ja": "HPLC標準化指標マーカー"
   },
   "Clinical Therapeutic Target": {
-    "ko": "임상 치료학적 타깃"
+    "ko": "임상 치료학적 타깃",
+    "ja": "臨床治療標的（クリニカル・ターゲット）"
   },
   "Ashwagandha": {
-    "ko": "아슈와간다"
+    "ko": "아슈와간다",
+    "ja": "アシュワガンダ"
   },
   "&ge; 5.0% Total Withanolides (USP)": {
     "ko": "&ge; 5.0% 총 위타놀라이드(Withanolides) (USP)"
   },
   "HPA Axis Stress, Anxiety, Cortisol Reduction": {
-    "ko": "HPA 축 스트레스 반응 제어, 불안 완화 및 코르티솔 감소"
+    "ko": "HPA 축 스트레스 반응 제어, 불안 완화 및 코르티솔 감소",
+    "ja": "HPA軸ストレス緩和、不安軽減、コルチゾール抑制"
   },
   "Boswellia serrata": {
     "ko": "보스웰리아 세라타"
   },
   "Shallaki": {
-    "ko": "샬라키(Shallaki)"
+    "ko": "샬라키(Shallaki)",
+    "ja": "シャラキ"
   },
   "&ge; 30.0% AKBA (3-O-acetyl-11-keto)": {
     "ko": "&ge; 30.0% AKBA (3-O-아세틸-11-케토)"
   },
   "5-LOX Selective Anti-Inflammatory, Joint Mobility": {
-    "ko": "5-LOX 선택적 항염 활성, 관절 가동성 개선"
+    "ko": "5-LOX 선택적 항염 활성, 관절 가동성 개선",
+    "ja": "5-LOX選択的抗炎症作用、関節可動性の向上"
   },
   "Bacopa monnieri": {
     "ko": "바코파 모니에리"
   },
   "Brahmi": {
-    "ko": "브라미(Brahmi)"
+    "ko": "브라미(Brahmi)",
+    "ja": "ブラーフミー"
   },
   "&ge; 55.0% Bacosides A & B": {
     "ko": "&ge; 55.0% 바코사이드(Bacosides) A & B"
   },
   "Synaptic Neuroplasticity, Memory Consolidation": {
-    "ko": "시냅스 신경가소성 촉진, 기억 강화(Memory Consolidation)"
+    "ko": "시냅스 신경가소성 촉진, 기억 강화(Memory Consolidation)",
+    "ja": "シナプス神経可塑性、記憶の固定化"
   },
   "Curcuma longa": {
     "ko": "쿠르쿠마 롱가"
   },
   "Haridra": {
-    "ko": "하리드라(Haridra)"
+    "ko": "하리드라(Haridra)",
+    "ja": "ハリドラ（Haridra）"
   },
   "&ge; 95.0% Curcuminoids (Complex)": {
     "ko": "&ge; 95.0% 커큐미노이드(Curcuminoids) 복합체"
   },
   "Potent NF-&kappa;B Down-regulation, Antioxidant": {
-    "ko": "강력한 NF-&kappa;B 하향 조절(Down-regulation), 항산화 활성"
+    "ko": "강력한 NF-&kappa;B 하향 조절(Down-regulation), 항산화 활성",
+    "ja": "強力なNF-κB下方調節（ダウンレギュレーション）および抗酸化作用"
   },
   "Terminalia chebula complex": {
-    "ko": "터미널리아 체불라(Terminalia chebula) 복합체"
+    "ko": "터미널리아 체불라(Terminalia chebula) 복합체",
+    "ja": "テルミナリア・チェブラ（Terminalia chebula）複合体"
   },
   "Triphala": {
-    "ko": "트리팔라(Triphala)"
+    "ko": "트리팔라(Triphala)",
+    "ja": "トリファラ（Triphala）"
   },
   "&ge; 45.0% Tannins & Gallic Acid": {
     "ko": "&ge; 45.0% 탄닌 및 몰식자산(Gallic Acid)"
   },
   "Gastrointestinal Motility & Microbiome Diversity": {
-    "ko": "위장관 운동성 증진 및 마이크로바이옴 다양성 확보"
+    "ko": "위장관 운동성 증진 및 마이크로바이옴 다양성 확보",
+    "ja": "消化管運動能およびマイクロバイオーム（腸内細菌叢）多様性の亢進"
   },
   "CHAPTER 05 PURITY ASSURANCE": {
     "ko": "CHAPTER 05 고순도 품질 보증 (PURITY ASSURANCE)"
   },
   "5. The SisAyurvedic Ultra-Purity Testing Gauntlet": {
-    "ko": "5. SisAyurvedic 초고순도 검증 체계 (Ultra-Purity Testing Gauntlet)"
+    "ko": "5. SisAyurvedic 초고순도 검증 체계 (Ultra-Purity Testing Gauntlet)",
+    "ja": "5. SisAyurvedic 超高純度検証プロセス（ガントレット）"
   },
   "To guarantee absolute safety across international borders, SisAyurvedic enforces a multi-tier testing protocol utilizing Inductively Coupled Plasma Mass Spectrometry (ICP-MS) and Gas Chromatography-Mass Spectrometry (GC-MS).": {
-    "ko": "글로벌 공급망 전반에서의 절대적 안전성을 보장하기 위해, SisAyurvedic은 유도결합 플라즈마 질량분석기(ICP-MS) 및 가스크로마토그래피 질량분석기(GC-MS)를 활용한 정밀 다계층(Multi-tier) 검증 프로토콜을 전면 가동합니다."
+    "ko": "글로벌 공급망 전반에서의 절대적 안전성을 보장하기 위해, SisAyurvedic은 유도결합 플라즈마 질량분석기(ICP-MS) 및 가스크로마토그래피 질량분석기(GC-MS)를 활용한 정밀 다계층(Multi-tier) 검증 프로토콜을 전면 가동합니다.",
+    "ja": "国境を越えた絶対的な安全性を担保するため、SisAyurvedicは誘導結合プラズマ質量分析法（ICP-MS）およびガスクロマトグラフィー質量分析法（GC-MS）を駆使した多層検査プロトコルを厳格に執行しています。"
   },
   "CHAPTER 06 COMMERCIAL ARBITRAGE": {
     "ko": "CHAPTER 06 상업적 아비트라지 (COMMERCIAL ARBITRAGE)"
   },
   "6. Cross-Border Sourcing Economics: Traditional Broker vs. SisAyurvedic": {
-    "ko": "6. 크로스보더 소싱 경제학: 기존 브로커 구조 vs. SisAyurvedic"
+    "ko": "6. 크로스보더 소싱 경제학: 기존 브로커 구조 vs. SisAyurvedic",
+    "ja": "6. クロスボーダー調達の経済性：従来型ブローカー vs. SisAyurvedic"
   },
   "By eliminating 4 layers of domestic Indian brokers and international trading distributors, SisAyurvedic delivers premium standardized extracts at substantial cost savings to global nutraceutical brands.": {
-    "ko": "인도 현지 4단계 중간 브로커 및 해외 무역 유통망을 배제함으로써, SisAyurvedic은 전 세계 뉴트라슈티컬 브랜드에 획기적인 원가 절감 혜택과 프리미엄 표준화 추출물을 직접 공급합니다."
+    "ko": "인도 현지 4단계 중간 브로커 및 해외 무역 유통망을 배제함으로써, SisAyurvedic은 전 세계 뉴트라슈티컬 브랜드에 획기적인 원가 절감 혜택과 프리미엄 표준화 추출물을 직접 공급합니다.",
+    "ja": "インド国内ブローカーおよび国際貿易ディストリビューターの4層にわたる中間構造を排除することで、SisAyurvedicは世界規模のニュートラシューティカルブランドへ、最高品質の標準化抽出物を大幅なコスト削減とともに提供します。"
   },
   "Commercial Parameter": {
-    "ko": "상업적 평가 지표 (Commercial Parameter)"
+    "ko": "상업적 평가 지표 (Commercial Parameter)",
+    "ja": "商業パラメータ"
   },
   "Traditional Multi-Tier Sourcing": {
-    "ko": "기존 다계층 소싱 (Traditional Multi-Tier Sourcing)"
+    "ko": "기존 다계층 소싱 (Traditional Multi-Tier Sourcing)",
+    "ja": "従来の多層型ソーシング"
   },
   "SisAyurvedic Direct Corridor": {
-    "ko": "SisAyurvedic 직통 공급망 (Direct Corridor)"
+    "ko": "SisAyurvedic 직통 공급망 (Direct Corridor)",
+    "ja": "SisAyurvedic ダイレクト・コリドー"
   },
   "Ashwagandha Extract (5% HPLC)": {
-    "ko": "아슈와간다 추출물 (5% HPLC)"
+    "ko": "아슈와간다 추출물 (5% HPLC)",
+    "ja": "アシュワガンダ抽出物（HPLC規格 5%）"
   },
   "$44.00 / kg (Direct Farm-to-Lab)": {
-    "ko": "$44.00 / kg (농장-연구소 직송)"
+    "ko": "$44.00 / kg (농장-연구소 직송)",
+    "ja": "$44.00 / kg（ファーム・トゥ・ラボ直接調達）"
   },
   "-41.5% Wholesale COGS": {
-    "ko": "-41.5% 도매 매출원가(COGS)"
+    "ko": "-41.5% 도매 매출원가(COGS)",
+    "ja": "卸売売上原価（COGS）-41.5%"
   },
   "Boswellia AKBA (30% HPLC)": {
-    "ko": "보스웰리아 AKBA (30% HPLC)"
+    "ko": "보스웰리아 AKBA (30% HPLC)",
+    "ja": "ボスウェリアAKBA（HPLC規格 30%）"
   },
   "-44.4% Wholesale COGS": {
-    "ko": "-44.4% 도매 매출원가(COGS)"
+    "ko": "-44.4% 도매 매출원가(COGS)",
+    "ja": "卸売売上原価（COGS）-44.4%"
   },
   "Supply Lead Time": {
-    "ko": "공급 리드타임"
+    "ko": "공급 리드타임",
+    "ja": "供給リードタイム"
   },
   "10 - 14 weeks": {
-    "ko": "10 - 14주"
+    "ko": "10 - 14주",
+    "ja": "10〜14週間"
   },
   "14 business days (Bonded Stock)": {
-    "ko": "영업일 기준 14일 (보세 재고)"
+    "ko": "영업일 기준 14일 (보세 재고)",
+    "ja": "14営業日（保税在庫）"
   },
   "5x faster production velocity": {
-    "ko": "생산 속도 5배 향상"
+    "ko": "생산 속도 5배 향상",
+    "ja": "生産速度（プロダクション・ベロシティ）5倍化"
   },
   "Batch Contamination Risk": {
-    "ko": "배치 오염 리스크"
+    "ko": "배치 오염 리스크",
+    "ja": "バッチ汚染（コンタミネーション）リスク"
   },
   "High (Up to 15% customs hold rate)": {
-    "ko": "높음 (통관 보류율 최대 15%)"
+    "ko": "높음 (통관 보류율 최대 15%)",
+    "ja": "高水準（最大15%の通関留置率）"
   },
   "Zero (Pre-cleared electronic COA)": {
-    "ko": "전무 (사전 승인 전자 COA)"
+    "ko": "전무 (사전 승인 전자 COA)",
+    "ja": "ゼロ（事前承認済み電子COA完備）"
   },
   "Eliminates costly port demurrage": {
-    "ko": "항만 체선료(Demurrage) 비용 제거"
+    "ko": "항만 체선료(Demurrage) 비용 제거",
+    "ja": "高額な港湾デマレージ（滞船料）を完全排除"
   },
   "CHAPTER 07 SACRED MISSION": {
     "ko": "제07장 신성한 사명"
   },
   "7. Honoring the Sacred Heritage of Vedic Medicine": {
-    "ko": "7. 베다 의학의 신성한 유산 계승"
+    "ko": "7. 베다 의학의 신성한 유산 계승",
+    "ja": "7. ヴェーダ医学の神聖なる伝統の継承と尊重"
   },
   "SisAyurvedic Ayurveda is built on profound respect for the botanical knowledge codified by ancient sages Charaka and Sushruta. By applying modern analytical chemistry and ethical fair-trade sourcing, we preserve this sacred botanical legacy and share its restorative power with the entire world.": {
-    "ko": "SisAyurvedic 아유르베다는 고대 현자 차라카(Charaka)와 수슈루타(Sushruta)가 정립한 본초학적 지식에 대한 깊은 경의를 바탕으로 구축되었습니다. 당사는 현대 분석 화학과 윤리적 공정무역 소싱을 융합하여 이 신성한 식물학적 유산을 보존하고, 그 치유적 복원력을 전 세계와 공유합니다."
+    "ko": "SisAyurvedic 아유르베다는 고대 현자 차라카(Charaka)와 수슈루타(Sushruta)가 정립한 본초학적 지식에 대한 깊은 경의를 바탕으로 구축되었습니다. 당사는 현대 분석 화학과 윤리적 공정무역 소싱을 융합하여 이 신성한 식물학적 유산을 보존하고, 그 치유적 복원력을 전 세계와 공유합니다.",
+    "ja": "SisAyurvedic Ayurvedaは、古代の賢人チャラカおよびスシュルタによって体系化された植物学的知見に対する深遠な敬意の上に築かれています。現代の分析化学と倫理的なフェアトレード調達を融合させることで、この神聖な植物学的遺産を継承し、その再生力を全世界へと展開します。"
   },
   "\"Ayurveda teaches that the human body is a microcosm of the universe. When we purify, standardize, and honor nature's healing herbs, we restore balance to human life and the global cosmos.\"": {
-    "ko": "\"아유르베다는 인체가 우주의 소우주라고 가르칩니다. 자연 치유 허브를 정제하고, 표준화하며, 본연의 가치를 존중할 때, 우리는 인간의 삶과 글로벌 코스모스의 균형을 회복할 수 있습니다.\""
+    "ko": "\"아유르베다는 인체가 우주의 소우주라고 가르칩니다. 자연 치유 허브를 정제하고, 표준화하며, 본연의 가치를 존중할 때, 우리는 인간의 삶과 글로벌 코스모스의 균형을 회복할 수 있습니다.\"",
+    "ja": "「アーユルヴェーダは、人体が小宇宙であることを説いています。私たちが天然の薬草を精製・標準化し、敬意を払うとき、人々の生命とグローバルな大宇宙に調和が取り戻されるのです。」"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-05": {
-    "ko": "L2 커맨드 허브 모노그래프 • BG-05"
+    "ko": "L2 커맨드 허브 모노그래프 • BG-05",
+    "ja": "L2 コマンドハブ・モノグラフ • BG-05"
   },
   "AYURVEDIC BIO-PHARMACOGNOSY • STANDARDIZED BOTANICALS": {
-    "ko": "아유르베다 바이오 생약학 • 표준화 천연물"
+    "ko": "아유르베다 바이오 생약학 • 표준화 천연물",
+    "ja": "アーユルヴェーダ・バイオ生薬学 • 標準化ボタニカル"
   },
   "Executive Brief: Modernizing Ancient Pharmacognosy": {
-    "ko": "경영진 요약 보고서: 고대 생약학의 현대화"
+    "ko": "경영진 요약 보고서: 고대 생약학의 현대화",
+    "ja": "エグゼクティブ・ブリーフ：古代生薬学の現代化"
   },
   "Global consumer demand for adaptogenic herbs, nootropics, and anti-inflammatory botanicals is at an all-time high, yet the traditional herbal trade remains plagued by adulteration, heavy metal contamination, and variable bio-active potency. SisAyurvedic Ayurveda solves this supply crisis. By establishing certified Good Agricultural and Collection Practices (GACP) in India and state-of-the-art supercritical CO2 extraction laboratories in Korea, we guarantee pharmaceutical-grade, heavy-metal-free Ayurvedic extracts with verified active marker yields.": {
-    "ko": "어댑토젠 허브, 누트로픽, 항염증 식물성 성분에 대한 글로벌 소비자 수요는 전례 없는 최고치에 도달했으나, 전통 약초 유통망은 여전히 이물질 혼입, 중금속 오염, 유효 생리활성 역가의 불균일성 문제를 겪고 있습니다. SisAyurvedic 아유르베다는 이러한 공급망 위기를 해결합니다. 인도 현지의 인증된 우수 농업 및 수집 관행(GACP) 수립과 한국의 최첨단 초임계 CO2 추출 연구소를 기반으로, 당사는 검증된 활성 지표 성분 수율을 갖춘 의약품 등급의 무중금속 아유르베다 추출물을 보증합니다."
+    "ko": "어댑토젠 허브, 누트로픽, 항염증 식물성 성분에 대한 글로벌 소비자 수요는 전례 없는 최고치에 도달했으나, 전통 약초 유통망은 여전히 이물질 혼입, 중금속 오염, 유효 생리활성 역가의 불균일성 문제를 겪고 있습니다. SisAyurvedic 아유르베다는 이러한 공급망 위기를 해결합니다. 인도 현지의 인증된 우수 농업 및 수집 관행(GACP) 수립과 한국의 최첨단 초임계 CO2 추출 연구소를 기반으로, 당사는 검증된 활성 지표 성분 수율을 갖춘 의약품 등급의 무중금속 아유르베다 추출물을 보증합니다.",
+    "ja": "アダプトゲンハーブ、ヌートロピック、抗炎症植物原料に対する世界的な消費者需要は過去最高水準に達していますが、従来のハーブ貿易は異物混入、重金属汚染、生理活性成分のばらつきといった課題に苛まれ続けています。SisAyurvedic アーユルヴェーダはこの供給危機を根本から解決します。インドにおける認証取得済みの適正農業採取規範（GACP）の確立と、韓国における最先端の超臨界CO2抽出研究所により、検証された活性指標収量を備えた医薬品グレードかつ重金属フリーのアーユルヴェーダ抽出物を保証します。"
   },
   "PHILOSOPHICAL & MOLECULAR CONVERGENCE": {
-    "ko": "철학적 및 분자적 융합"
+    "ko": "철학적 및 분자적 융합",
+    "ja": "哲学と分子構造のコンバージェンス"
   },
   "ADAPTOGENIC MATHEMATICS": {
-    "ko": "어댑토젠 수학"
+    "ko": "어댑토젠 수학",
+    "ja": "アダプトゲン数理モデル"
   },
   "STANDARDIZED BOTANICAL REPOSITORY": {
-    "ko": "표준화 천연물 리포지토리"
+    "ko": "표준화 천연물 리포지토리",
+    "ja": "標準化植物生薬リポジトリ"
   },
   "PURITY ASSURANCE": {
-    "ko": "순도 보증"
+    "ko": "순도 보증",
+    "ja": "高純度保証"
   },
   "COMMERCIAL ARBITRAGE": {
-    "ko": "상업적 차익거래(Commercial Arbitrage)"
+    "ko": "상업적 차익거래(Commercial Arbitrage)",
+    "ja": "コマーシャル・アービトラージ"
   },
   "SACRED MISSION": {
-    "ko": "신성한 사명"
+    "ko": "신성한 사명",
+    "ja": "至高のミッション"
   },
   "Edu Institute Knowledge To Flex": {
     "ko": "Edu Institute 실증적 역량화 지식"
   },
   "Executive Quantum Business Academy, Practical AI Engineering, and Cross-Border Trade Apprenticeship. Translating abstract business and technical knowledge into operational corporate flex, autonomous agent orchestration, and cashflow generation.": {
-    "ko": "최고경영자 퀀텀 비즈니스 아카데미, 실무형 AI 엔지니어링 및 크로스보더 무역 도제 프로그램. 추상적인 비즈니스 및 기술 지식을 실질적인 기업 운영 역량, 자율 에이전트 오케스트레이션 및 현금 흐름 창출로 전환합니다."
+    "ko": "최고경영자 퀀텀 비즈니스 아카데미, 실무형 AI 엔지니어링 및 크로스보더 무역 도제 프로그램. 추상적인 비즈니스 및 기술 지식을 실질적인 기업 운영 역량, 자율 에이전트 오케스트레이션 및 현금 흐름 창출로 전환합니다.",
+    "ja": "エグゼクティブ向け量子ビジネスアカデミー、実践的AIエンジニアリング、およびクロスボーダー貿易アプレンティスシップ。抽象的なビジネス・技術知見を、実効的な企業のオペレーショナル・フレックス、自律型エージェントのオーケストレーション、そして持続的なキャッシュフロー創出へと変換します。"
   },
   "Practical Flex Conversion": {
-    "ko": "실전적 플렉스 전환"
+    "ko": "실전적 플렉스 전환",
+    "ja": "実践的適応・転換力（Practical Flex Conversion）"
   },
   "Graduates deploying functional production-grade AI pipelines within 60 days of cohort completion.": {
-    "ko": "코호트 수료 후 60일 이내에 상용 수준(production-grade)의 기능적 AI 파이프라인을 실전에 배포하는 수료생 비율."
+    "ko": "코호트 수료 후 60일 이내에 상용 수준(production-grade)의 기능적 AI 파이프라인을 실전에 배포하는 수료생 비율.",
+    "ja": "コホート修了後60日以内に本番稼働水準（プロダクション・グレード）のAIパイプラインを実装・実運用する修了生の割合。"
   },
   "Corporate Velocity Multiple": {
-    "ko": "기업 실행 속도 배수 (Corporate Velocity Multiple)"
+    "ko": "기업 실행 속도 배수 (Corporate Velocity Multiple)",
+    "ja": "企業成長速度倍率（Corporate Velocity Multiple）"
   },
   "Accelerated strategic decision-making and cross-border trade workflow throughput.": {
-    "ko": "전략적 의사결정 가속화 및 국경 간 크로스보더 무역 워크플로우 처리량(Throughput) 극대화."
+    "ko": "전략적 의사결정 가속화 및 국경 간 크로스보더 무역 워크플로우 처리량(Throughput) 극대화.",
+    "ja": "戦略的意思決定の加速および越境貿易ワークフロースループットの最大化。"
   },
   "Global Apprenticeship Matrix": {
-    "ko": "글로벌 도제(Apprenticeship) 매트릭스"
+    "ko": "글로벌 도제(Apprenticeship) 매트릭스",
+    "ja": "グローバル・アプレンティスシップ・マトリクス"
   },
   "Direct deployment across Korea SCK, Indonesia SCI, Singapore SCS, USA SCU, and global nodes.": {
-    "ko": "한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU 및 글로벌 거점 노드 전반에 걸친 즉각적인 실무 투입."
+    "ko": "한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU 및 글로벌 거점 노드 전반에 걸친 즉각적인 실무 투입.",
+    "ja": "韓国 SCK、インドネシア SCI、シンガポール SCS、米国 SCU、および各グローバルノードへの直接実務展開。"
   },
   "Live Enterprise Sprints": {
-    "ko": "라이브 엔터프라이즈 스프린트"
+    "ko": "라이브 엔터프라이즈 스프린트",
+    "ja": "ライブ・エンタープライズ・スプリント"
   },
   "Curriculum fully grounded in live corporate databases, ERPs, and actual revenue engines.": {
-    "ko": "실제 기업 데이터베이스, ERP 및 실질적인 수익 창출 엔진에 전적으로 기반을 둔 커리큘럼."
+    "ko": "실제 기업 데이터베이스, ERP 및 실질적인 수익 창출 엔진에 전적으로 기반을 둔 커리큘럼.",
+    "ja": "実稼働企業データベース、ERP、および実収益エンジンに完全立脚したカリキュラム。"
   },
   "Chapter 01 Pedagogical Philosophy": {
     "ko": "제1장 교육 철학"
   },
   "The Paradigm Shift: From Inert Knowledge to Operational Flex": {
-    "ko": "패러다임의 대전환: 사장된 지식에서 실행적 플렉스(Operational Flex)로"
+    "ko": "패러다임의 대전환: 사장된 지식에서 실행적 플렉스(Operational Flex)로",
+    "ja": "パラダイムシフト：不活性な知識からオペレーショナル・フレックスへの転換"
   },
   "Traditional executive and business education suffers from a profound structural defect: inert academic theory is memorized in isolation from production environments, leaving students equipped with obsolete slide decks but entirely incapable of orchestrating high-velocity enterprise software or negotiating multi-jurisdictional trade pipelines. Edu Institute Knowledge To Flex was established within *SC's educational vertical to demolish this wall. Our core doctrine defines \"Flex\" as the kinetic capacity to convert conceptual understanding into immediate commercial, technological, and operational momentum.": {
-    "ko": "전통적인 최고경영자 및 비즈니스 교육은 근본적인 구조적 결함을 안고 있습니다. 실제 프로덕션 환경과 격리된 채 암기되는 사장된 학술 이론은, 수강생들에게 구시대적인 발표 자료만 남길 뿐 초고속 엔터프라이즈 소프트웨어를 오케스트레이션하거나 다국적 규제 관할권이 얽힌 무역 파이프라인을 협상할 역량은 전혀 갖추지 못하게 만듭니다. Edu Institute Knowledge To Flex는 이러한 장벽을 타파하기 위해 *SC의 교육 버티컬 산하에 설립되었습니다. 당사의 핵심 독트린은 \"Flex\"를 개념적 이해를 즉각적인 상업적·기술적·운영적 모멘텀으로 전환하는 동역학적 역량으로 정의합니다."
+    "ko": "전통적인 최고경영자 및 비즈니스 교육은 근본적인 구조적 결함을 안고 있습니다. 실제 프로덕션 환경과 격리된 채 암기되는 사장된 학술 이론은, 수강생들에게 구시대적인 발표 자료만 남길 뿐 초고속 엔터프라이즈 소프트웨어를 오케스트레이션하거나 다국적 규제 관할권이 얽힌 무역 파이프라인을 협상할 역량은 전혀 갖추지 못하게 만듭니다. Edu Institute Knowledge To Flex는 이러한 장벽을 타파하기 위해 *SC의 교육 버티컬 산하에 설립되었습니다. 당사의 핵심 독트린은 \"Flex\"를 개념적 이해를 즉각적인 상업적·기술적·운영적 모멘텀으로 전환하는 동역학적 역량으로 정의합니다.",
+    "ja": "従来の経営・ビジネス教育は深刻な構造的欠陥を抱えています。すなわち、本番の事業環境から乖離した不活性な学術理論の暗記に終始し、受講生には時代遅れのスライド資料のみが残り、高速度なエンタープライズ・ソフトウェアのオーケストレーションや複数法域にまたがる貿易パイプラインの交渉を遂行する能力が決定的に欠落しているという点です。Edu Institute Knowledge To Flexは、この障壁を打破すべく*SCの教育事業バーティカル内に設立されました。当機関のコア・ドクトリンでは、「Flex（フレックス）」を、概念的理解を即時的な商業的・技術的・オペレーショナルなモメンタムへと変換する動的能力と定義しています。"
   },
   "In the contemporary corporate landscape, an executive who cannot prompt-engineer multi-agent systems, audit Supabase vector embeddings, or structure automated cross-border export escrows is functionally obsolete. Knowledge To Flex delivers an immersive apprenticeship where students execute live operational sprints across *SC's 10 commercial verticals. Rather than studying hypothetical case studies, participants interact with live transaction streams, automated overnight scrapers, and cross-border trade documentation.": {
-    "ko": "현대 기업 생태계에서 멀티 에이전트 시스템을 프롬프트 엔지니어링하지 못하거나, Supabase 벡터 임베딩을 감사(Audit)하지 못하며, 자동화된 국경 간 수출 에스크로를 구조화하지 못하는 경영진은 기능적으로 도태된 것이나 다름없습니다. Knowledge To Flex는 수강생이 *SC의 10대 상업 버티컬 전반에서 라이브 운영 스프린트를 직접 수행하는 몰입형 도제 과정을 제공합니다. 참가자들은 가상의 케이스 스터디를 연구하는 대신, 실시간 트랜잭션 스트림, 야간 자동 스크래퍼 및 크로스보더 무역 서류와 직접 상호작용합니다."
+    "ko": "현대 기업 생태계에서 멀티 에이전트 시스템을 프롬프트 엔지니어링하지 못하거나, Supabase 벡터 임베딩을 감사(Audit)하지 못하며, 자동화된 국경 간 수출 에스크로를 구조화하지 못하는 경영진은 기능적으로 도태된 것이나 다름없습니다. Knowledge To Flex는 수강생이 *SC의 10대 상업 버티컬 전반에서 라이브 운영 스프린트를 직접 수행하는 몰입형 도제 과정을 제공합니다. 참가자들은 가상의 케이스 스터디를 연구하는 대신, 실시간 트랜잭션 스트림, 야간 자동 스크래퍼 및 크로스보더 무역 서류와 직접 상호작용합니다.",
+    "ja": "現代の企業経営環境において、マルチエージェントシステムのプロンプトエンジニアリング、Supabaseベクトル埋め込み（vector embeddings）の監査、あるいは自動化されたクロスボーダー輸出エスクローの組成を主導できないエグゼクティブは、機能的に陳腐化していると言わざるを得ません。Knowledge To Flexは、受講生が*SC傘下の10の商業バーティカル全体で実践的なオペレーショナルスプリントを遂行する、没入型アプレンティスシップ（実務徒弟制プログラム）を提供します。受講生は仮説上のケーススタディを机上学習するのではなく、稼働中のライブ取引ストリーム、夜間自動スクレイパー、およびクロスボーダー貿易ドキュメントと直接対峙します。"
   },
   "Core Institutional Mandate: We do not confer ceremonial credentials; we forge quantum enterprise leaders who build, automate, and lead resilient multi-national organizations with zero technical intimidation.": {
-    "ko": "기관 핵심 책무: 우리는 요식적인 수료증을 수여하지 않습니다. 기술적 위축감(Technical Intimidation)을 완전히 불식하고, 회복력 있는 다국적 조직을 직접 구축, 자동화 및 통솔하는 퀀텀 엔터프라이즈 리더를 단련합니다."
+    "ko": "기관 핵심 책무: 우리는 요식적인 수료증을 수여하지 않습니다. 기술적 위축감(Technical Intimidation)을 완전히 불식하고, 회복력 있는 다국적 조직을 직접 구축, 자동화 및 통솔하는 퀀텀 엔터프라이즈 리더를 단련합니다.",
+    "ja": "機関としての核心的使命：我々は形骸化した資格を授与するのではない。技術的恐怖を完全に排除し、強靭な多国籍組織を構築・自動化・牽引するクオンタム・エンタープライズ・リーダーを鍛造する。"
   },
   "Chapter 02 Core Academic Curricula": {
     "ko": "제2장 핵심 학술 커리큘럼"
   },
   "Triple-Track Curriculum: Quantum Business, AI Engineering & Trade": {
-    "ko": "트리플 트랙 커리큘럼: 퀀텀 비즈니스, AI 엔지니어링 및 무역"
+    "ko": "트리플 트랙 커리큘럼: 퀀텀 비즈니스, AI 엔지니어링 및 무역",
+    "ja": "トリプル・トラック・カリキュラム：量子ビジネス、AIエンジニアリング、および国際貿易"
   },
   "The curriculum is rigorously structured into three interconnected specializations, ensuring every cohort member acquires both macro-strategic synthesis and micro-technical execution competence:": {
-    "ko": "본 커리큘럼은 상호 유기적으로 연계된 3대 전문 분야로 정밀하게 구성되어 있어, 모든 코호트 구성원이 거시적 전략 통합 능력과 미시적 기술 실행 역량을 동시에 완벽히 체득하도록 보장합니다:"
+    "ko": "본 커리큘럼은 상호 유기적으로 연계된 3대 전문 분야로 정밀하게 구성되어 있어, 모든 코호트 구성원이 거시적 전략 통합 능력과 미시적 기술 실행 역량을 동시에 완벽히 체득하도록 보장합니다:",
+    "ja": "本カリキュラムは相互に連動する3つの専門領域で厳格に構成されており、すべてのコホート参加者がマクロ戦略的統合力とミクロ技術的遂行力の双方を確実に体得できるよう設計されています。"
   },
   "Chapter 03 Mathematical Framework": {
     "ko": "제3장 수리학적 프레임워크"
   },
   "The Learning Velocity & Operational Flex Equation": {
-    "ko": "학습 속도 및 운영 플렉스(Operational Flex) 방정식"
+    "ko": "학습 속도 및 운영 플렉스(Operational Flex) 방정식",
+    "ja": "学習速度およびオペレーショナル・フレックス方程式"
   },
   "To systematically monitor student progression and institutional efficacy, Knowledge To Flex implements the Operational Flex Index ($OFI$), a multi-variable metric tracking knowledge conversion rate, software deployment velocity, and business impact yield:": {
-    "ko": "수강생의 성장 추이와 교육 기관의 실효성을 체계적으로 모니터링하기 위해, Knowledge To Flex는 지식 전환율, 소프트웨어 배포 속도, 비즈니스 임팩트 창출량을 추적하는 다변수 지표인 운영 플렉스 지수(Operational Flex Index, $OFI$)를 도입 및 운용합니다:"
+    "ko": "수강생의 성장 추이와 교육 기관의 실효성을 체계적으로 모니터링하기 위해, Knowledge To Flex는 지식 전환율, 소프트웨어 배포 속도, 비즈니스 임팩트 창출량을 추적하는 다변수 지표인 운영 플렉스 지수(Operational Flex Index, $OFI$)를 도입 및 운용합니다:",
+    "ja": "受講生の習熟度推移と機関としての教育投資対効果（efficacy）を体系的に検証・管理するため、Knowledge To Flexは多変量指標「Operational Flex Index ($OFI$)」を実装しています。これは知識転換率、ソフトウェアデプロイ速度、および事業インパクト利回りを定量的かつ精緻に追跡するものです。"
   },
   "OFI = [ (V_deploy * K_retention) / (T_latency + ε) ] * [ 1 + ln(1 + ROI_sprint) ] Where: • V_deploy = Production deployment velocity (number of validated, error-free AI pipelines deployed per 30-day block) • K_retention = Long-term algorithmic retention coefficient measured via unassisted live debugging tests (0.0 to 1.0) • T_latency = Time lag in hours from problem definition to operational prototype deployment (target < 24h) • ε = Smoothing constant preventing division by zero (ε = 0.05) • ROI_sprint = Net financial or operational efficiency gain generated by the student sprint for the host business unit": {
     "ko": "OFI = [ (V_deploy * K_retention) / (T_latency + ε) ] * [ 1 + ln(1 + ROI_sprint) ] (산식 설명: • V_deploy = 프로덕션 배포 속도(30일 단위 기간당 배포된 검증 완료 및 무결점 AI 파이프라인 수) • K_retention = 비지원 실시간 라이브 디버깅 테스트로 측정한 장기 알고리즘 유지 계수(0.0 ~ 1.0) • T_latency = 문제 정의부터 실제 작동 가능한 프로토타입 배포까지의 지연 시간(시간 단위, 목표치 < 24시간) • ε = 분모 0 방지를 위한 스무딩 상수(ε = 0.05) • ROI_sprint = 수강생 스프린트가 담당 사업 부문에 창출한 순 재무적 이익 또는 운영 효율성 증대분)"
   },
   "By continuously computing $OFI$ across all cohort tiers, our instructional faculty and AI pedagogical mentors dynamically modulate assignment difficulty, providing targeted remedial exercises or unlocking advanced sovereign venture incubation tracks.": {
-    "ko": "모든 코호트 티어 전반에서 $OFI$를 지속적으로 산출함으로써, 교수진과 AI 교육 멘토는 과제 난이도를 동적으로 조절하고, 맞춤형 보충 과제를 제공하거나 최상위 독자 벤처 인큐베이션 트랙을 활성화합니다."
+    "ko": "모든 코호트 티어 전반에서 $OFI$를 지속적으로 산출함으로써, 교수진과 AI 교육 멘토는 과제 난이도를 동적으로 조절하고, 맞춤형 보충 과제를 제공하거나 최상위 독자 벤처 인큐베이션 트랙을 활성화합니다.",
+    "ja": "全コホート層において$OFI$を継続的に算出し続けることで、指導陣およびAI教育メンターは課題の難易度を動的に調整します。これにより、ピンポイントの補講演習を提供し、あるいは最先端のソブリン・ベンチャー・インキュベーショントラックへのアクセスを解放します。"
   },
   "Chapter 04 Operational Architecture": {
     "ko": "제4장 운영 아키텍처"
   },
   "Unmanned 24/7 Educational Infrastructure": {
-    "ko": "24/7 무인 교육 인프라"
+    "ko": "24/7 무인 교육 인프라",
+    "ja": "24時間365日稼働の自律型教育インフラストラクチャ"
   },
   "Instruction at Edu Institute Knowledge To Flex does not cease when faculty sleep. Our learning ecosystem is powered by a continuous automated infrastructure that accelerates mastery around the clock:": {
-    "ko": "Edu Institute Knowledge To Flex의 교육은 교수진이 잠든 시간에도 멈추지 않습니다. 당사의 학습 에코시스템은 24시간 내내 전문 지식 숙달을 가속화하는 지속적 자동화 인프라를 통해 가동됩니다:"
+    "ko": "Edu Institute Knowledge To Flex의 교육은 교수진이 잠든 시간에도 멈추지 않습니다. 당사의 학습 에코시스템은 24시간 내내 전문 지식 숙달을 가속화하는 지속적 자동화 인프라를 통해 가동됩니다:",
+    "ja": "Edu Institute Knowledge To Flexにおける指導は、教員陣の就寝時においても途絶えることはありません。当インスティテュートの学習エコシステムは、24時間365日体制で習熟を加速させる自律連続稼働型の自動化インフラストラクチャによって支えられています。"
   },
   "Overnight Code & Architecture Scrutiny: Student pull requests and system blueprints submitted by 10:00 PM undergo automated multi-agent security, performance, and lint auditing, providing comprehensive line-by-line feedback by 6:00 AM.": {
-    "ko": "야간 코드 및 아키텍처 정밀 심사: 오후 10시까지 제출된 수강생의 풀 리퀘스트(PR)와 시스템 블루프린트는 멀티 에이전트 기반의 자동화된 보안, 성능 및 린트(Lint) 감사를 거쳐, 익일 오전 6시까지 포괄적인 라인별(line-by-line) 피드백을 제공합니다."
+    "ko": "야간 코드 및 아키텍처 정밀 심사: 오후 10시까지 제출된 수강생의 풀 리퀘스트(PR)와 시스템 블루프린트는 멀티 에이전트 기반의 자동화된 보안, 성능 및 린트(Lint) 감사를 거쳐, 익일 오전 6시까지 포괄적인 라인별(line-by-line) 피드백을 제공합니다.",
+    "ja": "夜間コード＆アーキテクチャ精査：午後10時までに提出された受講生のプルリクエストおよびシステム設計図に対し、マルチエージェントによるセキュリティ、パフォーマンス、静的解析監査を自律実行し、翌朝午前6時までに網羅的な行単位のフィードバックを提供。"
   },
   "Vectorized Institutional Memory: Over 10,000 real-world corporate execution logs, tariff filings, and supply chain invoices are embedded in our institutional RAG repository, allowing students to query genuine historical solutions instantly.": {
-    "ko": "벡터화된 기관 메모리(Vectorized Institutional Memory): 10,000건 이상의 실제 기업 실행 로그, 관세 신고서, 공급망 인보이스가 기관 자체 RAG 리포지토리에 임베딩되어 수강생들이 검증된 과거 솔루션을 즉각 쿼리하고 조회할 수 있습니다."
+    "ko": "벡터화된 기관 메모리(Vectorized Institutional Memory): 10,000건 이상의 실제 기업 실행 로그, 관세 신고서, 공급망 인보이스가 기관 자체 RAG 리포지토리에 임베딩되어 수강생들이 검증된 과거 솔루션을 즉각 쿼리하고 조회할 수 있습니다.",
+    "ja": "ベクトル化された機関ナレッジ：1万件を超える実企業の業務執行ログ、関税申告データ、サプライチェーンインボイスを機関級RAGリポジトリに埋め込み（Embedding）、実稼働に基づく過去のソリューションへの即時照会を実現。"
   },
   "Simulated Market Adversaries: Students stress-test their trade models against synthetic regulatory shifts, currency devaluations, and shipping bottlenecks generated by our scenario-simulation engine.": {
-    "ko": "시뮬레이션 기반 시장 적대자(Market Adversaries): 수강생들은 시나리오 시뮬레이션 엔진이 생성한 가상의 규제 변동, 통화 가치 절하, 해상 물류 병목 현상에 맞서 자신의 무역 모델을 스트레스 테스트합니다."
+    "ko": "시뮬레이션 기반 시장 적대자(Market Adversaries): 수강생들은 시나리오 시뮬레이션 엔진이 생성한 가상의 규제 변동, 통화 가치 절하, 해상 물류 병목 현상에 맞서 자신의 무역 모델을 스트레스 테스트합니다.",
+    "ja": "市場敵対シナリオのシミュレーション：シナリオシミュレーションエンジンが生成する合成的な規制改変、通貨切り下げ、物流ボトルネックに対し、自社の貿易モデルをストレステスト。"
   },
   "Chapter 05 Comparative Benchmarks": {
     "ko": "제5장 비교 벤치마크"
   },
   "Curricular & Institutional Efficacy Benchmarks": {
-    "ko": "커리큘럼 및 기관 실효성 벤치마크"
+    "ko": "커리큘럼 및 기관 실효성 벤치마크",
+    "ja": "カリキュラムおよび教育機関の有効性ベンチマーク"
   },
   "A comparative evaluation reveals the radical divergence between legacy business schooling, standard coding bootcamps, and Edu Institute Knowledge To Flex:": {
-    "ko": "비교 평가를 통해 레거시 경영대학원, 일반적인 코딩 부트캠프, 그리고 Edu Institute Knowledge To Flex 간의 근본적인 격차와 차별성이 명확히 드러납니다:"
+    "ko": "비교 평가를 통해 레거시 경영대학원, 일반적인 코딩 부트캠프, 그리고 Edu Institute Knowledge To Flex 간의 근본적인 격차와 차별성이 명확히 드러납니다:",
+    "ja": "比較評価を実施することで、従来のビジネススクール教育、一般的なコーディングブートキャンプ、そしてEdu Institute Knowledge To Flexの間に存在する決定的な差異が浮き彫りとなります。"
   },
   "Chapter 06 Cohort Economics & KPIs": {
     "ko": "제06장 코호트 경제학 및 핵심성과지표(KPI)"
   },
   "Cohort Performance Matrix & Career Trajectories": {
-    "ko": "코호트 성과 매트릭스 및 커리어 궤적"
+    "ko": "코호트 성과 매트릭스 및 커리어 궤적",
+    "ja": "コホート・パフォーマンス・マトリクスおよびキャリア軌跡"
   },
   "Performance across our executive and engineering cohorts is monitored via longitudinal operational metrics spanning three fiscal quarters post-graduation:": {
-    "ko": "경영진 및 엔지니어링 코호트 전반의 성과는 수료 후 3개 회계 분기에 걸친 종단적 운영 지표를 통해 모니터링됩니다:"
+    "ko": "경영진 및 엔지니어링 코호트 전반의 성과는 수료 후 3개 회계 분기에 걸친 종단적 운영 지표를 통해 모니터링됩니다:",
+    "ja": "エグゼクティブおよびエンジニアリングコホートにおけるパフォーマンスは、修了後3会計四半期にわたる縦断的オペレーショナル指標によって追跡・検証されます。"
   },
   "Chapter 07 Ecosystem Convergence": {
     "ko": "제07장 생태계 수렴"
   },
   "Integration Within the *SC Global Galaxy": {
-    "ko": "*SC 글로벌 갤럭시 내 통합 체계"
+    "ko": "*SC 글로벌 갤럭시 내 통합 체계",
+    "ja": "*SC Global Galaxyとの統合連携"
   },
   "Edu Institute Knowledge To Flex does not operate as an ivory tower; it serves as the human capability engine for the entire Signal Star Universe (*SC). Every cohort directly supports the technical, legal, and operational expansion of sister commercial verticals:": {
-    "ko": "Edu Institute Knowledge To Flex는 상아탑에 머무르지 않으며, Signal Star Universe(*SC) 전반을 가동하는 인적 역량 엔진 역할을 수행합니다. 모든 코호트는 자매 상용 버티컬의 기술적, 법률률적 및 운영적 확장을 직접 지원합니다:"
+    "ko": "Edu Institute Knowledge To Flex는 상아탑에 머무르지 않으며, Signal Star Universe(*SC) 전반을 가동하는 인적 역량 엔진 역할을 수행합니다. 모든 코호트는 자매 상용 버티컬의 기술적, 법률률적 및 운영적 확장을 직접 지원합니다:",
+    "ja": "Edu Institute Knowledge To Flexは、象牙の塔として機能するものではありません。Signal Star Universe（*SC）全体を牽引する人的資本ケイパビリティの駆動エンジンとして位置付けられています。すべてのコホートは、系列の商業バーティカルにおける技術、法務、およびオペレーションの戦略的拡大を直接的に支えています。"
   },
   "Feeding Talent to Operating Verticals: Top graduates step directly into S1-S6 franchise leadership roles across SISTAR MedIX, SISPet, SisAyurvedic, and SISMii.": {
-    "ko": "운영 버티컬로의 핵심 인재 공급: 우수 수료생은 SISTAR MedIX, SISPet, SisAyurvedic, SISMii 전반의 S1-S6 프랜차이즈 리더십 직책으로 직행합니다."
+    "ko": "운영 버티컬로의 핵심 인재 공급: 우수 수료생은 SISTAR MedIX, SISPet, SisAyurvedic, SISMii 전반의 S1-S6 프랜차이즈 리더십 직책으로 직행합니다.",
+    "ja": "中核事業バーティカルへのタレント供給：成績優秀な修了生は、SISTAR MedIX、SISPet、SisAyurvedic、SISMiiを横断するS1〜S6フランチャイズのリーダーシップポジションへダイレクトに登用。"
   },
   "Co-Developing Proprietary IP: Advanced student sprints contribute directly to the enhancement of *SC's vector embeddings, automated scrapers, and cross-border settlement protocols.": {
-    "ko": "독점적 지식재산(IP) 공동 개발: 심화 학생 스프린트는 *SC의 벡터 임베딩, 자동화 스크래퍼 및 크로스보더 결제 프로토콜 고도화에 직접 기여합니다."
+    "ko": "독점적 지식재산(IP) 공동 개발: 심화 학생 스프린트는 *SC의 벡터 임베딩, 자동화 스크래퍼 및 크로스보더 결제 프로토콜 고도화에 직접 기여합니다.",
+    "ja": "プロプライエタリIPの共同開発：高度な受講生スプリントを通じ、*SCのベクトル埋め込みモデル、自律型スクレイパー、およびクロスボーダー決済プロトコルの高度化に直接寄与。"
   },
   "Expanding Global Base Operations: Apprentices rotate across our eight international hubs (Korea SCK, Indonesia SCI, Singapore SCS, USA SCU, Vietnam SCV, India SCIND, China SCC, Japan SCJ), establishing localized micro-campuses and sovereign business outposts.": {
-    "ko": "글로벌 거점 운영 확장: 수련생들은 8개 글로벌 허브(한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ)를 순환하며 현지화된 마이크로 캠퍼스 및 주권적 비즈니스 전초기지를 구축합니다."
+    "ko": "글로벌 거점 운영 확장: 수련생들은 8개 글로벌 허브(한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ)를 순환하며 현지화된 마이크로 캠퍼스 및 주권적 비즈니스 전초기지를 구축합니다.",
+    "ja": "グローバル拠点オペレーションの拡張：アプレンティス（研修生）は世界8大拠点（韓国SCK、インドネシアSCI、シンガポールSCS、米国SCU、ベトナムSCV、インドSCIND、中国SCC、日本SCJ）をローテーションし、現地化されたマイクロキャンパスおよび主権的ビジネス前哨基地を確立。"
   },
   "Through this unified architecture, Knowledge To Flex guarantees that the rapid growth of *SC's commercial constellation is perpetually fueled by high-caliber, battle-tested leaders capable of turning ideas into enduring enterprise stars.": {
-    "ko": "이러한 통합 아키텍처를 통해 Knowledge To Flex는 *SC 상용 성단의 급격한 성장이 아이디어를 영속적인 엔터프라이즈 스타로 전환할 수 있는 실전 검증된 최고급 인재에 의해 지속적으로 견인됨을 보장합니다."
+    "ko": "이러한 통합 아키텍처를 통해 Knowledge To Flex는 *SC 상용 성단의 급격한 성장이 아이디어를 영속적인 엔터프라이즈 스타로 전환할 수 있는 실전 검증된 최고급 인재에 의해 지속적으로 견인됨을 보장합니다.",
+    "ja": "この統合アーキテクチャを通じて、Knowledge To Flexは、*SCの商業コンステレーション（企業群）の急成長に対し、構想を永続的なエンタープライズ・スターへと結実させる実戦経験豊富な卓越したリーダー人材を持続的かつ確実に供給し続けます。"
   },
   "Pedagogical Philosophy": {
-    "ko": "교육 철학"
+    "ko": "교육 철학",
+    "ja": "教育理念・育成思想"
   },
   "Core Academic Curricula": {
-    "ko": "핵심 학술 커리큘럼"
+    "ko": "핵심 학술 커리큘럼",
+    "ja": "中核学術カリキュラム"
   },
   "Track 1: Quantum Business & Systems Architecture": {
-    "ko": "트랙 1: 양자 비즈니스 및 시스템 아키텍처"
+    "ko": "트랙 1: 양자 비즈니스 및 시스템 아키텍처",
+    "ja": "トラック1：量子ビジネス＆システムズ・アーキテクチャ"
   },
   "Explores multi-entity corporate structuring, capital efficiency, and dual-track legal firewalls. Students analyze how holding company IP is partitioned from operational risk, the mechanics of K-SURE export insurance, and algorithmic cashflow settlement across non-correlated global currencies.": {
-    "ko": "다중 법인 기업 지배구조 설계, 자본 효율성 및 듀얼 트랙 법적 방화벽을 탐구합니다. 수강생은 지주회사 IP가 운영 리스크로부터 격리되는 메커니즘, K-SURE 수출보험 구조, 비상관 글로벌 통화 간 알고리즘 기반 현금흐름 결제 체계를 분석합니다."
+    "ko": "다중 법인 기업 지배구조 설계, 자본 효율성 및 듀얼 트랙 법적 방화벽을 탐구합니다. 수강생은 지주회사 IP가 운영 리스크로부터 격리되는 메커니즘, K-SURE 수출보험 구조, 비상관 글로벌 통화 간 알고리즘 기반 현금흐름 결제 체계를 분석합니다.",
+    "ja": "マルチエンティティ型の企業統治ストラクチャリング、資本効率性、およびデュアルトラック・リーガルファイアウォールを探求します。受講生は、持株会社の知的財産（IP）が事業オペレーションリスクからいかに法的に隔離されるか、K-SURE輸出保険のメカニズム、ならびに非相関グローバル通貨間におけるアルゴリズム主導のキャッシュフロー決済構造を精緻に分析します。"
   },
   "Track 2: Applied AI Engineering & Agentic Automation": {
-    "ko": "트랙 2: 응용 AI 엔지니어링 및 에이전틱 자동화"
+    "ko": "트랙 2: 응용 AI 엔지니어링 및 에이전틱 자동화",
+    "ja": "トラック2：応用AIエンジニアリング＆エージェンティック・オートメーション"
   },
   "Focuses on building production-ready multi-agent workflows using open protocols. Students architect zero-hallucination vector RAG systems combining Supabase pgvector with Google NotebookLM and Dify engines. Every participant constructs custom Model Context Protocol (MCP) servers, headless scrapers, and Gemini Vision QA pipelines.": {
-    "ko": "오픈 프로토콜을 활용한 프로덕션급 멀티 에이전트 워크플로우 구축에 집중합니다. 수강생은 Supabase pgvector와 Google NotebookLM 및 Dify 엔진을 결합하여 환각(Hallucination) 없는 벡터 RAG 시스템을 설계합니다. 모든 참가자는 커스텀 Model Context Protocol(MCP) 서버, 헤드리스 스크래퍼 및 Gemini Vision QA 파이프라인을 직접 구축합니다."
+    "ko": "오픈 프로토콜을 활용한 프로덕션급 멀티 에이전트 워크플로우 구축에 집중합니다. 수강생은 Supabase pgvector와 Google NotebookLM 및 Dify 엔진을 결합하여 환각(Hallucination) 없는 벡터 RAG 시스템을 설계합니다. 모든 참가자는 커스텀 Model Context Protocol(MCP) 서버, 헤드리스 스크래퍼 및 Gemini Vision QA 파이프라인을 직접 구축합니다.",
+    "ja": "オープンプロトコルを活用した本番運用環境対応（production-ready）のマルチエージェント・ワークフロー構築に焦点を当てます。受講生は、Supabase pgvectorとGoogle NotebookLMおよびDifyエンジンを融合させた、ハルシネーション（虚偽生成）を極限まで排除するベクトルRAGシステムをアーキテクトとして設計します。また、各自がカスタムModel Context Protocol (MCP)サーバー、ヘッドレススクレイパー、およびGemini Vision QAパイプラインを自ら実装・構築します。"
   },
   "Track 3: Cross-Border Physical-Digital Trade Mastery": {
-    "ko": "트랙 3: 크로스보더 피지컬-디지털 무역 마스터리"
+    "ko": "트랙 3: 크로스보더 피지컬-디지털 무역 마스터리",
+    "ja": "トラック3：クロスボーダー・フィジカル・デジタル貿易マスタリー"
   },
   "Covers the pragmatic mechanics of international commerce: navigating HS-code tariffs across ASEAN and East Asia, 3-Month Rolling Purchasing Forecasts (RPF), maritime logistics tracking, micro-sachet consumer repackaging economics, and cold-chain integrity monitoring.": {
-    "ko": "국제 통상의 실무적 메커니즘을 다룹니다: 아세안 및 동아시아 전역의 HS코드 관세 대응, 3개월 롤링 구매 예측(RPF), 해상 물류 추적, 마이크로 사셰 소비자 소분 포장 경제학, 콜드체인 무결성 모니터링을 포괄합니다."
+    "ko": "국제 통상의 실무적 메커니즘을 다룹니다: 아세안 및 동아시아 전역의 HS코드 관세 대응, 3개월 롤링 구매 예측(RPF), 해상 물류 추적, 마이크로 사셰 소비자 소분 포장 경제학, 콜드체인 무결성 모니터링을 포괄합니다.",
+    "ja": "国際商業における実務的メカニズムを網羅します。ASEANおよび東アジア全域におけるHSコード関税の最適化、3ヶ月ローリング購買予測（RPF）、海上物流動態トラッキング、マイクロサシェ（小分け包装）消費財リパッケ－ジングの採算性分析（ユニットエコノミクス）、そしてコールドチェーンの完全性モニタリング手法を習得します。"
   },
   "Mathematical Framework": {
-    "ko": "수학적 프레임워크"
+    "ko": "수학적 프레임워크",
+    "ja": "数理的フレームワーク"
   },
   "Operational Architecture": {
-    "ko": "운영 아키텍처"
+    "ko": "운영 아키텍처",
+    "ja": "オペレーショナル・アーキテクチャ"
   },
   "Comparative Benchmarks": {
-    "ko": "비교 벤치마크"
+    "ko": "비교 벤치마크",
+    "ja": "比較ベンチマーク指標"
   },
   "Pedagogical Dimension": {
-    "ko": "교육학적 차원"
+    "ko": "교육학적 차원",
+    "ja": "教育・育成評価軸"
   },
   "Traditional MBA Program": {
-    "ko": "전통적 MBA 프로그램"
+    "ko": "전통적 MBA 프로그램",
+    "ja": "従来のMBAプログラム"
   },
   "Technical Bootcamps": {
-    "ko": "기술 부트캠프"
+    "ko": "기술 부트캠프",
+    "ja": "技術ブートキャンプ"
   },
   "Instructional Medium": {
-    "ko": "교수 매체"
+    "ko": "교수 매체",
+    "ja": "教育・実装メディア"
   },
   "Theoretical Lectures & Slides": {
-    "ko": "이론 중심 강의 및 슬라이드"
+    "ko": "이론 중심 강의 및 슬라이드",
+    "ja": "理論講義およびスライド教材"
   },
   "Synthetic Toy Coding Exercises": {
-    "ko": "합성 토이 코딩 실습"
+    "ko": "합성 토이 코딩 실습",
+    "ja": "トイプログラミングによる合成的演習"
   },
   "Live Production Repos & Corporate ERP Sprints": {
-    "ko": "라이브 프로덕션 레포지토리 및 엔터프라이즈 ERP 스프린트"
+    "ko": "라이브 프로덕션 레포지토리 및 엔터프라이즈 ERP 스프린트",
+    "ja": "本番プロダクションリポジトリ＆企業ERPスプリント"
   },
   "AI Integration Depth": {
-    "ko": "AI 통합 심도"
+    "ko": "AI 통합 심도",
+    "ja": "AI統合深度"
   },
   "High-Level Overview / Chat Prompts": {
-    "ko": "전략적 개요 / 대화형 프롬프트"
+    "ko": "전략적 개요 / 대화형 프롬프트",
+    "ja": "ハイレベル概要／チャットプロンプト"
   },
   "Basic API Calls / Static Scripts": {
-    "ko": "기초 API 호출 / 정적 스크립트"
+    "ko": "기초 API 호출 / 정적 스크립트",
+    "ja": "ベーシックAPIコール／静的スクリプト"
   },
   "Full Autonomous Agent Swarms & Vector RAG": {
-    "ko": "완전 자율 에이전트 스웜 및 벡터 RAG"
+    "ko": "완전 자율 에이전트 스웜 및 벡터 RAG",
+    "ja": "完全自律型マルチエージェントスワーム＆ベクトルRAG"
   },
   "Cross-Border Trade Scope": {
-    "ko": "크로스보더 무역 범위"
+    "ko": "크로스보더 무역 범위",
+    "ja": "クロスボーダー貿易の実行スコープ"
   },
   "Abstract Macroeconomic Models": {
-    "ko": "추상적 거시경제 모델"
+    "ko": "추상적 거시경제 모델",
+    "ja": "抽象的マクロ経済モデル"
   },
   "None": {
-    "ko": "없음"
+    "ko": "없음",
+    "ja": "なし"
   },
   "Live Customs HS-Codes, RPF & Escrow Mechanics": {
-    "ko": "실시간 통관 HS 코드, RPF 및 에스크로 메커니즘"
+    "ko": "실시간 통관 HS 코드, RPF 및 에스크로 메커니즘",
+    "ja": "実稼働税関HSコード、RPFおよびエスクロー機構"
   },
   "Operational Verification": {
-    "ko": "운영 실무 검증"
+    "ko": "운영 실무 검증",
+    "ja": "オペレーショナル検証手法"
   },
   "Multiple-Choice & Term Papers": {
-    "ko": "객관식 평가 및 학술 보고서"
+    "ko": "객관식 평가 및 학술 보고서",
+    "ja": "選択式試験および期末ペーパー"
   },
   "Portfolio Website / Toy App": {
-    "ko": "포트폴리오 웹사이트 / 토이 앱"
+    "ko": "포트폴리오 웹사이트 / 토이 앱",
+    "ja": "ポートフォリオサイト／トイアプリ"
   },
   "Audited Revenue Lift & Enterprise Pipeline Launch": {
-    "ko": "감사 검증된 매출 신장 및 엔터프라이즈 파이프라인 가동"
+    "ko": "감사 검증된 매출 신장 및 엔터프라이즈 파이프라인 가동",
+    "ja": "監査済みの増収インパクトおよびエンタープライズ・パイプラインの本格ローンチ"
   },
   "Graduation Criterion": {
-    "ko": "수료 기준"
+    "ko": "수료 기준",
+    "ja": "修了要件"
   },
   "Credit Hours Completed": {
-    "ko": "이수 학점 충족"
+    "ko": "이수 학점 충족",
+    "ja": "規定履修単位時間の完了"
   },
   "Project Submission": {
-    "ko": "프로젝트 제출"
+    "ko": "프로젝트 제출",
+    "ja": "プロジェクト成果物の提出"
   },
   "Demonstrated Kinetic Flex ($OFI \\ge 85.0$)": {
-    "ko": "입증된 키네틱 플렉스 ($OFI \\ge 85.0$)"
+    "ko": "입증된 키네틱 플렉스 ($OFI \\ge 85.0$)",
+    "ja": "キネティック・フレックスの実証 ($OFI \\ge 85.0$)"
   },
   "Cohort Economics & KPIs": {
-    "ko": "코호트 경제성 지표 및 KPI"
+    "ko": "코호트 경제성 지표 및 KPI",
+    "ja": "コホート経済性および重要業績評価指標（KPI）"
   },
   "Cohort Tier": {
-    "ko": "코호트 티어"
+    "ko": "코호트 티어",
+    "ja": "コホート・ティア"
   },
   "Target Participant Profile": {
-    "ko": "목표 참가자 프로필"
+    "ko": "목표 참가자 프로필",
+    "ja": "対象受講者プロファイル"
   },
   "Primary S1-S6 Output": {
-    "ko": "주요 S1-S6 산출물"
+    "ko": "주요 S1-S6 산출물",
+    "ja": "S1-S6 主要成果物"
   },
   "30-Day Deployment Rate": {
-    "ko": "30일 내 배포율"
+    "ko": "30일 내 배포율",
+    "ja": "30日以内実運用展開率"
   },
   "Average Cost Savings / Lift": {
-    "ko": "평균 비용 절감 / 매출 신장"
+    "ko": "평균 비용 절감 / 매출 신장",
+    "ja": "平均コスト削減率／収益向上率（リフト）"
   },
   "Tier 1: Executive Quantum": {
-    "ko": "티어 1: Executive Quantum"
+    "ko": "티어 1: Executive Quantum",
+    "ja": "Tier 1：エグゼクティブ・クオンタム"
   },
   "Founders, CEOs, C-Suite Leaders": {
-    "ko": "창업자, CEO, C-Suite 리더십"
+    "ko": "창업자, CEO, C-Suite 리더십",
+    "ja": "創業者、CEO、C-Suite経営幹部"
   },
   "Autonomous 8-Team ERP Architecture": {
-    "ko": "자율형 8개 팀 ERP 아키텍처"
+    "ko": "자율형 8개 팀 ERP 아키텍처",
+    "ja": "自律型8チームERPアーキテクチャ"
   },
   "$184,000 / entity / yr": {
-    "ko": "$184,000 / 법인 / 연"
+    "ko": "$184,000 / 법인 / 연",
+    "ja": "$184,000／法人／年"
   },
   "Tier 2: Enterprise AI Engineer": {
-    "ko": "티어 2: Enterprise AI Engineer"
+    "ko": "티어 2: Enterprise AI Engineer",
+    "ja": "Tier 2：エンタープライズAIエンジニア"
   },
   "Staff Engineers, Data Leads, CTOs": {
-    "ko": "스태프 엔지니어, 데이터 리드, CTO"
+    "ko": "스태프 엔지니어, 데이터 리드, CTO",
+    "ja": "スタッフエンジニア、データリード、CTO"
   },
   "Custom MCP Server & RAG Stacks": {
-    "ko": "맞춤형 MCP 서버 및 RAG 스택"
+    "ko": "맞춤형 MCP 서버 및 RAG 스택",
+    "ja": "カスタムMCPサーバーおよびRAGスタック"
   },
   "$240,000 in SaaS elimination": {
-    "ko": "SaaS 대체를 통한 $240,000 비용 절감"
+    "ko": "SaaS 대체를 통한 $240,000 비용 절감",
+    "ja": "$240,000規模のSaaSコスト削減"
   },
   "Tier 3: Trade & Logistics Lead": {
-    "ko": "티어 3: Trade & Logistics Lead"
+    "ko": "티어 3: Trade & Logistics Lead",
+    "ja": "Tier 3：トレード＆ロジスティクス・リード"
   },
   "Supply Chain Directors, Export Ops": {
-    "ko": "공급망 총괄 디렉터, 수출 운영 부문"
+    "ko": "공급망 총괄 디렉터, 수출 운영 부문",
+    "ja": "サプライチェーン統括ディレクター、輸出オペレーション責任者"
   },
   "RPF Automation & Multi-Hub Customs": {
-    "ko": "RPF 자동화 및 멀티 허브 통관"
+    "ko": "RPF 자동화 및 멀티 허브 통관",
+    "ja": "RPF自動化およびマルチハブ通関処理"
   },
   "-38% customs clearance lag": {
-    "ko": "-38% 통관 지연 시간 단축"
+    "ko": "-38% 통관 지연 시간 단축",
+    "ja": "通関タイムラグ -38%"
   },
   "Tier 4: Sovereign Incubator": {
-    "ko": "Tier 4: 소버린 인큐베이터"
+    "ko": "Tier 4: 소버린 인큐베이터",
+    "ja": "Tier 4：ソブリン・インキュベーター"
   },
   "Spin-off Founders, Venture Builders": {
-    "ko": "스핀오프 창업자, 벤처 빌더"
+    "ko": "스핀오프 창업자, 벤처 빌더",
+    "ja": "スピンオフ創業者、ベンチャービルダー"
   },
   "New *SC Constellation Node Launch": {
-    "ko": "신규 *SC 콘스텔레이션 노드 론칭"
+    "ko": "신규 *SC 콘스텔레이션 노드 론칭",
+    "ja": "新規 *SC Constellation Node ローンチ"
   },
   "Breakeven within 120 days": {
-    "ko": "120일 이내 손익분기점(BEP) 달성"
+    "ko": "120일 이내 손익분기점(BEP) 달성",
+    "ja": "120日以内の損益分岐点（BEP）達成"
   },
   "Ecosystem Convergence": {
-    "ko": "생태계 융합"
+    "ko": "생태계 융합",
+    "ja": "エコシステム・コンバージェンス"
   },
   "Next-Generation Youth Artificial Intelligence Literacy, Neuro-Adaptive Cognitive Acceleration, and Computational Thinking. Preparing learners aged 6 to 16 to evolve from passive algorithmic consumers into sovereign creators of intelligent autonomous systems.": {
-    "ko": "차세대 청소년 인공지능 리터러시, 신경 적응형 인지 가속화 및 컴퓨팅 사고력. 6세에서 16세 사이의 학습자가 수동적인 알고리즘 소비자에서 지능형 자율 시스템의 주권적 창작자로 진화하도록 양성합니다."
+    "ko": "차세대 청소년 인공지능 리터러시, 신경 적응형 인지 가속화 및 컴퓨팅 사고력. 6세에서 16세 사이의 학습자가 수동적인 알고리즘 소비자에서 지능형 자율 시스템의 주권적 창작자로 진화하도록 양성합니다.",
+    "ja": "次世代青少年向け人工知能リテラシー、神経適応型認知アクセラレーション、および計算論的思考。6歳から16歳の学習者が、受動的なアルゴリズム消費者から自律型インテリジェントシステムの主権的創造者へと進化することを可能にします。"
   },
   "Target Age Spectrum": {
-    "ko": "대상 연령 스펙트럼"
+    "ko": "대상 연령 스펙트럼",
+    "ja": "対象年齢スペクトラム"
   },
   "Developmentally calibrated learning tiers spanning foundational logic to agent coding.": {
-    "ko": "기초 논리 설계부터 에이전트 코딩에 이르는 발달 단계별 정밀 보정 학습 티어."
+    "ko": "기초 논리 설계부터 에이전트 코딩에 이르는 발달 단계별 정밀 보정 학습 티어.",
+    "ja": "基礎論理からエージェント・コーディングまでを網羅する、発達段階適合型の学習階層ティア。"
   },
   "Safety Sandbox Score": {
-    "ko": "안전 샌드박스 스코어"
+    "ko": "안전 샌드박스 스코어",
+    "ja": "セーフティ・サンドボックス・スコア"
   },
   "Strict zero-harm, privacy-preserving LLM interaction perimeter and content filtering.": {
-    "ko": "엄격한 무해성(Zero-Harm) 보장, 프라이버시 보호형 LLM 상호작용 경계선 및 콘텐츠 필터링."
+    "ko": "엄격한 무해성(Zero-Harm) 보장, 프라이버시 보호형 LLM 상호작용 경계선 및 콘텐츠 필터링.",
+    "ja": "厳格なゼロハーム原則およびプライバシー保護型LLMインタラクション境界とコンテンツフィルタリング。"
   },
   "Algorithmic Fluency Gain": {
-    "ko": "알고리즘 유창성 향상도"
+    "ko": "알고리즘 유창성 향상도",
+    "ja": "アルゴリズム的流暢性（Fluency）の向上"
   },
   "Measured problem-solving velocity versus traditional block-coding curricula.": {
-    "ko": "기존 블록 코딩 커리큘럼 대비 측정된 문제 해결 속도."
+    "ko": "기존 블록 코딩 커리큘럼 대비 측정된 문제 해결 속도.",
+    "ja": "従来のブロックコーディングカリキュラムとの対比における課題解決速度の実測評価。"
   },
   "Global Junior Hubs": {
-    "ko": "글로벌 주니어 허브"
+    "ko": "글로벌 주니어 허브",
+    "ja": "グローバル・ジュニア・ハブ"
   },
   "Collaborative cross-cultural coding cohorts across Seoul, Jakarta, Singapore, and beyond.": {
-    "ko": "서울, 자카르타, 싱가포르 및 글로벌 전역을 아우르는 협력적 다문화 코딩 코호트."
+    "ko": "서울, 자카르타, 싱가포르 및 글로벌 전역을 아우르는 협력적 다문화 코딩 코호트.",
+    "ja": "ソウル、ジャカルタ、シンガポール等を横断する多文化協調型コーディング・コホート。"
   },
   "Chapter 01 Foundational Mission": {
     "ko": "Chapter 01 기반 미션"
   },
   "Architecting the Minds of the Post-AI Generation": {
-    "ko": "포스트 AI 세대의 마인드 아키텍처 구축"
+    "ko": "포스트 AI 세대의 마인드 아키텍처 구축",
+    "ja": "ポストAI世代における知性のアーキテクチャ設計"
   },
   "Children growing up today are surrounded by autonomous algorithms, generative neural networks, and automated recommender systems. Yet standard school curricula remain trapped in 20th-century paradigms, teaching rote memorization and surface-level digital tool usage. FlexKids AI was created within *SC's educational constellation to provide a profound cognitive upgrade: cultivating deep mental models of how artificial intelligence operates, how data representations are structured, and how human intention can command algorithmic agents.": {
-    "ko": "오늘날 성장하는 아동들은 자율 알고리즘, 생성형 신경망, 자동화된 추천 시스템에 둘러싸여 있습니다. 그러나 표준 공교육 커리큘럼은 20세기적 패러다임에 갇혀 단순 암기와 표면적인 디지털 도구 활용법만을 교수하고 있습니다. FlexKids AI는 인공지능의 작동 메커니즘, 데이터 표현의 구조화 방식, 그리고 인간의 의도로 알고리즘 에이전트를 지휘하는 방식을 체계화한 심층 멘탈 모델을 배양함으로써, 근본적인 인지적 업그레이드를 제공하기 위해 *SC의 교육 콘스텔레이션 내에서 태동했습니다."
+    "ko": "오늘날 성장하는 아동들은 자율 알고리즘, 생성형 신경망, 자동화된 추천 시스템에 둘러싸여 있습니다. 그러나 표준 공교육 커리큘럼은 20세기적 패러다임에 갇혀 단순 암기와 표면적인 디지털 도구 활용법만을 교수하고 있습니다. FlexKids AI는 인공지능의 작동 메커니즘, 데이터 표현의 구조화 방식, 그리고 인간의 의도로 알고리즘 에이전트를 지휘하는 방식을 체계화한 심층 멘탈 모델을 배양함으로써, 근본적인 인지적 업그레이드를 제공하기 위해 *SC의 교육 콘스텔레이션 내에서 태동했습니다.",
+    "ja": "現代の次世代を担う子どもたちは、自律型アルゴリズム、生成ニューラルネットワーク、自動レコメンデーションシステムに囲まれて育っています。しかしながら、既存の標準的な教育カリキュラムは未だ20世紀型のパラダイムに拘泥しており、単なる機械的暗記や表層的なデジタルツールの操作習得にとどまっています。こうした教育的負債を根本から刷新すべく、*SCのエデュケーション・コンステレーション（教育事業群）において「FlexKids AI」は誕生しました。人工知能の作動機序、データ表現の構造化プロセス、そして人間の意図がアルゴリズム・エージェントをいかに指揮・統制し得るかについての深層メンタルモデルを醸成し、抜本的な認知アップグレードを実現します。"
   },
   "Rather than treating AI as magical or intimidating, FlexKids AI demystifies the underlying mechanics. Children learn that neural networks are composed of mathematical weights, pattern recognition functions, and prompt contexts. By understanding how to formulate precise instructions, verify computational outputs, and detect algorithmic hallucinations, students develop sovereign critical faculties that protect them from manipulation while empowering them to build meaningful software solutions.": {
-    "ko": "AI를 신비화하거나 위협적인 대상으로 여기는 대신, FlexKids AI는 그 이면의 기저 메커니즘을 명확히 규명합니다. 학습자는 신경망이 수학적 가중치, 패턴 인식 함수, 프롬프트 맥락으로 구성되어 있음을 학습합니다. 정밀한 명령 프롬프트를 구성하고, 연산 결과를 검증하며, 알고리즘적 환각(Hallucination)을 감지하는 방법을 습득함으로써, 학생들은 외부 조작으로부터 자신을 보호하는 동시에 유의미한 소프트웨어 솔루션을 직접 구축할 수 있는 주권적 비판 역량을 확보하게 됩니다."
+    "ko": "AI를 신비화하거나 위협적인 대상으로 여기는 대신, FlexKids AI는 그 이면의 기저 메커니즘을 명확히 규명합니다. 학습자는 신경망이 수학적 가중치, 패턴 인식 함수, 프롬프트 맥락으로 구성되어 있음을 학습합니다. 정밀한 명령 프롬프트를 구성하고, 연산 결과를 검증하며, 알고리즘적 환각(Hallucination)을 감지하는 방법을 습득함으로써, 학생들은 외부 조작으로부터 자신을 보호하는 동시에 유의미한 소프트웨어 솔루션을 직접 구축할 수 있는 주권적 비판 역량을 확보하게 됩니다.",
+    "ja": "FlexKids AIは、AIを不可解な魔術や畏怖の対象として捉えるのではなく、その根底にあるメカニズムを論理的に解明（脱神秘化）します。学習者は、ニューラルネットワークが数学的重み付け（ウェイト）、パターン認識関数、プロンプトのコンテキストによって構成されている実態を体系的に学びます。精密な指示の定式化、計算出力の検証、アルゴリズム的ハルシネーション（幻覚）の検知手法を習得することにより、児童は情報操作から自律を守る主権的批判的思考力を涵養するとともに、実効性の高いソフトウェア・ソリューションを構築する創造的推進力を獲得します。"
   },
   "Core Pedagogical Principle: We do not train children to code syntax that AI will write automatically; we train children to think structurally, formulate complex problems, and orchestrate intelligent agents with moral responsibility.": {
-    "ko": "핵심 교육 원칙: 우리는 AI가 자동으로 생성할 구문(Syntax)을 단순 코딩하도록 가르치지 않습니다. 구조적으로 사고하고, 복잡한 문제를 정밀하게 정의하며, 윤리적 책임감을 바탕으로 지능형 에이전트를 오케스트레이션하도록 교육합니다."
+    "ko": "핵심 교육 원칙: 우리는 AI가 자동으로 생성할 구문(Syntax)을 단순 코딩하도록 가르치지 않습니다. 구조적으로 사고하고, 복잡한 문제를 정밀하게 정의하며, 윤리적 책임감을 바탕으로 지능형 에이전트를 오케스트레이션하도록 교육합니다.",
+    "ja": "中核的教育原則：我々はAIが自動生成可能な構文（シンタックス）の記述を教育するのではない。構造的思考を培い、複雑な課題を定式化し、倫理的責任をもってインテリジェント・エージェントをオーケストレーション（統率・指揮）する人材を育成する。"
   },
   "Chapter 02 Neuro-Adaptive Engine": {
     "ko": "Chapter 02 신경 적응형 엔진"
   },
   "The Neuro-Adaptive Personalization Architecture": {
-    "ko": "신경 적응형 개인화 아키텍처"
+    "ko": "신경 적응형 개인화 아키텍처",
+    "ja": "神経適応型パーソナライゼーション・アーキテクチャ"
   },
   "Every child processes spatial, verbal, and computational concepts at distinct neurological cadences. FlexKids AI utilizes an autonomous personalization engine that continuously analyzes student interaction telemetry. Rather than forcing all students through a monolithic textbook, our system dynamically modulates task complexity, pacing, and modality based on three live feedback vectors:": {
-    "ko": "모든 아동은 저마다 고유한 신경학적 리듬에 따라 공간적·언어적·컴퓨팅적 개념을 처리합니다. FlexKids AI는 학생의 상호작용 텔레메트리를 실시간으로 분석하는 자율 개인화 엔진을 활용합니다. 모든 학생에게 획일화된 교재를 강요하는 대신, 당사 시스템은 3가지 실시간 피드백 벡터를 기반으로 과제 복잡도, 학습 속도 및 모달리티를 동적으로 조정합니다:"
+    "ko": "모든 아동은 저마다 고유한 신경학적 리듬에 따라 공간적·언어적·컴퓨팅적 개념을 처리합니다. FlexKids AI는 학생의 상호작용 텔레메트리를 실시간으로 분석하는 자율 개인화 엔진을 활용합니다. 모든 학생에게 획일화된 교재를 강요하는 대신, 당사 시스템은 3가지 실시간 피드백 벡터를 기반으로 과제 복잡도, 학습 속도 및 모달리티를 동적으로 조정합니다:",
+    "ja": "すべての子どもは、空間的・言語的・計算論的概念をそれぞれ異なる神経学的ケイデンス（認知リズム）で処理します。FlexKids AIは、学習者のインタラクション・テレメトリを常時リアルタイム解析する自律型パーソナライゼーション・エンジンを実装しています。画一的（モノリシック）な教科書を一律に強制する従来型アプローチを排し、本システムは3つのライブ・フィードバック・ベクトルに基づき、課題の複雑性、進度（ペーシング）、学習モダリティを動的に適応変調します。"
   },
   "The Cognitive Adaptivity Coefficient Equation": {
-    "ko": "인지 적응 계수 방정식"
+    "ko": "인지 적응 계수 방정식",
+    "ja": "認知適応係数方程式"
   },
   "To optimize difficulty calibration and prevent both boredom and cognitive fatigue, the FlexKids AI platform continuously evaluates the Cognitive Adaptivity Coefficient ($CAC$):": {
-    "ko": "난이도 보정을 최적화하고 지루함과 인지적 피로를 방지하기 위해, FlexKids AI 플랫폼은 인지 적응 계수($CAC$)를 지속적으로 평가합니다:"
+    "ko": "난이도 보정을 최적화하고 지루함과 인지적 피로를 방지하기 위해, FlexKids AI 플랫폼은 인지 적응 계수($CAC$)를 지속적으로 평가합니다:",
+    "ja": "難易度のキャリブレーションを最適化し、退屈と認知的疲労の双方を未然に防止するため、FlexKids AIプラットフォームは「認知適応係数（Cognitive Adaptivity Coefficient: $CAC$）」を常時定量評価します。"
   },
   "CAC_t = [ (S_success * η_autonomy) / (T_dwell / T_norm) ] * [ 1 + log10(1 + C_creative) ] Where: • S_success = Task completion accuracy score on the current algorithmic module (0.0 to 1.0) • η_autonomy = Autonomy ratio (proportion of problem solved without triggering hint prompts) • T_dwell = Observed time spent executing the task (seconds) • T_norm = Age-calibrated baseline benchmark time for the given logic challenge (seconds) • C_creative = Creative divergence index (measuring novel prompt variations and structural solutions beyond standard examples) • Optimal Flow Boundary: 0.85 &le; CAC_t &le; 1.25. (If CAC_t > 1.25, advance difficulty tier; if < 0.85, trigger scaffold).": {
     "ko": "CAC_t = [ (S_success * η_autonomy) / (T_dwell / T_norm) ] * [ 1 + log10(1 + C_creative) ] (산출 항목: • S_success = 현재 알고리즘 모듈의 과제 완수 정확도 점수 (0.0 ~ 1.0) • η_autonomy = 자율성 비율 (힌트 프롬프트 호출 없이 해결된 과제 비율) • T_dwell = 과제 수행에 소요된 관측 시간 (초) • T_norm = 해당 논리 과제에 대한 연령 보정 기준 벤치마크 시간 (초) • C_creative = 창의적 발산 지수 (표준 예시를 넘어서는 새로운 프롬프트 변형 및 구조적 솔루션 측정 지표) • 최적 몰입 경계선: 0.85 &le; CAC_t &le; 1.25. [CAC_t > 1.25일 경우 난이도 티어 상향, CAC_t < 0.85일 경우 스캐폴딩(Scaffold) 지원 트리거])"
   },
   "This mathematical calibration guarantees that every child remains in an optimal state of cognitive flow, maximizing long-term retention and fostering genuine joy in intellectual conquest.": {
-    "ko": "이러한 수학적 정밀 보정은 모든 아동이 최적의 인지적 몰입(Flow) 상태를 유지하도록 보장하며, 장기 기억 파지율을 극대화하고 지적 정복에 대한 진정한 희열을 고취합니다."
+    "ko": "이러한 수학적 정밀 보정은 모든 아동이 최적의 인지적 몰입(Flow) 상태를 유지하도록 보장하며, 장기 기억 파지율을 극대화하고 지적 정복에 대한 진정한 희열을 고취합니다.",
+    "ja": "この数理的キャリブレーションにより、すべての児童が最適な「認知的フロー状態」を維持することが担保され、長期記憶への定着度を最大化するとともに、知的探求に対する真の歓びを創出します。"
   },
   "Chapter 04 Safety & Sandboxing": {
     "ko": "제04장 안전성 및 샌드박싱 (Safety & Sandboxing)"
   },
   "Triple-Shield Safety Architecture for Youth AI": {
-    "ko": "청소년 AI를 위한 트리플 쉴드 안전 아키텍처"
+    "ko": "청소년 AI를 위한 트리플 쉴드 안전 아키텍처",
+    "ja": "青少年向けAIトリプルシールド安全アーキテクチャ"
   },
   "Deploying artificial intelligence for young learners demands unparalleled safety, ethical governance, and data privacy. FlexKids AI operates inside a proprietary Triple-Shield Sandboxed Environment:": {
-    "ko": "유소년 학습자를 위한 인공지능 배치는 비견할 데 없는 안전성, 윤리적 거버넌스 및 데이터 프라이버시를 요구합니다. FlexKids AI는 독점적인 '트리플 쉴드 샌드박스 환경(Triple-Shield Sandboxed Environment)' 내에서 구동됩니다."
+    "ko": "유소년 학습자를 위한 인공지능 배치는 비견할 데 없는 안전성, 윤리적 거버넌스 및 데이터 프라이버시를 요구합니다. FlexKids AI는 독점적인 '트리플 쉴드 샌드박스 환경(Triple-Shield Sandboxed Environment)' 내에서 구동됩니다.",
+    "ja": "若年層の学習者に対する人工知能の実装には、比類なき安全性、厳格な倫理ガバナンス、そして徹底したデータプライバシー保護が不可欠です。FlexKids AIは、独自開発された「Triple-Shield Sandboxed Environment（3重シールド・サンドボックス環境）」の内部で厳密に稼働します。"
   },
   "Shield 1: Zero-PII Ingestion Perimeter: No personally identifiable information (real names, locations, voice biometrics, school details) is ever transmitted to external model APIs. All prompts undergo client-side token stripping and anonymization.": {
-    "ko": "쉴드 1: 제로-PII 수집 경계: 일체의 개인식별정보(실명, 위치, 음성 생체인식, 학교 정보 등)는 외부 모델 API로 전송되지 않습니다. 모든 프롬프트는 클라이언트 사이드 토큰 스트리핑 및 비식별화 과정을 거칩니다."
+    "ko": "쉴드 1: 제로-PII 수집 경계: 일체의 개인식별정보(실명, 위치, 음성 생체인식, 학교 정보 등)는 외부 모델 API로 전송되지 않습니다. 모든 프롬프트는 클라이언트 사이드 토큰 스트리핑 및 비식별화 과정을 거칩니다.",
+    "ja": "シールド1：ゼロPIIインジェスチョン・ペリメーター（個人特定情報完全遮断境界）：実名、位置情報、音声生体認証データ、学校情報などの個人特定情報（PII）は、外部モデルAPIへ一切送信されません。すべてのプロンプトはクライアント側でトークン除去および匿名化処理が施されます。"
   },
   "Shield 2: Real-Time Hallucination & Inappropriate Content Interceptor: Bidirectional semantic firewalls parse both incoming student prompts and outgoing AI responses, neutralizing any toxic, biased, or inappropriate outputs before display.": {
-    "ko": "쉴드 2: 실시간 환각 및 부적절 콘텐츠 인터셉터: 양방향 시맨틱 방화벽이 유입되는 학생 프롬프트와 송출되는 AI 응답을 동시에 파싱하여 유해성, 편향성 또는 부적절한 출력을 화면 표시 전에 선제적으로 무력화합니다."
+    "ko": "쉴드 2: 실시간 환각 및 부적절 콘텐츠 인터셉터: 양방향 시맨틱 방화벽이 유입되는 학생 프롬프트와 송출되는 AI 응답을 동시에 파싱하여 유해성, 편향성 또는 부적절한 출력을 화면 표시 전에 선제적으로 무력화합니다.",
+    "ja": "シールド2：リアルタイム・ハルシネーション＆不適切コンテンツ・インターセプター：双方向セマンティック・ファイアウォールが生徒側の入力プロンプトとAI側の出力レスポンスの双方を構文解析し、有害性、バイアス、不適切な出力が表示される前に無力化します。"
   },
   "Shield 3: Sovereign Age-Calibrated Vector Embeddings: RAG databases accessible to youth accounts are strictly curated and fact-checked, preventing exposure to adult commercial themes or unverified misinformation.": {
-    "ko": "쉴드 3: 주권적 연령 보정 벡터 임베딩: 청소년 계정이 접근 가능한 RAG 데이터베이스는 엄격하게 큐레이션 및 팩트체크되어, 성인용 상업 테마나 검증되지 않은 오정보에 대한 노출을 원천 차단합니다."
+    "ko": "쉴드 3: 주권적 연령 보정 벡터 임베딩: 청소년 계정이 접근 가능한 RAG 데이터베이스는 엄격하게 큐레이션 및 팩트체크되어, 성인용 상업 테마나 검증되지 않은 오정보에 대한 노출을 원천 차단합니다.",
+    "ja": "シールド3：ソブリン型・年齢適正化ベクトル埋め込み（Sovereign Age-Calibrated Vector Embeddings）：青少年アカウントがアクセス可能なRAGデータベースは厳格にキュレーションおよびファクトチェックされており、成人向け商業コンテンツや未検証の偽情報への接触を完全に防止します。"
   },
   "Chapter 05 Curricular Matrix": {
     "ko": "제05장 교육과정 매트릭스 (Curricular Matrix)"
   },
   "Age-Calibrated Curricular Competency Matrix": {
-    "ko": "연령 보정 교육과정 역량 매트릭스"
+    "ko": "연령 보정 교육과정 역량 매트릭스",
+    "ja": "年齢較正型カリキュラム・コンピテンシー・マトリクス"
   },
   "The curriculum progresses through distinct cognitive stages, ensuring solid mastery of foundational computational logic before advancing to high-level multi-agent system creation:": {
-    "ko": "본 교육과정은 뚜렷한 인지 발달 단계에 따라 점진적으로 전개되며, 고차원적 멀티 에이전트 시스템 구축 단계로 진입하기 전 기초적인 컴퓨테이셔널 로직을 완벽히 체득하도록 보장합니다."
+    "ko": "본 교육과정은 뚜렷한 인지 발달 단계에 따라 점진적으로 전개되며, 고차원적 멀티 에이전트 시스템 구축 단계로 진입하기 전 기초적인 컴퓨테이셔널 로직을 완벽히 체득하도록 보장합니다.",
+    "ja": "本カリキュラムは段階的な認知ステージを経て体系的に進行し、基礎的な計算論的思考・論理構造の確固たる習熟を確立した上で、高次なマルチエージェント・システムの設計・構築へと移行します。"
   },
   "Chapter 06 Longitudinal Impact": {
     "ko": "제06장 종단적 파급 효과 (Longitudinal Impact)"
   },
   "Cognitive Development Metrics & Educational Outcomes": {
-    "ko": "인지 발달 지표 및 교육적 성과"
+    "ko": "인지 발달 지표 및 교육적 성과",
+    "ja": "認知発達メトリクスおよび教育成果"
   },
   "Longitudinal tracking across pilot cohorts demonstrates marked cognitive acceleration compared to peers exposed only to traditional media or legacy computing courses:": {
-    "ko": "파일럿 코호트 전반에 걸친 종단적 추적 결과, 레거시 컴퓨팅 코스나 전통적 미디어에만 노출된 대조군 대비 현격한 인지 가속화 성향이 입증되었습니다."
+    "ko": "파일럿 코호트 전반에 걸친 종단적 추적 결과, 레거시 컴퓨팅 코스나 전통적 미디어에만 노출된 대조군 대비 현격한 인지 가속화 성향이 입증되었습니다.",
+    "ja": "先行パイロットコホートを対象とした縦断的追跡調査（Longitudinal Tracking）では、従来のメディアや旧来型の情報教育カリキュラムのみを履修した同世代と比較して、顕著な認知的加速（Cognitive Acceleration）の実証データが確認されています。"
   },
   "Chapter 07 Ecosystem Pipeline": {
     "ko": "제07장 생태계 파이프라인 (Ecosystem Pipeline)"
   },
   "The K2F Pipeline: Junior Pioneers to Global Leaders": {
-    "ko": "K2F 파이프라인: 주니어 개척자에서 글로벌 리더로"
+    "ko": "K2F 파이프라인: 주니어 개척자에서 글로벌 리더로",
+    "ja": "K2Fパイプライン：ジュニア・パイオニアからグローバル・リーダーへ"
   },
   "FlexKids AI represents the foundational stage of *SC's lifelong talent incubation flywheel. By the time students reach the Pioneer stage (ages 15-16), they seamlessly bridge into our executive and professional academy, Edu Institute Knowledge To Flex:": {
-    "ko": "FlexKids AI는 *SC의 평생 인재 육성 플라이휠의 기반 단계를 담당합니다. 학습자가 파이오니어 단계(만 15-16세)에 도달하면 당사의 최고위 및 전문 아카데미인 'Edu Institute Knowledge To Flex'로 유기적으로 연계됩니다."
+    "ko": "FlexKids AI는 *SC의 평생 인재 육성 플라이휠의 기반 단계를 담당합니다. 학습자가 파이오니어 단계(만 15-16세)에 도달하면 당사의 최고위 및 전문 아카데미인 'Edu Institute Knowledge To Flex'로 유기적으로 연계됩니다.",
+    "ja": "FlexKids AIは、*SCが展開する生涯人材インキュベーション・フライホイールの基盤フェーズを担います。受講生がパイオニア段階（15〜16歳）に到達する頃には、当社のエグゼクティブおよびプロフェッショナル向けアカデミー「Edu Institute Knowledge To Flex」へとシームレスに接続されます。"
   },
   "Direct Apprenticeship Pathways: Advanced FlexKids graduates qualify for junior research apprenticeships within *SC's intelligence core, contributing to real-world code reviews and automated test suites.": {
-    "ko": "직접 도제 경로: 고급 FlexKids 수료생은 *SC 인텔리전스 코어 내의 주니어 연구 도제 과정 자격을 획득하여, 실제 코드 리뷰 및 자동화 테스트 스위트 개발에 직접 기여합니다."
+    "ko": "직접 도제 경로: 고급 FlexKids 수료생은 *SC 인텔리전스 코어 내의 주니어 연구 도제 과정 자격을 획득하여, 실제 코드 리뷰 및 자동화 테스트 스위트 개발에 직접 기여합니다.",
+    "ja": "ダイレクト・アプレンティスシップ・パスウェイ：FlexKidsの上級修了生は、*SCのインテリジェンス・コアにおけるジュニア研究アプレンティスシップへの参加資格を獲得し、実稼働環境でのコードレビューや自動テストスイートの構築に貢献します。"
   },
   "Global Junior Hackathons: Annual competitions bring together teams from Seoul, Jakarta, Singapore, and Bangalore to address regional challenges, such as flood warning telemetry or marine coral conservation models.": {
-    "ko": "글로벌 주니어 해커톤: 연례 대회를 통해 서울, 자카르타, 싱가포르, 뱅갈루루 팀들이 한자리에 모여 홍수 경보 원격 측정, 해양 산호초 보존 모델 등 지역 차원의 도전 과제를 해결합니다."
+    "ko": "글로벌 주니어 해커톤: 연례 대회를 통해 서울, 자카르타, 싱가포르, 뱅갈루루 팀들이 한자리에 모여 홍수 경보 원격 측정, 해양 산호초 보존 모델 등 지역 차원의 도전 과제를 해결합니다.",
+    "ja": "グローバル・ジュニア・ハッカソン：毎年開催される本コンペティションでは、ソウル、ジャカルタ、シンガポール、バンガロールのチームが一堂に会し、洪水早期警戒テレメトリや海洋サンゴ礁保全モデルなどの地域固有の課題解決に取り組みます。"
   },
   "Sovereign Tech Independence: Rather than viewing technology as something built exclusively by distant Silicon Valley monopolies, our young learners recognize themselves as the sovereign architects of the digital future.": {
-    "ko": "소버린 기술 주권: 우리 청소년 학습자들은 기술을 머나먼 실리콘밸리 독점 기업의 전유물로 인식하지 않고, 스스로를 디지털 미래의 주권적 설계자로 자각합니다."
+    "ko": "소버린 기술 주권: 우리 청소년 학습자들은 기술을 머나먼 실리콘밸리 독점 기업의 전유물로 인식하지 않고, 스스로를 디지털 미래의 주권적 설계자로 자각합니다.",
+    "ja": "ソブリン・テクノロジー・インディペンデンス（技術的主権の確立）：遠く離れたシリコンバレーの独占的メガテック企業によって構築された技術を単に享受するのではなく、次世代の学習者自らがデジタル未来の「主権を有する設計者（アーキテクト）」であることを自覚します。"
   },
   "FlexKids AI guarantees that the Signal Star Universe is backed by an enduring multi-generational pipeline of brilliant, compassionate, and technically formidable leaders.": {
-    "ko": "FlexKids AI는 시그널 스타 유니버스가 명민함, 공감 능력, 강력한 기술력을 겸비한 차세대 리더십 파이프라인을 영속적으로 확보하도록 보장합니다."
+    "ko": "FlexKids AI는 시그널 스타 유니버스가 명민함, 공감 능력, 강력한 기술력을 겸비한 차세대 리더십 파이프라인을 영속적으로 확보하도록 보장합니다.",
+    "ja": "FlexKids AIは、Signal Star Universeが、卓越した知性、高い倫理観、そして圧倒的な技術力を兼ね備えたリーダー層を複数世代にわたって持続的に輩出するパイプラインによって担保されることを保証します。"
   },
   "Foundational Mission": {
-    "ko": "근본적 사명 (Foundational Mission)"
+    "ko": "근본적 사명 (Foundational Mission)",
+    "ja": "基本理念・ミッション"
   },
   "Neuro-Adaptive Engine": {
-    "ko": "뉴로-어댑티브 엔진 (Neuro-Adaptive Engine)"
+    "ko": "뉴로-어댑티브 엔진 (Neuro-Adaptive Engine)",
+    "ja": "ニューロ・アダプティブ・エンジン"
   },
   "1. Cognitive Dwell & Hesitation Telemetry": {
-    "ko": "1. 인지 체류 및 망설임 텔레메트리 (Cognitive Dwell & Hesitation Telemetry)"
+    "ko": "1. 인지 체류 및 망설임 텔레메트리 (Cognitive Dwell & Hesitation Telemetry)",
+    "ja": "1. 認知滞留および躊躇のテレメトリー分析"
   },
   "Tracks gaze concentration, cursor hesitation intervals, and trial-and-error iterations. If a student experiences confusion with conditional logic gates, the platform smoothly transitions from abstract code to tactile visual metaphors (e.g., water pipe valves or magnetic track switches).": {
-    "ko": "시선 집중도, 커서 지체 구간, 시행착오 반복 횟수를 추적합니다. 학습자가 조건부 로직 게이트에서 혼란을 겪을 경우, 플랫폼은 추상 코드에서 직관적인 시각적 메타포(예: 수도 밸브, 자기 트랙 스위치 등)로 유연하게 전환합니다."
+    "ko": "시선 집중도, 커서 지체 구간, 시행착오 반복 횟수를 추적합니다. 학습자가 조건부 로직 게이트에서 혼란을 겪을 경우, 플랫폼은 추상 코드에서 직관적인 시각적 메타포(예: 수도 밸브, 자기 트랙 스위치 등)로 유연하게 전환합니다.",
+    "ja": "視線集中度、カーソルの逡巡インターバル、および試行錯誤の反復回数を追跡します。学習者が条件分岐論理ゲート等で認知的混乱に直面した場合、プラットフォームは抽象的なコード体系から直感的な触知型ビジュアルメタファー（例：水道管のバルブや磁気式軌道スイッチ）へとシームレスに表現を移行させます。"
   },
   "2. Multimodal Challenge Synthesis": {
-    "ko": "2. 멀티모달 챌린지 종합 (Multimodal Challenge Synthesis)"
+    "ko": "2. 멀티모달 챌린지 종합 (Multimodal Challenge Synthesis)",
+    "ja": "2. マルチモーダル課題シンセシス"
   },
   "Visual learners receive node-and-wire visual graphs; auditory learners interact via dynamic conversational AI mentors; and kinetic thinkers construct game simulations. The underlying logic schema remains identical, ensuring full conceptual transfer regardless of presentation mode.": {
-    "ko": "시각적 학습자에게는 노드-와이어 시각 그래프가 제공되고, 청각적 학습자는 대화형 AI 멘토와 상호작용하며, 운동 감각적 사고형 학습자는 게임 시뮬레이션을 직접 구축합니다. 기저의 논리 스키마는 동일하게 유지되므로 표출 방식과 무관하게 완전한 개념 전이가 이루어집니다."
+    "ko": "시각적 학습자에게는 노드-와이어 시각 그래프가 제공되고, 청각적 학습자는 대화형 AI 멘토와 상호작용하며, 운동 감각적 사고형 학습자는 게임 시뮬레이션을 직접 구축합니다. 기저의 논리 스키마는 동일하게 유지되므로 표출 방식과 무관하게 완전한 개념 전이가 이루어집니다.",
+    "ja": "視覚優位の学習者にはノード＆ワイヤー型のビジュアルグラフを提示し、聴覚優位の学習者には動的対話型AIメンターとの対話を促し、身体運動感覚優位の思考者にはゲームシミュレーションの構築を割り当てます。提示モダリティの差異にかかわらず基底の論理スキーマは完全に同一に保たれており、概念の完全な転移・定着を保証します。"
   },
   "3. Anti-Frustration Scaffolding": {
-    "ko": "3. 좌절 방지 스캐폴딩 (Anti-Frustration Scaffolding)"
+    "ko": "3. 좌절 방지 스캐폴딩 (Anti-Frustration Scaffolding)",
+    "ja": "3. 挫折防止スキャフォールディング"
   },
   "When struggle exceeds optimal learning boundaries (the \"Zone of Proximal Development\"), the system provides Socratic micro-hints rather than answers, guiding the learner to discover the resolution independently.": {
-    "ko": "학습적 난이도가 최적의 학습 임계영역(즉, '근접발달영역')을 초과할 경우, 시스템은 직접적인 정답 대신 소크라테스식 마이크로 힌트를 제공하여 학습자 스스로 해결책을 발견하도록 유도합니다."
+    "ko": "학습적 난이도가 최적의 학습 임계영역(즉, '근접발달영역')을 초과할 경우, 시스템은 직접적인 정답 대신 소크라테스식 마이크로 힌트를 제공하여 학습자 스스로 해결책을 발견하도록 유도합니다.",
+    "ja": "認知的負荷や葛藤が最適な学習限界（「最近接発達領域：Zone of Proximal Development」）を超過した場合、システムは直接的な解法を供与するのではなく、ソクラテス式対話法に基づくマイクロヒントを提供し、学習者が自律的に解決策を導出できるよう誘導します。"
   },
   "Safety & Sandboxing": {
-    "ko": "안전성 및 샌드박싱 (Safety & Sandboxing)"
+    "ko": "안전성 및 샌드박싱 (Safety & Sandboxing)",
+    "ja": "安全性担保とサンドボックス設計"
   },
   "Curricular Matrix": {
-    "ko": "교육과정 매트릭스 (Curricular Matrix)"
+    "ko": "교육과정 매트릭스 (Curricular Matrix)",
+    "ja": "カリキュラム・マトリクス"
   },
   "Tier & Age Group": {
-    "ko": "티어 및 연령군"
+    "ko": "티어 및 연령군",
+    "ja": "ティア区分および対象年齢群"
   },
   "Core Logic Concept": {
-    "ko": "핵심 로직 개념"
+    "ko": "핵심 로직 개념",
+    "ja": "中核的ロジック概念"
   },
   "Primary Interactive Project": {
-    "ko": "핵심 인터랙티브 프로젝트"
+    "ko": "핵심 인터랙티브 프로젝트",
+    "ja": "主要インタラクティブ・プロジェクト"
   },
   "Computational Milestone": {
-    "ko": "컴퓨팅 마일스톤"
+    "ko": "컴퓨팅 마일스톤",
+    "ja": "計算論的マイルストーン"
   },
   "Safety Boundaries": {
-    "ko": "안전 통제 경계"
+    "ko": "안전 통제 경계",
+    "ja": "セーフティ・バウンダリ（安全境界）"
   },
   "Classification, Sequences & Loops": {
-    "ko": "분류, 시퀀스 및 루프"
+    "ko": "분류, 시퀀스 및 루프",
+    "ja": "分類、シーケンス、ループ処理"
   },
   "Voice-Directed Animated Storybook": {
-    "ko": "음성 구동형 애니메이션 스토리북"
+    "ko": "음성 구동형 애니메이션 스토리북",
+    "ja": "音声制御型アニメーション・ストーリーブック"
   },
   "Understanding instructions vs data": {
-    "ko": "명령어 대 데이터의 분별 이해"
+    "ko": "명령어 대 데이터의 분별 이해",
+    "ja": "指示（命令）とデータの概念的分離・理解"
   },
   "Fully offline voice synthesis": {
-    "ko": "완전 오프라인 음성 합성"
+    "ko": "완전 오프라인 음성 합성",
+    "ja": "完全オフライン音声合成"
   },
   "Conditional Trees & Context Framing": {
-    "ko": "조건부 트리 및 컨텍스트 프레이밍"
+    "ko": "조건부 트리 및 컨텍스트 프레이밍",
+    "ja": "条件分岐ツリー＆コンテキスト・フレーミング"
   },
   "Interactive Virtual Pet with Mood Logic": {
-    "ko": "감정 로직 기반 인터랙티브 가상 펫"
+    "ko": "감정 로직 기반 인터랙티브 가상 펫",
+    "ja": "感情ロジック搭載インタラクティブ・バーチャルペット"
   },
   "Prompt context vs model weights": {
-    "ko": "프롬프트 컨텍스트 대 모델 가중치"
+    "ko": "프롬프트 컨텍스트 대 모델 가중치",
+    "ja": "プロンプト・コンテキストとモデル重みの識別理解"
   },
   "Pre-indexed dictionary bounds": {
-    "ko": "사전 인덱싱된 딕셔너리 한계 범위"
+    "ko": "사전 인덱싱된 딕셔너리 한계 범위",
+    "ja": "事前インデックス化辞書境界"
   },
   "Vector Spaces, RAG & Tool Calling": {
-    "ko": "벡터 공간, RAG 및 툴 콜링"
+    "ko": "벡터 공간, RAG 및 툴 콜링",
+    "ja": "ベクトル空間、RAG、ツールコーリング"
   },
   "Personal Study Assistant with Fact Checks": {
-    "ko": "팩트 체킹 기반 개인 맞춤형 학습 어시스턴트"
+    "ko": "팩트 체킹 기반 개인 맞춤형 학습 어시스턴트",
+    "ja": "ファクトチェック機能統合型パーソナル学習アシスタント"
   },
   "Zero-hallucination verification": {
-    "ko": "환각 제로(Zero-Hallucination) 검증"
+    "ko": "환각 제로(Zero-Hallucination) 검증",
+    "ja": "ゼロハルシネーション検証"
   },
   "Isolated personal sandbox": {
-    "ko": "독립 격리형 개인 샌드박스"
+    "ko": "독립 격리형 개인 샌드박스",
+    "ja": "完全隔離型パーソナルサンドボックス"
   },
   "Autonomous Agents & API Pipelines": {
-    "ko": "자율 에이전트 및 API 파이프라인"
+    "ko": "자율 에이전트 및 API 파이프라인",
+    "ja": "自律型エージェント＆APIパイプライン"
   },
   "Multi-Agent Community Problem Solver": {
-    "ko": "멀티 에이전트 기반 커뮤니티 문제 해결 시스템"
+    "ko": "멀티 에이전트 기반 커뮤니티 문제 해결 시스템",
+    "ja": "マルチエージェント協調型課題解決エンジン"
   },
   "End-to-end Python microservice": {
-    "ko": "엔드투엔드 Python 마이크로서비스"
+    "ko": "엔드투엔드 Python 마이크로서비스",
+    "ja": "エンドツーエンドPythonマイクロサービス"
   },
   "Open source audit review": {
-    "ko": "오픈소스 감사 검토"
+    "ko": "오픈소스 감사 검토",
+    "ja": "オープンソース監査レビュー"
   },
   "Longitudinal Impact": {
-    "ko": "종단적 영향도"
+    "ko": "종단적 영향도",
+    "ja": "長期的・縦断的インパクト"
   },
   "Cognitive & Academic Dimension": {
-    "ko": "인지 및 학업적 차원"
+    "ko": "인지 및 학업적 차원",
+    "ja": "認知的・学術的ディメンション"
   },
   "Control Group (Standard School)": {
-    "ko": "대조군 (일반 정규 교육)"
+    "ko": "대조군 (일반 정규 교육)",
+    "ja": "対照群（標準校）"
   },
   "Legacy Block-Coding Group": {
-    "ko": "기존 블록 코딩 교육군"
+    "ko": "기존 블록 코딩 교육군",
+    "ja": "従来型ブロックコーディング群"
   },
   "FlexKids AI Cohort": {
-    "ko": "FlexKids AI 코호트"
+    "ko": "FlexKids AI 코호트",
+    "ja": "FlexKids AI コホート"
   },
   "Complex Problem Decomposition": {
-    "ko": "복합 문제 분해"
+    "ko": "복합 문제 분해",
+    "ja": "複合課題の構造的分解"
   },
   "32nd Percentile": {
-    "ko": "32 백분위수"
+    "ko": "32 백분위수",
+    "ja": "第32パーセンタイル"
   },
   "54th Percentile": {
-    "ko": "54 백분위수"
+    "ko": "54 백분위수",
+    "ja": "第54パーセンタイル"
   },
   "91st Percentile (2.8x lift)": {
-    "ko": "91 백분위수 (2.8배 향상)"
+    "ko": "91 백분위수 (2.8배 향상)",
+    "ja": "第91パーセンタイル（2.8倍の向上）"
   },
   "Critical Verification of AI Output": {
-    "ko": "AI 산출물에 대한 비판적 검증"
+    "ko": "AI 산출물에 대한 비판적 검증",
+    "ja": "AIアウトプットの批判的検証"
   },
   "18% Accuracy": {
-    "ko": "정확도 18%"
+    "ko": "정확도 18%",
+    "ja": "正解率18%"
   },
   "24% Accuracy": {
-    "ko": "정확도 24%"
+    "ko": "정확도 24%",
+    "ja": "正解率24%"
   },
   "89% Accuracy (Detects bias & errors)": {
-    "ko": "정확도 89% (편향 및 오류 감지)"
+    "ko": "정확도 89% (편향 및 오류 감지)",
+    "ja": "正解率89%（バイアスおよびエラーを検出）"
   },
   "Creative Algorithmic Divergence": {
-    "ko": "창의적 알고리즘 발산 역량"
+    "ko": "창의적 알고리즘 발산 역량",
+    "ja": "創造的アルゴリズム発散"
   },
   "Low (Copy-paste patterns)": {
-    "ko": "낮음 (단순 복사·붙여넣기 패턴)"
+    "ko": "낮음 (단순 복사·붙여넣기 패턴)",
+    "ja": "低（コピー＆ペースト型パターン）"
   },
   "Moderate (Standard templates)": {
-    "ko": "보통 (표준 템플릿 수준)"
+    "ko": "보통 (표준 템플릿 수준)",
+    "ja": "中（標準テンプレート準拠）"
   },
   "High (Autonomous pipeline invention)": {
-    "ko": "높음 (자율적 파이프라인 설계 및 창출)"
+    "ko": "높음 (자율적 파이프라인 설계 및 창출)",
+    "ja": "高（自律的パイプライン創出）"
   },
   "Sustained Focus on Deep Projects": {
-    "ko": "심층 프로젝트 지속 몰입도"
+    "ko": "심층 프로젝트 지속 몰입도",
+    "ja": "高度探究プロジェクトにおける持続的集中度"
   },
   "22 min average dwell": {
-    "ko": "평균 몰입 유지 시간 22분"
+    "ko": "평균 몰입 유지 시간 22분",
+    "ja": "平均滞留時間 22分"
   },
   "38 min average dwell": {
-    "ko": "평균 몰입 유지 시간 38분"
+    "ko": "평균 몰입 유지 시간 38분",
+    "ja": "平均滞留時間 38分"
   },
   "74 min average dwell in flow state": {
-    "ko": "플로우(Flow) 상태 내 평균 몰입 유지 시간 74분"
+    "ko": "플로우(Flow) 상태 내 평균 몰입 유지 시간 74분",
+    "ja": "フロー状態における平均滞留時間 74分"
   },
   "Cross-Cultural Teamwork Readiness": {
-    "ko": "다문화 팀워크 준비도"
+    "ko": "다문화 팀워크 준비도",
+    "ja": "異文化協働チームワーク・レディネス"
   },
   "Local only": {
-    "ko": "로컬 한정"
+    "ko": "로컬 한정",
+    "ja": "ローカル限定"
   },
   "Limited": {
-    "ko": "제한적"
+    "ko": "제한적",
+    "ja": "限定的"
   },
   "Global (Cross-hub collaborative repos)": {
-    "ko": "글로벌 (글로벌 허브 간 협업 리포지토리 운용)"
+    "ko": "글로벌 (글로벌 허브 간 협업 리포지토리 운용)",
+    "ja": "グローバル（拠点間横断コラボレーション・リポジトリ）"
   },
   "Ecosystem Pipeline": {
-    "ko": "생태계 파이프라인"
+    "ko": "생태계 파이프라인",
+    "ja": "エコシステム・パイプライン"
   },
   "L2 Command Hub & Global Cognitive Infrastructure. Synchronizing lifelong learning architectures from foundational youth AI literacy to executive quantum business engineering across *SC's international campus matrix.": {
-    "ko": "L2 커맨드 허브 및 글로벌 인지 인프라. *SC의 글로벌 캠퍼스 매트릭스 전반에 걸쳐 유소년 기초 AI 리터러시부터 C-레벨 양자 비즈니스 엔지니어링에 이르는 평생 학습 아키텍처를 동기화."
+    "ko": "L2 커맨드 허브 및 글로벌 인지 인프라. *SC의 글로벌 캠퍼스 매트릭스 전반에 걸쳐 유소년 기초 AI 리터러시부터 C-레벨 양자 비즈니스 엔지니어링에 이르는 평생 학습 아키텍처를 동기화.",
+    "ja": "L2統括コマンドハブおよびグローバル認知インフラストラクチャ。*SCの国際キャンパスマトリクス全域にわたり、青少年の基礎的AIリテラシーからエグゼクティブ向け量子ビジネスエンジニアリングに至る生涯学習アーキテクチャを同期。"
   },
   "Integrated Sub-Verticals": {
-    "ko": "통합 서브 버티컬"
+    "ko": "통합 서브 버티컬",
+    "ja": "統合サブバーティカル"
   },
   "Knowledge To Flex (Executive & Professional) and FlexKids AI (Ages 6-16).": {
-    "ko": "Knowledge To Flex (경영진 및 전문가 과정) 및 FlexKids AI (6~16세 대상)."
+    "ko": "Knowledge To Flex (경영진 및 전문가 과정) 및 FlexKids AI (6~16세 대상).",
+    "ja": "Knowledge To Flex（エグゼクティブおよびプロフェッショナル向け）ならびに FlexKids AI（対象年齢：6〜16歳）。"
   },
   "Global Campus Footprint": {
-    "ko": "글로벌 캠퍼스 풋프린트"
+    "ko": "글로벌 캠퍼스 풋프린트",
+    "ja": "グローバルキャンパス・フットプリント"
   },
   "Decentralized physical hubs across Korea, Indonesia, Singapore, USA, and beyond.": {
-    "ko": "한국, 인도네시아, 싱가포르, 미국 및 전 세계로 분산 확장된 물리적 거점(Hub)."
+    "ko": "한국, 인도네시아, 싱가포르, 미국 및 전 세계로 분산 확장된 물리적 거점(Hub).",
+    "ja": "韓国、インドネシア、シンガポール、米国、その他グローバルに展開する分散型物理ハブ拠点群。"
   },
   "Autonomous Tutoring Engine": {
-    "ko": "자율형 튜터링 엔진"
+    "ko": "자율형 튜터링 엔진",
+    "ja": "自律型チュータリングエンジン"
   },
   "Zero-hallucination vector learning companions providing instant pedagogical feedback.": {
-    "ko": "즉각적인 교수학적 피드백을 제공하는 환각 제로(Zero-hallucination) 벡터 러닝 컴패니언."
+    "ko": "즉각적인 교수학적 피드백을 제공하는 환각 제로(Zero-hallucination) 벡터 러닝 컴패니언.",
+    "ja": "即時的な教育的フィードバックを提供する、ハルシネーションフリーのベクトル学習コンパニオン。"
   },
   "Ecosystem Reinvestment": {
-    "ko": "생태계 재투자"
+    "ko": "생태계 재투자",
+    "ja": "エコシステム再投資"
   },
   "7 Active Sprints": {
-    "ko": "7개 활성 스프린트"
+    "ko": "7개 활성 스프린트",
+    "ja": "稼働中スプリント 7件"
   },
   "18 Junior Labs": {
-    "ko": "18개 주니어 랩"
+    "ko": "18개 주니어 랩",
+    "ja": "ジュニア・ラボ 18拠点"
   },
   "Constellation Alignment": {
-    "ko": "컨스텔레이션 얼라인먼트"
+    "ko": "컨스텔레이션 얼라인먼트",
+    "ja": "コンステレーション・アラインメント"
   },
   "Recombinant Bio-Peptides, Biomimetic Collagen Matrix, and Transdermal Cellular Skin Regeneration. Synthesizing human-identical growth factors and targeted lipid nanocarriers for high-potency aesthetic repair and dermatological restoration.": {
-    "ko": "재조합 바이오 펩타이드, 생체 모사 콜라겐 매트릭스 및 경피 세포 피부 재생. 고효능 에스테틱 리페어와 피부과적 복원을 위해 인체 동일 성장인자 및 표적 지질 나노캐리어를 합성합니다."
+    "ko": "재조합 바이오 펩타이드, 생체 모사 콜라겐 매트릭스 및 경피 세포 피부 재생. 고효능 에스테틱 리페어와 피부과적 복원을 위해 인체 동일 성장인자 및 표적 지질 나노캐리어를 합성합니다.",
+    "ja": "組換えバイオペプチド、生体模倣コラーゲンマトリックス、および経皮細胞皮膚再生。高力価な美容医療的修復および皮膚科的再生を実現する、ヒト同一性成長因子と標的型脂質ナノキャリアの合成。"
   },
   "Peptide Sequence Purity": {
-    "ko": "펩타이드 서열 순도"
+    "ko": "펩타이드 서열 순도",
+    "ja": "ペプチド配列純度"
   },
   "HPLC-verified bio-identical recombinant oligopeptide purity manufactured under ISO 22716 GMP.": {
-    "ko": "ISO 22716 GMP 기준 하에 제조되고 HPLC 분석으로 검증된 생체 동일 재조합 올리고펩타이드 순도."
+    "ko": "ISO 22716 GMP 기준 하에 제조되고 HPLC 분석으로 검증된 생체 동일 재조합 올리고펩타이드 순도.",
+    "ja": "ISO 22716 GMP準拠環境下で製造され、HPLC検証済みの生体同一（バイオアイデンティカル）組換えオリゴペプチド純度。"
   },
   "Mean Nanocarrier Size": {
-    "ko": "나노캐리어 평균 입경"
+    "ko": "나노캐리어 평균 입경",
+    "ja": "平均ナノキャリア粒子径"
   },
   "Sub-micron lipid vesicle diameter enabling spontaneous stratum corneum lipid bilayer intercalation.": {
-    "ko": "각질층 지질 이중층으로의 자발적 삽입(intercalation)을 실현하는 서브마이크론 지질 소포체 직경."
+    "ko": "각질층 지질 이중층으로의 자발적 삽입(intercalation)을 실현하는 서브마이크론 지질 소포체 직경.",
+    "ja": "角質層脂質二重層への自発的インターカレーションを可能にするサブミクロン脂質ベシクル粒径。"
   },
   "Collagen-I Synthesis": {
-    "ko": "제1형 콜라겐(Collagen-I) 합성"
+    "ko": "제1형 콜라겐(Collagen-I) 합성",
+    "ja": "I型コラーゲン産生能"
   },
   "In vitro human fibroblast extracellular matrix synthesis amplification over 72 hours.": {
-    "ko": "72시간에 걸친 인체 섬유아세포 세포외 기질(ECM) 합성 증폭 (In vitro)."
+    "ko": "72시간에 걸친 인체 섬유아세포 세포외 기질(ECM) 합성 증폭 (In vitro).",
+    "ja": "ヒト線維芽細胞における72時間にわたる細胞外マトリックス（ECM）合成増幅能（in vitro）。"
   },
   "Barrier Restoration": {
-    "ko": "장벽 복원"
+    "ko": "장벽 복원",
+    "ja": "皮膚バリア機能修復能"
   },
   "Validated clinical transepidermal water loss (TEWL) recovery following laser or peeling procedures.": {
-    "ko": "레이저 및 필링 시술 후 경피 수분 손실도(TEWL) 회복에 대한 임상 검증 완료."
+    "ko": "레이저 및 필링 시술 후 경피 수분 손실도(TEWL) 회복에 대한 임상 검증 완료.",
+    "ja": "レーザー照射またはピーリング施術後における経皮水分蒸散量（TEWL）の臨床検証済み回復効果。"
   },
   "Chapter 01 Molecular Biotechnology": {
     "ko": "Chapter 01 분자생명공학 (Molecular Biotechnology)"
   },
   "The Science of Recombinant Biomimetic Oligopeptides": {
-    "ko": "재조합 생체 모사 올리고펩타이드의 과학"
+    "ko": "재조합 생체 모사 올리고펩타이드의 과학",
+    "ja": "組換え生体模倣オリゴペプチドの科学"
   },
   "Traditional cosmetic formulations rely on hydrolyzed animal collagens and generic protein fragments whose excessive molecular weights (> 100 kDa) prevent any meaningful transdermal penetration, leaving them stranded on the superficial surface of the stratum corneum. Sis Proteins pioneers a profound biological leap: utilizing microbial precision fermentation in non-pathogenic yeast (Pichia pastoris) and specialized plant bioreactors to synthesize 100% human-identical recombinant growth factor peptides.": {
-    "ko": "기존 화장품 제형은 분자량이 과도하게 커(> 100 kDa) 유의미한 경피 흡수가 불가능하고 각질층 표면에 머무를 수밖에 없는 가수분해 동물성 콜라겐과 범용 단백질 단편에 의존해 왔습니다. Sis Proteins는 독보적인 생물학적 도약을 주도합니다. 비병원성 효모(Pichia pastoris) 기반 미생물 정밀 발효와 특화된 식물 바이오리액터를 활용하여 100% 인체 동일 재조합 성장인자 펩타이드를 합성합니다."
+    "ko": "기존 화장품 제형은 분자량이 과도하게 커(> 100 kDa) 유의미한 경피 흡수가 불가능하고 각질층 표면에 머무를 수밖에 없는 가수분해 동물성 콜라겐과 범용 단백질 단편에 의존해 왔습니다. Sis Proteins는 독보적인 생물학적 도약을 주도합니다. 비병원성 효모(Pichia pastoris) 기반 미생물 정밀 발효와 특화된 식물 바이오리액터를 활용하여 100% 인체 동일 재조합 성장인자 펩타이드를 합성합니다.",
+    "ja": "従来の化粧品処方は動物由来の加水分解コラーゲンや汎用タンパク質断片に依存していますが、その過大な分子量（> 100 kDa）により実質的な経皮浸透が妨げられ、角質層の極表面に停滞するにとどまっていました。Sis Proteinsは、非病原性酵母（Pichia pastoris）を用いた微生物精密発酵および特殊植物バイオリアクターを駆使して100%ヒト同一性組換え成長因子ペプチドを合成し、抜本的な生物学的飛躍（バイオロジカル・リープ）を切り拓きます。"
   },
   "Our primary recombinant cascade includes rh-Oligopeptide-1 (Epidermal Growth Factor - EGF), rh-Polypeptide-1 (basic Fibroblast Growth Factor - bFGF), and rh-Oligopeptide-2 (Insulin-like Growth Factor-1 - IGF-1). These bio-active signaling molecules bind directly to specific transmembrane tyrosine kinase receptors on epidermal keratinocytes and dermal fibroblasts, initiating a synchronized transcriptional wave that drives neocollagenesis, elastin synthesis, and rapid cellular turnover.": {
-    "ko": "당사의 핵심 재조합 캐스케이드는 rh-Oligopeptide-1(상피세포 성장인자 - EGF), rh-Polypeptide-1(염기성 섬유아세포 성장인자 - bFGF), rh-Oligopeptide-2(인슐린양 성장인자-1 - IGF-1)를 포함합니다. 이러한 생리활성 신호 전달 분자는 표피 각질형성세포 및 진피 섬유아세포의 특정 막관통 타이로신 키나아제 수용체와 직접 결합하여 콜라겐 신생, 엘라스틴 합성 및 신속한 세포 턴오버를 유도하는 동기화된 전사 파동을 촉발합니다."
+    "ko": "당사의 핵심 재조합 캐스케이드는 rh-Oligopeptide-1(상피세포 성장인자 - EGF), rh-Polypeptide-1(염기성 섬유아세포 성장인자 - bFGF), rh-Oligopeptide-2(인슐린양 성장인자-1 - IGF-1)를 포함합니다. 이러한 생리활성 신호 전달 분자는 표피 각질형성세포 및 진피 섬유아세포의 특정 막관통 타이로신 키나아제 수용체와 직접 결합하여 콜라겐 신생, 엘라스틴 합성 및 신속한 세포 턴오버를 유도하는 동기화된 전사 파동을 촉발합니다.",
+    "ja": "当社の主要な組換えカスケードには、rh-Oligopeptide-1（上皮成長因子 - EGF）、rh-Polypeptide-1（塩基性線維芽細胞増殖因子 - bFGF）、およびrh-Oligopeptide-2（インスリン様成長因子-1 - IGF-1）が含まれます。これらの生理活性シグナル伝達分子は、表皮角化細胞および真皮線維芽細胞上の特異的膜貫通型チロシンキナーゼ受容体へ直接結合し、コラーゲン新生、エラスチン合成、ならびに急速な細胞代謝回転（ターンオーバー）を牽引する同期的転写カスケードを惹起します。"
   },
   "Biomimetic Precision: Every amino acid sequence synthesized by Sis Proteins is structurally identical to endogenous human growth factors, completely eliminating the immune rejection, allergic reactivity, and BSE risks associated with slaughterhouse-derived animal collagens.": {
-    "ko": "생체 모사 정밀성(Biomimetic Precision): Sis Proteins가 합성하는 모든 아미노산 서열은 내인성 인간 성장인자와 구조적으로 동일하여, 도축 유래 동물성 콜라겐에서 비롯되는 면역 거부반응, 알레르기 유발성 및 광우병(BSE) 위험을 원천적으로 차단합니다."
+    "ko": "생체 모사 정밀성(Biomimetic Precision): Sis Proteins가 합성하는 모든 아미노산 서열은 내인성 인간 성장인자와 구조적으로 동일하여, 도축 유래 동물성 콜라겐에서 비롯되는 면역 거부반응, 알레르기 유발성 및 광우병(BSE) 위험을 원천적으로 차단합니다.",
+    "ja": "バイオミメティック（生体模倣）の高精度性：Sis Proteinsによって合成されるアミノ酸配列はすべて、ヒトの内在性成長因子と構造的に同一であり、屠畜由来の動物性コラーゲンに伴う免疫拒絶反応、アレルギー感作性、およびBSE感染リスクを完全に排除しています。"
   },
   "Chapter 02 Delivery Engineering": {
     "ko": "Chapter 02 전달 엔지니어링 (Delivery Engineering)"
   },
   "Transdermal Delivery System (TDS) & Lipid Nanocarriers": {
-    "ko": "경피 전달 시스템(TDS) 및 지질 나노캐리어"
+    "ko": "경피 전달 시스템(TDS) 및 지질 나노캐리어",
+    "ja": "経皮デリバリーシステム（TDS）および脂質ナノキャリア"
   },
   "The human stratum corneum is a formidable biological fortress composed of dense corneocyte bricks cemented by hydrophobic lipid bilayers. Raw peptides, being polar and hydrophilic, cannot traverse this lipid matrix on their own. Sis Proteins solves this classical pharmacological hurdle via our proprietary Sub-Micron Lipid Bilayer Transdermal Delivery System (TDS):": {
-    "ko": "인간의 각질층은 소수성 지질 이중층으로 견고하게 결합된 조밀한 각질세포 벽돌로 구성된 강력한 생물학적 방벽입니다. 극성이자 친수성인 순수 펩타이드는 자체적으로 이 지질 매트릭스를 통과할 수 없습니다. Sis Proteins는 독자적인 서브마이크론 지질 이중층 경피 전달 시스템(TDS)을 통해 이 고전적인 약리학적 한계를 극복합니다."
+    "ko": "인간의 각질층은 소수성 지질 이중층으로 견고하게 결합된 조밀한 각질세포 벽돌로 구성된 강력한 생물학적 방벽입니다. 극성이자 친수성인 순수 펩타이드는 자체적으로 이 지질 매트릭스를 통과할 수 없습니다. Sis Proteins는 독자적인 서브마이크론 지질 이중층 경피 전달 시스템(TDS)을 통해 이 고전적인 약리학적 한계를 극복합니다.",
+    "ja": "ヒトの角質層は、疎水性脂質二重層によって強固に結合された高密度な角質細胞（コルネオサイト）の「レンガ構造」からなる堅牢な生物学的防壁です。極性かつ親水性である未修飾ペプチドは、単独ではこの脂質マトリックスを透過できません。Sis Proteinsは、独自開発のサブミクロン脂質二重層経皮ドラッグデリバリーシステム（TDS）により、この古典的薬理学的障壁を克服します。"
   },
   "The Transdermal Flux & Extracellular Matrix Synthesis Model": {
-    "ko": "경피 유속 및 세포외 기질(ECM) 합성 모델"
+    "ko": "경피 유속 및 세포외 기질(ECM) 합성 모델",
+    "ja": "経皮流束および細胞外マトリックス（ECM）合成モデル"
   },
   "The transdermal transport kinetics and subsequent extracellular matrix (ECM) regeneration stimulated by Sis Proteins are governed by Fickian diffusion modified for deformable lipid nanocarriers:": {
-    "ko": "Sis Proteins가 유도하는 경피 전달 동력학 및 후속 세포외 기질(ECM) 재생은 변형성 지질 나노캐리어에 맞게 보정된 픽의 확산 법칙(Fickian diffusion)의 지배를 받습니다."
+    "ko": "Sis Proteins가 유도하는 경피 전달 동력학 및 후속 세포외 기질(ECM) 재생은 변형성 지질 나노캐리어에 맞게 보정된 픽의 확산 법칙(Fickian diffusion)의 지배를 받습니다.",
+    "ja": "Sis Proteinsによって促進される経皮輸送キネティクスおよびそれに伴う細胞外マトリックス（ECM）再生は、変形性脂質ナノキャリア用に修正されたフィックの拡散則に準拠します。"
   },
   "J_trans = [ (D_lipid * K_partition) / h_stratum ] * C_donor * exp( -E_elastic / (R * T) ) ECM_amp(t) = ECM_0 + α_fibro * ∫_0^t [ J_trans(τ) / (K_m + J_trans(τ)) ] * exp(-λ_deg * (t - τ)) dτ Where: • J_trans = Transdermal peptide flux rate through the stratum corneum (μg / cm² / hr) • D_lipid = Diffusion coefficient within the intercellular lipid matrix (cm² / s) • K_partition = Nanocarrier-to-stratum-corneum lipid partition coefficient • h_stratum = Stratum corneum effective barrier thickness (~15-20 μm) • E_elastic = Vesicle membrane deformation activation energy (lowered to 12.4 kJ/mol by edge activators) • ECM_amp = Total synthesized Collagen-I and Elastin density in the dermal layer at time t • α_fibro = Fibroblast transcriptional stimulation amplification constant • K_m = Michaelis-Menten receptor saturation threshold for the EGF/FGF receptor complex": {
     "ko": "J_trans = [ (D_lipid * K_partition) / h_stratum ] * C_donor * exp( -E_elastic / (R * T) )\nECM_amp(t) = ECM_0 + α_fibro * ∫_0^t [ J_trans(τ) / (K_m + J_trans(τ)) ] * exp(-λ_deg * (t - τ)) dτ\n\n주요 변수:\n• J_trans = 각질층 투과 펩타이드 유속 (μg / cm² / hr)\n• D_lipid = 세포간 지질 매트릭스 내 확산 계수 (cm² / s)\n• K_partition = 나노캐리어-각질층 지질 분배 계수\n• h_stratum = 각질층 유효 장벽 두께 (~15-20 μm)\n• E_elastic = 소포체 막 변형 활성화 에너지 (에지 액티베이터에 의해 12.4 kJ/mol로 감소)\n• ECM_amp = 시간 t에서 진피층 내 합성된 총 제1형 콜라겐 및 엘라스틴 밀도\n• α_fibro = 섬유아세포 전사 자극 증폭 상수\n• K_m = EGF/FGF 수용체 복합체에 대한 미카엘리스-멘텐(Michaelis-Menten) 수용체 포화 임계값"
   },
   "Clinical modeling demonstrates that Sis Proteins nanocarriers achieve a 14.2x higher steady-state flux ($J_{trans}$) compared to conventional unencapsulated peptide solutions, resulting in exponential ECM remodeling.": {
-    "ko": "임상 모델링 결과, Sis Proteins 나노캐리어는 기존 비캡슐화 펩타이드 수용액 대비 14.2배 높은 정상 상태 유속($J_{trans}$)을 달성하여 기하급수적인 ECM 리모델링을 견인하는 것으로 입증되었습니다."
+    "ko": "임상 모델링 결과, Sis Proteins 나노캐리어는 기존 비캡슐화 펩타이드 수용액 대비 14.2배 높은 정상 상태 유속($J_{trans}$)을 달성하여 기하급수적인 ECM 리모델링을 견인하는 것으로 입증되었습니다.",
+    "ja": "臨床モデリングの結果、Sis Proteinsのナノキャリアは従来の非封入ペプチド溶液と比較して14.2倍高い定常状態透過流束（$J_{trans}$）を達成し、指数関数的なECMリモデリングをもたらすことが実証されています。"
   },
   "Chapter 04 Clinical Formulations": {
     "ko": "Chapter 04 임상 제형 (Clinical Formulations)"
   },
   "Clinical Indications & Professional Derma Protocols": {
-    "ko": "임상 적응증 및 전문 더마 프로토콜"
+    "ko": "임상 적응증 및 전문 더마 프로토콜",
+    "ja": "臨床適応症およびプロフェッショナル・ダーマプロトコル"
   },
   "Sis Proteins formulations are deployed across dermatological clinics, aesthetic surgery recovery centers, and medical spas throughout Asia, the Americas, and Europe:": {
-    "ko": "Sis Proteins 제형은 아시아, 미주 및 유럽 전역의 피부과 클리닉, 성형외과 회복 센터, 메디컬 스파에 공급 및 적용되고 있습니다."
+    "ko": "Sis Proteins 제형은 아시아, 미주 및 유럽 전역의 피부과 클리닉, 성형외과 회복 센터, 메디컬 스파에 공급 및 적용되고 있습니다.",
+    "ja": "Sis Proteins製剤は、アジア、米州、欧州全域の皮膚科クリニック、美容外科リカバリーセンター、およびメディカルスパに展開されています。"
   },
   "Post-Ablative Laser & RF Microneedling Recovery: Accelerated re-epithelialization following CO2 fractional lasers and radiofrequency micro-injury, reducing downtime erythema by 65%.": {
-    "ko": "박피성 레이저 및 RF 마이크로니들링 시술 후 회복: CO2 프락셔널 레이저 및 고주파 미세 손상 후 재상피화를 촉진하여 다운타임 홍반을 65% 감소시킵니다."
+    "ko": "박피성 레이저 및 RF 마이크로니들링 시술 후 회복: CO2 프락셔널 레이저 및 고주파 미세 손상 후 재상피화를 촉진하여 다운타임 홍반을 65% 감소시킵니다.",
+    "ja": "アブレーションレーザーおよびRFマイクロニードル術後リカバリー：CO2フラクショナルレーザーや高周波マイクロインジュリー後の再上皮化を加速させ、ダウンタイムにおける紅斑を65%低減。"
   },
   "Compromised Barrier & Atopic Xerosis Restoration: Intensive rebuilding of the epidermal acid mantle, restoring physiological lipid ratios in chronically compromised or steroid-thinned skin.": {
-    "ko": "손상 장벽 및 아토피성 건조증 복원: 표피 약산성 피지막(Acid Mantle)을 집중적으로 재건하여 만성 손상 피부 또는 스테로이드 사용으로 얇아진 피부의 생리학적 지질 비율을 정상화합니다."
+    "ko": "손상 장벽 및 아토피성 건조증 복원: 표피 약산성 피지막(Acid Mantle)을 집중적으로 재건하여 만성 손상 피부 또는 스테로이드 사용으로 얇아진 피부의 생리학적 지질 비율을 정상화합니다.",
+    "ja": "バリア機能不全およびアトピー性乾皮症の修復：表皮皮脂膜（アシッドマントル）を集中的に再構築し、慢性的損傷やステロイド外用により菲薄化した皮膚の生理学的脂質比率を正常化。"
   },
   "Photoaged Matrix Re-Densification: Reversal of solar elastosis and dermal thinning through deep type-I and type-III procollagen mRNA upregulation.": {
-    "ko": "광노화 세포외기질 고밀도화: 제1형 및 제3형 프로콜라겐 mRNA의 심층 상향 조절을 통한 일광탄력섬유증 및 진피 박막화의 역전."
+    "ko": "광노화 세포외기질 고밀도화: 제1형 및 제3형 프로콜라겐 mRNA의 심층 상향 조절을 통한 일광탄력섬유증 및 진피 박막화의 역전.",
+    "ja": "光老化マトリックスの再高密度化：I型およびIII型プロコラーゲンmRNAの深層発現誘導（アップレギュレーション）を通じ、日光弾力線維症および真皮菲薄化を可逆的に改善。"
   },
   "Pre-Operative Skin Conditioning: Preparing fragile mature skin for surgical intervention to ensure rapid primary wound closure and minimal scarring.": {
-    "ko": "수술 전 피부 컨디셔닝: 취약한 노화 피부의 수술적 개입을 사전에 대비하여 신속한 일차성 상처 봉합 유도 및 흉터 형성 최소화."
+    "ko": "수술 전 피부 컨디셔닝: 취약한 노화 피부의 수술적 개입을 사전에 대비하여 신속한 일차성 상처 봉합 유도 및 흉터 형성 최소화.",
+    "ja": "術前スキンコンディショニング：脆弱化した成熟期皮膚を外科的介入に備えて最適化し、迅速な一次創傷閉鎖と瘢痕形成の最小化を担保。"
   },
   "Chapter 05 Comparative Efficacy": {
     "ko": "제05장 비교 효능 평가"
   },
   "Molecular Benchmark: Sis Proteins vs. Legacy Actives": {
-    "ko": "분자 벤치마크: Sis Proteins 대 레거시 활성 물질"
+    "ko": "분자 벤치마크: Sis Proteins 대 레거시 활성 물질",
+    "ja": "分子ベンチマーク：Sis Proteins 対 従来型活性成分"
   },
   "A rigorous analytical comparison illustrates why recombinant nanocarrier bio-peptides vastly outperform traditional cosmetic ingredients across critical clinical metrics:": {
-    "ko": "엄밀한 분석적 비교를 통해 재조합 나노캐리어 바이오 펩타이드가 주요 임상 지표 전반에서 기존 화장품 원료를 압도하는 이유를 규명합니다:"
+    "ko": "엄밀한 분석적 비교를 통해 재조합 나노캐리어 바이오 펩타이드가 주요 임상 지표 전반에서 기존 화장품 원료를 압도하는 이유를 규명합니다:",
+    "ja": "厳密な比較分析により、組換えナノキャリア・バイオペプチドが主要な臨床指標において従来の化粧品原料を圧倒的に凌駕する理由が実証されています。"
   },
   "Chapter 06 Manufacturing & GMP": {
     "ko": "제06장 제조 및 GMP 표준"
   },
   "Cleanroom Biomanufacturing & Global Supply Chain": {
-    "ko": "클린룸 바이오 제조 및 글로벌 공급망"
+    "ko": "클린룸 바이오 제조 및 글로벌 공급망",
+    "ja": "クリーンルーム・バイオマニュファクチャリングおよびグローバルサプライチェーン"
   },
   "Production of Sis Proteins is conducted inside state-of-the-art ISO 22716 and cGMP certified biopharmaceutical cleanrooms located in Incheon and Osong, Korea (SCK base):": {
-    "ko": "Sis Proteins의 생산은 한국 인천 및 오송(SCK 거점)에 위치한 최첨단 ISO 22716 및 cGMP 인증 바이오의약품 클린룸에서 수행됩니다:"
+    "ko": "Sis Proteins의 생산은 한국 인천 및 오송(SCK 거점)에 위치한 최첨단 ISO 22716 및 cGMP 인증 바이오의약품 클린룸에서 수행됩니다:",
+    "ja": "Sis Proteinsの生産は、韓国・仁川および五松（SCK拠点）に位置する、ISO 22716およびcGMP認証を取得した最先端バイオ医薬品クリーンルーム内で行われています。"
   },
   "Chapter 07 Constellation Integration": {
     "ko": "제07장 콘스텔레이션 통합"
   },
   "Integration Within SISMii & the *SC Commercial Galaxy": {
-    "ko": "SISMii 및 *SC 커머셜 갤럭시 내 통합"
+    "ko": "SISMii 및 *SC 커머셜 갤럭시 내 통합",
+    "ja": "SISMiiおよび*SC Commercial Galaxy内での統合"
   },
   "Sis Proteins functions as the high-tech cellular biotechnology engine of the SISMii Beauty vertical, establishing immediate synergies across the broader Signal Star ecosystem:": {
-    "ko": "Sis Proteins는 SISMii 뷰티 버티컬의 첨단 세포생명공학 엔진으로 기능하며, 광범위한 Signal Star 생태계 전반에 걸쳐 즉각적인 시너지를 창출합니다:"
+    "ko": "Sis Proteins는 SISMii 뷰티 버티컬의 첨단 세포생명공학 엔진으로 기능하며, 광범위한 Signal Star 생태계 전반에 걸쳐 즉각적인 시너지를 창출합니다:",
+    "ja": "Sis Proteinsは、SISMii Beautyバーティカルにおける先端細胞バイオテクノロジー・エンジンとして機能し、広範なSignal Starエコシステム全体において即時的なシナジーを創出しています。"
   },
   "Cross-Formulation with Jave Nature Premium: Sis Proteins recombinant growth factors are merged with Jave Nature's bio-fermented botanical extracts to create hybrid \"Clean-Clinical\" formulations that combine organic gentleness with pharmaceutical cellular efficacy.": {
-    "ko": "Jave Nature 프리미엄과의 크로스 포뮬레이션: Sis Proteins의 재조합 성장인자를 Jave Nature의 바이오 발효 보태니컬 추출물과 융합하여, 유기농 특유의 저자극성과 의약품급 세포 효능을 결합한 하이브리드 '클린-클리니컬(Clean-Clinical)' 포뮬레이션을 구축합니다."
+    "ko": "Jave Nature 프리미엄과의 크로스 포뮬레이션: Sis Proteins의 재조합 성장인자를 Jave Nature의 바이오 발효 보태니컬 추출물과 융합하여, 유기농 특유의 저자극성과 의약품급 세포 효능을 결합한 하이브리드 '클린-클리니컬(Clean-Clinical)' 포뮬레이션을 구축합니다.",
+    "ja": "Jave Nature Premiumとのクロスフォーミュレーション：Sis Proteinsの組換え成長因子をJave Natureのバイオ発酵植物抽出物と融合させ、オーガニックの低刺激性と医薬水準の細胞効能を兼ね備えたハイブリッドな「クリーン・クリニカル」製剤を創出。"
   },
   "Veterinary & Pet Clinical Applications (SISTAR MedIX): The exact same recombinant bio-peptide technology is deployed into veterinary wound healing sprays and post-operative dermaceuticals for canines and felines suffering from severe dermatitis.": {
-    "ko": "수의학 및 반려동물 임상 적용(SISTAR MedIX): 동일한 재조합 바이오 펩타이드 기술을 중증 피부염을 앓는 반려견 및 반려묘용 동물 창상 피복 스프레이 및 수술 후 피부 치료제(더마슈티컬)에 전개합니다."
+    "ko": "수의학 및 반려동물 임상 적용(SISTAR MedIX): 동일한 재조합 바이오 펩타이드 기술을 중증 피부염을 앓는 반려견 및 반려묘용 동물 창상 피복 스프레이 및 수술 후 피부 치료제(더마슈티컬)에 전개합니다.",
+    "ja": "獣医・ペット臨床応用（SISTAR MedIX）：同一の組換えバイオペプチド技術を、重度皮膚炎に罹患したイヌおよびネコ向けの動物用創傷治癒スプレーや術後ダーマシューティカルへと展開。"
   },
   "Global Cold-Chain Distribution: Lyophilized peptide vials and stabilized nanocarrier ampoules are exported across *SC's 8 international hubs (Korea SCK, Indonesia SCI, Singapore SCS, USA SCU, Vietnam SCV, India SCIND, China SCC, Japan SCJ) under continuous IoT temperature-monitored loggers.": {
-    "ko": "글로벌 콜드체인 유통: 동결건조 펩타이드 바이알 및 안정화 나노캐리어 앰플은 IoT 온도 모니터링 로거의 상시 추적 하에 *SC의 8대 글로벌 거점(한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ)으로 수출됩니다."
+    "ko": "글로벌 콜드체인 유통: 동결건조 펩타이드 바이알 및 안정화 나노캐리어 앰플은 IoT 온도 모니터링 로거의 상시 추적 하에 *SC의 8대 글로벌 거점(한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ)으로 수출됩니다.",
+    "ja": "グローバル・コールドチェーン流通：凍結乾燥ペプチドバイアルおよび安定化ナノキャリアアンプルを、IoT温度監視ロガーによる連続管理下で、*SCの国際8拠点（韓国SCK、インドネシアSCI、シンガポールSCS、米国SCU、ベトナムSCV、インドSCIND、中国SCC、日本SCJ）へ輸出展開。"
   },
   "Through Sis Proteins, *SC proves that true aesthetic luxury is grounded in rigorous biopharmaceutical engineering, delivering cellular regeneration that is measurably superior to superficial cosmetic promises.": {
-    "ko": "*SC는 Sis Proteins를 통해 진정한 에스테틱 럭셔리가 정밀한 바이오의약품 엔지니어링에 뿌리를 두고 있음을 입증하며, 피상적인 화장품 수준의 약속을 정량적으로 압도하는 세포 재생 효능을 제공합니다."
+    "ko": "*SC는 Sis Proteins를 통해 진정한 에스테틱 럭셔리가 정밀한 바이오의약품 엔지니어링에 뿌리를 두고 있음을 입증하며, 피상적인 화장품 수준의 약속을 정량적으로 압도하는 세포 재생 효능을 제공합니다.",
+    "ja": "*SCはSis Proteinsを通じ、真の審美ラグジュアリーが厳格なバイオ医薬品工学に基づいていることを実証し、表層的な化粧品の喧伝を定量的・科学的に凌駕する細胞再生をもたらします。"
   },
   "Molecular Biotechnology": {
-    "ko": "분자생명공학"
+    "ko": "분자생명공학",
+    "ja": "分子バイオテクノロジー"
   },
   "Delivery Engineering": {
-    "ko": "전달 엔지니어링"
+    "ko": "전달 엔지니어링",
+    "ja": "デリバリーエンジニアリング（送達工学）"
   },
   "1. Nanocarrier Composition & Elastic Vesicle Architecture": {
-    "ko": "1. 나노캐리어 조성 및 탄성 소포체 아키텍처"
+    "ko": "1. 나노캐리어 조성 및 탄성 소포체 아키텍처",
+    "ja": "1. ナノキャリア組成および弾性小胞アーキテクチャ"
   },
   "Bio-active peptides are encapsulated inside deformable liposomal nanospheres composed of hydrogenated lecithin, physiological cholesterol, and skin-mimetic Ceramide NP. With a tightly controlled mean diameter of 84 &plusmn; 6 nm, these vesicles do not rupture at the skin surface; rather, their elastic lipid envelopes deform to slide through intercellular lipid crevices.": {
-    "ko": "생체 활성 펩타이드는 수소화 레시틴, 생리학적 콜레스테롤, 피부 모사 세라마이드 NP로 구성된 변형 가능 리포솜 나노구체 내에 캡슐화됩니다. 엄격하게 통제된 84 ± 6 nm의 평균 직경을 갖는 이 소포체는 피부 표면에서 파괴되지 않고, 탄성 지질막이 유연하게 변형되어 세포간 지질 틈새를 관통합니다."
+    "ko": "생체 활성 펩타이드는 수소화 레시틴, 생리학적 콜레스테롤, 피부 모사 세라마이드 NP로 구성된 변형 가능 리포솜 나노구체 내에 캡슐화됩니다. 엄격하게 통제된 84 ± 6 nm의 평균 직경을 갖는 이 소포체는 피부 표면에서 파괴되지 않고, 탄성 지질막이 유연하게 변형되어 세포간 지질 틈새를 관통합니다.",
+    "ja": "生理活性ペプチドは、水素添加レシチン、生理活性コレステロール、および皮膚模倣セラミドNPから構成される変形能を有するリポソームナノスフィア内に封入されます。厳密に制御された平均粒子径84 &plusmn; 6 nmを有するこれらの小胞は、皮膚表面で破裂することなく、その弾性脂質エンベロープを変形させることで細胞間脂質の微細な間隙を浸透・通過します。"
   },
   "2. Proteolytic Enzyme Shielding": {
-    "ko": "2. 단백질 분해 효소 차단 실딩"
+    "ko": "2. 단백질 분해 효소 차단 실딩",
+    "ja": "2. 蛋白質分解酵素シールド機能"
   },
   "Endogenous epidermal proteases rapidly hydrolyze naked peptides within minutes of application. Encapsulation inside our lipid nanocarriers shields the peptide payload from enzymatic degradation, ensuring full molecular integrity until destination release at the dermal-epidermal junction.": {
-    "ko": "표피 내재성 단백질 분해 효소는 도포 후 수 분 내에 네이키드 펩타이드를 신속히 가수분해합니다. 당사의 지질 나노캐리어 내부 캡슐화는 펩타이드 페이로드를 효소 분해로부터 보호하여, 진피-표피 접합부의 표적 방출 지점까지 완전한 분자 온전성을 유지합니다."
+    "ko": "표피 내재성 단백질 분해 효소는 도포 후 수 분 내에 네이키드 펩타이드를 신속히 가수분해합니다. 당사의 지질 나노캐리어 내부 캡슐화는 펩타이드 페이로드를 효소 분해로부터 보호하여, 진피-표피 접합부의 표적 방출 지점까지 완전한 분자 온전성을 유지합니다.",
+    "ja": "塗布後数分以内に、内在性表皮プロテアーゼが遊離ペプチドを速やかに加水分解します。当社の脂質ナノキャリアへの内包化は、ペプチドペイロードを酵素分解から保護し、標的部位である真皮表皮接合部で放出されるまで分子構造の完全性を維持します。"
   },
   "3. Sustained-Release Depot Kinetics": {
-    "ko": "3. 서방형 데포 동력학"
+    "ko": "3. 서방형 데포 동력학",
+    "ja": "3. 徐放性デポキネティクス"
   },
   "Upon reaching viable keratinocyte layers, the lipid vesicle gradually fuses with cellular membranes, providing a steady 24-hour therapeutic release that stimulates continuous growth factor receptor phosphorylation.": {
-    "ko": "유핵 각질형성세포층에 도달한 지질 소포체는 세포막과 점진적으로 융합되어, 성장인자 수용체의 인산화를 지속 자극하는 24시간 연속 치료 방출 프로파일을 제공합니다."
+    "ko": "유핵 각질형성세포층에 도달한 지질 소포체는 세포막과 점진적으로 융합되어, 성장인자 수용체의 인산화를 지속 자극하는 24시간 연속 치료 방출 프로파일을 제공합니다.",
+    "ja": "有核表皮細胞層に到達すると、脂質小胞は細胞膜と緩徐に融合し、24時間にわたり安定した治療的放出（徐放）を実現することで、成長因子受容体の継続的なリン酸化を促進します。"
   },
   "Clinical Formulations": {
-    "ko": "임상 포뮬레이션"
+    "ko": "임상 포뮬레이션",
+    "ja": "臨床製剤設計（クリニカルフォーミュレーション）"
   },
   "Comparative Efficacy": {
-    "ko": "비교 효능"
+    "ko": "비교 효능",
+    "ja": "比較有効性検証"
   },
   "Hydrolyzed Animal Collagen": {
-    "ko": "가수분해 동물성 콜라겐"
+    "ko": "가수분해 동물성 콜라겐",
+    "ja": "動物由来加水分解コラーゲン"
   },
   "Synthetic Copper Peptides (GHK-Cu)": {
-    "ko": "합성 구리 펩타이드 (GHK-Cu)"
+    "ko": "합성 구리 펩타이드 (GHK-Cu)",
+    "ja": "合成銅ペプチド（GHK-Cu）"
   },
   "Sis Proteins Recombinant Bio-Peptides": {
-    "ko": "Sis Proteins 재조합 바이오 펩타이드"
+    "ko": "Sis Proteins 재조합 바이오 펩타이드",
+    "ja": "Sis Proteins組換えバイオペプチド"
   },
   "Tri-Layer AI Architecture for Quantum-Inspired Enterprise Orchestration: Integrating Machine Learning, Deep Learning, and Parameter-Efficient Fine-Tuning within the Qubit Algorithm™": {
     "ko": "양자 영감 기업 오케스트레이션을 위한 3계층 AI 아키텍처: Qubit Algorithm™ 내 머신러닝, 딥러닝 및 파라미터 효율적 파인튜닝의 통합",
@@ -93026,31 +94601,40 @@ window.SC_TRANSLATIONS = {
     "ko": "여기서 Availability_Ratio &ge; 0.9999이며 &theta;는 사용자 경험 페널티 상수입니다. NFQ가 최적화한 아키텍처는 기존 모놀리식 컨테이너 스택 대비 일관되게 4.8배 더 높은 SEQ를 달성합니다."
   },
   "≥ 99.8% WCO code alignment": {
-    "ko": "&ge; 99.8% WCO 코드 일치율"
+    "ko": "&ge; 99.8% WCO 코드 일치율",
+    "ja": "≥ 99.8% WCOコード整合率"
   },
   "≤ 0.1% pallet count error": {
-    "ko": "&le; 0.1% 팔레트 계수 오차율"
+    "ko": "&le; 0.1% 팔레트 계수 오차율",
+    "ja": "≤ 0.1% パレット計数誤差"
   },
   "Runs 2,400+ automated regression cases daily, enforces Semantic Integrity Metrics (SIM ≥ 0.980), and triggers self-healing circuit breakers upon detecting model drift.": {
-    "ko": "일일 2,400회 이상의 자동화 회귀 테스트를 수행하고, 의미론적 무결성 지표(SIM &ge; 0.980)를 강제하며, 모델 드리프트 감지 시 자체 복구 서킷 브레이커를 작동시킵니다."
+    "ko": "일일 2,400회 이상의 자동화 회귀 테스트를 수행하고, 의미론적 무결성 지표(SIM &ge; 0.980)를 강제하며, 모델 드리프트 감지 시 자체 복구 서킷 브레이커를 작동시킵니다.",
+    "ja": "日次2,400件以上の自動リグレッションテストを実行し、セマンティック整合性指標（SIM ≥ 0.980）を強制適用、モデルドリフト検知時には自己修復サーキットブレーカーを即座に発動。"
   },
   "≥ 5.0% Total Withanolides (USP)": {
-    "ko": "&ge; 5.0% 총 위타놀라이드(Withanolides) (USP)"
+    "ko": "&ge; 5.0% 총 위타놀라이드(Withanolides) (USP)",
+    "ja": "≥ 5.0% 総ウィザノリド（USP）"
   },
   "≥ 30.0% AKBA (3-O-acetyl-11-keto)": {
-    "ko": "&ge; 30.0% AKBA (3-O-아세틸-11-케토)"
+    "ko": "&ge; 30.0% AKBA (3-O-아세틸-11-케토)",
+    "ja": "≥ 30.0% AKBA（3-O-アセチル-11-ケト）"
   },
   "≥ 55.0% Bacosides A & B": {
-    "ko": "&ge; 55.0% 바코사이드(Bacosides) A & B"
+    "ko": "&ge; 55.0% 바코사이드(Bacosides) A & B",
+    "ja": "≥ 55.0% バコシドA & B"
   },
   "≥ 95.0% Curcuminoids (Complex)": {
-    "ko": "&ge; 95.0% 커큐미노이드(Curcuminoids) 복합체"
+    "ko": "&ge; 95.0% 커큐미노이드(Curcuminoids) 복합체",
+    "ja": "クルクミノイド（複合体）≥ 95.0%"
   },
   "≥ 45.0% Tannins & Gallic Acid": {
-    "ko": "&ge; 45.0% 탄닌 및 몰식자산(Gallic Acid)"
+    "ko": "&ge; 45.0% 탄닌 및 몰식자산(Gallic Acid)",
+    "ja": "タンニンおよび没食子酸 ≥ 45.0%"
   },
   "Korea (SCK) & Japan (SCJ)": {
-    "ko": "한국 (SCK) -> 일본 (SCJ)"
+    "ko": "한국 (SCK) -> 일본 (SCJ)",
+    "ja": "韓国（SCK）および日本（SCJ）"
   },
   "ARCHITECTURAL MONOGRAPH • AI LEARNING PIPELINE": {
     "ko": "아키텍처 모노그래프 • AI 학습 파이프라인",
@@ -99769,55 +101353,71 @@ window.SC_TRANSLATIONS = {
     "ko": "NotebookLM 엔터프라이즈 볼트"
   },
   "LEGACY NEWTONIAN ENTERPRISE": {
-    "ko": "레거시 뉴턴역학적 엔터프라이즈"
+    "ko": "레거시 뉴턴역학적 엔터프라이즈",
+    "ja": "従来型ニュートニアン・エンタープライズ"
   },
   "SISTAR MIND QUANTUM OS": {
     "ko": "SISTAR MIND 퀀텀 OS"
   },
   "Vector Retrieval Confidence Formulation": {
-    "ko": "벡터 검색 신뢰도 정식화"
+    "ko": "벡터 검색 신뢰도 정식화",
+    "ja": "ベクトル検索信頼度の定式化"
   },
   "*SC SISTAR Mind Company • Supreme Corporate Directive": {
-    "ko": "*SC SISTAR Mind Company • 최고 경영 지침"
+    "ko": "*SC SISTAR Mind Company • 최고 경영 지침",
+    "ja": "*SC SISTAR Mind Company • 最高経営指令"
   },
   "SISPet Petfood": {
-    "ko": "SISPet 펫푸드"
+    "ko": "SISPet 펫푸드",
+    "ja": "SISPet ペットフード"
   },
   "MANUAL TRADING FRICTION": {
-    "ko": "수작업 무역 마찰"
+    "ko": "수작업 무역 마찰",
+    "ja": "手動取引フリクション"
   },
   "MIND NAVI GRAPH ENGINE": {
-    "ko": "MIND NAVI 그래프 엔진"
+    "ko": "MIND NAVI 그래프 엔진",
+    "ja": "MIND NAVI グラフエンジン"
   },
   "Total Landed Frictional Cost (TLFC) Equation": {
-    "ko": "총 도착 마찰 비용(TLFC) 수식"
+    "ko": "총 도착 마찰 비용(TLFC) 수식",
+    "ja": "総着地フリクションコスト（TLFC）方程式"
   },
   "Mind Navi Core Operational Mandate": {
-    "ko": "Mind Navi 핵심 운용 강령"
+    "ko": "Mind Navi 핵심 운용 강령",
+    "ja": "Mind Navi コア運用マンデート"
   },
   "SUBJECTIVE EXECUTIVE BIAS": {
-    "ko": "경영진의 주관적 편향"
+    "ko": "경영진의 주관적 편향",
+    "ja": "経営陣の主観的バイアス"
   },
   "NFQ QUANTUM FEEDBACK": {
-    "ko": "NFQ 퀀텀 피드백"
+    "ko": "NFQ 퀀텀 피드백",
+    "ja": "NFQ量子フィードバック"
   },
   "Bayesian Transaction Gating Formulation": {
-    "ko": "베이지안 트랜잭션 게이팅 정식화"
+    "ko": "베이지안 트랜잭션 게이팅 정식화",
+    "ja": "ベイズ推論によるトランザクション・ゲーティング定式化"
   },
   "NFQ Doctrine: Certainty in Volatility": {
-    "ko": "NFQ 독트린: 변동성 속의 확실성"
+    "ko": "NFQ 독트린: 변동성 속의 확실성",
+    "ja": "NFQドクトリン：ボラティリティにおける確実性"
   },
   "UNMONITORED AI DEPLOYMENT": {
-    "ko": "무감독 AI 배포"
+    "ko": "무감독 AI 배포",
+    "ja": "ガバナンスなきAI実運用展開"
   },
   "MIND TEST AUTOMATED BATTERY": {
-    "ko": "MIND TEST 자동화 검증 배터리"
+    "ko": "MIND TEST 자동화 검증 배터리",
+    "ja": "MIND TEST 自動検証バッテリー"
   },
   "Semantic Integrity Metric (SIM) Equation": {
-    "ko": "의미적 무결성 지표(SIM) 수식"
+    "ko": "의미적 무결성 지표(SIM) 수식",
+    "ja": "セマンティック完全性指標（SIM）算定式"
   },
   "Mind Test Supreme Principle": {
-    "ko": "Mind Test 최우선 원칙"
+    "ko": "Mind Test 최우선 원칙",
+    "ja": "Mind Test 最高原則"
   },
   "02 SISPet Petfood": {
     "ko": "02 SISPet 펫푸드"
@@ -99829,76 +101429,100 @@ window.SC_TRANSLATIONS = {
     "ko": "Mind Navi 전략 회랑"
   },
   "Cluster Operational Wavefunction": {
-    "ko": "클러스터 운용 파동함수"
+    "ko": "클러스터 운용 파동함수",
+    "ja": "クラスター運用波動関数"
   },
   "SISTAR Mind Company: The Unified Brain of *SC": {
-    "ko": "SISTAR Mind Company: *SC의 통합 브레인"
+    "ko": "SISTAR Mind Company: *SC의 통합 브레인",
+    "ja": "SISTAR Mind Company：*SCの統合型ブレイン"
   },
   "COMMERCIAL DRY KIBBLE VULNERABILITY": {
-    "ko": "상업용 건식 키블의 취약성"
+    "ko": "상업용 건식 키블의 취약성",
+    "ja": "市販ドライキブルの構造的脆弱性"
   },
   "SCARLET THE CAT CLINICAL PROFILE": {
-    "ko": "SCARLET THE CAT 임상 프로파일"
+    "ko": "SCARLET THE CAT 임상 프로파일",
+    "ja": "SCARLET THE CAT 臨床プロファイル"
   },
   "Relative Super-Saturation (RSS) Formalism": {
-    "ko": "상대적 과포화도(RSS) 정식화 체계"
+    "ko": "상대적 과포화도(RSS) 정식화 체계",
+    "ja": "相対過飽和度（RSS）フォーマリズム"
   },
   "Scarlet The Cat Brand Promise": {
-    "ko": "Scarlet The Cat 브랜드 공약"
+    "ko": "Scarlet The Cat 브랜드 공약",
+    "ja": "Scarlet The Cat ブランドプロミス"
   },
   "CONVENTIONAL SENIOR PET FOOD": {
-    "ko": "기존 시니어 펫푸드"
+    "ko": "기존 시니어 펫푸드",
+    "ja": "従来のシニアペットフード"
   },
   "FOREVER YOUNG DOG PROTOCOL": {
-    "ko": "FOREVER YOUNG DOG 프로토콜"
+    "ko": "FOREVER YOUNG DOG 프로토콜",
+    "ja": "FOREVER YOUNG DOG プロトコル"
   },
   "Peak Vertical Force (PVF) Recovery Kinetics": {
-    "ko": "최대 수직 지면 반력(PVF) 회복 동역학"
+    "ko": "최대 수직 지면 반력(PVF) 회복 동역학",
+    "ja": "最大垂直反力（PVF）回復キネティクス"
   },
   "Forever Young Dog Ethos": {
-    "ko": "Forever Young Dog 에토스"
+    "ko": "Forever Young Dog 에토스",
+    "ja": "Forever Young Dog 理念（エトス）"
   },
   "NBS Botanical Therapeutics": {
-    "ko": "NBS 보태니컬 테라퓨틱스"
+    "ko": "NBS 보태니컬 테라퓨틱스",
+    "ja": "NBS植物性治療製剤"
   },
   "CONVENTIONAL METRONIDAZOLE THERAPY": {
-    "ko": "기존 메트로니다졸 요법"
+    "ko": "기존 메트로니다졸 요법",
+    "ja": "従来のメトロニダゾール療法"
   },
   "NBS BOTANICAL HOMEOSTASIS": {
-    "ko": "NBS 보태니컬 항상성"
+    "ko": "NBS 보태니컬 항상성",
+    "ja": "NBS ボタニカル・ホメオスタシス（植物由来生体恒常性維持機構）"
   },
   "Transepithelial Electrical Resistance (TEER) Dynamics": {
-    "ko": "경상피 전기 저항(TEER) 동역학"
+    "ko": "경상피 전기 저항(TEER) 동역학",
+    "ja": "経上皮電気抵抗（TEER）ダイナミクス"
   },
   "NBS Core Declaration": {
-    "ko": "NBS 핵심 선언"
+    "ko": "NBS 핵심 선언",
+    "ja": "NBS コア宣言"
   },
   "CONVENTIONAL DERMA CARE": {
-    "ko": "기존 더마 케어 체계"
+    "ko": "기존 더마 케어 체계",
+    "ja": "従来型皮膚科的ケア（コンベンショナル・ダーマケア）"
   },
   "DAZZLE NUTRITIONAL PROTOCOL": {
-    "ko": "DAZZLE 영양학적 프로토콜"
+    "ko": "DAZZLE 영양학적 프로토콜",
+    "ja": "DAZZLE ニュートリショナル・プロトコル"
   },
   "Transepidermal Water Loss (TEWL) Reduction Equation": {
-    "ko": "경표피 수분 손실(TEWL) 감소 방정식"
+    "ko": "경표피 수분 손실(TEWL) 감소 방정식",
+    "ja": "経表皮水分蒸散量（TEWL）低減方程式"
   },
   "The Dazzle Radiance Guarantee": {
-    "ko": "DAZZLE 래디언스 품질 보증"
+    "ko": "DAZZLE 래디언스 품질 보증",
+    "ja": "The Dazzle Radiance Guarantee（ダズル・ラディアンス品質保証）"
   },
   "LEGACY EXPORT INTERMEDIARY": {
-    "ko": "기존 수출 중개 체계"
+    "ko": "기존 수출 중개 체계",
+    "ja": "レガシー型輸出仲介業者"
   },
   "CA-KR DIRECT ALLIANCE CORRIDOR": {
-    "ko": "CA-KR 직결 얼라이언스 코리도"
+    "ko": "CA-KR 직결 얼라이언스 코리도",
+    "ja": "CA-KR ダイレクト・アライアンス・コリドー"
   },
   "Freight Volumetric Efficiency Multiplier": {
-    "ko": "화물 체적 효율 승수"
+    "ko": "화물 체적 효율 승수",
+    "ja": "貨物容積効率マルチプライヤー"
   },
   "\\Xi_{\\text{freight}} = \\frac{\\rho_{\\text{bulk}}}{\\rho_{\\text{retail}}} = \\frac{0.78\\,\\text{g/cm}^3}{0.31\\,\\text{g/cm}^3} \\approx 2.516 \\implies \\text{Direct Ocean Freight Cost Savings: } 60.2\\%": {
-    "ko": "\\Xi_{\\text{freight}} = \\frac{\\rho_{\\text{bulk}}}{\\rho_{\\text{retail}}} = \\frac{0.78\\,\\text{g/cm}^3}{0.31\\,\\text{g/cm}^3} \\approx 2.516 \\implies \\text{직접 해상 운임 절감률: } 60.2\\%"
+    "ko": "\\Xi_{\\text{freight}} = \\frac{\\rho_{\\text{bulk}}}{\\rho_{\\text{retail}}} = \\frac{0.78\\,\\text{g/cm}^3}{0.31\\,\\text{g/cm}^3} \\approx 2.516 \\implies \\text{직접 해상 운임 절감률: } 60.2\\%",
+    "ja": "\\Xi_{\\text{freight}} = \\frac{\\rho_{\\text{bulk}}}{\\rho_{\\text{retail}}} = \\frac{0.78\\,\\text{g/cm}^3}{0.31\\,\\text{g/cm}^3} \\approx 2.516 \\implies \\text{直接海上運賃コスト削減率: } 60.2\\%"
   },
   "CA-KR Alliance Directive": {
-    "ko": "CA-KR 얼라이언스 전략 지침"
+    "ko": "CA-KR 얼라이언스 전략 지침",
+    "ja": "CA-KRアライアンス指令"
   },
   "Scarlet The Cat": {
     "ko": "스칼렛 더 캣"
@@ -99907,7 +101531,8 @@ window.SC_TRANSLATIONS = {
     "ko": "포에버 영 독"
   },
   "NBS (Botanical)": {
-    "ko": "NBS (보태니컬)"
+    "ko": "NBS (보태니컬)",
+    "ja": "NBS（ボタニカル）"
   },
   "Dazzle": {
     "ko": "대즐"
@@ -99925,25 +101550,32 @@ window.SC_TRANSLATIONS = {
     "ko": "05 • CA-KR (반려동물 한국-글로벌 얼라이언스)"
   },
   "Micro-Sachet Consumer Adoption Function": {
-    "ko": "마이크로 사셰 소비자 수용 함수"
+    "ko": "마이크로 사셰 소비자 수용 함수",
+    "ja": "マイクロサシェ消費者受容関数"
   },
   "SISPet Cluster Supreme Vision": {
-    "ko": "SISPet 클러스터 슈프림 비전"
+    "ko": "SISPet 클러스터 슈프림 비전",
+    "ja": "SISPetクラスター最高ビジョン"
   },
   "CONVENTIONAL SURGICAL DEPENDENCY": {
-    "ko": "기존 외과적 수술 의존성"
+    "ko": "기존 외과적 수술 의존성",
+    "ja": "従来型外科手術への依存度"
   },
   "MEDIX MULTIMODAL ORTHOPEDICS": {
-    "ko": "MEDIX 멀티모달 정형외과 솔루션"
+    "ko": "MEDIX 멀티모달 정형외과 솔루션",
+    "ja": "MEDIX マルチモーダル整形外科"
   },
   "Coxofemoral Contact Stress Formulation": {
-    "ko": "고관절 접촉 응력 공식화"
+    "ko": "고관절 접촉 응력 공식화",
+    "ja": "股関節接触応力の定式化"
   },
   "SISTAR MedIX CHD Core Creed": {
-    "ko": "SISTAR MedIX CHD 핵심 신조"
+    "ko": "SISTAR MedIX CHD 핵심 신조",
+    "ja": "SISTAR MedIX CHD コア信条"
   },
   "MedIX Renal Care (Stage 1-4)": {
-    "ko": "MedIX 신장 케어 (1-4단계)"
+    "ko": "MedIX 신장 케어 (1-4단계)",
+    "ja": "MedIX Renal Care（ステージ1〜4）"
   },
   "MedIX Hepatic Support": {
     "ko": "MedIX 간 기능 지원"
@@ -99955,16 +101587,20 @@ window.SC_TRANSLATIONS = {
     "ko": "MedIX 혈당 방어 체계"
   },
   "CONVENTIONAL PRESCRIPTION OLIGOPOLY": {
-    "ko": "기존 처방의약품 과점 체제"
+    "ko": "기존 처방의약품 과점 체제",
+    "ja": "既存処方食市場の寡占構造"
   },
   "MEDIX CLINICAL EDITION": {
-    "ko": "MEDIX 클리니컬 에디션"
+    "ko": "MEDIX 클리니컬 에디션",
+    "ja": "MEDIX CLINICAL EDITION（臨床特化型エディション）"
   },
   "Resting Energy Requirement (RER) & Phosphate Clearance Formulation": {
-    "ko": "안정시 에너지 요구량(RER) 및 인 클리어런스 정식화"
+    "ko": "안정시 에너지 요구량(RER) 및 인 클리어런스 정식화",
+    "ja": "安静時エネルギー要求量（RER）およびリンクリアランス算定式"
   },
   "MedIX Clinical Edition Commitment": {
-    "ko": "MedIX 클리니컬 에디션 핵심 책무"
+    "ko": "MedIX 클리니컬 에디션 핵심 책무",
+    "ja": "MedIX Clinical Edition コミットメント"
   },
   "MedIX Onco-Adjuvant": {
     "ko": "MedIX 온코-아쥬반트"
@@ -99979,43 +101615,56 @@ window.SC_TRANSLATIONS = {
     "ko": "MedIX 글루콜린-C"
   },
   "UNSTANDARDIZED CRUDE HERBS": {
-    "ko": "비표준화 조생약 원료"
+    "ko": "비표준화 조생약 원료",
+    "ja": "非標準化粗生薬"
   },
   "MEDIX STANDARDIZED PHYTOTHERAPY": {
-    "ko": "MEDIX 표준화 파이토테라피"
+    "ko": "MEDIX 표준화 파이토테라피",
+    "ja": "MEDIX 標準化植物療法"
   },
   "Phytosome Plasma Area Under the Curve (AUC) Equation": {
-    "ko": "파이토솜 혈장 곡선하면적(AUC) 방정식"
+    "ko": "파이토솜 혈장 곡선하면적(AUC) 방정식",
+    "ja": "フィトソーム血漿中濃度時間曲線下面積（AUC）方程式"
   },
   "MedIX Botanical Vision": {
-    "ko": "MedIX 보태니컬 비전"
+    "ko": "MedIX 보태니컬 비전",
+    "ja": "MedIX Botanical ビジョン"
   },
   "01 • CHD ORTHOPEDICS": {
-    "ko": "01 • CHD 정형의학"
+    "ko": "01 • CHD 정형의학",
+    "ja": "01 • CHD 整形外科"
   },
   "02 • CLINICAL EDITION": {
-    "ko": "02 • 클리니컬 에디션"
+    "ko": "02 • 클리니컬 에디션",
+    "ja": "02 • クリニカル・エディション"
   },
   "03 • BOTANICAL EDITION": {
-    "ko": "03 • 보태니컬 에디션"
+    "ko": "03 • 보태니컬 에디션",
+    "ja": "03 • ボタニカル・エディション"
   },
   "Multi-Modal Clinical Efficacy (MMCE) Index": {
-    "ko": "멀티모달 임상 유효성(MMCE) 지수"
+    "ko": "멀티모달 임상 유효성(MMCE) 지수",
+    "ja": "マルチモーダル臨床有効性（MMCE）指数"
   },
   "SISTAR MedIX Petclinic Mandate": {
-    "ko": "SISTAR MedIX 펫클리닉 맨데이트"
+    "ko": "SISTAR MedIX 펫클리닉 맨데이트",
+    "ja": "SISTAR MedIX ペットクリニック・マンデート"
   },
   "CONVENTIONAL REEF HUSBANDRY": {
-    "ko": "기존 리프 사육 관리 체계"
+    "ko": "기존 리프 사육 관리 체계",
+    "ja": "従来型サンゴ飼育管理手法"
   },
   "SIS MARINE MICRO-ENCAPSULATION": {
-    "ko": "SIS MARINE 마이크로 캡슐화 기술"
+    "ko": "SIS MARINE 마이크로 캡슐화 기술",
+    "ja": "SIS MARINE マイクロカプセル化技術"
   },
   "Aragonite Calcification Saturation Equation": {
-    "ko": "아라고나이트 석회화 포화도 방정식"
+    "ko": "아라고나이트 석회화 포화도 방정식",
+    "ja": "アラゴナイト結晶石灰化飽和度方程式"
   },
   "SIS Marine Commitment": {
-    "ko": "SIS Marine 전략적 공약"
+    "ko": "SIS Marine 전략적 공약",
+    "ja": "SIS Marine コミットメント"
   },
   "Aquasis Micro-Lab": {
     "ko": "Aquasis 마이크로 랩"
@@ -100027,1783 +101676,2373 @@ window.SC_TRANSLATIONS = {
     "ko": "Aquasis 퍼블릭 메가 시스템"
   },
   "02 • RAS ENGINEERING": {
-    "ko": "02 • RAS 엔지니어링"
+    "ko": "02 • RAS 엔지니어링",
+    "ja": "02 • RASエンジニアリング"
   },
   "03 • BIO-CONDITIONERS": {
-    "ko": "03 • 바이오 컨디셔너"
+    "ko": "03 • 바이오 컨디셔너",
+    "ja": "03 • バイオコンディショナー"
   },
   "Volumetric Ammonia Removal Rate (VARR) Equation": {
-    "ko": "체적 암모니아 제거율(VARR) 방정식"
+    "ko": "체적 암모니아 제거율(VARR) 방정식",
+    "ja": "容積アンモニア除去率（VARR）方程式"
   },
   "Aquasis Cluster Vision": {
-    "ko": "Aquasis 클러스터 비전"
+    "ko": "Aquasis 클러스터 비전",
+    "ja": "Aquasis クラスター構想"
   },
   "TRADITIONAL HERBAL COMMERCE": {
-    "ko": "전통 천연물 생약 통상"
+    "ko": "전통 천연물 생약 통상",
+    "ja": "従来の生薬・ハーブ商取引"
   },
   "SISAYURVEDIC HPLC PROTOCOL": {
-    "ko": "SISAYURVEDIC HPLC 프로토콜"
+    "ko": "SISAYURVEDIC HPLC 프로토콜",
+    "ja": "SISAYURVEDIC HPLCプロトコル"
   },
   "Cortisol Dynamic Decay & Withanolide Saturation": {
-    "ko": "코르티솔 동적 감쇠 및 위다놀라이드 포화도"
+    "ko": "코르티솔 동적 감쇠 및 위다놀라이드 포화도",
+    "ja": "コルチゾール動態減衰およびウィザノリド飽和"
   },
   "SisAyurvedic Supreme Creed": {
-    "ko": "SisAyurvedic 최고 강령"
+    "ko": "SisAyurvedic 최고 강령",
+    "ja": "SisAyurvedic 至高信条"
   },
   "Where: • V_deploy = Production deployment velocity (number of validated, error-free AI pipelines deployed per 30-day block) • K_retention = Long-term algorithmic retention coefficient measured via unassisted live debugging tests (0.0 to 1.0) • T_latency = Time lag in hours from problem definition to operational prototype deployment (target < 24h) • ε = Smoothing constant preventing division by zero (ε = 0.05) • ROI_sprint = Net financial or operational efficiency gain generated by the student sprint for the host business unit": {
-    "ko": "매개변수 정의: • V_deploy = 프로덕션 배포 속도 (30일 단위 주기당 배포된 검증 완료 및 무결점 AI 파이프라인 수) • K_retention = 비보조 라이브 디버깅 평가를 통해 산출된 장기 알고리즘 보유 계수 (0.0 ~ 1.0) • T_latency = 과제 정의부터 운영 프로토타입 배포까지의 지연 시간 (단위: 시간, 목표치 < 24시간) • ε = 분모 0 오류를 방지하기 위한 평활화 상수 (ε = 0.05) • ROI_sprint = 학생 스프린트가 대상 사업 부문에 창출한 순 재무적 또는 운영 효율성 개선 가치"
+    "ko": "매개변수 정의: • V_deploy = 프로덕션 배포 속도 (30일 단위 주기당 배포된 검증 완료 및 무결점 AI 파이프라인 수) • K_retention = 비보조 라이브 디버깅 평가를 통해 산출된 장기 알고리즘 보유 계수 (0.0 ~ 1.0) • T_latency = 과제 정의부터 운영 프로토타입 배포까지의 지연 시간 (단위: 시간, 목표치 < 24시간) • ε = 분모 0 오류를 방지하기 위한 평활화 상수 (ε = 0.05) • ROI_sprint = 학생 스프린트가 대상 사업 부문에 창출한 순 재무적 또는 운영 효율성 개선 가치",
+    "ja": "定義: • V_deploy = 本番デプロイ速度（30日間あたりにデプロイされた検証済み・エラーフリーのAIパイプライン数） • K_retention = 外部支援なしのライブデバッグ検証により測定される長期的アルゴリズム保持係数（0.0〜1.0） • T_latency = 課題定義から運用プロトタイプ配備までの遅延時間（目標値 < 24時間） • ε = ゼロ除算を防止する平滑化定数（ε = 0.05） • ROI_sprint = 学生スプリントによってホスト事業部門にもたらされた純財務的または業務効率的ゲイン"
   },
   "Spark (6-8)": {
-    "ko": "Spark (6-8세)"
+    "ko": "Spark (6-8세)",
+    "ja": "Spark（6〜8歳）"
   },
   "Builder (9-11)": {
-    "ko": "Builder (9-11세)"
+    "ko": "Builder (9-11세)",
+    "ja": "Builder（9〜11歳）"
   },
   "Pilot (12-14)": {
-    "ko": "Pilot (12-14세)"
+    "ko": "Pilot (12-14세)",
+    "ja": "Pilot（12〜14歳）"
   },
   "Pioneer (15-16)": {
-    "ko": "Pioneer (15-16세)"
+    "ko": "Pioneer (15-16세)",
+    "ja": "パイオニア（15-16）"
   },
   "Where: • S_success = Task completion accuracy score on the current algorithmic module (0.0 to 1.0) • η_autonomy = Autonomy ratio (proportion of problem solved without triggering hint prompts) • T_dwell = Observed time spent executing the task (seconds) • T_norm = Age-calibrated baseline benchmark time for the given logic challenge (seconds) • C_creative = Creative divergence index (measuring novel prompt variations and structural solutions beyond standard examples) • Optimal Flow Boundary: 0.85 ≤ CAC_t ≤ 1.25. (If CAC_t > 1.25, advance difficulty tier; if < 0.85, trigger scaffold).": {
-    "ko": "매개변수 정의: • S_success = 현재 알고리즘 모듈의 과제 수행 정확도 지표 (0.0 ~ 1.0) • η_autonomy = 자율 수행 비율 (힌트 프롬프트 트리거링 없이 자체 해결한 문제 비율) • T_dwell = 과제 수행에 소요된 실측 시간 (단위: 초) • T_norm = 주어진 논리 챌린지에 대해 연령별로 보정된 기준 벤치마크 시간 (단위: 초) • C_creative = 창의적 발산 지수 (기본 예제를 탈피한 독창적 프롬프트 변형 및 구조적 아키텍처 역량 측정) • 최적 몰입 경계(Optimal Flow Boundary): 0.85 ≤ CAC_t ≤ 1.25 (CAC_t > 1.25 시 상위 난이도 티어로 진급, CAC_t < 0.85 시 스캐폴딩 체계 트리거)"
+    "ko": "매개변수 정의: • S_success = 현재 알고리즘 모듈의 과제 수행 정확도 지표 (0.0 ~ 1.0) • η_autonomy = 자율 수행 비율 (힌트 프롬프트 트리거링 없이 자체 해결한 문제 비율) • T_dwell = 과제 수행에 소요된 실측 시간 (단위: 초) • T_norm = 주어진 논리 챌린지에 대해 연령별로 보정된 기준 벤치마크 시간 (단위: 초) • C_creative = 창의적 발산 지수 (기본 예제를 탈피한 독창적 프롬프트 변형 및 구조적 아키텍처 역량 측정) • 최적 몰입 경계(Optimal Flow Boundary): 0.85 ≤ CAC_t ≤ 1.25 (CAC_t > 1.25 시 상위 난이도 티어로 진급, CAC_t < 0.85 시 스캐폴딩 체계 트리거)",
+    "ja": "［定義］• S_success = 現行アルゴリズムモジュールにおけるタスク完了精度スコア（0.0～1.0） • η_autonomy = 自律性比率（ヒントプロンプトを発動せずに解決した課題の割合） • T_dwell = タスク実行の観測所要時間（秒） • T_norm = 当該論理課題における年齢補正済み基準ベンチマーク時間（秒） • C_creative = 創造的発散指数（標準的解法を超えた新規プロンプト派生および構造的ソリューションの測定値） • 最適フロー境界：0.85 ≤ CAC_t ≤ 1.25（CAC_t > 1.25の場合は難易度ティアを昇格、< 0.85の場合はスキャフォールド支援を起動）。"
   },
   "SISTAR Edu Education": {
     "ko": "SISTAR Edu 교육"
   },
   "Architecting the Cognitive Infrastructure of the *SC Galaxy": {
-    "ko": "*SC Galaxy의 인지 인프라 아키텍처 구축"
+    "ko": "*SC Galaxy의 인지 인프라 아키텍처 구축",
+    "ja": "*SC Galaxyにおける認知的インフラストラクチャの設計・構築"
   },
   "Dual-Pillar Portfolio Synergy & Lifelong Trajectory": {
-    "ko": "양대 축 포트폴리오 시너지 및 전생애적 궤적"
+    "ko": "양대 축 포트폴리오 시너지 및 전생애적 궤적",
+    "ja": "二大支柱ポートフォリオのシナジーと生涯軌道（ライフロング・トラジェクトリー）"
   },
   "The Global Pedagogical Yield ($GPY$) Equation": {
-    "ko": "글로벌 교육 수익률($GPY$) 방정식"
+    "ko": "글로벌 교육 수익률($GPY$) 방정식",
+    "ja": "グローバル教育収益性（$GPY$）方程式"
   },
   "Decentralized 8-Base Global Campus Architecture": {
-    "ko": "탈중앙화 8대 거점 글로벌 캠퍼스 아키텍처"
+    "ko": "탈중앙화 8대 거점 글로벌 캠퍼스 아키텍처",
+    "ja": "分散型8拠点グローバルキャンパス・アーキテクチャ"
   },
   "Subsidiary Architecture Comparison Matrix": {
-    "ko": "자회사 아키텍처 비교 매트릭스"
+    "ko": "자회사 아키텍처 비교 매트릭스",
+    "ja": "子会社アーキテクチャ比較マトリクス"
   },
   "L2 Hub Operational Benchmarks & Capacity Ledger": {
-    "ko": "L2 허브 운영 벤치마크 및 역량 원장"
+    "ko": "L2 허브 운영 벤치마크 및 역량 원장",
+    "ja": "L2ハブ運用ベンチマークおよびキャパシティ台帳"
   },
   "Integration Within the Biz Galaxy Constellation": {
-    "ko": "Biz Galaxy 성좌 체계 내 통합"
+    "ko": "Biz Galaxy 성좌 체계 내 통합",
+    "ja": "Biz Galaxyコンステレーションにおける戦略的統合"
   },
   "Sub-Brand 01: Edu Institute Knowledge To Flex (Adult / Professional)": {
-    "ko": "서브 브랜드 01: Edu Institute Knowledge To Flex (성인 / 전문직)"
+    "ko": "서브 브랜드 01: Edu Institute Knowledge To Flex (성인 / 전문직)",
+    "ja": "サブブランド01：Edu Institute Knowledge To Flex（成人・プロフェッショナル向け）"
   },
   "Sub-Brand 02: FlexKids AI (Youth / Foundation)": {
-    "ko": "서브 브랜드 02: FlexKids AI (유소년 / 기초)"
+    "ko": "서브 브랜드 02: FlexKids AI (유소년 / 기초)",
+    "ja": "サブブランド02：FlexKids AI（ユース・基礎教育）"
   },
   "The Inter-Generational Bridge": {
-    "ko": "세대 간 연계 브리지"
+    "ko": "세대 간 연계 브리지",
+    "ja": "世代横断型ブリッジ"
   },
   "Within the Signal Star Universe (*SC), human talent is not treated as a consumable resource to be recruited from legacy institutions; it is systematically cultivated, amplified, and sovereignly equipped through our dedicated education command vertical: SISTAR Edu Education. As the L2 command hub, this division orchestrates the macro-pedagogical strategy, global infrastructure capital, and technological pipelines that empower learners across the full human lifespan.": {
-    "ko": "Signal Star Universe(*SC) 내에서 인적 자본은 기존 레거시 교육 기관으로부터 단순 채용하는 소모성 자원으로 취급되지 않습니다. 당사의 전담 교육 커맨드 버티컬인 SISTAR Edu Education을 통해 체계적으로 육성, 증폭되며 주권적으로 무장됩니다. L2 커맨드 허브로서 본 부서는 전생애에 걸쳐 학습자의 역량을 극대화하는 거시적 교수 전략, 글로벌 인프라 자본, 그리고 첨단 기술 파이프라인을 총괄 지휘합니다."
+    "ko": "Signal Star Universe(*SC) 내에서 인적 자본은 기존 레거시 교육 기관으로부터 단순 채용하는 소모성 자원으로 취급되지 않습니다. 당사의 전담 교육 커맨드 버티컬인 SISTAR Edu Education을 통해 체계적으로 육성, 증폭되며 주권적으로 무장됩니다. L2 커맨드 허브로서 본 부서는 전생애에 걸쳐 학습자의 역량을 극대화하는 거시적 교수 전략, 글로벌 인프라 자본, 그리고 첨단 기술 파이프라인을 총괄 지휘합니다.",
+    "ja": "Signal Star Universe（*SC）において、人的資本は既存の教育機関から調達される消耗資源ではなく、当社の専任教育統括バーティカルであるSISTAR Edu Educationを通じて、体系的に育成・増幅され、主権的ケイパビリティとして実装されます。L2コマンドハブとして、当部門はマクロ教育戦略、グローバルインフラ資本、および技術パイプラインを統合指揮し、人間の生涯全般にわたる学習者へエンパワーメントをもたらします。"
   },
   "By uniting two specialized operating brands—Edu Institute Knowledge To Flex (executive quantum business academy and applied AI engineering) and FlexKids AI (neuro-adaptive cognitive acceleration for youth aged 6-16)—SISTAR Edu creates an unbroken continuum of intellectual and technological empowerment. Students enter as curious young thinkers and progress into formidable venture architects capable of orchestrating multi-agent systems and managing cross-border commercial operations.": {
-    "ko": "두 개의 특화 운영 브랜드인 Edu Institute Knowledge To Flex(임원급 양자 비즈니스 아카데미 및 응용 AI 엔지니어링)와 FlexKids AI(6~16세 유소년을 위한 신경적응형 인지 가속)를 결합함으로써, SISTAR Edu는 지적·기술적 역량 강화의 단절 없는 연속체를 구축합니다. 학생들은 지적 호기심을 지닌 어린 사유자로 입문하여, 다중 에이전트 시스템을 조율하고 국경 간 상거래 운영을 총괄할 수 있는 독보적인 벤처 아키텍트로 성장합니다."
+    "ko": "두 개의 특화 운영 브랜드인 Edu Institute Knowledge To Flex(임원급 양자 비즈니스 아카데미 및 응용 AI 엔지니어링)와 FlexKids AI(6~16세 유소년을 위한 신경적응형 인지 가속)를 결합함으로써, SISTAR Edu는 지적·기술적 역량 강화의 단절 없는 연속체를 구축합니다. 학생들은 지적 호기심을 지닌 어린 사유자로 입문하여, 다중 에이전트 시스템을 조율하고 국경 간 상거래 운영을 총괄할 수 있는 독보적인 벤처 아키텍트로 성장합니다.",
+    "ja": "2つの専門運用ブランド――Edu Institute Knowledge To Flex（エグゼクティブ向け量子ビジネスアカデミーおよび応用AIエンジニアリング）とFlexKids AI（6〜16歳を対象とした神経適応型認知加速教育）――を統合することで、SISTAR Eduは知性および技術的自立の途切れない連続体を創出します。受講生は知的好奇心に満ちた若き思考者として参画し、マルチエージェントシステムのオーケストレーションやクロスボーダー商取引の運用を統括可能な、卓越したベンチャーアーキテクトへと進化を遂げます。"
   },
   "The two sub-brands within SISTAR Edu operate as a tightly synchronized pedagogical ecosystem rather than disconnected offerings:": {
-    "ko": "SISTAR Edu 산하의 두 서브 브랜드는 단편적인 교육 과정의 나열이 아닌, 정밀하게 동기화된 교수학적 생태계로 기능합니다."
+    "ko": "SISTAR Edu 산하의 두 서브 브랜드는 단편적인 교육 과정의 나열이 아닌, 정밀하게 동기화된 교수학적 생태계로 기능합니다.",
+    "ja": "SISTAR Edu傘下の2つのサブブランドは、個別独立したサービスではなく、極めて緊密に同期された教育エコシステムとして機能します。"
   },
   "Targeted at founders, technology leads, supply chain operators, and career changers. It bridges abstract corporate strategy and hands-on software engineering. Students work directly in live codebase repositories, build custom MCP tools, and deploy production workflows that streamline real *SC commercial operations.": {
-    "ko": "창업자, 기술 리더, 공급망 운영자, 커리어 전환자를 대상으로 하며, 추상적인 기업 전략과 실전 소프트웨어 엔지니어링 간의 간극을 해소합니다. 수강생들은 실제 라이브 코드베이스 레포지토리에서 직접 작업하고, 맞춤형 MCP 도구를 구축하며, 실제 *SC 상업 운영을 간소화하는 프로덕션 워크플로우를 배포합니다."
+    "ko": "창업자, 기술 리더, 공급망 운영자, 커리어 전환자를 대상으로 하며, 추상적인 기업 전략과 실전 소프트웨어 엔지니어링 간의 간극을 해소합니다. 수강생들은 실제 라이브 코드베이스 레포지토리에서 직접 작업하고, 맞춤형 MCP 도구를 구축하며, 실제 *SC 상업 운영을 간소화하는 프로덕션 워크플로우를 배포합니다.",
+    "ja": "創業者、技術責任者、サプライチェーン統括者、およびキャリア転換者を対象としています。抽象的な企業戦略と実践的なソフトウェアエンジニアリングを架橋します。受講生は本番環境のコードベースリポジトリに直接コミットし、カスタムMCPツールを構築、*SCの実際の商取引運用を合理化・高度化する本番ワークフローを展開します。"
   },
   "Tailored for children aged 6 to 16, nurturing computational logic, algorithmic ethics, and creative problem solving. Utilizing child-safe sandboxes and neuro-adaptive telemetry, it ensures the next generation enters adulthood with profound, fear-free mastery over generative AI tools.": {
-    "ko": "6세부터 16세까지의 유소년에 맞춰 설계되어 컴퓨팅 논리, 알고리즘 윤리, 창의적 문제 해결 역량을 육성합니다. 아동 친화적 보안 샌드박스와 신경적응형 원격측정(telemetry) 기술을 활용하여, 차세대가 생성형 AI 도구에 대한 두려움 없이 심도 있는 숙달을 이룬 상태로 성인기에 진입하도록 지원합니다."
+    "ko": "6세부터 16세까지의 유소년에 맞춰 설계되어 컴퓨팅 논리, 알고리즘 윤리, 창의적 문제 해결 역량을 육성합니다. 아동 친화적 보안 샌드박스와 신경적응형 원격측정(telemetry) 기술을 활용하여, 차세대가 생성형 AI 도구에 대한 두려움 없이 심도 있는 숙달을 이룬 상태로 성인기에 진입하도록 지원합니다.",
+    "ja": "6歳から16歳の子どもに最適化され、計算論的論理（コンピュテーショナル・ロジック）、アルゴリズム倫理、および創造的問題解決能力を涵養します。児童保護基準に準拠したサンドボックス環境と神経適応型テレメトリを駆使し、次世代が生成AIツールに対する高度かつ恐怖心のない完全な習熟度を備えて成人期へ移行することを保証します。"
   },
   "Pioneer students graduating from FlexKids AI advance directly into junior apprenticeship modules at Knowledge To Flex, receiving advanced standing, equity incentives, and mentorship from experienced corporate fellows.": {
-    "ko": "FlexKids AI를 수료한 선도 학생들은 Knowledge To Flex의 주니어 도제(apprenticeship) 모듈로 직행하여 학점 인정, 지분 인센티브, 그리고 숙련된 기업 펠로우의 멘토링을 부여받습니다."
+    "ko": "FlexKids AI를 수료한 선도 학생들은 Knowledge To Flex의 주니어 도제(apprenticeship) 모듈로 직행하여 학점 인정, 지분 인센티브, 그리고 숙련된 기업 펠로우의 멘토링을 부여받습니다.",
+    "ja": "FlexKids AIを修了した先駆的受講生は、Knowledge To Flexのジュニア・アプレンティスシップ・モジュールへ直結して進学し、飛び級資格、エクイティ・インセンティブ、および実務経験豊富なコーポレート・フェローによるメンターシップが付与されます。"
   },
   "To evaluate institutional return on educational infrastructure investments across multiple jurisdictions, the L2 command hub tracks the Global Pedagogical Yield ($GPY$):": {
-    "ko": "다중 사법 관할권에 걸친 교육 인프라 투자의 기관별 수익률을 정량 평가하기 위해, L2 커맨드 허브는 글로벌 교육 수익률($GPY$)을 체계적으로 추적합니다."
+    "ko": "다중 사법 관할권에 걸친 교육 인프라 투자의 기관별 수익률을 정량 평가하기 위해, L2 커맨드 허브는 글로벌 교육 수익률($GPY$)을 체계적으로 추적합니다.",
+    "ja": "複数管轄地域にまたがる教育インフラ投資に対する機関投資家基準のリターンを評価するため、L2コマンドハブはグローバル教育利回り（$GPY$）をトラッキングしています。"
   },
   "This equation ensures that education is treated not as a charitable cost center, but as an extraordinarily high-yielding capital investment in durable organizational capability.": {
-    "ko": "본 방정식은 교육이 시혜적 성격의 비용 센터가 아니라, 지속 가능한 조직 역량을 구축하는 극도로 높은 수익률의 자본 투자로 취급되도록 규정합니다."
+    "ko": "본 방정식은 교육이 시혜적 성격의 비용 센터가 아니라, 지속 가능한 조직 역량을 구축하는 극도로 높은 수익률의 자본 투자로 취급되도록 규정합니다.",
+    "ja": "この方程式は、教育を慈善的なコストセンターとしてではなく、持続的・強靭な組織ケイパビリティに対する極めて高い利回りをもたらす資本投資として位置づけることを担保します。"
   },
   "SISTAR Edu operates physical and digital learning sanctuaries anchored to *SC's primary international business coordinates:": {
-    "ko": "SISTAR Edu는 *SC의 핵심 국제 비즈니스 좌표에 결속된 물리적 및 디지털 학습 생크추어리(Sanctuary)를 운영합니다."
+    "ko": "SISTAR Edu는 *SC의 핵심 국제 비즈니스 좌표에 결속된 물리적 및 디지털 학습 생크추어리(Sanctuary)를 운영합니다.",
+    "ja": "SISTAR Eduは、*SCの主要な国際ビジネス拠点に強固に連動した、物理的およびデジタルの学習サンクチュアリを展開しています。"
   },
   "A structured comparison highlighting how each operating sub-vertical within SISTAR Edu fulfills distinct developmental and strategic objectives:": {
-    "ko": "SISTAR Edu 산하 각 운영 서브 버티컬이 어떻게 차별화된 개발 및 전략적 목표를 달성하는지 명시하는 구조화된 비교 분석:"
+    "ko": "SISTAR Edu 산하 각 운영 서브 버티컬이 어떻게 차별화된 개발 및 전략적 목표를 달성하는지 명시하는 구조화된 비교 분석:",
+    "ja": "SISTAR Edu傘下の各事業サブバーティカルが、いかにして差別化された能力開発および戦略目標を達成しているかを明示する構造的比較表："
   },
   "Operating metrics across our physical campuses and cloud learning environments are recorded in our standardized performance registry:": {
-    "ko": "물리적 캠퍼스 및 클라우드 학습 환경 전반의 운영 지표는 표준화된 성과 레지스트리에 기록됩니다:"
+    "ko": "물리적 캠퍼스 및 클라우드 학습 환경 전반의 운영 지표는 표준화된 성과 레지스트리에 기록됩니다:",
+    "ja": "物理キャンパスおよびクラウド学習環境全体にわたる運用メトリクスは、標準化されたパフォーマンス台帳に記録されています。"
   },
   "SISTAR Edu Education serves as the intellectual heart of *SC's 10-vertical commercial galaxy. By supplying technically adept leaders, tested open-source tools, and innovative research to sister divisions, the education vertical accelerates every other industry sector:": {
-    "ko": "SISTAR Edu Education은 *SC의 10개 버티컬 상업 은하계를 이끄는 지적 중추 역할을 수행합니다. 기술적 역량을 갖춘 리더, 검증된 오픈소스 도구, 혁신적 연구 성과를 자매 사업 부문에 공급함으로써, 교육 버티컬은 다른 모든 산업 부문의 성장을 가속화합니다:"
+    "ko": "SISTAR Edu Education은 *SC의 10개 버티컬 상업 은하계를 이끄는 지적 중추 역할을 수행합니다. 기술적 역량을 갖춘 리더, 검증된 오픈소스 도구, 혁신적 연구 성과를 자매 사업 부문에 공급함으로써, 교육 버티컬은 다른 모든 산업 부문의 성장을 가속화합니다:",
+    "ja": "SISTAR Edu Educationは、*SCが統括する10の事業バーティカルからなる商業銀河（コマーシャル・ギャラクシー）の知的中核として機能します。高度な技術的専門性を備えたリーダーシップ、実証済みのオープンソースツール、および先駆的な研究成果をグループ傘下の各部門へ供給することにより、本教育バーティカルはあらゆる産業セクターの飛躍的成長を加速させます。"
   },
   "Through this deeply interconnected architecture, SISTAR Edu Education proves that the most valuable asset in any commercial universe is the cultivated intelligence of its people.": {
-    "ko": "이처럼 긴밀하게 상호 연결된 아키텍처를 통해, SISTAR Edu Education은 모든 상업적 생태계에서 가장 가치 있는 자산이 고도화된 인적 지능임을 입증합니다."
+    "ko": "이처럼 긴밀하게 상호 연결된 아키텍처를 통해, SISTAR Edu Education은 모든 상업적 생태계에서 가장 가치 있는 자산이 고도화된 인적 지능임을 입증합니다.",
+    "ja": "この極めて高度に相互接続されたアーキテクチャを通じて、SISTAR Edu Educationは、いかなる商業ユニバースにおいても最大の資産とは、体系的に研鑽された人類の知性（インテリジェンス）に他ならないことを実証します。"
   },
   "Korea Hub (SCK - Pangyo & Seoul): Serves as the primary R&D curriculum engine, hosting high-performance computing clusters and advanced generative AI testing laboratories.": {
-    "ko": "한국 허브 (SCK - 판교 및 서울): 고성능 컴퓨팅 클러스터와 첨단 생성형 AI 테스트 랩을 호스팅하는 핵심 R&D 커리큘럼 엔진 역할을 수행합니다."
+    "ko": "한국 허브 (SCK - 판교 및 서울): 고성능 컴퓨팅 클러스터와 첨단 생성형 AI 테스트 랩을 호스팅하는 핵심 R&D 커리큘럼 엔진 역할을 수행합니다.",
+    "ja": "韓国ハブ（SCK - 板橋＆ソウル）：中核的研究開発（R&D）カリキュラムエンジンとして機能し、ハイパフォーマンス・コンピューティング（HPC）クラスタおよび最先端の生成AI検証ラボを統括。"
   },
   "Indonesia Hub (SCI - Jakarta & BSD): Specializes in mass-scale youth AI literacy deployment, localized Bahasa Indonesia learning models, and micro-entrepreneurship sprints.": {
-    "ko": "인도네시아 허브 (SCI - 자카르타 및 BSD): 대규모 청소년 AI 리터러시 배포, 현지화된 바하사 인도네시아어 학습 모델 및 마이크로 창업 스프린트에 특화되어 있습니다."
+    "ko": "인도네시아 허브 (SCI - 자카르타 및 BSD): 대규모 청소년 AI 리터러시 배포, 현지화된 바하사 인도네시아어 학습 모델 및 마이크로 창업 스프린트에 특화되어 있습니다.",
+    "ja": "インドネシアハブ（SCI - ジャカルタ＆BSD）：次世代層に向けた大規模なAIリテラシー展開、インドネシア語（Bahasa Indonesia）特化型学習モデル、およびマイクロ・アントレプレナーシップ・スプリントに特化。"
   },
   "Singapore Hub (SCS - Downtown): Focuses on cross-border legal-tech, fintech orchestration, and executive leadership cohorts for multinational founders.": {
-    "ko": "싱가포르 허브 (SCS - 다운타운): 크로스보더 리걸테크, 핀테크 오케스트레이션 및 다국적 기업 창업자를 위한 최고경영자 리더십 코호트에 주력합니다."
+    "ko": "싱가포르 허브 (SCS - 다운타운): 크로스보더 리걸테크, 핀테크 오케스트레이션 및 다국적 기업 창업자를 위한 최고경영자 리더십 코호트에 주력합니다.",
+    "ja": "シンガポールハブ（SCS - ダウンタウン）：クロスボーダー・リーガルテック、フィンテック・オーケストレーション、および多国籍創業者向けエグゼクティブ・リーダーシップ・コホートを主導。"
   },
   "North America & Global Hubs (SCU, SCV, SCIND, SCC, SCJ): Provide 24-hour asynchronous tutoring rotation, cross-cultural project exchanges, and regional tariff compliance training.": {
-    "ko": "북미 및 글로벌 허브 (SCU, SCV, SCIND, SCC, SCJ): 24시간 비동기식 튜터링 로테이션, 다문화 프로젝트 교류 및 지역별 관세 컴플라이언스 교육을 제공합니다."
+    "ko": "북미 및 글로벌 허브 (SCU, SCV, SCIND, SCC, SCJ): 24시간 비동기식 튜터링 로테이션, 다문화 프로젝트 교류 및 지역별 관세 컴플라이언스 교육을 제공합니다.",
+    "ja": "北米＆グローバルハブ（SCU、SCV、SCIND、SCC、SCJ）：24時間体制の非同期チュータリング・ローテーション、異文化間プロジェクト交流、および各地域の関税・規制コンプライアンス研修を提供。"
   },
   "Clinical & Healthcare Verticals (MedIX, Dx, SisPharm): Students assist in auditing clinical diagnostic pipelines, structuring laboratory data lakes, and training veterinarian AI copilots.": {
-    "ko": "임상 및 헬스케어 버티컬 (MedIX, Dx, SisPharm): 수강생들은 임상 진단 파이프라인 감사, 랩 데이터 레이크 구축 및 수의학 AI 코파일럿 훈련을 지원합니다."
+    "ko": "임상 및 헬스케어 버티컬 (MedIX, Dx, SisPharm): 수강생들은 임상 진단 파이프라인 감사, 랩 데이터 레이크 구축 및 수의학 AI 코파일럿 훈련을 지원합니다.",
+    "ja": "臨床＆ヘルスケア・バーティカル（MedIX、Dx、SisPharm）：受講生は臨床診断パイプラインの監査、ラボデータレイクの構造化、および獣医療AIコパイロットの学習・チューニングを支援。"
   },
   "Consumer & Pet Nutrition (SISPet, Mind Company): Cohorts engineer automated customer response engines, multi-language nutritional recommendation agents, and micro-sachet supply forecasting tools.": {
-    "ko": "컨슈머 및 펫 영양 (SISPet, Mind Company): 코호트는 자동화된 고객 응대 엔진, 다국어 영양 추천 에이전트 및 마이크로 사셰 공급 예측 도구를 엔지니어링합니다."
+    "ko": "컨슈머 및 펫 영양 (SISPet, Mind Company): 코호트는 자동화된 고객 응대 엔진, 다국어 영양 추천 에이전트 및 마이크로 사셰 공급 예측 도구를 엔지니어링합니다.",
+    "ja": "コンシューマー＆ペット栄養バーティカル（SISPet、Mind Company）：コホートが自動カスタマーレスポンスエンジン、多言語栄養リコメンデーションエージェント、およびマイクロ分包（サシェ）供給予測ツールの設計・開発を推進。"
   },
   "Beauty & Textiles (SISMii, Sisloa): Learners build INCI allergen scanning tools and automated digital pattern drafting algorithms for on-demand sustainable manufacturing.": {
-    "ko": "뷰티 및 섬유 (SISMii, Sisloa): 학습자들은 온디맨드 친환경 제조를 위한 INCI 알레르기 유발 물질 스캐닝 도구와 자동화된 디지털 패턴 드래프팅 알고리즘을 구축합니다."
+    "ko": "뷰티 및 섬유 (SISMii, Sisloa): 학습자들은 온디맨드 친환경 제조를 위한 INCI 알레르기 유발 물질 스캐닝 도구와 자동화된 디지털 패턴 드래프팅 알고리즘을 구축합니다.",
+    "ja": "ビューティ＆テキスタイル（SISMii、Sisloa）：受講生はINCIアレルゲンスキャンツールや、オンデマンドな持続可能型製造のための自動デジタル型紙製図（パターン・ドラフティング）アルゴリズムを構築。"
   },
   "Target Demographic": {
-    "ko": "타깃 인구 집단"
+    "ko": "타깃 인구 집단",
+    "ja": "対象デモグラフィック"
   },
   "Adult Professionals, Founders, Engineers": {
-    "ko": "성인 전문가, 창업자, 엔지니어"
+    "ko": "성인 전문가, 창업자, 엔지니어",
+    "ja": "社会人プロフェッショナル、創業者、エンジニア"
   },
   "Youth Learners (Ages 6 to 16)": {
-    "ko": "청소년 학습자 (6세~16세)"
+    "ko": "청소년 학습자 (6세~16세)",
+    "ja": "青少年学習者（6歳〜16歳）"
   },
   "Continuous Lifelong Trajectory": {
-    "ko": "지속적 평생 궤적"
+    "ko": "지속적 평생 궤적",
+    "ja": "継続的生涯学習トラジェクトリー"
   },
   "Primary Learning Objective": {
-    "ko": "핵심 학습 목표"
+    "ko": "핵심 학습 목표",
+    "ja": "主要学習目標"
   },
   "Operational corporate flex & AI deployment": {
-    "ko": "기업 운영 유연성 및 AI 배포"
+    "ko": "기업 운영 유연성 및 AI 배포",
+    "ja": "運用の組織的アジリティ獲得とエンタープライズAI実装"
   },
   "Cognitive foundation & prompt thinking": {
-    "ko": "인지적 기반 및 프롬프트 씽킹"
+    "ko": "인지적 기반 및 프롬프트 씽킹",
+    "ja": "認知基盤の確立とプロンプト思考の体得"
   },
   "Elimination of tech intimidation": {
-    "ko": "기술 진입 장벽 및 위축감 해소"
+    "ko": "기술 진입 장벽 및 위축감 해소",
+    "ja": "テクノロジーに対する心理的障壁（Tech Intimidation）の完全排除"
   },
   "Live enterprise repos, RAG, ERP pipelines": {
-    "ko": "실시간 엔터프라이즈 레포지토리, RAG, ERP 파이프라인"
+    "ko": "실시간 엔터프라이즈 레포지토리, RAG, ERP 파이프라인",
+    "ja": "実稼働エンタープライズ・リポジトリ、RAG、ERPパイプライン"
   },
   "Neuro-adaptive gamified logic sandboxes": {
-    "ko": "신경 적응형 게임화 논리 샌드박스"
+    "ko": "신경 적응형 게임화 논리 샌드박스",
+    "ja": "神経適応型（ニューロ・アダプティブ）ゲーミファイド・ロジック・サンドボックス"
   },
   "Zero-hallucination vector foundation": {
-    "ko": "제로 환각 벡터 파운데이션"
+    "ko": "제로 환각 벡터 파운데이션",
+    "ja": "ゼロ・ハルシネーション（非幻覚）ベクトル基盤"
   },
   "Safety Protocol": {
-    "ko": "안전 프로토콜"
+    "ko": "안전 프로토콜",
+    "ja": "セーフティプロトコル"
   },
   "Corporate data firewall & credential isolation": {
-    "ko": "기업 데이터 방화벽 및 자격 증명 격리"
+    "ko": "기업 데이터 방화벽 및 자격 증명 격리",
+    "ja": "企業データファイアウォールおよび認証情報の完全隔離"
   },
   "Triple-shield child privacy & content filter": {
-    "ko": "3중 보호 아동 프라이버시 및 콘텐츠 필터"
+    "ko": "3중 보호 아동 프라이버시 및 콘텐츠 필터",
+    "ja": "トリプルシールド型児童プライバシー保護およびコンテンツフィルター"
   },
   "Enterprise-grade governance": {
-    "ko": "엔터프라이즈급 거버넌스"
+    "ko": "엔터프라이즈급 거버넌스",
+    "ja": "エンタープライズグレードのガバナンス"
   },
   "Output Contribution": {
-    "ko": "산출 성과 기여도"
+    "ko": "산출 성과 기여도",
+    "ja": "アウトプット貢献度"
   },
   "Immediate commercial cashflow & code": {
-    "ko": "즉각적인 상업적 현금 흐름 및 코드"
+    "ko": "즉각적인 상업적 현금 흐름 및 코드",
+    "ja": "即時的な商用キャッシュフローおよびコード資産"
   },
   "Long-term algorithmic literacy & talent pipeline": {
-    "ko": "장기적 알고리즘 리터러시 및 인재 파이프라인"
+    "ko": "장기적 알고리즘 리터러시 및 인재 파이프라인",
+    "ja": "長期的なアルゴリズムリテラシーおよび人材パイプライン"
   },
   "Sovereign corporate capability": {
-    "ko": "소버린 기업 핵심 역량"
+    "ko": "소버린 기업 핵심 역량",
+    "ja": "主権型コーポレート・ケイパビリティ"
   },
   "Korea Hub (SCK)": {
-    "ko": "한국 허브 (SCK)"
+    "ko": "한국 허브 (SCK)",
+    "ja": "韓国ハブ (SCK)"
   },
   "1,200 Hybrid": {
-    "ko": "1,200 하이브리드"
+    "ko": "1,200 하이브리드",
+    "ja": "1,200 ハイブリッド"
   },
   "8 Active Sprints": {
-    "ko": "8개 활성 스프린트"
+    "ko": "8개 활성 스프린트",
+    "ja": "8 アクティブ・スプリント"
   },
   "14 Junior Labs": {
-    "ko": "14개 주니어 랩"
+    "ko": "14개 주니어 랩",
+    "ja": "14 ジュニアラボ"
   },
   "64x H100 Vector Nodes": {
-    "ko": "64x H100 벡터 노드"
+    "ko": "64x H100 벡터 노드",
+    "ja": "64x H100 ベクトルノード"
   },
   "Indonesia Hub (SCI)": {
-    "ko": "인도네시아 허브 (SCI)"
+    "ko": "인도네시아 허브 (SCI)",
+    "ja": "インドネシアハブ (SCI)"
   },
   "2,500 Hybrid": {
-    "ko": "2,500 하이브리드"
+    "ko": "2,500 하이브리드",
+    "ja": "2,500 ハイブリッド"
   },
   "6 Active Sprints": {
-    "ko": "6개 활성 스프린트"
+    "ko": "6개 활성 스프린트",
+    "ja": "6 アクティブ・スプリント"
   },
   "28 Junior Labs": {
-    "ko": "28개 주니어 랩"
+    "ko": "28개 주니어 랩",
+    "ja": "28 ジュニアラボ"
   },
   "32x H100 Vector Nodes": {
-    "ko": "32x H100 벡터 노드"
+    "ko": "32x H100 벡터 노드",
+    "ja": "32x H100 ベクトルノード"
   },
   "Singapore Hub (SCS)": {
-    "ko": "싱가포르 허브 (SCS)"
+    "ko": "싱가포르 허브 (SCS)",
+    "ja": "シンガポールハブ (SCS)"
   },
   "600 Hybrid": {
-    "ko": "600 하이브리드"
+    "ko": "600 하이브리드",
+    "ja": "600 ハイブリッド"
   },
   "5 Executive Sprints": {
-    "ko": "5개 이그제큐티브 스프린트"
+    "ko": "5개 이그제큐티브 스프린트",
+    "ja": "エグゼクティブ・スプリント 5件"
   },
   "6 Junior Labs": {
-    "ko": "6개 주니어 랩"
+    "ko": "6개 주니어 랩",
+    "ja": "ジュニア・ラボ 6拠点"
   },
   "16x H100 Vector Nodes": {
-    "ko": "16x H100 벡터 노드"
+    "ko": "16x H100 벡터 노드",
+    "ja": "16x H100 ベクトルノード"
   },
   "USA Hub (SCU)": {
-    "ko": "미국 허브 (SCU)"
+    "ko": "미국 허브 (SCU)",
+    "ja": "米国ハブ (SCU)"
   },
   "800 Hybrid": {
-    "ko": "800 하이브리드"
+    "ko": "800 하이브리드",
+    "ja": "800席（ハイブリッド）"
   },
   "8 Junior Labs": {
-    "ko": "8개 주니어 랩"
+    "ko": "8개 주니어 랩",
+    "ja": "ジュニア・ラボ 8拠点"
   },
   "India Hub (SCIND)": {
-    "ko": "인도 허브 (SCIND)"
+    "ko": "인도 허브 (SCIND)",
+    "ja": "インドハブ (SCIND)"
   },
   "1,800 Hybrid": {
-    "ko": "1,800 하이브리드"
+    "ko": "1,800 하이브리드",
+    "ja": "1,800席（ハイブリッド）"
   },
   "Unified L2 Hub Value": {
-    "ko": "통합 L2 허브 가치"
+    "ko": "통합 L2 허브 가치",
+    "ja": "統合L2ハブ評価価値"
   },
   "Global Campus Base": {
-    "ko": "글로벌 캠퍼스 거점"
+    "ko": "글로벌 캠퍼스 거점",
+    "ja": "グローバルキャンパス基盤"
   },
   "Active Capacity (Seats)": {
-    "ko": "실가동 수용력 (좌석 수)"
+    "ko": "실가동 수용력 (좌석 수)",
+    "ja": "稼働キャパシティ（席数）"
   },
   "Knowledge To Flex Cohorts": {
-    "ko": "Knowledge to Flex 코호트"
+    "ko": "Knowledge to Flex 코호트",
+    "ja": "Knowledge To Flex コホート"
   },
   "FlexKids AI Cohorts": {
-    "ko": "FlexKids AI 코호트"
+    "ko": "FlexKids AI 코호트",
+    "ja": "FlexKids AI コホート"
   },
   "GPU Compute Allocation": {
-    "ko": "GPU 컴퓨팅 연산 자원 배분"
+    "ko": "GPU 컴퓨팅 연산 자원 배분",
+    "ja": "GPUコンピュートリソース配分"
   },
   "Student-built software and algorithms actively deployed into live *SC commercial verticals.": {
-    "ko": "학생 주도로 구축된 소프트웨어 및 알고리즘이 실제 라이브 *SC 커머셜 버티컬에 전격 배포·운용됩니다."
+    "ko": "학생 주도로 구축된 소프트웨어 및 알고리즘이 실제 라이브 *SC 커머셜 버티컬에 전격 배포·운용됩니다.",
+    "ja": "受講生が開発したソフトウェアおよびアルゴリズムを、稼働中の*SC商用バーティカルへ能動的に実戦配備。"
   },
   "Vertical Command Mandate": {
-    "ko": "버티컬 지휘 책무 강령"
+    "ko": "버티컬 지휘 책무 강령",
+    "ja": "バーティカル統括指揮命題"
   },
   "L2 Strategic Doctrine: True corporate resilience stems from intellectual sovereignty. We build internal human capability that cannot be made obsolete by algorithmic shifts or economic disruptions.": {
-    "ko": "L2 전략 독트린: 기업의 진정한 회복탄력성은 지적 주권에서 발현됩니다. 당사는 알고리즘 체계의 대전환이나 거시경제적 충격에도 결코 도태되지 않는 내생적 인적 역량을 구축합니다."
+    "ko": "L2 전략 독트린: 기업의 진정한 회복탄력성은 지적 주권에서 발현됩니다. 당사는 알고리즘 체계의 대전환이나 거시경제적 충격에도 결코 도태되지 않는 내생적 인적 역량을 구축합니다.",
+    "ja": "L2戦略ドクトリン：真の企業レジリエンスは知的主権に由来する。我々は、アルゴリズムの変遷や経済的混乱によって決して陳腐化しない、強靭な組織内人的資本基盤を構築する。"
   },
   "Dual-Pillar Strategy": {
-    "ko": "양대 축 전략 (Dual-Pillar Strategy)"
+    "ko": "양대 축 전략 (Dual-Pillar Strategy)",
+    "ja": "デュアルピラー（二本柱）戦略"
   },
   "Global Campus Infrastructure": {
-    "ko": "글로벌 캠퍼스 인프라스트럭처"
+    "ko": "글로벌 캠퍼스 인프라스트럭처",
+    "ja": "グローバルキャンパスインフラストラクチャ"
   },
   "Subsidiary Overview": {
-    "ko": "자회사 개요"
+    "ko": "자회사 개요",
+    "ja": "傘下法人概要"
   },
   "Operational Performance": {
-    "ko": "운영 성과"
+    "ko": "운영 성과",
+    "ja": "オペレーショナルパフォーマンス"
   },
   "Where: • N = Total active campus bases (8 international nodes: SCK, SCI, SCS, SCU, SCV, SCIND, SCC, SCJ) • S_cohort,k = Active student enrollment count in base k • η_convert,k = Practical conversion rate to production deployment or corporate placement (> 92%) • LTV_talent,k = Lifetime commercial and software value generated by cohort graduates for the *SC ecosystem • C_operating,k = Base campus operating expenditure (physical facilities, cloud GPU clusters, mentors) • Ψ_cross,k = Cross-pollination coefficient (alumni actively contributing to multiple *SC commercial verticals)": {
-    "ko": "수식 정의: • N = 총 활성 캠퍼스 거점 수 (8개 글로벌 노드: SCK, SCI, SCS, SCU, SCV, SCIND, SCC, SCJ) • S_cohort,k = 거점 k의 활성 등록 수강생 수 • η_convert,k = 실무 프로덕션 배포 및 기업 취업 실질 전환율 (> 92%) • LTV_talent,k = 코호트 수료생이 *SC 생태계 전반에 창출하는 상업적·소프트웨어적 생애 가치 • C_operating,k = 거점 캠퍼스 운영 지출 (물리적 인프라, 클라우드 GPU 클러스터, 멘토단) • Ψ_cross,k = 교차 시너지 계수 (다각화된 *SC 상업 버티컬에 적극 기여하는 수료생 비중)"
+    "ko": "수식 정의: • N = 총 활성 캠퍼스 거점 수 (8개 글로벌 노드: SCK, SCI, SCS, SCU, SCV, SCIND, SCC, SCJ) • S_cohort,k = 거점 k의 활성 등록 수강생 수 • η_convert,k = 실무 프로덕션 배포 및 기업 취업 실질 전환율 (> 92%) • LTV_talent,k = 코호트 수료생이 *SC 생태계 전반에 창출하는 상업적·소프트웨어적 생애 가치 • C_operating,k = 거점 캠퍼스 운영 지출 (물리적 인프라, 클라우드 GPU 클러스터, 멘토단) • Ψ_cross,k = 교차 시너지 계수 (다각화된 *SC 상업 버티컬에 적극 기여하는 수료생 비중)",
+    "ja": "【定義】 • N = 稼働中の総キャンパス拠点数（8つの国際ノード：SCK、SCI、SCS、SCU、SCV、SCIND、SCC、SCJ） • S_cohort,k = 拠点kにおけるアクティブ在籍受講生数 • η_convert,k = 本番稼働配備または企業配置への実用転換率（> 92%） • LTV_talent,k = コホート修了生が*SCエコシステムにもたらす商業およびソフトウェアの生涯価値 • C_operating,k = 拠点キャンパス運用コスト（物理施設、クラウドGPUクラスター、メンター陣） • Ψ_cross,k = 相互波及係数（複数の*SC商用バーティカルに能動的貢献を果たす修了生の創出価値）"
   },
   "Sis Proteins": {
     "ko": "Sis 단백질"
   },
   "Molecular Weight Profile": {
-    "ko": "분자량 프로파일"
+    "ko": "분자량 프로파일",
+    "ja": "分子量プロファイル"
   },
   "100 - 300 kDa (Polydisperse)": {
-    "ko": "100 - 300 kDa (다분산)"
+    "ko": "100 - 300 kDa (다분산)",
+    "ja": "100 - 300 kDa（多分散）"
   },
   "0.4 kDa (Small synthetic)": {
-    "ko": "0.4 kDa (저분자 합성)"
+    "ko": "0.4 kDa (저분자 합성)",
+    "ja": "0.4 kDa（低分子合成）"
   },
   "6.2 kDa (rh-EGF) / 17.1 kDa (rh-bFGF) Exact": {
-    "ko": "6.2 kDa (rh-EGF) / 17.1 kDa (rh-bFGF) 정밀 분자량"
+    "ko": "6.2 kDa (rh-EGF) / 17.1 kDa (rh-bFGF) 정밀 분자량",
+    "ja": "6.2 kDa（rh-EGF）/ 17.1 kDa（rh-bFGF）精密規定"
   },
   "Receptor Specificity": {
-    "ko": "수용체 특이성"
+    "ko": "수용체 특이성",
+    "ja": "受容体特異性"
   },
   "Zero (Non-specific binding)": {
-    "ko": "전무 (비특이적 결합)"
+    "ko": "전무 (비특이적 결합)",
+    "ja": "皆無（非特異的結合）"
   },
   "Moderate (Copper chaperone)": {
-    "ko": "중등도 (구리 샤페론)"
+    "ko": "중등도 (구리 샤페론)",
+    "ja": "中程度（銅シャペロン）"
   },
   "High (100% human receptor stereospecificity)": {
-    "ko": "고특이성 (인체 수용체 입체특이성 100%)"
+    "ko": "고특이성 (인체 수용체 입체특이성 100%)",
+    "ja": "高（100%ヒト受容体立体特異性）"
   },
   "Delivery Architecture": {
-    "ko": "전달 아키텍처"
+    "ko": "전달 아키텍처",
+    "ja": "送達アーキテクチャ"
   },
   "Unencapsulated aqueous cream": {
-    "ko": "비캡슐화 수성 크림"
+    "ko": "비캡슐화 수성 크림",
+    "ja": "非カプセル化水性クリーム"
   },
   "Simple solution / serum": {
-    "ko": "단순 용액 / 세럼"
+    "ko": "단순 용액 / 세럼",
+    "ja": "単純溶液／セラム製剤"
   },
   "84 nm Elastic Lipid Bilayer Nanocarriers": {
-    "ko": "84 nm 탄성 지질 이중층 나노캐리어"
+    "ko": "84 nm 탄성 지질 이중층 나노캐리어",
+    "ja": "84nm 弾性脂質二重層ナノキャリア"
   },
   "Transdermal Depth": {
-    "ko": "경피 침투 깊이"
+    "ko": "경피 침투 깊이",
+    "ja": "経皮到達深度"
   },
   "Superficial stratum corneum only": {
-    "ko": "각질층 표면 한정"
+    "ko": "각질층 표면 한정",
+    "ja": "角質表層のみ"
   },
   "Upper epidermal stratum spinosum": {
-    "ko": "상부 표피 유극층"
+    "ko": "상부 표피 유극층",
+    "ja": "表皮上層・有棘層"
   },
   "Full Dermal-Epidermal Junction & Papillary Dermis": {
-    "ko": "진피-표피 접합부(DEJ) 전층 및 유두진피"
+    "ko": "진피-표피 접합부(DEJ) 전층 및 유두진피",
+    "ja": "表皮・真皮接合部（DEJ）全域および真皮乳頭層"
   },
   "Immunogenic Risk": {
-    "ko": "면역원성 리스크"
+    "ko": "면역원성 리스크",
+    "ja": "免疫原性リスク"
   },
   "High (Bovine/porcine prion & antigen risk)": {
-    "ko": "고위험 (소/돼지 유래 프리온 및 항원 리스크)"
+    "ko": "고위험 (소/돼지 유래 프리온 및 항원 리스크)",
+    "ja": "高（ウシ／ブタ由来プリオンおよび抗原リスク）"
   },
   "Low (Chemical synthesis residues)": {
-    "ko": "저위험 (화학 합성 잔류물)"
+    "ko": "저위험 (화학 합성 잔류물)",
+    "ja": "低（化学合成残留物）"
   },
   "Zero (Endotoxin-free recombinant fermentation)": {
-    "ko": "무위험 (엔도톡신 프리 재조합 발효)"
+    "ko": "무위험 (엔도톡신 프리 재조합 발효)",
+    "ja": "ゼロ（エンドトキシンフリー組換え発酵）"
   },
   "Collagen-I Induction Lift": {
-    "ko": "제1형 콜라겐 유도 리프팅 효과"
+    "ko": "제1형 콜라겐 유도 리프팅 효과",
+    "ja": "I型コラーゲン誘導リフト率"
   },
   "+12% (Hydration effect only)": {
-    "ko": "+12% (단순 수분 공급 효과에 국한)"
+    "ko": "+12% (단순 수분 공급 효과에 국한)",
+    "ja": "+12%（保湿効果のみ）"
   },
   "+318% in vitro (Synergistic growth factor cascade)": {
-    "ko": "+318% in vitro (상승적 성장인자 연쇄 작용)"
+    "ko": "+318% in vitro (상승적 성장인자 연쇄 작용)",
+    "ja": "+318%（in vitro：成長因子相乗カスケード）"
   },
   "Bioreactor Cultivation": {
-    "ko": "바이오리액터 배양 공정"
+    "ko": "바이오리액터 배양 공정",
+    "ja": "バイオリアクター培養プロセス"
   },
   "1,000L Sartorius Fed-Batch Bioreactors": {
-    "ko": "1,000L Sartorius 유가식 바이오리액터"
+    "ko": "1,000L Sartorius 유가식 바이오리액터",
+    "ja": "1,000L Sartorius製流加培養（Fed-Batch）バイオリアクター"
   },
   "Dissolved Oxygen > 30%, pH 6.8 &plusmn; 0.1": {
-    "ko": "용존산소량(DO) > 30%, pH 6.8 ± 0.1"
+    "ko": "용존산소량(DO) > 30%, pH 6.8 ± 0.1",
+    "ja": "溶存酸素量（DO）> 30%、pH 6.8 ± 0.1"
   },
   "Spectrophotometric OD600 Cell Density": {
-    "ko": "분광광도계 기반 OD600 세포 밀도"
+    "ko": "분광광도계 기반 OD600 세포 밀도",
+    "ja": "分光光度法 OD600 細胞密度"
   },
   "Cell Disruption & Separation": {
-    "ko": "세포 파쇄 및 분리 공정"
+    "ko": "세포 파쇄 및 분리 공정",
+    "ja": "細胞破砕・分離プロセス"
   },
   "GEA High-Pressure Homogenizer (1,200 bar)": {
-    "ko": "GEA 초고압 균질기 (1,200 bar)"
+    "ko": "GEA 초고압 균질기 (1,200 bar)",
+    "ja": "GEA高圧ホモジナイザー（1,200 bar）"
   },
   ">98% cell lysis efficiency": {
-    "ko": "세포 용해 효율 > 98%"
+    "ko": "세포 용해 효율 > 98%",
+    "ja": "細胞破砕効率 98%超"
   },
   "Continuous Flow Centrifugation & UF/DF": {
-    "ko": "연속식 원심분리 및 UF/DF"
+    "ko": "연속식 원심분리 및 UF/DF",
+    "ja": "連続フロー遠心分離およびUF/DF（限外ろ過・ダイアフィルトレーション）"
   },
   "Chromatographic Purification": {
-    "ko": "크로마토그래피 정제 공정"
+    "ko": "크로마토그래피 정제 공정",
+    "ja": "クロマトグラフィー高度精製"
   },
   "Cytiva ÄKTA Process Skid (Cation & SEC)": {
-    "ko": "Cytiva ÄKTA Process Skid (양이온 교환 및 SEC)"
+    "ko": "Cytiva ÄKTA Process Skid (양이온 교환 및 SEC)",
+    "ja": "Cytiva ÄKTAプロセススキッド（陽イオン交換＆SEC）"
   },
   "Purity ≥ 99.2% monomeric protein": {
-    "ko": "단량체 단백질 순도 ≥ 99.2%"
+    "ko": "단량체 단백질 순도 ≥ 99.2%",
+    "ja": "単量体タンパク質純度 99.2%以上"
   },
   "Reverse-Phase HPLC & MALDI-TOF MS": {
-    "ko": "역상 HPLC 및 MALDI-TOF 질량분석법 (Reverse-Phase HPLC & MALDI-TOF MS)"
+    "ko": "역상 HPLC 및 MALDI-TOF 질량분석법 (Reverse-Phase HPLC & MALDI-TOF MS)",
+    "ja": "逆相HPLCおよびMALDI-TOF MS分析"
   },
   "Lipid Nanosphere Assembly": {
-    "ko": "지질 나노구체 어셈블리 (Lipid Nanosphere Assembly)"
+    "ko": "지질 나노구체 어셈블리 (Lipid Nanosphere Assembly)",
+    "ja": "脂質ナノスフィア自己組織化"
   },
   "Microfluidizer Micro-Reaction Chambers": {
-    "ko": "마이크로플루이디저 미세 반응 챔버 (Microfluidizer Micro-Reaction Chambers)"
+    "ko": "마이크로플루이디저 미세 반응 챔버 (Microfluidizer Micro-Reaction Chambers)",
+    "ja": "Microfluidizer微小流路反応チャンバー"
   },
   "Mean particle diameter 84 &plusmn; 6 nm": {
-    "ko": "평균 입경 84 ± 6 nm"
+    "ko": "평균 입경 84 ± 6 nm",
+    "ja": "平均粒子径 84 ± 6 nm"
   },
   "Dynamic Light Scattering (DLS) & Zeta Potential": {
-    "ko": "동적 광산란법(DLS) 및 제타 전위 분석"
+    "ko": "동적 광산란법(DLS) 및 제타 전위 분석",
+    "ja": "動的光散乱法（DLS）およびゼータ電位測定"
   },
   "Sterile Lyophilization": {
-    "ko": "무균 동결건조 공정 (Sterile Lyophilization)"
+    "ko": "무균 동결건조 공정 (Sterile Lyophilization)",
+    "ja": "無菌凍結乾燥プロセス"
   },
   "Tofflon Industrial Freeze Dryers (-50°C)": {
-    "ko": "Tofflon 산업용 동결건조 시스템 (-50°C)"
+    "ko": "Tofflon 산업용 동결건조 시스템 (-50°C)",
+    "ja": "Tofflon産業用凍結乾燥システム（-50℃）"
   },
   "Residual moisture < 1.5%": {
-    "ko": "잔류 수분율 < 1.5%"
+    "ko": "잔류 수분율 < 1.5%",
+    "ja": "残留水分率 1.5%未満"
   },
   "Karl Fischer Titration & Reconstitution Clarity": {
-    "ko": "칼 피셔 적정법(Karl Fischer Titration) 및 재구성 투명도 평가"
+    "ko": "칼 피셔 적정법(Karl Fischer Titration) 및 재구성 투명도 평가",
+    "ja": "カールフィッシャー滴定および再溶解澄明度評価"
   },
   "Manufacturing Stage": {
-    "ko": "제조 공정 단계"
+    "ko": "제조 공정 단계",
+    "ja": "製造フェーズ（Manufacturing Stage）"
   },
   "Equipment & Parameter": {
-    "ko": "장비 및 운전 파라미터"
+    "ko": "장비 및 운전 파라미터",
+    "ja": "設備仕様および測定パラメータ"
   },
   "Specification Standard": {
-    "ko": "규격 관리 기준 (Specification Standard)"
+    "ko": "규격 관리 기준 (Specification Standard)",
+    "ja": "規格基準"
   },
   "Analytical Release Assay": {
-    "ko": "출하 승인 분석 시험 (Analytical Release Assay)"
+    "ko": "출하 승인 분석 시험 (Analytical Release Assay)",
+    "ja": "出荷判定分析アッセイ"
   },
   "Manufacturing & GMP": {
-    "ko": "제조 및 GMP 적격성 평가 (Manufacturing & GMP)"
+    "ko": "제조 및 GMP 적격성 평가 (Manufacturing & GMP)",
+    "ja": "製造管理およびGMP基準"
   },
   "Constellation Integration": {
-    "ko": "콘스텔레이션 통합 (Constellation Integration)"
+    "ko": "콘스텔레이션 통합 (Constellation Integration)",
+    "ja": "コンステレーション統合"
   },
   "Where: • J_trans = Transdermal peptide flux rate through the stratum corneum (μg / cm² / hr) • D_lipid = Diffusion coefficient within the intercellular lipid matrix (cm² / s) • K_partition = Nanocarrier-to-stratum-corneum lipid partition coefficient • h_stratum = Stratum corneum effective barrier thickness (~15-20 μm) • E_elastic = Vesicle membrane deformation activation energy (lowered to 12.4 kJ/mol by edge activators) • ECM_amp = Total synthesized Collagen-I and Elastin density in the dermal layer at time t • α_fibro = Fibroblast transcriptional stimulation amplification constant • K_m = Michaelis-Menten receptor saturation threshold for the EGF/FGF receptor complex": {
-    "ko": "변수 정의: • J_trans = 각질층 투과 펩타이드 플럭스 속도 (μg / cm² / hr) • D_lipid = 세포간 지질 매트릭스 내 확산 계수 (cm² / s) • K_partition = 나노전달체-각질층 지질 분배 계수 • h_stratum = 각질층 유효 장벽 두께 (~15-20 μm) • E_elastic = 소포체 막 변형 활성화 에너지 (에지 액티베이터를 통해 12.4 kJ/mol로 완화) • ECM_amp = 시간 t에서 진피층 내 합성된 총 콜라겐-I 및 엘라스틴 밀도 • α_fibro = 섬유아세포 전사 자극 증폭 상수 • K_m = EGF/FGF 수용체 복합체에 대한 미카엘리스-멘텐 수용체 포화 임계값"
+    "ko": "변수 정의: • J_trans = 각질층 투과 펩타이드 플럭스 속도 (μg / cm² / hr) • D_lipid = 세포간 지질 매트릭스 내 확산 계수 (cm² / s) • K_partition = 나노전달체-각질층 지질 분배 계수 • h_stratum = 각질층 유효 장벽 두께 (~15-20 μm) • E_elastic = 소포체 막 변형 활성화 에너지 (에지 액티베이터를 통해 12.4 kJ/mol로 완화) • ECM_amp = 시간 t에서 진피층 내 합성된 총 콜라겐-I 및 엘라스틴 밀도 • α_fibro = 섬유아세포 전사 자극 증폭 상수 • K_m = EGF/FGF 수용체 복합체에 대한 미카엘리스-멘텐 수용체 포화 임계값",
+    "ja": "【定義】：• J_trans = 角質層を透過する経皮ペプチド流束速度（μg / cm² / hr） • D_lipid = 細胞間脂質マトリックス内拡散係数（cm² / s） • K_partition = ナノキャリア・角質層間脂質分配係数 • h_stratum = 角質層有効バリア厚（約15〜20 μm） • E_elastic = ベシクル膜変形活性化エネルギー（エッジアクティベーターにより12.4 kJ/molに低減） • ECM_amp = 時間tにおける真皮層内の総合成コラーゲン-Iおよびエラスチン密度 • α_fibro = 線維芽細胞転写刺激増幅定数 • K_m = EGF/FGF受容体複合体におけるミカエリス・メンテン型受容体飽和閾値"
   },
   "Jave Nature Premium": {
     "ko": "자브 네이처 프리미엄 (Jave Nature Premium)"
   },
   "The Renaissance of Fermented Botanical Cosmeceuticals": {
-    "ko": "발효 보태니컬 코스메슈티컬의 르네상스"
+    "ko": "발효 보태니컬 코스메슈티컬의 르네상스",
+    "ja": "発酵植物性コスメシューティカルの革新と再興"
   },
   "The Cutaneous Microbiome & Postbiotic Acid Mantle": {
-    "ko": "피부 마이크로바이옴 및 포스트바이오틱 산성 보호막(Acid Mantle)"
+    "ko": "피부 마이크로바이옴 및 포스트바이오틱 산성 보호막(Acid Mantle)",
+    "ja": "皮膚マイクロバイオームおよびポストバイオティクス酸性マントル"
   },
   "The Ferment Bioavailability & Radical Scavenging Equation": {
-    "ko": "발효 생체이용률 및 라디칼 소거 방정식"
+    "ko": "발효 생체이용률 및 라디칼 소거 방정식",
+    "ja": "発酵バイオアベイラビリティおよびラジカル消去動態方程式"
   },
   "Master Product Architecture & Clean Derma Formulations": {
-    "ko": "마스터 제품 아키텍처 및 클린 더마 포뮬레이션"
+    "ko": "마스터 제품 아키텍처 및 클린 더마 포뮬레이션",
+    "ja": "マスタープロダクトアーキテクチャおよびクリーンダーマ処方設計"
   },
   "Analytical Comparison: Botanical Formulation Standards": {
-    "ko": "분석적 비교: 보태니컬 포뮬레이션 표준 규격"
+    "ko": "분석적 비교: 보태니컬 포뮬레이션 표준 규격",
+    "ja": "分析的比較：植物由来処方基準における優位性"
   },
   "Botanical Authenticity & Green Extraction Ledger": {
-    "ko": "보태니컬 진위성 및 친환경 추출 원장(Ledger)"
+    "ko": "보태니컬 진위성 및 친환경 추출 원장(Ledger)",
+    "ja": "植物原料の真正性検証およびグリーン抽出元帳"
   },
   "Integration Within SISMii & Cross-Vertical Constellation": {
-    "ko": "SISMii 내부 통합 및 크로스 버티컬 컨스텔레이션"
+    "ko": "SISMii 내부 통합 및 크로스 버티컬 컨스텔레이션",
+    "ja": "SISMii内での統合およびクロスバーティカル・コンステレーション展開"
   },
   "1. Prebiotic Complex (Inulin & Alpha-Glucan Oligosaccharides)": {
-    "ko": "1. 프리바이오틱 콤플렉스 (이눌린 & 알파-글루칸 올리고당)"
+    "ko": "1. 프리바이오틱 콤플렉스 (이눌린 & 알파-글루칸 올리고당)",
+    "ja": "1. プレバイオティクス・コンプレックス（イヌリンおよびα-グルカンオリゴ糖）"
   },
   "2. Probiotic Ferment Lysates": {
-    "ko": "2. 프로바이오틱 발효 용해물"
+    "ko": "2. 프로바이오틱 발효 용해물",
+    "ja": "2. プロバイオティクス発酵溶解物（ライセート）"
   },
   "3. Postbiotic Bio-Ferment Filtrates": {
-    "ko": "3. 포스트바이오틱 바이오 발효 여과물"
+    "ko": "3. 포스트바이오틱 바이오 발효 여과물",
+    "ja": "3. ポストバイオティクス・バイオ発酵濾過液"
   },
   "Botanical Cosmeceuticals, Organic Ferment Alchemy, and Cutaneous Microbiome Fortification. Harnessing ancient Korean microbial fermentation and pristine botanical actives to deliver eco-luxury clean beauty with clinical derma efficacy.": {
-    "ko": "보태니컬 코스메슈티컬, 유기농 발효 연금술, 그리고 피부 마이크로바이옴 강화. 한국 전통 미생물 발효 기술과 청정 식물성 활성 물질을 융합하여 임상 더마 효능을 겸비한 친환경 럭셔리 클린 뷰티를 구현합니다."
+    "ko": "보태니컬 코스메슈티컬, 유기농 발효 연금술, 그리고 피부 마이크로바이옴 강화. 한국 전통 미생물 발효 기술과 청정 식물성 활성 물질을 융합하여 임상 더마 효능을 겸비한 친환경 럭셔리 클린 뷰티를 구현합니다.",
+    "ja": "植物性コスメシューティカル、有機発酵アルケミー、そして皮膚マイクロバイオームの強化。韓国伝統の微生物発酵技術と高純度植物性生理活性物質を融合させ、臨床ダーマ水準の効能を誇るエコラグジュアリー・クリーンビューティを提供。"
   },
   "For centuries, traditional East Asian pharmacopeias harnessed natural fermentation to break down coarse herbal materials into potent therapeutic elixirs. Jave Nature Premium elevates this heritage into a modern clinical science. Conventional botanical cosmetics merely steep raw herbs in alcohol or water, extracting large-molecule polyphenols and polysaccharides that largely remain on the skin surface without penetrating cellular barriers.": {
-    "ko": "수 세기 동안 동아시아 전통 본초학은 천연 발효를 통해 거친 약용 식물 원료를 강력한 치료용 엘릭서로 분해해 왔습니다. Jave Nature Premium은 이러한 유산을 현대 임상 과학으로 승화시킵니다. 기존의 보태니컬 화장품은 원물 허브를 알코올이나 물에 단순히 침출시켜 추출된 고분자 폴리페놀과 다당류가 세포 장벽을 통과하지 못하고 대부분 피부 표면에 머무르게 됩니다."
+    "ko": "수 세기 동안 동아시아 전통 본초학은 천연 발효를 통해 거친 약용 식물 원료를 강력한 치료용 엘릭서로 분해해 왔습니다. Jave Nature Premium은 이러한 유산을 현대 임상 과학으로 승화시킵니다. 기존의 보태니컬 화장품은 원물 허브를 알코올이나 물에 단순히 침출시켜 추출된 고분자 폴리페놀과 다당류가 세포 장벽을 통과하지 못하고 대부분 피부 표면에 머무르게 됩니다.",
+    "ja": "東洋の伝統的薬理体系において、天然発酵は何世紀にもわたり生薬原料を分解し高効能な治療薬へと昇華させる基幹技術として応用されてきました。Jave Nature Premiumは、この伝統的知見を最新の臨床科学へと進化させています。従来の植物系化粧品は粗原料ハーブをアルコールや水に浸漬する抽出法にとどまり、高分子ポリフェノールや多糖類の大部分は細胞バリアを透過できず皮膚表面に残留するという課題を抱えていました。"
   },
   "Jave Nature deploys a multi-stage symbiotic fermentation protocol utilizing proprietary strains of Lactobacillus, Bifidobacterium, and Saccharomyces. This biological digestion breaks down complex botanical cellular walls, fractionating macro-phytochemicals into ultra-low-molecular bio-active metabolites, organic amino acids, and essential postbiotic short-chain fatty acids that effortlessly diffuse into the stratum corneum to rebalance the cutaneous ecosystem.": {
-    "ko": "Jave Nature는 독자적인 락토바실러스(Lactobacillus), 비피도박테리움(Bifidobacterium), 사카로미세스(Saccharomyces) 균주를 활용한 다단계 공생 발효 프로토콜을 전개합니다. 이러한 생물학적 분해 공정은 복잡한 식물 세포벽을 분해하여 거대 파이토케미컬을 초저분자 생리활성 대사체, 유기 아미노산, 필수 포스트바이오틱 단쇄지방산(SCFA)으로 분획화하며, 이는 각질층 내부로 원활히 침투하여 피부 생태계의 균형을 재정립합니다."
+    "ko": "Jave Nature는 독자적인 락토바실러스(Lactobacillus), 비피도박테리움(Bifidobacterium), 사카로미세스(Saccharomyces) 균주를 활용한 다단계 공생 발효 프로토콜을 전개합니다. 이러한 생물학적 분해 공정은 복잡한 식물 세포벽을 분해하여 거대 파이토케미컬을 초저분자 생리활성 대사체, 유기 아미노산, 필수 포스트바이오틱 단쇄지방산(SCFA)으로 분획화하며, 이는 각질층 내부로 원활히 침투하여 피부 생태계의 균형을 재정립합니다.",
+    "ja": "Jave Natureは、独自選定された乳酸桿菌（Lactobacillus）、ビフィズス菌（Bifidobacterium）、酵母菌（Saccharomyces）の共生菌株を用いた多段階共生発酵プロトコルを採用しています。この生物学的消化プロセスにより強固な植物細胞壁が分解され、高分子ファイトケミカルは超低分子の生体活性代謝産物、有機アミノ酸、ならびに必須ポストバイオティクス短鎖脂肪酸へと精密に分画されます。これらが角質層へと高度に浸透・拡散することで、皮膚エコシステムの動的平衡を再構築します。"
   },
   "Healthy human skin is not a sterile surface; it is a thriving, biodiverse ecological landscape populated by over one trillion beneficial microorganisms (including Staphylococcus epidermidis and Corynebacterium). Harsh chemical cleansers, sulfates, and synthetic preservatives eradicate this natural defensive flora, precipitating chronic inflammatory conditions such as rosacea, adult acne, and atopic dermatitis. Jave Nature Premium re-establishes ecological balance through a triad of microbiome modulators:": {
-    "ko": "건강한 인체 피부는 무균 표면이 아닌, 1조 개 이상의 유익한 미생물(표피포도상구균[Staphylococcus epidermidis] 및 코리네박테리움[Corynebacterium] 포함)이 공존하는 번영된 생물학적 다원 생태계입니다. 자극적인 화학 세정제, 설페이트, 합성 방부제는 이러한 천연 방어 상재균총을 파괴하여 주사(rosacea), 성인성 여드름, 아토피 피부염과 같은 만성 염증성 질환을 유발합니다. Jave Nature Premium은 마이크로바이옴 조절 3대 핵심 성분(Triad)을 통해 생태학적 균형을 복원합니다:"
+    "ko": "건강한 인체 피부는 무균 표면이 아닌, 1조 개 이상의 유익한 미생물(표피포도상구균[Staphylococcus epidermidis] 및 코리네박테리움[Corynebacterium] 포함)이 공존하는 번영된 생물학적 다원 생태계입니다. 자극적인 화학 세정제, 설페이트, 합성 방부제는 이러한 천연 방어 상재균총을 파괴하여 주사(rosacea), 성인성 여드름, 아토피 피부염과 같은 만성 염증성 질환을 유발합니다. Jave Nature Premium은 마이크로바이옴 조절 3대 핵심 성분(Triad)을 통해 생태학적 균형을 복원합니다:",
+    "ja": "健常なヒト皮膚は無菌状態ではなく、1兆個を超える常在菌叢（表皮ブドウ球菌［Staphylococcus epidermidis］やコリネバクテリウム属［Corynebacterium］等）が生息する極めて生物多様性に富んだ生態系です。刺激性の強い化学洗浄剤、硫酸塩系界面活性剤、合成防腐剤はこれら天然の防御フローラを壊滅させ、酒さ、成人型ざ瘡、アトピー性皮膚炎などの慢性炎症性疾患を誘発します。Jave Nature Premiumは、以下の3元的マイクロバイオームモジュレーターにより、皮膚生態系の恒常性を再確立します："
   },
   "Provides targeted nutrient fuel specifically metabolized by beneficial commensal bacteria while remaining inaccessible to pathogenic opportunists such as Cutibacterium acnes and Staphylococcus aureus.": {
-    "ko": "큐티박테리움 아크네스(Cutibacterium acnes) 및 황색포도상구균(Staphylococcus aureus)과 같은 기회감염성 병원균은 이용할 수 없고 유익한 상재균만이 특이적으로 대사할 수 있는 표적 영양원을 공급합니다."
+    "ko": "큐티박테리움 아크네스(Cutibacterium acnes) 및 황색포도상구균(Staphylococcus aureus)과 같은 기회감염성 병원균은 이용할 수 없고 유익한 상재균만이 특이적으로 대사할 수 있는 표적 영양원을 공급합니다.",
+    "ja": "アクネ菌（Cutibacterium acnes）や黄色ブドウ球菌（Staphylococcus aureus）等の日和見感染菌・病原菌による資化を遮断しつつ、有用な常在善玉菌のみに選択的に代謝される標的型栄養基質を提供。"
   },
   "Heat-stabilized, non-living cellular fractions of Bifida and Lactobacillus that communicate directly with Langerhans immune cells, triggering the release of antimicrobial peptides (defensins) and soothing cellular neuro-reactivity.": {
-    "ko": "랑게르한스 면역 세포와 직접 소통하여 항균 펩타이드(디펜신) 방출을 유도하고 세포 신경 반응성을 완화하는 열안정화된 비피다 및 락토바실러스 비활성 세포 분획입니다."
+    "ko": "랑게르한스 면역 세포와 직접 소통하여 항균 펩타이드(디펜신) 방출을 유도하고 세포 신경 반응성을 완화하는 열안정화된 비피다 및 락토바실러스 비활성 세포 분획입니다.",
+    "ja": "ランゲルハンス免疫細胞と直接シグナル伝達を行うビフィズス菌および乳酸菌の加熱安定化非生菌細胞画分。抗菌ペプチド（ディフェンシン）の分泌を誘発し、細胞レベルの神経過敏反応を鎮静化させます。"
   },
   "Rich in lactic acid, gamma-aminobutyric acid (GABA), and essential vitamins that naturally buffer the skin’s pH to its optimal acidic state (pH 4.8 - 5.2), forming an impenetrable chemical shield against airborne pathogens and particulate pollutants.": {
-    "ko": "젖산, 감마아미노부티르산(GABA), 필수 비타민이 풍부하여 피부 pH를 최적의 약산성 상태(pH 4.8 - 5.2)로 자연스럽게 완충함으로써 공기 중 병원체 및 미세먼지 오염물질에 대항하는 견고한 화학적 방어막을 형성합니다."
+    "ko": "젖산, 감마아미노부티르산(GABA), 필수 비타민이 풍부하여 피부 pH를 최적의 약산성 상태(pH 4.8 - 5.2)로 자연스럽게 완충함으로써 공기 중 병원체 및 미세먼지 오염물질에 대항하는 견고한 화학적 방어막을 형성합니다.",
+    "ja": "乳酸、γ-アミノ酪酸（GABA）、および必須ビタミンを豊富に含有し、皮膚pHを最適な弱酸性領域（pH 4.8〜5.2）へと自律的に緩衝化。浮遊病原体や微小粒子状物質に対する極めて堅牢なケミカルシールドを構築します。"
   },
   "To quantify the biochemical superiority of cold-fermented botanical extracts over standard solvent maceration, Jave Nature formulators evaluate the Fermentation Bioavailability Index ($FBI$) and radical neutralization efficacy:": {
-    "ko": "표준 용매 침출 대비 저온 발효 보태니컬 추출물의 생화학적 우수성을 정량화하기 위해, Jave Nature 포뮬레이터는 발효 생체이용률 지수($FBI$) 및 라디칼 중화 효능을 평가합니다:"
+    "ko": "표준 용매 침출 대비 저온 발효 보태니컬 추출물의 생화학적 우수성을 정량화하기 위해, Jave Nature 포뮬레이터는 발효 생체이용률 지수($FBI$) 및 라디칼 중화 효능을 평가합니다:",
+    "ja": "標準的な溶媒浸漬法に対する低温発酵植物抽出物の生化学的優位性を定量化するため、Jave Natureの処方設計チームは発酵バイオアベイラビリティ指数（$FBI$）およびラジカル中和能を評価・測定しています："
   },
   "Through rigorous multi-strain bio-fermentation, Jave Nature achieves an $FBI$ score of 4.85, representing a 3.4-fold enhancement in transdermal bio-absorption compared to conventional autoclave extracts.": {
-    "ko": "엄격한 다중 균주 바이오 발효 공정을 통해, Jave Nature는 4.85의 $FBI$ 지수를 달성하였으며, 이는 기존 오토클레이브 추출물 대비 경피 생체 흡수율이 3.4배 향상되었음을 입증합니다."
+    "ko": "엄격한 다중 균주 바이오 발효 공정을 통해, Jave Nature는 4.85의 $FBI$ 지수를 달성하였으며, 이는 기존 오토클레이브 추출물 대비 경피 생체 흡수율이 3.4배 향상되었음을 입증합니다.",
+    "ja": "厳格な多菌株バイオ発酵プロセスを通じ、Jave Natureは$FBI$スコア4.85を達成。これは従来のオートクレーブ抽出物と比較して、経皮的生体吸収能が3.4倍向上したことを示しています。"
   },
   "The Jave Nature Premium portfolio addresses all critical dimensions of holistic skin longevity through specialized formulations:": {
-    "ko": "Jave Nature Premium 포트폴리오는 특화된 포뮬레이션을 바탕으로 전인적 피부 수명 연장(Skin Longevity)의 모든 핵심 차원을 체계적으로 다룹니다:"
+    "ko": "Jave Nature Premium 포트폴리오는 특화된 포뮬레이션을 바탕으로 전인적 피부 수명 연장(Skin Longevity)의 모든 핵심 차원을 체계적으로 다룹니다:",
+    "ja": "Jave Nature Premiumのポートフォリオは、高度に特化した処方設計を通じて、ホリスティックな皮膚長寿（スキン・ロンジェビティ）の全重要領域を網羅・解決します："
   },
   "A head-to-head comparison highlighting the difference between mass-market \"greenwashed\" cosmetics, conventional botanical extracts, and Jave Nature Premium bio-ferments:": {
-    "ko": "대중적인 '위장 환경주의(Greenwashed)' 화장품, 기존 식물 추출물, 그리고 Jave Nature Premium 바이오 발효물 간의 본질적 격차를 조명하는 비교 분석:"
+    "ko": "대중적인 '위장 환경주의(Greenwashed)' 화장품, 기존 식물 추출물, 그리고 Jave Nature Premium 바이오 발효물 간의 본질적 격차를 조명하는 비교 분석:",
+    "ja": "大衆向け「グリーンウォッシュ」化粧品、従来の植物抽出エキス、およびJave Nature Premiumバイオ発酵原料の差別化要因を明示する直接比較分析："
   },
   "Every botanical batch is traced back to sovereign organic farming cooperatives and verified via high-resolution analytical chromatography:": {
-    "ko": "모든 식물성 배치는 독자적인 유기농 농업협동조합까지 원천 추적되며, 초고해상도 분석 크로마토그래피를 통해 엄격히 검증됩니다:"
+    "ko": "모든 식물성 배치는 독자적인 유기농 농업협동조합까지 원천 추적되며, 초고해상도 분석 크로마토그래피를 통해 엄격히 검증됩니다:",
+    "ja": "全ての原料植物バッチは、主権を有する有機農業協同組合まで完全遡及（トレーサビリティ）され、高分解能分析クロマトグラフィーにより厳密に検証されています："
   },
   "Jave Nature Premium represents the clean botanical foundation of the SISMii Beauty brand constellation, generating organic cross-connections across the Signal Star Universe:": {
-    "ko": "Jave Nature Premium은 SISMii Beauty 브랜드 콘스텔레이션의 클린 보태니컬 기반을 대표하며, Signal Star Universe 전반에 걸쳐 유기적인 크로스 커넥션을 창출합니다:"
+    "ko": "Jave Nature Premium은 SISMii Beauty 브랜드 콘스텔레이션의 클린 보태니컬 기반을 대표하며, Signal Star Universe 전반에 걸쳐 유기적인 크로스 커넥션을 창출합니다:",
+    "ja": "Jave Nature Premiumは、SISMii Beautyブランド・コンステレーションにおけるクリーンボタニカルの強固な基盤を形成し、Signal Star Universe全体において有機的な相互連結性を創出します："
   },
   "Jave Nature Premium proves that botanical cosmetics can achieve uncompromising clinical efficacy while honoring the sanctity of the natural world.": {
-    "ko": "Jave Nature Premium은 자연계의 숭고함을 온전히 보존하면서도 타협 없는 임상적 유효성을 달성할 수 있음을 입증합니다."
+    "ko": "Jave Nature Premium은 자연계의 숭고함을 온전히 보존하면서도 타협 없는 임상적 유효성을 달성할 수 있음을 입증합니다.",
+    "ja": "Jave Nature Premiumは、自然界の不可侵性を尊びつつも、一切の妥協のない臨床的有効性を植物由来コスメが具現化できることを証明しています。"
   },
   "Camellia Ferment Deep Essence: Cold-pressed wild Jeju Camellia Sinensis fermented for 720 hours to provide profound antioxidant defense and deep moisture binding.": {
-    "ko": "카멜리아 퍼멘트 딥 에센스(Camellia Ferment Deep Essence): 720시간 동안 발효된 야생 제주 카멜리아 시넨시스(동백나무) 냉압착 추출물이 탁월한 항산화 방어 기전 및 심층 수분 결합력을 제공합니다."
+    "ko": "카멜리아 퍼멘트 딥 에센스(Camellia Ferment Deep Essence): 720시간 동안 발효된 야생 제주 카멜리아 시넨시스(동백나무) 냉압착 추출물이 탁월한 항산화 방어 기전 및 심층 수분 결합력을 제공합니다.",
+    "ja": "Camellia Ferment Deep Essence：720時間発酵させた済州島産野生チャノキ（Camellia Sinensis）のコールドプレス抽出物により、深層抗酸化防御および高度な水分結合能を提供。"
   },
   "Centella Asiatica Cica-Shield Barrier Cream: High-concentration fermented Asiaticoside, Madecassoside, and organic squalane to extinguish micro-inflammation and repair broken capillaries.": {
-    "ko": "센텔라 아시아티카 시카-실드 배리어 크림(Centella Asiatica Cica-Shield Barrier Cream): 고농축 발효 아시아티코사이드, 마데카소사이드 및 유기농 스쿠알란이 미세 염증 반응을 억제하고 손상된 모세혈관을 복구합니다."
+    "ko": "센텔라 아시아티카 시카-실드 배리어 크림(Centella Asiatica Cica-Shield Barrier Cream): 고농축 발효 아시아티코사이드, 마데카소사이드 및 유기농 스쿠알란이 미세 염증 반응을 억제하고 손상된 모세혈관을 복구합니다.",
+    "ja": "Centella Asiatica Cica-Shield Barrier Cream：高濃度発酵アシアチコシド、マデカッソシド、およびオーガニックスクワランを配合し、微小炎症の鎮静化と微小血管損傷の修復を推進。"
   },
   "Sea Buckthorn Super-C Biotic Elixir: Nutrient-dense Himalayan sea buckthorn providing raw bio-available vitamins A, C, and E alongside postbiotic lactic ferment for radiant, glass-skin luminosity.": {
-    "ko": "씨 벅톤 슈퍼-C 바이오틱 엘릭서(Sea Buckthorn Super-C Biotic Elixir): 고영양 히말라야 산자나무 추출물이 포스트바이오틱 락틱 발효물과 결합하여 생체 이용률이 극대화된 천연 비타민 A, C, E를 공급함으로써 눈부신 글래스 스킨(Glass-skin)의 광채를 선사합니다."
+    "ko": "씨 벅톤 슈퍼-C 바이오틱 엘릭서(Sea Buckthorn Super-C Biotic Elixir): 고영양 히말라야 산자나무 추출물이 포스트바이오틱 락틱 발효물과 결합하여 생체 이용률이 극대화된 천연 비타민 A, C, E를 공급함으로써 눈부신 글래스 스킨(Glass-skin)의 광채를 선사합니다.",
+    "ja": "Sea Buckthorn Super-C Biotic Elixir：高栄養価のヒマラヤ産シーバックソーンが高活性バイオアベイラブル・ビタミンA・C・Eを供給し、ポストバイオティクス乳酸発酵エキスとの相乗効果により陶器のような透明感（グラススキン）の輝きを創出。"
   },
   "Artemisia Soothing Microbiome Mist: Pure Ganghwa aged mugwort hydrosol infused with prebiotics for on-the-go barrier replenishment and environmental stress shielding.": {
-    "ko": "아르테미시아 수딩 마이크로바이옴 미스트(Artemisia Soothing Microbiome Mist): 프리바이오틱스가 융합된 순수 강화 숙성 쑥 하이드로솔이 상시 피부 장벽 재충전 및 환경적 스트레스 방어 효과를 발휘합니다."
+    "ko": "아르테미시아 수딩 마이크로바이옴 미스트(Artemisia Soothing Microbiome Mist): 프리바이오틱스가 융합된 순수 강화 숙성 쑥 하이드로솔이 상시 피부 장벽 재충전 및 환경적 스트레스 방어 효과를 발휘합니다.",
+    "ja": "Artemisia Soothing Microbiome Mist：プレバイオティクスを融合した純粋な江華産熟成ヨモギ蒸留水（ハイドロゾル）が、外出時のバリア機能補給および環境負荷ストレスからの防御を実現。"
   },
   "Ayurvedic Sourcing Bridge (SisAyurvedic): High-potency organic botanical extracts (such as Gotu Kola and Amla) are sourced directly from verified Indian agricultural cooperatives in partnership with SisAyurvedic, ensuring ethical fair trade and unmatched raw phytochemical purity.": {
-    "ko": "아유르베다 소싱 브릿지(SisAyurvedic): SisAyurvedic과의 파트너십 하에 검증된 인도 농업협동조합에서 고효능 유기농 식물 추출물(고투콜라, 암라 등)을 직소싱함으로써 윤리적 공정 무역과 독보적인 천연 파이토케미컬 순도를 보장합니다."
+    "ko": "아유르베다 소싱 브릿지(SisAyurvedic): SisAyurvedic과의 파트너십 하에 검증된 인도 농업협동조합에서 고효능 유기농 식물 추출물(고투콜라, 암라 등)을 직소싱함으로써 윤리적 공정 무역과 독보적인 천연 파이토케미컬 순도를 보장합니다.",
+    "ja": "アーユルヴェーダ調達ブリッジ（SisAyurvedic）：SisAyurvedicとの提携のもと、高力価オーガニック植物抽出エキス（ツボクサ、アムラ等）を検証済みインド農業協同組合より直接調達し、エシカルなフェアトレードと比類なき未精製フィトケミカル純度を保証。"
   },
   "Synergistic Peptide Hybridization (Sis Proteins): Jave Nature's soothing fermented hydrosols serve as the biomimetic carrier base for Sis Proteins recombinant oligopeptides, creating a complete dual-action anti-aging ritual.": {
-    "ko": "시너지 펩타이드 하이브리디제이션(Sis Proteins): Jave Nature의 진정 발효 하이드로솔이 Sis Proteins 재조합 올리고펩타이드의 생체모사 캐리어 베이스 역할을 수행하여 완벽한 이중 작용 안티에이징 리추얼을 구현합니다."
+    "ko": "시너지 펩타이드 하이브리디제이션(Sis Proteins): Jave Nature의 진정 발효 하이드로솔이 Sis Proteins 재조합 올리고펩타이드의 생체모사 캐리어 베이스 역할을 수행하여 완벽한 이중 작용 안티에이징 리추얼을 구현합니다.",
+    "ja": "相乗的ペプチド・ハイブリダイゼーション（Sis Proteins）：Jave Natureの鎮静発酵ハイドロゾルが、Sis Proteinsの遺伝子組換えオリゴペプチドのバイオミメティック（生体模倣）キャリア基剤として機能し、完全なる二重作用型アンチエイジング・リチュアルを確立。"
   },
   "Cross-Border Luxury Spas & D2C: Packaged in premium sustainable materials, Jave Nature is distributed through elite destination spas, eco-resorts, and direct-to-consumer digital flagships across Seoul, Tokyo, Singapore, and Los Angeles.": {
-    "ko": "크로스보더 럭셔리 스파 및 D2C: 프리미엄 친환경 지속가능 소재로 패키징된 Jave Nature는 서울, 도쿄, 싱가포르, 로스앤젤레스의 최고급 데스티네이션 스파, 에코 리조트 및 D2C 디지털 플래그십 채널을 통해 공급됩니다."
+    "ko": "크로스보더 럭셔리 스파 및 D2C: 프리미엄 친환경 지속가능 소재로 패키징된 Jave Nature는 서울, 도쿄, 싱가포르, 로스앤젤레스의 최고급 데스티네이션 스파, 에코 리조트 및 D2C 디지털 플래그십 채널을 통해 공급됩니다.",
+    "ja": "クロスボーダー・ラグジュアリースパ＆D2C展開：高級サステナブル容器を採用したJave Natureは、ソウル、東京、シンガポール、ロサンゼルスの最高峰デスティネーションスパ、エコリゾート、およびD2Cデジタル旗艦チャネルを通じてグローバルに流通。"
   },
   "Base Solvent Formulation": {
-    "ko": "베이스 용매 포뮬레이션"
+    "ko": "베이스 용매 포뮬레이션",
+    "ja": "ベース溶媒処方設計"
   },
   "Purified Water (80-90% bulk)": {
-    "ko": "정제수 (벌크 대비 80-90%)"
+    "ko": "정제수 (벌크 대비 80-90%)",
+    "ja": "精製水（バルク全体の80〜90%）"
   },
   "Ethanol / Propylene Glycol": {
-    "ko": "에탄올 / 프로필렌 글리콜"
+    "ko": "에탄올 / 프로필렌 글리콜",
+    "ja": "エタノール / プロピレングリコール"
   },
   "100% Bio-Fermented Botanical Hydrosol": {
-    "ko": "100% 바이오 발효 식물성 하이드로솔"
+    "ko": "100% 바이오 발효 식물성 하이드로솔",
+    "ja": "100%バイオ発酵ボタニカルハイドロソル"
   },
   "Active Molecular Weight": {
-    "ko": "활성 분자량"
+    "ko": "활성 분자량",
+    "ja": "活性分子量"
   },
   "> 5,000 Da (Unbroken cell walls)": {
-    "ko": "> 5,000 Da (미파쇄 세포벽)"
+    "ko": "> 5,000 Da (미파쇄 세포벽)",
+    "ja": "> 5,000 Da（細胞壁未破壊）"
   },
   "< 500 Da (Microbially fractionated)": {
-    "ko": "< 500 Da (미생물학적 분획 공정)"
+    "ko": "< 500 Da (미생물학적 분획 공정)",
+    "ja": "< 500 Da（微生物学的分画）"
   },
   "Preservation System": {
-    "ko": "보존 시스템"
+    "ko": "보존 시스템",
+    "ja": "防腐処方システム"
   },
   "Phenoxyethanol, Parabens, Potassium Sorbate": {
-    "ko": "페녹시에탄올, 파라벤, 소르빈산칼륨"
+    "ko": "페녹시에탄올, 파라벤, 소르빈산칼륨",
+    "ja": "フェノキシエタノール、パラベン類、ソルビン酸カリウム"
   },
   "Alcohol (Denaturing & drying)": {
-    "ko": "알코올 (변성 및 건조 유발)"
+    "ko": "알코올 (변성 및 건조 유발)",
+    "ja": "アルコール（変性および乾燥性）"
   },
   "Self-Preserving Bio-Postbiotic Matrix": {
-    "ko": "자가 보존형 바이오 포스트바이오틱 매트릭스"
+    "ko": "자가 보존형 바이오 포스트바이오틱 매트릭스",
+    "ja": "自己防腐型バイオポストバイオティクスマトリックス"
   },
   "Microbiome Impact": {
-    "ko": "마이크로바이옴 영향도"
+    "ko": "마이크로바이옴 영향도",
+    "ja": "マイクロバイオームへの影響"
   },
   "Disruptive (Broad-spectrum bactericide)": {
-    "ko": "파괴적 (광범위 살균 작용)"
+    "ko": "파괴적 (광범위 살균 작용)",
+    "ja": "破壊的（広域スペクトル殺菌作用）"
   },
   "Drying / Acid mantle stripping": {
-    "ko": "건조 유발 / 피부 산성막(Acid Mantle) 손상"
+    "ko": "건조 유발 / 피부 산성막(Acid Mantle) 손상",
+    "ja": "乾燥／皮脂膜（酸性マントル）の剥離"
   },
   "Symbiotic Fortification (Pre/Pro/Postbiotics)": {
-    "ko": "공생적 강화 체계 (프리/프로/포스트바이오틱스)"
+    "ko": "공생적 강화 체계 (프리/프로/포스트바이오틱스)",
+    "ja": "共生強化（プレ／プロ／ポストバイオティクス）"
   },
   "Packaging Material": {
-    "ko": "패키징 소재"
+    "ko": "패키징 소재",
+    "ja": "パッケージング素材"
   },
   "Single-use petro-plastics": {
-    "ko": "단회용 석유계 플라스틱"
+    "ko": "단회용 석유계 플라스틱",
+    "ja": "使い捨て石油由来プラスチック"
   },
   "Standard clear amber bottles": {
-    "ko": "표준 투명 앰버(차광) 보틀"
+    "ko": "표준 투명 앰버(차광) 보틀",
+    "ja": "標準的な透明褐色遮光ボトル"
   },
   "100% Recyclable Aluminate & Miron Violet Glass": {
-    "ko": "100% 재활용 가능 알루미네이트 및 미론 바이올렛 글래스"
+    "ko": "100% 재활용 가능 알루미네이트 및 미론 바이올렛 글래스",
+    "ja": "100%リサイクル可能なアルミネートおよびミロンバイオレットガラス"
   },
   "Jeju Camellia Sinensis": {
-    "ko": "제주 카멜리아 시넨시스"
+    "ko": "제주 카멜리아 시넨시스",
+    "ja": "済州産チャノキ（Camellia Sinensis）"
   },
   "Mount Halla Volcanic Slope, Korea": {
-    "ko": "대한민국 한라산 화산 사면"
+    "ko": "대한민국 한라산 화산 사면",
+    "ja": "韓国・漢拏山火山斜面"
   },
   "Epigallocatechin Gallate (EGCG)": {
-    "ko": "에피갈로카테킨 갈레이트 (EGCG)"
+    "ko": "에피갈로카테킨 갈레이트 (EGCG)",
+    "ja": "エピガロカテキンガレート（EGCG）"
   },
   "≥ 14.5% HPLC standardized": {
-    "ko": "≥ 14.5% HPLC 표준화 규격"
+    "ko": "≥ 14.5% HPLC 표준화 규격",
+    "ja": "HPLC定量標準化 ≥ 14.5%"
   },
   "Organic Centella Asiatica": {
-    "ko": "유기농 센텔라 아시아티카"
+    "ko": "유기농 센텔라 아시아티카",
+    "ja": "有機ツボクサ（オーガニック センテラアジアティカ）"
   },
   "Hapcheon Clean Valley, Korea": {
-    "ko": "대한민국 합천 청정 밸리"
+    "ko": "대한민국 합천 청정 밸리",
+    "ja": "韓国・陜川（ハプチョン）クリーンバレー"
   },
   "Total Triterpenic Asiaticosides": {
-    "ko": "총 트리테르펜계 아시아티코사이드"
+    "ko": "총 트리테르펜계 아시아티코사이드",
+    "ja": "総トリテルペン系アジアチコシド"
   },
   "≥ 22.0% HPLC standardized": {
-    "ko": "≥ 22.0% HPLC 표준화 규격"
+    "ko": "≥ 22.0% HPLC 표준화 규격",
+    "ja": "HPLC定量標準化 ≥ 22.0%"
   },
   "Himalayan Sea Buckthorn": {
-    "ko": "히말라야 씨벅톤"
+    "ko": "히말라야 씨벅톤",
+    "ja": "ヒマラヤ産シーバックソーン（サジー）"
   },
   "Ladakh High Altitude, India (SCIND)": {
-    "ko": "인도 라다크 고산 지대 (SCIND)"
+    "ko": "인도 라다크 고산 지대 (SCIND)",
+    "ja": "インド・ラダック高地（SCIND）"
   },
   "Bio-flavonoids & Palmitoleic Acid (Omega-7)": {
-    "ko": "바이오 플라보노이드 및 팔미톨레산 (오메가-7)"
+    "ko": "바이오 플라보노이드 및 팔미톨레산 (오메가-7)",
+    "ja": "バイオフラボノイド ＆ パルミトレイン酸（オメガ7）"
   },
   "≥ 8.2% GC-MS verified": {
-    "ko": "≥ 8.2% GC-MS 정밀 검증 규격"
+    "ko": "≥ 8.2% GC-MS 정밀 검증 규격",
+    "ja": "GC-MS分析検証済 ≥ 8.2%"
   },
   "Ganghwa Aged Artemisia": {
-    "ko": "강화 숙성 약쑥"
+    "ko": "강화 숙성 약쑥",
+    "ja": "江華島産 熟成ヨモギ"
   },
   "Ganghwa Island Sea Breeze, Korea": {
-    "ko": "대한민국 강화도 해풍 원산지"
+    "ko": "대한민국 강화도 해풍 원산지",
+    "ja": "韓国・江華島（海風自生環境）"
   },
   "Eupatilin & Jaceosidin": {
-    "ko": "유파틸린 및 자세오시딘"
+    "ko": "유파틸린 및 자세오시딘",
+    "ja": "ユーパチリン ＆ ジャセオシジン"
   },
   "≥ 6.8% HPLC standardized": {
-    "ko": "≥ 6.8% HPLC 표준화 규격"
+    "ko": "≥ 6.8% HPLC 표준화 규격",
+    "ja": "HPLC定量標準化 ≥ 6.8%"
   },
   "Postbiotic Ferment Lysate": {
-    "ko": "포스트바이오틱 발효 용해물"
+    "ko": "포스트바이오틱 발효 용해물",
+    "ja": "ポストバイオティクス発酵溶解質"
   },
   "Cleanroom Bioreactor SCK Hub": {
-    "ko": "클린룸 바이오리액터 SCK 허브"
+    "ko": "클린룸 바이오리액터 SCK 허브",
+    "ja": "クリーンルーム・バイオリアクター SCKハブ"
   },
   "Short-Chain Organic Fatty Acids (SCFA)": {
-    "ko": "단쇄 유기 지방산 (SCFA)"
+    "ko": "단쇄 유기 지방산 (SCFA)",
+    "ja": "短鎖有機脂肪酸（SCFA）"
   },
   "pH 4.8 &plusmn; 0.2 buffer capacity": {
-    "ko": "pH 4.8 &plusmn; 0.2 완충능"
+    "ko": "pH 4.8 &plusmn; 0.2 완충능",
+    "ja": "pH 4.8 ± 0.2 緩衝能"
   },
   "Analytical Parameter": {
-    "ko": "분석 파라미터"
+    "ko": "분석 파라미터",
+    "ja": "分析評価パラメータ"
   },
   "Commercial \"Natural\" Cosmetics": {
-    "ko": "일반 시판 \"천연\" 화장품"
+    "ko": "일반 시판 \"천연\" 화장품",
+    "ja": "市販「自然派」化粧品群"
   },
   "Standard Herbal Tinctures": {
-    "ko": "표준 허브 팅크제"
+    "ko": "표준 허브 팅크제",
+    "ja": "標準的ハーブチンキ製剤"
   },
   "Jave Nature Premium Bio-Ferments": {
-    "ko": "Jave Nature 프리미엄 바이오 발효물"
+    "ko": "Jave Nature 프리미엄 바이오 발효물",
+    "ja": "Jave Nature プレミアム・バイオ発酵原料"
   },
   "Raw Botanical Active": {
-    "ko": "식물성 활성 원료"
+    "ko": "식물성 활성 원료",
+    "ja": "植物性生理活性原体"
   },
   "Geographic Sourcing Origin": {
-    "ko": "지리적 조달 원산지"
+    "ko": "지리적 조달 원산지",
+    "ja": "地理的調達原産地"
   },
   "Marker Bio-Active Assay": {
-    "ko": "지표 생체활성물질 정량 분석"
+    "ko": "지표 생체활성물질 정량 분석",
+    "ja": "生体活性マーカーアッセイ評価"
   },
   "Clean Botanical Purity": {
-    "ko": "클린 보태니컬 순수성"
+    "ko": "클린 보태니컬 순수성",
+    "ja": "高純度ボタニカル・クリーン品質"
   },
   "EWG Green verified, zero artificial preservatives, zero parabens, and zero synthetic silicones.": {
-    "ko": "EWG Green 등급 검증 완료, 인공 방부제 제로, 파라벤 제로, 합성 실리콘 완전 배제."
+    "ko": "EWG Green 등급 검증 완료, 인공 방부제 제로, 파라벤 제로, 합성 실리콘 완전 배제.",
+    "ja": "EWG Green認証取得、人工防腐剤・パラベン・合成シリコン完全無添加。"
   },
   "Microbial Fermentation": {
-    "ko": "미생물 발효 공학"
+    "ko": "미생물 발효 공학",
+    "ja": "微生物共生発酵"
   },
   "Extended cold-temperature symbiotic fermentation optimizing bio-active polyphenol bioavailability.": {
-    "ko": "생체 활성 폴리페놀의 생체이용률을 극대화하는 장기 저온 공생 발효 공정."
+    "ko": "생체 활성 폴리페놀의 생체이용률을 극대화하는 장기 저온 공생 발효 공정.",
+    "ja": "長期低温共生発酵技術により、生理活性ポリフェノールの生体利用効率（バイオアベイラビリティ）を極大化。"
   },
   "Free Radical Scavenging": {
-    "ko": "활성산소 소거능"
+    "ko": "활성산소 소거능",
+    "ja": "フリーラジカル消去能"
   },
   "Validated DPPH and ABTS antioxidant radical neutralization capacity.": {
-    "ko": "실증된 DPPH 및 ABTS 항산화 라디칼 중화 효능."
+    "ko": "실증된 DPPH 및 ABTS 항산화 라디칼 중화 효능.",
+    "ja": "DPPHおよびABTSラジカル消去アッセイにより実証された抗酸化中和能。"
   },
   "TEWL Reduction": {
-    "ko": "경피 수분 손실도(TEWL) 감소"
+    "ko": "경피 수분 손실도(TEWL) 감소",
+    "ja": "経表皮水分蒸散量（TEWL）低減能"
   },
   "Significant restoration of transepidermal water retention within 21 days of continuous use.": {
-    "ko": "21일간의 지속 사용을 통한 경피 수분 유지능의 유의미한 회복 실증."
+    "ko": "21일간의 지속 사용을 통한 경피 수분 유지능의 유의미한 회복 실증.",
+    "ja": "21日間の連続使用により、経表皮水分保持能の有意な回復を実証。"
   },
   "Botanical Bio-Alchemy": {
-    "ko": "보태니컬 바이오 알케미"
+    "ko": "보태니컬 바이오 알케미",
+    "ja": "ボタニカル・バイオアルケミー（植物生体分子変換技術）"
   },
   "Clean Luxury Creed: True luxury requires uncompromised purity. Every Jave Nature formulation is biodegradable, ethically harvested, certified vegan, and delivered in infinitely recyclable aluminate and ultraviolet-blocking glass vessels.": {
-    "ko": "클린 럭셔리 신조(Creed): 진정한 럭셔리는 무결점의 순수성을 전제합니다. Jave Nature의 전 포뮬레이션은 생분해성이며 윤리적으로 채취되고 비건 인증을 획득하였으며, 무한 재활용 가능한 알루미네이트 및 자외선 차단 글래스 용기에 담겨 제공됩니다."
+    "ko": "클린 럭셔리 신조(Creed): 진정한 럭셔리는 무결점의 순수성을 전제합니다. Jave Nature의 전 포뮬레이션은 생분해성이며 윤리적으로 채취되고 비건 인증을 획득하였으며, 무한 재활용 가능한 알루미네이트 및 자외선 차단 글래스 용기에 담겨 제공됩니다.",
+    "ja": "クリーン・ラグジュアリーの信条：真のラグジュアリーは妥協なき純度によって定義される。Jave Natureのすべての処方は生分解性を有し、エシカルに収穫され、ヴィーガン認証を取得。半永久的にリサイクル可能なアルミネートおよびUV遮断ガラス容器にて供給される。"
   },
   "Cutaneous Microbiome": {
-    "ko": "피부 마이크로바이옴"
+    "ko": "피부 마이크로바이옴",
+    "ja": "皮膚マイクロバイオーム（表皮常在菌叢）"
   },
   "Formulation Portfolio": {
-    "ko": "포뮬레이션 포트폴리오"
+    "ko": "포뮬레이션 포트폴리오",
+    "ja": "処方ポートフォリオ"
   },
   "Quality Specifications": {
-    "ko": "품질 사양 및 기술 규격"
+    "ko": "품질 사양 및 기술 규격",
+    "ja": "品質規格仕様"
   },
   "Constellation Synergies": {
-    "ko": "콘스텔레이션 시너지"
+    "ko": "콘스텔레이션 시너지",
+    "ja": "コンステレーション・シナジー（統合的相乗効果）"
   },
   "Where: • C_lowMW = Concentration of bioactive phytochemicals with molecular weight < 500 Da (Da) • C_total = Total extracted polyphenol and flavonoid content (mg GAE / g) • MDI = Microbiome Diversity Index measured via 16S rRNA gene sequencing (Shannon entropy score) • MDI_0 = Baseline damaged skin microbiome diversity index prior to treatment • k_deg = Thermal degradation rate constant (minimized by cold fermentation at 18°C) • T_proc = Processing temperature during extraction and stabilization • FRSA = Free Radical Scavenging Activity measured against stable DPPH radicals at 517 nm": {
-    "ko": "주요 변수 정의: • C_lowMW = 분자량 500 Da 미만의 생체 활성 파이토케미컬 농도 (Da) • C_total = 총 추출 폴리페놀 및 플라보노이드 함량 (mg GAE / g) • MDI = 16S rRNA 유전자 시퀀싱 기반 측정 마이크로바이옴 다양성 지수 (Shannon 엔트로피 스코어) • MDI_0 = 처치 전 손상된 피부 마이크로바이옴 기저 다양성 지수 • k_deg = 열분해 속도 상수 (18°C 저온 발효 공정을 통해 최소화) • T_proc = 추출 및 안정화 공정 온도 • FRSA = 517 nm 파장에서 안정한 DPPH 라디칼에 대해 측정한 활성산소 소거능 (Free Radical Scavenging Activity)"
+    "ko": "주요 변수 정의: • C_lowMW = 분자량 500 Da 미만의 생체 활성 파이토케미컬 농도 (Da) • C_total = 총 추출 폴리페놀 및 플라보노이드 함량 (mg GAE / g) • MDI = 16S rRNA 유전자 시퀀싱 기반 측정 마이크로바이옴 다양성 지수 (Shannon 엔트로피 스코어) • MDI_0 = 처치 전 손상된 피부 마이크로바이옴 기저 다양성 지수 • k_deg = 열분해 속도 상수 (18°C 저온 발효 공정을 통해 최소화) • T_proc = 추출 및 안정화 공정 온도 • FRSA = 517 nm 파장에서 안정한 DPPH 라디칼에 대해 측정한 활성산소 소거능 (Free Radical Scavenging Activity)",
+    "ja": "【定義】：• C_lowMW = 分子量500 Da未満の生理活性フィトケミカル濃度 (Da) • C_total = 抽出総ポリフェノールおよびフラボノイド含有量 (mg GAE / g) • MDI = 16S rRNA遺伝子シーケンシングにより測定されたマイクロバイオーム多様性指数（シャノンエントロピースコア） • MDI_0 = 処置前における損傷皮膚のベースライン・マイクロバイオーム多様性指数 • k_deg = 熱分解速度定数（18℃の低温発酵により最小化） • T_proc = 抽出および安定化プロセス温度 • FRSA = 517 nmにおける安定なDPPHラジカルに対するフリーラジカル消去活性"
   },
   "The Strategic Mandate of SISMii Beauty": {
-    "ko": "SISMii Beauty의 전략적 책무(Strategic Mandate)"
+    "ko": "SISMii Beauty의 전략적 책무(Strategic Mandate)",
+    "ja": "SISMii Beautyの戦略的マンデート"
   },
   "Dual-Pillar Portfolio Synergy & Hybrid Formulations": {
-    "ko": "듀얼 필러(Dual-Pillar) 포트폴리오 시너지 및 하이브리드 포뮬레이션"
+    "ko": "듀얼 필러(Dual-Pillar) 포트폴리오 시너지 및 하이브리드 포뮬레이션",
+    "ja": "二軸ポートフォリオのシナジーおよびハイブリッド処方"
   },
   "The Portfolio Gross Margin & SKU Velocity Model": {
-    "ko": "포트폴리오 매출총이익률(Gross Margin) 및 SKU 회전율(Velocity) 모델"
+    "ko": "포트폴리오 매출총이익률(Gross Margin) 및 SKU 회전율(Velocity) 모델",
+    "ja": "ポートフォリオ粗利益率およびSKUベロシティモデル"
   },
   "Global Compliance & Multi-Jurisdictional Registration": {
-    "ko": "글로벌 컴플라이언스 및 다중 관할권 인허가 등록"
+    "ko": "글로벌 컴플라이언스 및 다중 관할권 인허가 등록",
+    "ja": "グローバルコンプライアンスおよびマルチ管轄区域薬事登録"
   },
   "Subsidiary Brand Architecture Comparison": {
-    "ko": "자회사 브랜드 아키텍처 비교 분석"
+    "ko": "자회사 브랜드 아키텍처 비교 분석",
+    "ja": "子会社ブランドアーキテクチャの比較分析"
   },
   "Global Sales Channels & Commercial Velocity": {
-    "ko": "글로벌 세일즈 채널 및 상업적 벨로시티"
+    "ko": "글로벌 세일즈 채널 및 상업적 벨로시티",
+    "ja": "グローバル販売チャネルおよびコマーシャルベロシティ"
   },
   "Integration Within the *SC Commercial Universe": {
-    "ko": "*SC 커머셜 유니버스 내 통합"
+    "ko": "*SC 커머셜 유니버스 내 통합",
+    "ja": "*SCコマーシャルユニバースにおける統合"
   },
   "1. Recombinant Peptides + Fermented Hydrosol Carriers": {
-    "ko": "1. 재조합 펩타이드 + 발효 하이드로졸 캐리어"
+    "ko": "1. 재조합 펩타이드 + 발효 하이드로졸 캐리어",
+    "ja": "1. 組換えペプチド ＋ 発酵ハイドロソルキャリア"
   },
   "2. Dual Action Barrier Fortification": {
-    "ko": "2. 듀얼 액션 장벽 강화"
+    "ko": "2. 듀얼 액션 장벽 강화",
+    "ja": "2. デュアルアクションによる皮膚バリア機能強化"
   },
   "3. Unified Clean Formulation Standards": {
-    "ko": "3. 통합 클린 포뮬레이션 기준"
+    "ko": "3. 통합 클린 포뮬레이션 기준",
+    "ja": "3. 統合クリーン処方基準"
   },
   "L2 Command Hub & Scientific Cosmeceutical Constellation. Orchestrating the convergence of recombinant bio-peptide engineering and fermented botanical eco-luxury to redefine high-performance dermatological aesthetics across global consumer markets.": {
-    "ko": "L2 커맨드 허브 및 과학적 코스메슈티컬 컨스텔레이션. 재조합 바이오 펩타이드 엔지니어링과 발효 보태니컬 에코 럭셔리의 융합을 조율하여, 글로벌 소비재 시장 전반의 고기능성 피부과학적 에스테틱을 재정의합니다."
+    "ko": "L2 커맨드 허브 및 과학적 코스메슈티컬 컨스텔레이션. 재조합 바이오 펩타이드 엔지니어링과 발효 보태니컬 에코 럭셔리의 융합을 조율하여, 글로벌 소비재 시장 전반의 고기능성 피부과학적 에스테틱을 재정의합니다.",
+    "ja": "L2コマンドハブ＆サイエンティフィック・コスメシューティカル・コンステレーション。組換えバイオペプチド工学と発酵ボタニカル・エコラグジュアリーの融合をオーケストレーションし、世界各国の消費者市場における高機能皮膚科学エステティクスを再定義します。"
   },
   "Within the Signal Star Universe (*SC), personal care and skincare are treated not as superficial fashion trends, but as a rigorous branch of cellular biotechnology and cutaneous health preservation. SISMii Beauty operates as the L2 command hub governing our entire aesthetic portfolio, providing centralized formulation intelligence, global regulatory clearance management, and cross-border cleanroom manufacturing oversight.": {
-    "ko": "시그널 스타 유니버스(*SC) 내에서 퍼스널 케어 및 스킨케어는 단순한 피상적 패션 트렌드가 아닌, 세포 생명공학 및 피부 건강 보전의 엄밀한 학문 분과로 취급됩니다. SISMii Beauty는 당사의 전체 에스테틱 포트폴리오를 총괄하는 L2 커맨드 허브로서, 중앙 집중형 포뮬레이션 인텔리전스, 글로벌 규제 승인 관리, 국경 간 클린룸 제조 감독을 총괄 수행합니다."
+    "ko": "시그널 스타 유니버스(*SC) 내에서 퍼스널 케어 및 스킨케어는 단순한 피상적 패션 트렌드가 아닌, 세포 생명공학 및 피부 건강 보전의 엄밀한 학문 분과로 취급됩니다. SISMii Beauty는 당사의 전체 에스테틱 포트폴리오를 총괄하는 L2 커맨드 허브로서, 중앙 집중형 포뮬레이션 인텔리전스, 글로벌 규제 승인 관리, 국경 간 클린룸 제조 감독을 총괄 수행합니다.",
+    "ja": "Signal Star Universe (*SC) において、パーソナルケアおよびスキンケアは単なる表層的なファッショントレンドではなく、細胞バイオテクノロジーと皮膚健康維持における厳密な学問領域として位置付けられています。SISMii Beautyは、当社のエステティック・ポートフォリオ全体を統括するL2コマンドハブとして機能し、処方インテリジェンスの集中管理、世界各国における規制承認管理、ならびに国境を越えたクリーンルーム製造の監督を担っています。"
   },
   "By harmonizing two powerful operational sub-brands—Sis Proteins (focusing on recombinant growth factors, biomimetic collagen matrices, and 84 nm lipid nanocarrier delivery) and Jave Nature Premium (focusing on 720-hour symbiotic microbial fermentations and pristine plant polyphenols)—SISMii Beauty pioneers the \"Clean-Clinical\" paradigm: delivering medical-grade cellular efficacy through entirely biocompatible, eco-luxurious ingredients.": {
-    "ko": "두 개의 강력한 운영 서브 브랜드인 Sis Proteins(재조합 성장 인자, 생체모사 콜라겐 매트릭스, 84 nm 지질 나노캐리어 딜리버리 집중)와 Jave Nature Premium(720시간 공생 미생물 발효 및 청정 식물성 폴리페놀 집중)을 유기적으로 조화시킴으로써, SISMii Beauty는 완벽한 생체 적합성을 지닌 에코 럭셔리 원료를 통해 의료용 수준의 세포 효능을 구현하는 '클린-클리니컬(Clean-Clinical)' 패러다임을 선도합니다."
+    "ko": "두 개의 강력한 운영 서브 브랜드인 Sis Proteins(재조합 성장 인자, 생체모사 콜라겐 매트릭스, 84 nm 지질 나노캐리어 딜리버리 집중)와 Jave Nature Premium(720시간 공생 미생물 발효 및 청정 식물성 폴리페놀 집중)을 유기적으로 조화시킴으로써, SISMii Beauty는 완벽한 생체 적합성을 지닌 에코 럭셔리 원료를 통해 의료용 수준의 세포 효능을 구현하는 '클린-클리니컬(Clean-Clinical)' 패러다임을 선도합니다.",
+    "ja": "Sis Proteins（組換え成長因子、生体模倣コラーゲンマトリックス、84 nm脂質ナノキャリア送達に特化）とJave Nature Premium（720時間共生微生物発酵および高純度植物ポリフェノールに特化）という2つの強力な実働サブブランドを統合・調和させることで、SISMii Beautyは「クリーン・クリニカル」パラダイムを先駆的に確立。完全な生体適合性を備えたエコラグジュアリー原料を通じて、医療グレードの細胞有効性を提供します。"
   },
   "Rather than segregating biotechnology from organic botanicals, SISMii Beauty pioneers their molecular cross-pollination:": {
-    "ko": "생명공학과 유기농 보태니컬을 이분법적으로 분리하기보다, SISMii Beauty는 이들의 분자 단위 교차 수분(Molecular Cross-Pollination)을 선구적으로 실현합니다:"
+    "ko": "생명공학과 유기농 보태니컬을 이분법적으로 분리하기보다, SISMii Beauty는 이들의 분자 단위 교차 수분(Molecular Cross-Pollination)을 선구적으로 실현합니다:",
+    "ja": "バイオテクノロジーとオーガニックボタニカルを分断することなく、SISMii Beautyはその分子的クロスポリネーション（相互融合）を先駆的に推進します："
   },
   "Conventional cosmeceuticals suspend active peptides in inert purified water. SISMii substitutes standard water with 100% bio-fermented Camellia Sinensis or Centella Asiatica hydrosols, infusing the formula with postbiotic lactic buffers and polyphenols that prime receptor responsiveness before peptide nanocarriers intercalate.": {
-    "ko": "기존 코스메슈티컬이 활성 펩타이드를 불활성 정제수에 단순 부유시키는 반면, SISMii는 일반 정제수 대신 100% 바이오 발효 녹차(Camellia Sinensis) 또는 병풀(Centella Asiatica) 하이드로졸을 적용합니다. 이를 통해 펩타이드 나노캐리어가 침투하기 전 수용체 반응성을 최적화하는 포스트바이오틱 락틱 완충제와 폴리페놀을 포뮬러에 고밀도로 주입합니다."
+    "ko": "기존 코스메슈티컬이 활성 펩타이드를 불활성 정제수에 단순 부유시키는 반면, SISMii는 일반 정제수 대신 100% 바이오 발효 녹차(Camellia Sinensis) 또는 병풀(Centella Asiatica) 하이드로졸을 적용합니다. 이를 통해 펩타이드 나노캐리어가 침투하기 전 수용체 반응성을 최적화하는 포스트바이오틱 락틱 완충제와 폴리페놀을 포뮬러에 고밀도로 주입합니다.",
+    "ja": "従来のコスメシューティカルでは、活性ペプチドを不活性な精製水に懸濁させています。SISMiiは通常の水を100%生体発酵させたチャノキ（Camellia Sinensis）またはツボクサ（Centella Asiatica）のハイドロソルに置換。ポストバイオティクス乳酸バッファーおよびポリフェノールを処方に注入し、ペプチドナノキャリアがインターカレーションする前に受容体の応答性をプライミング（事前活性化）します。"
   },
   "While Jave Nature postbiotics stabilize the superficial acid mantle (pH 4.8) and feed beneficial commensal microflora, Sis Proteins nanocarriers penetrate deeper into the viable epidermis and dermis to upregulate procollagen mRNA and stimulate fibronectin synthesis.": {
-    "ko": "Jave Nature의 포스트바이오틱스가 피부 표면의 산성 피지막(pH 4.8)을 안정화하고 유익한 공생 미생물군집을 증식시키는 동안, Sis Proteins의 나노캐리어는 활성 표피 및 진피 심층부로 침투하여 프로콜라겐 mRNA 발현을 상향 조절하고 피브로넥틴 합성을 촉진합니다."
+    "ko": "Jave Nature의 포스트바이오틱스가 피부 표면의 산성 피지막(pH 4.8)을 안정화하고 유익한 공생 미생물군집을 증식시키는 동안, Sis Proteins의 나노캐리어는 활성 표피 및 진피 심층부로 침투하여 프로콜라겐 mRNA 발현을 상향 조절하고 피브로넥틴 합성을 촉진합니다.",
+    "ja": "Jave Natureのポストバイオティクスが皮膚表面の酸性マントル（pH 4.8）を安定化させ有用な共生皮膚常在菌叢を涵養する一方で、Sis Proteinsのナノキャリアは生存表皮および真皮深層へと浸透し、プロコラーゲンmRNAの発現をアップレギュレートしてフィブロネクチン合成を促進します。"
   },
   "Both sub-brands adhere to our strict zero-toxin master checklist: zero parabens, zero phenoxyethanol, zero phthalates, zero synthetic fragrance, and zero animal testing.": {
-    "ko": "양대 서브 브랜드는 당사의 엄격한 제로 톡신(Zero-Toxin) 마스터 체크리스트를 준수합니다: 파라벤 무첨가, 페녹시에탄올 무첨가, 프탈레이트 무첨가, 인공향료 무첨가, 동물실험 전면 배제."
+    "ko": "양대 서브 브랜드는 당사의 엄격한 제로 톡신(Zero-Toxin) 마스터 체크리스트를 준수합니다: 파라벤 무첨가, 페녹시에탄올 무첨가, 프탈레이트 무첨가, 인공향료 무첨가, 동물실험 전면 배제.",
+    "ja": "両サブブランドは、厳格なゼロ・トキシック・マスターチェックリストを遵守しています：パラベンフリー、フェノキシエタノールフリー、フタル酸エステルフリー、合成香料フリー、動物実験フリー（クルエルティフリー）。"
   },
   "Commercial sustainability and capital efficiency across SISMii Beauty are monitored via the Integrated SKU Velocity Score ($SVS$) and aggregate portfolio margin equation:": {
-    "ko": "SISMii Beauty 전반의 상업적 지속가능성과 자본 효율성은 통합 SKU 벨로시티 점수($SVS$) 및 총 포트폴리오 마진 방정식을 통해 정밀 모니터링됩니다:"
+    "ko": "SISMii Beauty 전반의 상업적 지속가능성과 자본 효율성은 통합 SKU 벨로시티 점수($SVS$) 및 총 포트폴리오 마진 방정식을 통해 정밀 모니터링됩니다:",
+    "ja": "SISMii Beauty事業全般の商業的持続可能性および資本効率性は、統合SKU回転率スコア（$SVS$）とポートフォリオ総合マージン方程式を通じて厳密に管理・統制されています。"
   },
   "By keeping aggregate gross margin above 78.4%, SISMii Beauty aggressively reinvests capital into proprietary biopharmaceutical fermentation facilities and continuous clinical trials.": {
-    "ko": "총 매출총이익률을 78.4% 이상으로 견고하게 유지함으로써, SISMii Beauty는 독자적인 바이오 제약 발효 설비 구축 및 연속 임상 시험에 자본을 공격적으로 재투자합니다."
+    "ko": "총 매출총이익률을 78.4% 이상으로 견고하게 유지함으로써, SISMii Beauty는 독자적인 바이오 제약 발효 설비 구축 및 연속 임상 시험에 자본을 공격적으로 재투자합니다.",
+    "ja": "総合売上総利益率を78.4%以上に維持することにより、SISMii Beautyは独自のバイオ医薬品発酵施設および継続的な臨床試験へ積極的に資本を再投資しています。"
   },
   "Cosmeceutical regulations vary widely across global markets. SISMii Beauty operates an automated regulatory intelligence engine that verifies formula compliance before commercialization:": {
-    "ko": "코스메슈티컬 규제는 글로벌 시장 전반에 걸쳐 광범위하게 상이합니다. SISMii Beauty는 상업화 이전 단계에서 처방의 규제 적합성을 선제 검증하는 자동화된 규제 인텔리전스 엔진을 가동합니다:"
+    "ko": "코스메슈티컬 규제는 글로벌 시장 전반에 걸쳐 광범위하게 상이합니다. SISMii Beauty는 상업화 이전 단계에서 처방의 규제 적합성을 선제 검증하는 자동화된 규제 인텔리전스 엔진을 가동합니다:",
+    "ja": "機能性化粧品（コスメシューティカル）規制はグローバル市場ごとに大きく異なります。SISMii Beautyは商業化に先立ち処方コンプライアンスを検証する自動規制インテリジェンスエンジンを運用しています。"
   },
   "A structured comparison highlighting how Sis Proteins and Jave Nature Premium complement each other to cover the complete spectrum of aesthetic needs:": {
-    "ko": "Sis Proteins와 Jave Nature Premium이 상호 보완을 통해 에스테틱 니즈의 전체 스펙트럼을 완벽히 포괄하는 메커니즘을 보여주는 구조화된 비교 분석:"
+    "ko": "Sis Proteins와 Jave Nature Premium이 상호 보완을 통해 에스테틱 니즈의 전체 스펙트럼을 완벽히 포괄하는 메커니즘을 보여주는 구조화된 비교 분석:",
+    "ja": "Sis ProteinsとJave Nature Premiumが相互補完し、エステティックおよび美容ニーズの全領域を包括的に網羅する構造化比較："
   },
   "Performance metrics across domestic Korean retail, ASEAN duty-free, and international export channels are summarized in the operational ledger:": {
-    "ko": "국내 리테일, ASEAN 면세 채널, 글로벌 수출 채널 전반의 핵심 성과 지표는 운영 원장에 다음과 같이 요약됩니다:"
+    "ko": "국내 리테일, ASEAN 면세 채널, 글로벌 수출 채널 전반의 핵심 성과 지표는 운영 원장에 다음과 같이 요약됩니다:",
+    "ja": "韓国国内リテール、ASEAN免税店、ならびに国際輸出チャネル全体のパフォーマンス指標は、運用元帳（オペレーショナル・レジャー）に要約されています。"
   },
   "SISMii Beauty does not exist in isolation; it thrives at the intersection of multiple sister commercial verticals across the Signal Star Universe:": {
-    "ko": "SISMii Beauty는 고립된 단일 개체로 존재하지 않으며, Signal Star Universe 전반에 걸친 다각적 계열 상용 버티컬의 교차점에서 독보적인 시너지를 창출합니다."
+    "ko": "SISMii Beauty는 고립된 단일 개체로 존재하지 않으며, Signal Star Universe 전반에 걸친 다각적 계열 상용 버티컬의 교차점에서 독보적인 시너지를 창출합니다.",
+    "ja": "SISMii Beautyは単独で存在するのではなく、Signal Star Universe内の複数の姉妹コマーシャル・バーティカルの交差点において強力な相乗効果を発揮しています。"
   },
   "SISMii Beauty stands as a shining testament to *SC's philosophy: that uncompromising scientific rigor and environmental stewardship can unite to build world-class, enduring commercial enterprises.": {
-    "ko": "SISMii Beauty는 타협 없는 과학적 엄밀성과 환경적 청지기 정신(stewardship)이 결합하여 지속 가능한 세계 정상급 상업 기업을 구축할 수 있음을 입증하는 *SC 철학의 결정체입니다."
+    "ko": "SISMii Beauty는 타협 없는 과학적 엄밀성과 환경적 청지기 정신(stewardship)이 결합하여 지속 가능한 세계 정상급 상업 기업을 구축할 수 있음을 입증하는 *SC 철학의 결정체입니다.",
+    "ja": "SISMii Beautyは、「妥協なき科学的厳密性と環境への配慮（スチュワードシップ）が融合することで、世界水準の持続的商業企業を構築できる」という*SCの哲学を体現する確固たる証左です。"
   },
   "Korean Ministry of Food and Drug Safety (MFDS): Functional cosmetic certification for dual-function whitening (niacinamide/arbutin) and wrinkle improvement (adenosine/peptides).": {
-    "ko": "대한민국 식품의약품안전처(MFDS): 미백(나이아신아마이드/알부틴) 및 주름 개선(아데노신/펩타이드) 이중 기능성 화장품 품목 허가 취득."
+    "ko": "대한민국 식품의약품안전처(MFDS): 미백(나이아신아마이드/알부틴) 및 주름 개선(아데노신/펩타이드) 이중 기능성 화장품 품목 허가 취득.",
+    "ja": "韓国食品医薬品安全処（MFDS）：美白（ナイアシンアミド／アルブチン）およびシワ改善（アデノシン／ペプチド）の二重機能性を有する機能性化粧品認証。"
   },
   "US FDA MoCRA & VCRP Compliance: Full facility registration, product safety dossiers, adverse event tracking, and INCI ingredient disclosure.": {
-    "ko": "미국 FDA MoCRA 및 VCRP 규제 준수: 전 생산 시설 등록, 제품 안전성 기술문서(Dossier), 유해 사례 추적 관리 및 전 성분 INCI 등재 완료."
+    "ko": "미국 FDA MoCRA 및 VCRP 규제 준수: 전 생산 시설 등록, 제품 안전성 기술문서(Dossier), 유해 사례 추적 관리 및 전 성분 INCI 등재 완료.",
+    "ja": "米国FDA MoCRAおよびVCRP準拠：完全な施設登録、製品安全性ドシエ、有害事象トラッキング、ならびにINCI成分開示。"
   },
   "European Union CPNP & PIF Dossiers: Stringent toxicological safety assessments conducted by certified Euro-dermatological safety assessors with zero animal testing.": {
-    "ko": "유럽연합 CPNP 등록 및 PIF(제품 정보 파일) 구축: 동물 실험을 전면 배제하고 유럽 공인 피부과학 안전성 평가관의 엄격한 독성학적 안전성 검증 통과."
+    "ko": "유럽연합 CPNP 등록 및 PIF(제품 정보 파일) 구축: 동물 실험을 전면 배제하고 유럽 공인 피부과학 안전성 평가관의 엄격한 독성학적 안전성 검증 통과.",
+    "ja": "欧州連合CPNPおよびPIFドシエ：認定欧州皮膚科安全性評価員による動物実験フリー（動物実験ゼロ）の厳格な毒性学的安全性評価。"
   },
   "ASEAN Cosmetic Directive (BPOM Indonesia & HSA Singapore): Halal certification pipelines (BPJPH Indonesia) ensuring cleanroom production is free from non-permissible porcine derivatives.": {
-    "ko": "아세안 화장품 지침(인도네시아 BPOM 및 싱가포르 HSA) 준수: 허용되지 않는 돼지 유래 성분을 배제한 클린룸 생산 공정을 보증하는 할랄 인증 파이프라인(인도네시아 BPJPH) 확립."
+    "ko": "아세안 화장품 지침(인도네시아 BPOM 및 싱가포르 HSA) 준수: 허용되지 않는 돼지 유래 성분을 배제한 클린룸 생산 공정을 보증하는 할랄 인증 파이프라인(인도네시아 BPJPH) 확립.",
+    "ja": "ASEAN化粧品指令（インドネシアBPOMおよびシンガポールHSA）：非許可の豚由来成分を完全に排除したクリーンルーム生産を保証するハラール認証パイプライン（インドネシアBPJPH）。"
   },
   "Raw Botanical actvies from SisAyurvedic: Direct supply chain linking high-altitude Indian organic herbs (Ashwagandha, Amla, Gotu Kola) into SISMii clean fermentation reactors.": {
-    "ko": "SisAyurvedic 원료 식물성 활성 물질: 인도 고산지대 유기농 허브(아슈와간다, 암라, 고투 콜라)를 SISMii 청정 발효 바이오리액터로 직결하는 직접 공급망 체계."
+    "ko": "SisAyurvedic 원료 식물성 활성 물질: 인도 고산지대 유기농 허브(아슈와간다, 암라, 고투 콜라)를 SISMii 청정 발효 바이오리액터로 직결하는 직접 공급망 체계.",
+    "ja": "SisAyurvedic発の植物性活性原料：インド高地産オーガニックハーブ（アシュワガンダ、アムラ、ゴツコラ）をSISMiiのクリーン発酵リアクターへ直結するサプライチェーン。"
   },
   "Veterinary Dermaceuticals (SISTAR MedIX): Adapting SISMii recombinant peptide formulations into specialized post-surgical healing sprays and canine dermatological balms.": {
-    "ko": "동물용 더마슈티컬(SISTAR MedIX): SISMii 재조합 펩타이드 포뮬러를 적용한 수술 후 재생 스프레이 및 반려견 피부 질환 치료용 밤 특화 개발."
+    "ko": "동물용 더마슈티컬(SISTAR MedIX): SISMii 재조합 펩타이드 포뮬러를 적용한 수술 후 재생 스프레이 및 반려견 피부 질환 치료용 밤 특화 개발.",
+    "ja": "動物用ダーマシューティカル（SISTAR MedIX）：SISMiiの組換えペプチド処方を、術後治癒用特殊スプレーおよびイヌ科皮膚疾患用バームへ展開・適応。"
   },
   "Functional Smart Fabrics (Sisloa): Micro-encapsulating SISMii postbiotics and soothing botanicals into smart textile coatings for therapeutic pet apparel and beauty pillowcases.": {
-    "ko": "기능성 스마트 섬유(Sisloa): 치료용 반려동물 의류 및 뷰티 베개 커버를 위해 SISMii 포스트바이오틱스 및 진정 식물 성분을 스마트 텍스타일 코팅용으로 마이크로 캡슐화."
+    "ko": "기능성 스마트 섬유(Sisloa): 치료용 반려동물 의류 및 뷰티 베개 커버를 위해 SISMii 포스트바이오틱스 및 진정 식물 성분을 스마트 텍스타일 코팅용으로 마이크로 캡슐화.",
+    "ja": "機能性スマートファブリック（Sisloa）：SISMiiのポストバイオティクスおよび鎮静植物成分をマイクロカプセル化し、セラピー用ペットウェアや美容枕カバー向けのスマートテキスタイルコーティングへ応用。"
   },
   "Continuous Overnight Data Optimization: Autonomous scrapers continuously monitor global cosmetic pricing (1688, Shopee, Amazon), patent expiration filings, and new INCI regulatory restrictions to keep SISMii ahead of market trends.": {
-    "ko": "상시 야간 데이터 최적화: 자율 스크래핑 엔진이 글로벌 화장품 가격 동향(1688, Shopee, Amazon), 특허 만료 공시, 신규 INCI 규제 제한을 실시간 모니터링하여 SISMii가 시장 트렌드를 선도하도록 지원."
+    "ko": "상시 야간 데이터 최적화: 자율 스크래핑 엔진이 글로벌 화장품 가격 동향(1688, Shopee, Amazon), 특허 만료 공시, 신규 INCI 규제 제한을 실시간 모니터링하여 SISMii가 시장 트렌드를 선도하도록 지원.",
+    "ja": "夜間自律型データ最適化：自律型スクレイパーがグローバル化粧品価格（1688、Shopee、Amazon）、特許満了出願、および新規INCI規制制限を継続的に監視し、SISMiiを常に市場動向の最前線に位置付けます。"
   },
   "Core Technology": {
-    "ko": "핵심 기술"
+    "ko": "핵심 기술",
+    "ja": "コア技術"
   },
   "Recombinant bio-identical growth factor peptides": {
-    "ko": "생체 동일 재조합 성장인자 펩타이드"
+    "ko": "생체 동일 재조합 성장인자 펩타이드",
+    "ja": "生体適合性組換え成長因子ペプチド"
   },
   "720-hour symbiotic microbial fermentation": {
-    "ko": "720시간 공생 미생물 발효 공정"
+    "ko": "720시간 공생 미생물 발효 공정",
+    "ja": "720時間共生微生物発酵"
   },
   "Peptide nanocarriers in fermented hydrosols": {
-    "ko": "발효 하이드로졸 내 펩타이드 나노 캐리어"
+    "ko": "발효 하이드로졸 내 펩타이드 나노 캐리어",
+    "ja": "発酵ハイドロソル内ペプチドナノキャリア"
   },
   "Primary Target Layer": {
-    "ko": "주요 타깃 층"
+    "ko": "주요 타깃 층",
+    "ja": "主要ターゲット層（作用対象層）"
   },
   "Dermis, DEJ & deep fibroblast signaling": {
-    "ko": "진피, DEJ(진피-표피 접합부) 및 심층 섬유아세포 신호 전달"
+    "ko": "진피, DEJ(진피-표피 접합부) 및 심층 섬유아세포 신호 전달",
+    "ja": "真皮、DEJおよび深部線維芽細胞シグナリング"
   },
   "Stratum corneum, acid mantle & microbiome": {
-    "ko": "각질층, 산성 보호막(Acid Mantle) 및 마이크로바이옴"
+    "ko": "각질층, 산성 보호막(Acid Mantle) 및 마이크로바이옴",
+    "ja": "角質層、皮脂膜（アシッドマントル）およびマイクロバイオーム"
   },
   "Full-thickness pan-dermal restoration": {
-    "ko": "전층(Full-thickness) 판-더멀 피부 재생 및 복원"
+    "ko": "전층(Full-thickness) 판-더멀 피부 재생 및 복원",
+    "ja": "全層・汎真皮組織の再生・修復（パンドーマル・リストレーション）"
   },
   "Channel Strategy": {
-    "ko": "채널 전략"
+    "ko": "채널 전략",
+    "ja": "チャネル戦略"
   },
   "Dermatology clinics, aesthetic medical spas": {
-    "ko": "피부과 전문 클리닉, 에스테틱 메디컬 스파"
+    "ko": "피부과 전문 클리닉, 에스테틱 메디컬 스파",
+    "ja": "皮膚科クリニックおよび美容医療メディカルスパ"
   },
   "Clean luxury boutiques, eco-resorts, D2C": {
-    "ko": "클린 럭셔리 부티크, 에코 리조트, D2C"
+    "ko": "클린 럭셔리 부티크, 에코 리조트, D2C",
+    "ja": "クリーンラグジュアリーブティック、エコリゾート、D2C"
   },
   "Omnichannel global brand presence": {
-    "ko": "옴니채널 글로벌 브랜드 프레즌스"
+    "ko": "옴니채널 글로벌 브랜드 프레즌스",
+    "ja": "オムニチャネル展開によるグローバルブランドプレゼンス"
   },
   "Packaging Philosophy": {
-    "ko": "패키징 철학"
+    "ko": "패키징 철학",
+    "ja": "パッケージング設計思想（フィロソフィー）"
   },
   "Sterile medical-grade lyophilized ampoules": {
-    "ko": "무균 의료 등급 동결건조 앰플"
+    "ko": "무균 의료 등급 동결건조 앰플",
+    "ja": "無菌医療グレード凍結乾燥アンプル"
   },
   "Aluminate tubes & Miron ultraviolet glass": {
-    "ko": "알루미네이트 튜브 및 Miron 자외선 차단 글라스"
+    "ko": "알루미네이트 튜브 및 Miron 자외선 차단 글라스",
+    "ja": "アルミチューブおよびMironバイオレットガラス"
   },
   "100% recyclable, zero microplastic waste": {
-    "ko": "100% 재활용 가능, 미세플라스틱 폐기물 배출 제로"
+    "ko": "100% 재활용 가능, 미세플라스틱 폐기물 배출 제로",
+    "ja": "100%リサイクル可能・マイクロプラスチック排出ゼロ"
   },
   "Certification Scope": {
-    "ko": "글로벌 인증 규격 범위"
+    "ko": "글로벌 인증 규격 범위",
+    "ja": "認証取得スコープ"
   },
   "ISO 22716, MFDS Functional, US MoCRA": {
-    "ko": "ISO 22716, MFDS 기능성 인증, US MoCRA"
+    "ko": "ISO 22716, MFDS 기능성 인증, US MoCRA",
+    "ja": "ISO 22716、MFDS機能性、米国MoCRA"
   },
   "EWG Green, Vegan Certified, Halal Compliant": {
-    "ko": "EWG Green, 비건 인증, 할랄(Halal) 규격 충족"
+    "ko": "EWG Green, 비건 인증, 할랄(Halal) 규격 충족",
+    "ja": "EWG Green、ヴィーガン認証、ハラール準拠"
   },
   "Universal international market clearance": {
-    "ko": "글로벌 시장 범용 인허가 및 통관 적격성 확보"
+    "ko": "글로벌 시장 범용 인허가 및 통관 적격성 확보",
+    "ja": "包括的な国際市場参入クリアランス"
   },
   "Clinical Derma Network": {
-    "ko": "클리니컬 더마 네트워크"
+    "ko": "클리니컬 더마 네트워크",
+    "ja": "クリニカル・ダーマ・ネットワーク"
   },
   "38 Professional Ampoules": {
-    "ko": "38종 프로페셔널 앰플 라인업"
+    "ko": "38종 프로페셔널 앰플 라인업",
+    "ja": "プロフェッショナル・アンプル 38種"
   },
   "45,000 units": {
-    "ko": "45,000 유닛"
+    "ko": "45,000 유닛",
+    "ja": "45,000ユニット"
   },
   "Clean Eco-Luxury Spas": {
-    "ko": "클린 에코 럭셔리 스파"
+    "ko": "클린 에코 럭셔리 스파",
+    "ja": "クリーン・エコラグジュアリースパ"
   },
   "Singapore (SCS) & Bali (SCI)": {
-    "ko": "싱가포르(SCS) 및 발리(SCI)"
+    "ko": "싱가포르(SCS) 및 발리(SCI)",
+    "ja": "シンガポール (SCS) および バリ (SCI)"
   },
   "24 Ritual Sets": {
-    "ko": "24종 리추얼 세트"
+    "ko": "24종 리추얼 세트",
+    "ja": "24のリチュアルセット"
   },
   "28,000 units": {
-    "ko": "28,000 유닛"
+    "ko": "28,000 유닛",
+    "ja": "28,000ユニット"
   },
   "Global D2C Flagships": {
-    "ko": "글로벌 D2C 플래그십"
+    "ko": "글로벌 D2C 플래그십",
+    "ja": "グローバルD2Cフラッグシップ"
   },
   "North America (SCU) & EU": {
-    "ko": "북미(SCU) 및 EU"
+    "ko": "북미(SCU) 및 EU",
+    "ja": "北米 (SCU) および EU"
   },
   "42 Core Formulations": {
-    "ko": "42종 핵심 포뮬레이션"
+    "ko": "42종 핵심 포뮬레이션",
+    "ja": "42のコアフォーミュレーション"
   },
   "62,000 units": {
-    "ko": "62,000 유닛"
+    "ko": "62,000 유닛",
+    "ja": "62,000ユニット"
   },
   "Cross-Border Duty Free": {
-    "ko": "크로스보더 면세"
+    "ko": "크로스보더 면세",
+    "ja": "クロスボーダー免税流通"
   },
   "Incheon, Changi, Jakarta Soekarno": {
-    "ko": "인천, 창이, 자카르타 수카르노"
+    "ko": "인천, 창이, 자카르타 수카르노",
+    "ja": "仁川、チャンギ、ジャカルタ・スカルノ"
   },
   "18 Travel Retail Exclusives": {
-    "ko": "18종 트래블 리테일 익스클루시브"
+    "ko": "18종 트래블 리테일 익스클루시브",
+    "ja": "トラベルリテール限定品 18種"
   },
   "35,000 units": {
-    "ko": "35,000 유닛"
+    "ko": "35,000 유닛",
+    "ja": "35,000ユニット"
   },
   "Brand Pillar": {
-    "ko": "브랜드 필라"
+    "ko": "브랜드 필라",
+    "ja": "ブランドピラー"
   },
   "SISMii Hybrid Synergy": {
-    "ko": "SISMii 하이브리드 시너지"
+    "ko": "SISMii 하이브리드 시너지",
+    "ja": "SISMiiハイブリッドシナジー"
   },
   "Commercial Channel": {
-    "ko": "커머셜 채널"
+    "ko": "커머셜 채널",
+    "ja": "コマーシャルチャネル"
   },
   "Primary Territory": {
-    "ko": "핵심 관할 권역"
+    "ko": "핵심 관할 권역",
+    "ja": "主要事業地域"
   },
   "Active SKUs": {
-    "ko": "활성 SKU"
+    "ko": "활성 SKU",
+    "ja": "アクティブSKU数"
   },
   "Monthly Unit Velocity": {
-    "ko": "월간 유닛 판매 속도"
+    "ko": "월간 유닛 판매 속도",
+    "ja": "月間販売速度（Monthly Unit Velocity）"
   },
   "Gross Operating Margin": {
-    "ko": "총영업이익률"
+    "ko": "총영업이익률",
+    "ja": "営業総利益率（Gross Operating Margin）"
   },
   "Unified Beauty Verticals": {
-    "ko": "통합 뷰티 버티컬"
+    "ko": "통합 뷰티 버티컬",
+    "ja": "統合ビューティ・バーティカル"
   },
   "Sis Proteins (Recombinant Bio-Peptides) & Jave Nature Premium (Botanical Ferments).": {
-    "ko": "Sis Proteins (재조합 바이오 펩타이드) 및 Jave Nature Premium (보태니컬 발효물)."
+    "ko": "Sis Proteins (재조합 바이오 펩타이드) 및 Jave Nature Premium (보태니컬 발효물).",
+    "ja": "Sis Proteins（組換えバイオペプチド）および Jave Nature Premium（植物発酵エキス）。"
   },
   "Clean Derma Compliance": {
-    "ko": "클린 더마 컴플라이언스"
+    "ko": "클린 더마 컴플라이언스",
+    "ja": "クリーンダーマ・コンプライアンス体系"
   },
   "ISO 22716, cGMP, and EWG Green certified formulation pipelines with zero animal testing.": {
-    "ko": "동물 실험 배제 및 ISO 22716, cGMP, EWG Green 인증을 획득한 포뮬레이션 파이프라인."
+    "ko": "동물 실험 배제 및 ISO 22716, cGMP, EWG Green 인증을 획득한 포뮬레이션 파이프라인.",
+    "ja": "動物実験ゼロ（クルエルティフリー）を徹底し、ISO 22716、cGMP、およびEWG Green認証に準拠した処方開発パイプライン。"
   },
   "Global Distribution Grid": {
-    "ko": "글로벌 유통 그리드"
+    "ko": "글로벌 유통 그리드",
+    "ja": "グローバル流通グリッド"
   },
   "Multi-channel delivery across Korea SCK, Indonesia SCI, Singapore SCS, and US luxury flagships.": {
-    "ko": "한국 SCK, 인도네시아 SCI, 싱가포르 SCS 및 미국 럭셔리 플래그십을 아우르는 멀티채널 공급망."
+    "ko": "한국 SCK, 인도네시아 SCI, 싱가포르 SCS 및 미국 럭셔리 플래그십을 아우르는 멀티채널 공급망.",
+    "ja": "韓国 SCK、インドネシア SCI、シンガポール SCS、および米国ラグジュアリー旗艦拠点を網羅するマルチチャネル供給網。"
   },
   "Integrated Formulation Pool": {
-    "ko": "통합 포뮬레이션 풀"
+    "ko": "통합 포뮬레이션 풀",
+    "ja": "統合処方開発プール"
   },
   "Synergistic peptide-botanical hybrids addressing barrier recovery, photoaging, and cellular longevity.": {
-    "ko": "피부 장벽 복원, 광노화 제어 및 세포 수명 연장을 실현하는 시너지 펩타이드-보태니컬 하이브리드."
+    "ko": "피부 장벽 복원, 광노화 제어 및 세포 수명 연장을 실현하는 시너지 펩타이드-보태니컬 하이브리드.",
+    "ja": "皮膚バリア機能の修復、光老化の抑制、および細胞長寿（セルラー・ロンジェビティ）を実現するペプチド・ボタニカル相乗ハイブリッド処方。"
   },
   "Vertical Command Architecture": {
-    "ko": "수직적 지휘 아키텍처"
+    "ko": "수직적 지휘 아키텍처",
+    "ja": "垂直指揮アーキテクチャ"
   },
   "L2 Strategic Doctrine: We reject the artificial dichotomy between clinical efficacy and clean nature. SISMii formulas bridge pharmaceutical bio-peptides with ancient botanical fermentations to unlock total cutaneous vitality.": {
-    "ko": "L2 전략 교리: 당사는 임상적 효능과 클린 네이처 간의 인위적 이분법을 배격합니다. SISMii 포뮬러는 제약 등급의 바이오 펩타이드와 고대 식물성 발효 공학을 결합하여 전면적인 피부 생명력을 실현합니다."
+    "ko": "L2 전략 교리: 당사는 임상적 효능과 클린 네이처 간의 인위적 이분법을 배격합니다. SISMii 포뮬러는 제약 등급의 바이오 펩타이드와 고대 식물성 발효 공학을 결합하여 전면적인 피부 생명력을 실현합니다.",
+    "ja": "L2戦略ドクトリン：我々は臨床的有効性とクリーンな自然性という人為的二項対立を排する。SISMiiの処方は、医薬品グレードのバイオペプチドと伝統的ボタニカル発酵技術を融合し、皮膚の全層的生命力を解き放つ。"
   },
   "Dual-Pillar Synergy": {
-    "ko": "양대 축 시너지 (Dual-Pillar Synergy)"
+    "ko": "양대 축 시너지 (Dual-Pillar Synergy)",
+    "ja": "二本柱シナジー（デュアル・ピラー・シナジー）"
   },
   "Global Regulatory Grid": {
-    "ko": "글로벌 규제 그리드"
+    "ko": "글로벌 규제 그리드",
+    "ja": "グローバル規制グリッド"
   },
   "Subsidiary Matrix": {
-    "ko": "자회사 매트릭스"
+    "ko": "자회사 매트릭스",
+    "ja": "子会社マトリクス"
   },
   "Galaxy Convergence": {
-    "ko": "은하계적 수렴 (Galaxy Convergence)"
+    "ko": "은하계적 수렴 (Galaxy Convergence)",
+    "ja": "ギャラクシー・コンバージェンス"
   },
   "Where: • M = Total active commercial SKUs across Sis Proteins and Jave Nature (120+ products) • P_i = Retail / B2B wholesale price per unit SKU i • COGS_i = Direct cost of goods sold (cleanroom fermentation, nanocarrier assembly, packaging) • V_sales,i = Monthly unit sales volume across domestic and export channels • Inv_avg,i = Average monthly warehouse inventory holding level • R_repeat,i = 90-day repurchase customer retention rate (> 42% benchmark) • T_out = Stockout duration days (minimized via 3-Month Rolling Purchasing Forecasts)": {
-    "ko": "변수 정의: • M = Sis Proteins 및 Jave Nature 전반의 총 활성 상용 SKU (120개 이상 품목) • P_i = SKU i 단위당 소매 / B2B 도매가 • COGS_i = 직접 매출원가 (클린룸 발효, 나노캐리어 어셈블리, 패키징) • V_sales,i = 국내 및 수출 채널 전반의 월간 단위 판매량 • Inv_avg,i = 월평균 창고 재고 보유 수준 • R_repeat,i = 90일 재구매 고객 유지율 (벤치마크 > 42%) • T_out = 품절 지속 일수 (3개월 롤링 구매 예측 모델을 통해 최소화)"
+    "ko": "변수 정의: • M = Sis Proteins 및 Jave Nature 전반의 총 활성 상용 SKU (120개 이상 품목) • P_i = SKU i 단위당 소매 / B2B 도매가 • COGS_i = 직접 매출원가 (클린룸 발효, 나노캐리어 어셈블리, 패키징) • V_sales,i = 국내 및 수출 채널 전반의 월간 단위 판매량 • Inv_avg,i = 월평균 창고 재고 보유 수준 • R_repeat,i = 90일 재구매 고객 유지율 (벤치마크 > 42%) • T_out = 품절 지속 일수 (3개월 롤링 구매 예측 모델을 통해 최소화)",
+    "ja": "定義：• M = Sis ProteinsおよびJave Nature全体における稼働商用SKU総数（120品目以上） • P_i = SKU iあたりの小売／B2B卸売単価 • COGS_i = 直接売上原価（クリーンルーム発酵、ナノキャリア複合、パッケージング） • V_sales,i = 国内および輸出チャネルにおける月間販売数量 • Inv_avg,i = 月平均倉庫在庫保有水準 • R_repeat,i = 90日間リピート購入顧客維持率（ベンチマーク > 42%） • T_out = 欠品期間日数（3ヶ月ローリング購買予測により最小化）"
   },
   "SISTAR Dx Diagnostics": {
-    "ko": "SISTAR Dx 진단 솔루션"
+    "ko": "SISTAR Dx 진단 솔루션",
+    "ja": "SISTAR Dx 診断ソリューション"
   },
   "Decentralizing Diagnostics: From Central Labs to the Bedside": {
-    "ko": "진단 분권화: 중앙 검사 연구소에서 현장 환자 진료(Bedside)로의 패러다임 전환"
+    "ko": "진단 분권화: 중앙 검사 연구소에서 현장 환자 진료(Bedside)로의 패러다임 전환",
+    "ja": "診断の脱中央集権化：中央検査室からベッドサイド（PoC）へ"
   },
   "Microfluidic Cartridge & Quantum Dot Bio-Conjugates": {
-    "ko": "미세유체 카트리지 및 퀀텀닷 바이오 접합체"
+    "ko": "미세유체 카트리지 및 퀀텀닷 바이오 접합체",
+    "ja": "マイクロ流体カートリッジ＆量子ドット生体抱合体（バイオコンジュゲート）"
   },
   "Diagnostic Sensitivity, Specificity & Optical Calibration Model": {
-    "ko": "진단 민감도, 특이도 및 광학 캘리브레이션 모델"
+    "ko": "진단 민감도, 특이도 및 광학 캘리브레이션 모델",
+    "ja": "診断感度・特異度および光学キャリブレーションモデル"
   },
   "Veterinary & Clinical Assay Menu": {
-    "ko": "수의학 및 임상 분석 검사 메뉴"
+    "ko": "수의학 및 임상 분석 검사 메뉴",
+    "ja": "獣医科・臨床アッセイメニュー"
   },
   "Diagnostic Modality Efficacy Comparison": {
-    "ko": "진단 모달리티별 효능 비교 분석"
+    "ko": "진단 모달리티별 효능 비교 분석",
+    "ja": "診断モダリティの有効性比較評価"
   },
   "Global Assay Registry & Manufacturing Ledger": {
-    "ko": "글로벌 분석 레지스트리 및 제조 원장"
+    "ko": "글로벌 분석 레지스트리 및 제조 원장",
+    "ja": "グローバルアッセイ登録簿および製造元帳"
   },
   "Integration Within the *SC Commercial Galaxy": {
-    "ko": "*SC 커머셜 갤럭시 내 통합 프레임워크"
+    "ko": "*SC 커머셜 갤럭시 내 통합 프레임워크",
+    "ja": "*SC コマーシャル・ギャラクシーにおける統合シナジー"
   },
   "1. Multi-Analyte Multiplexing": {
-    "ko": "1. 다중 분석물 멀티플렉싱"
+    "ko": "1. 다중 분석물 멀티플렉싱",
+    "ja": "1. 多項目同時測定（マルチアナライト・マルチプレキシング）"
   },
   "2. Integrated Separation Membrane": {
-    "ko": "2. 통합 분리 멤브레인"
+    "ko": "2. 통합 분리 멤브레인",
+    "ja": "2. 統合型血球分離メンブレン"
   },
   "3. Quantitative Linear Dynamic Range": {
-    "ko": "3. 정량적 선형 동적 범위"
+    "ko": "3. 정량적 선형 동적 범위",
+    "ja": "3. 定量的線形ダイナミックレンジ"
   },
   "L2 Command Hub & Point-of-Care Biosensing Systems. Revolutionizing veterinary and clinical point-of-care testing (POCT) through microfluidic lab-on-a-chip biosensors, multi-analyte lateral flow assays, and cloud AI optical interpretation.": {
-    "ko": "L2 커맨드 허브 및 현장 진단(POCT) 바이오센싱 시스템. 미세유체 랩온어칩 바이오센서, 다중 분석물 래터럴 플로우 어세이, 클라우드 AI 기반 광학 판독을 통해 수의학 및 임상 현장 진단(POCT)의 패러다임 전환을 선도합니다."
+    "ko": "L2 커맨드 허브 및 현장 진단(POCT) 바이오센싱 시스템. 미세유체 랩온어칩 바이오센서, 다중 분석물 래터럴 플로우 어세이, 클라우드 AI 기반 광학 판독을 통해 수의학 및 임상 현장 진단(POCT)의 패러다임 전환을 선도합니다.",
+    "ja": "L2コマンドハブ＆ポイント・オブ・ケア（POCT）バイオセンシングシステム。マイクロ流体Lab-on-a-chipバイオセンサー、多項目同時ラテラルフローアッセイ、およびクラウドAI光学解析を通じて、獣医臨床およびヒト臨床POCTにパラダイムシフトをもたらします。"
   },
   "Traditional veterinary and medical diagnostics remain bottlenecked by centralized reference laboratories. When a sick companion animal or human patient presents with acute distress, blood samples must be packaged, shipped by courier, and queued for batch analysis, often taking 24 to 72 hours for critical results to return. In cases of acute canine parvovirus, feline infectious peritonitis (FIP), or septic myocarditis, this diagnostic latency is fatal.": {
-    "ko": "기존 수의학 및 임상의학 진단 체계는 여전히 중앙 집중식 전문 수탁기관의 병목 현상에 종속되어 있습니다. 급성 중증 상태의 반려동물이나 인체 환자가 내원할 경우, 혈액 검체를 포장 및 배송하여 배치 분석 대기열에 올려야 하므로, 결정적 결과를 확보하기까지 통상 24~72시간이 소요됩니다. 급성 개 파보바이러스 감염증, 고양이 전염성 복막염(FIP), 패혈성 심근염과 같은 중증 질환에서 이러한 진단 지연은 치명적입니다."
+    "ko": "기존 수의학 및 임상의학 진단 체계는 여전히 중앙 집중식 전문 수탁기관의 병목 현상에 종속되어 있습니다. 급성 중증 상태의 반려동물이나 인체 환자가 내원할 경우, 혈액 검체를 포장 및 배송하여 배치 분석 대기열에 올려야 하므로, 결정적 결과를 확보하기까지 통상 24~72시간이 소요됩니다. 급성 개 파보바이러스 감염증, 고양이 전염성 복막염(FIP), 패혈성 심근염과 같은 중증 질환에서 이러한 진단 지연은 치명적입니다.",
+    "ja": "従来の獣医およびヒト臨床診断は、中央検査機関（リファレンスラボ）への依存による構造的ボトルネックを抱えています。伴侶動物やヒト患者が急性症状を呈在させた際、血液検体を梱包・集荷し、バッチ分析のキューに投入する必要があり、救命に不可欠な結果取得まで24〜72時間を要することが常態化しています。犬パルボウイルス感染症、猫伝染性腹膜炎（FIP）、敗血症性心筋炎などの急性重篤疾患において、この診断遅延（レイテンシー）は致命的です。"
   },
   "SISTAR Dx Diagnostics operates as *SC's L2 point-of-care diagnostics command hub. Our mission is the absolute decentralization of clinical diagnostics. By shrinking complex laboratory biochemistry into compact microfluidic cartridges and combining lateral flow immunoassay technology with computer-vision optical sensors, SISTAR Dx delivers laboratory-grade quantitative results within 10 minutes at the physical point of care.": {
-    "ko": "SISTAR Dx Diagnostics는 *SC의 L2 현장 진단 커맨드 허브로 기능합니다. 당사의 미션은 임상 진단의 완전한 탈중앙화입니다. SISTAR Dx는 복잡한 실험실 생화학 공정을 초소형 미세유체 카트리지로 응축하고, 래터럴 플로우 면역측정 기술을 컴퓨터 비전 광학 센서와 융합함으로써, 현장(Point of Care)에서 10분 이내에 실험실급 정량 분석 결과를 도출합니다."
+    "ko": "SISTAR Dx Diagnostics는 *SC의 L2 현장 진단 커맨드 허브로 기능합니다. 당사의 미션은 임상 진단의 완전한 탈중앙화입니다. SISTAR Dx는 복잡한 실험실 생화학 공정을 초소형 미세유체 카트리지로 응축하고, 래터럴 플로우 면역측정 기술을 컴퓨터 비전 광학 센서와 융합함으로써, 현장(Point of Care)에서 10분 이내에 실험실급 정량 분석 결과를 도출합니다.",
+    "ja": "SISTAR Dx Diagnosticsは、*SCにおけるL2ポイント・オブ・ケア診断コマンドハブとして機能します。当社のミッションは、臨床診断の絶対的分散化（Decentralization）の実現です。複雑な生化学検査プロセスを極小のマイクロ流体カートリッジへと凝縮し、ラテラルフローイムノアッセイ技術とコンピュータビジョン光学センサーを統合することで、SISTAR Dxは検査室品質（ラボグレード）の定量診断結果を現場（POC）において10分以内に提供します。"
   },
   "At the core of SISTAR Dx's diagnostic accuracy is our proprietary Nano-Conjugate Lateral Flow & Microfluidic Architecture. While primitive rapid tests use simple colloidal gold with poor sensitivity, our test lines deploy cadmium-free fluorescent quantum dots (QDs) and enhanced gold nanoparticles conjugated to recombinant monoclonal antibodies:": {
-    "ko": "SISTAR Dx 진단 정확도의 핵심은 당사의 독점적인 '나노 접합 래터럴 플로우 및 미세유체 아키텍처(Nano-Conjugate Lateral Flow & Microfluidic Architecture)'에 있습니다. 민감도가 낮은 단순 콜로이드 금을 사용하는 조악한 신속 키트와 달리, 당사의 테스트 라인은 무카드뮴 형광 양자점(QD)과 재조합 단일클론 항체에 접합된 고성능 골드 나노입자를 배치합니다."
+    "ko": "SISTAR Dx 진단 정확도의 핵심은 당사의 독점적인 '나노 접합 래터럴 플로우 및 미세유체 아키텍처(Nano-Conjugate Lateral Flow & Microfluidic Architecture)'에 있습니다. 민감도가 낮은 단순 콜로이드 금을 사용하는 조악한 신속 키트와 달리, 당사의 테스트 라인은 무카드뮴 형광 양자점(QD)과 재조합 단일클론 항체에 접합된 고성능 골드 나노입자를 배치합니다.",
+    "ja": "SISTAR Dxが誇る診断精度の核心は、独自開発の「ナノコンジュゲート・ラテラルフロー＆マイクロ流体アーキテクチャ」にあります。感度性能に限界がある従来の金コロイドを用いた簡易迅速キットとは一線を画し、当社のテストラインには、組換えモノクローナル抗体と結合させたカドミウムフリー蛍光量子ドット（QDs）および高機能化金ナノ粒子が配置されています。"
   },
   "A single test cartridge contains parallel microfluidic channels capable of simultaneously testing for viral antigen, host antibody titers (IgM/IgG), and inflammatory markers (such as Serum Amyloid A - SAA or C-Reactive Protein - CRP) from a single 30 μL drop of blood.": {
-    "ko": "단일 테스트 카트리지 내에 병렬 미세유체 채널을 집적하여, 단 30 μL의 미량 혈액 한 방울만으로 바이러스 항원, 숙주 항체 역가(IgM/IgG), 염증 마커(혈청 아밀로이드 A - SAA 또는 C-반응성 단백질 - CRP 등)를 동시 검출합니다."
+    "ko": "단일 테스트 카트리지 내에 병렬 미세유체 채널을 집적하여, 단 30 μL의 미량 혈액 한 방울만으로 바이러스 항원, 숙주 항체 역가(IgM/IgG), 염증 마커(혈청 아밀로이드 A - SAA 또는 C-반응성 단백질 - CRP 등)를 동시 검출합니다.",
+    "ja": "単一の検査カートリッジ内に並列マイクロ流体チャネルを搭載し、わずか30 μLの全血1滴から、ウイルス抗原、宿主抗体価（IgM/IgG）、および炎症マーカー（血清アミロイドA［SAA］やC反応性蛋白［CRP］など）の同時網羅的測定を可能にします。"
   },
   "An asymmetric polysulfone separation filter arrests red blood cells within 30 seconds, allowing pure hemolyzed-free plasma to flow into the test zone via self-driven capillary action without requiring a tabletop centrifuge.": {
-    "ko": "비대칭 폴리설폰 분리 필터가 30초 이내에 적혈구를 포집함으로써, 탁상형 원심분리기 없이도 자율 모세관 유동을 통해 용혈 없는 순수 혈장을 테스트 존으로 정밀 전달합니다."
+    "ko": "비대칭 폴리설폰 분리 필터가 30초 이내에 적혈구를 포집함으로써, 탁상형 원심분리기 없이도 자율 모세관 유동을 통해 용혈 없는 순수 혈장을 테스트 존으로 정밀 전달합니다.",
+    "ja": "非対称ポリスルホン分離フィルターが赤血球を30秒以内に捕捉・分離し、卓上遠心分離機を介することなく、毛細管現象の自律駆動のみで溶血のない高純度血漿をテストゾーンへと展開します。"
   },
   "By shifting from qualitative \"yes/no\" lines to calibrated optical density curves, clinicians receive exact numerical concentration readouts (e.g., cTnI: 0.12 ng/mL; cCRP: 34.5 mg/L), enabling precise tracking of disease progression and response to medication.": {
-    "ko": "단순 정성적 '음성/양성' 판독에서 보정된 광학 밀도 곡선 기반 체계로 전환하여, 임상의에게 정밀 수치 농도 데이터(예: cTnI: 0.12 ng/mL, cCRP: 34.5 mg/L)를 제공함으로써 질환 진행도 및 치료제 반응의 정량적 모니터링을 실현합니다."
+    "ko": "단순 정성적 '음성/양성' 판독에서 보정된 광학 밀도 곡선 기반 체계로 전환하여, 임상의에게 정밀 수치 농도 데이터(예: cTnI: 0.12 ng/mL, cCRP: 34.5 mg/L)를 제공함으로써 질환 진행도 및 치료제 반응의 정량적 모니터링을 실현합니다.",
+    "ja": "従来の定性的な「目視ライン判定」から校正済み光学濃度（OD）曲線へとシフトすることで、臨床医は高精度な数値濃度データ（例：cTnI 0.12 ng/mL、cCRP 34.5 mg/L）を取得可能となり、疾患の進行度や投薬プロトコルへの応答性を精密にモニタリングできます。"
   },
   "Every diagnostic strip is evaluated against rigorous epidemiological parameters, ensuring zero compromise in clinical decision support:": {
-    "ko": "모든 진단 스트립은 엄격한 역학적 매개변수를 기준으로 검증되어, 임상 의사결정 지원 시스템(CDSS)에서 절대적인 무결성을 보장합니다."
+    "ko": "모든 진단 스트립은 엄격한 역학적 매개변수를 기준으로 검증되어, 임상 의사결정 지원 시스템(CDSS)에서 절대적인 무결성을 보장합니다.",
+    "ja": "すべての診断ストリップは厳格な疫学的パラメータに基づいて検証されており、臨床意思決定支援において一切の妥協を排した精度を担保します。"
   },
   "The mathematical calibration guarantees that environmental fluctuations in temperature, lighting, or smartphone camera optics are completely normalized, providing laboratory-grade reproducibility.": {
-    "ko": "수학적 보정 알고리즘을 통해 온도, 조도, 스마트폰 카메라 광학계 등 환경적 편차를 완전히 정규화함으로써, 실험실급 재현성을 균일하게 제공합니다."
+    "ko": "수학적 보정 알고리즘을 통해 온도, 조도, 스마트폰 카메라 광학계 등 환경적 편차를 완전히 정규화함으로써, 실험실급 재현성을 균일하게 제공합니다.",
+    "ja": "高度な数理的キャリブレーションにより、温度、環境照度、スマートフォンカメラの光学特性による環境変動要因が完全に正規化され、検査室水準の卓越した再現性を実現します。"
   },
   "SISTAR Dx manufactures comprehensive diagnostic panels serving veterinary hospitals, animal shelters, livestock facilities, and emergency care points:": {
-    "ko": "SISTAR Dx는 동물병원, 유기동물 보호소, 축산 시설, 응급 진료 현장을 아우르는 포괄적인 진단 패널을 제조 및 공급합니다."
+    "ko": "SISTAR Dx는 동물병원, 유기동물 보호소, 축산 시설, 응급 진료 현장을 아우르는 포괄적인 진단 패널을 제조 및 공급합니다.",
+    "ja": "SISTAR Dxは、動物病院、動物保護シェルター、畜産施設、救急医療現場を網羅する包括的な診断パネルを開発・製造しています。"
   },
   "A head-to-head comparison evaluating central reference lab testing, conventional visual rapid strips, and SISTAR Dx AI-quantified point-of-care microfluidics:": {
-    "ko": "중앙 집중식 수탁 검사기관, 기존 육안 판독 신속 키트, 그리고 SISTAR Dx의 AI 정량 미세유체 현장 진단 시스템의 1:1 비교 분석:"
+    "ko": "중앙 집중식 수탁 검사기관, 기존 육안 판독 신속 키트, 그리고 SISTAR Dx의 AI 정량 미세유체 현장 진단 시스템의 1:1 비교 분석:",
+    "ja": "中央検査機関、従来の目視式迅速ストリップ、およびSISTAR Dx AI定量POCマイクロ流体システムを比較検証した直接性能評価："
   },
   "Manufactured inside certified cleanrooms under ISO 13485 (Medical Devices Quality Management System), every test lot is tracked in our master release ledger:": {
-    "ko": "ISO 13485(의료기기 품질경영시스템) 인증 클린룸에서 엄격히 제조되며, 모든 생산 로트(Lot)는 마스터 출하 원장에 투명하게 기록·추적됩니다."
+    "ko": "ISO 13485(의료기기 품질경영시스템) 인증 클린룸에서 엄격히 제조되며, 모든 생산 로트(Lot)는 마스터 출하 원장에 투명하게 기록·추적됩니다.",
+    "ja": "ISO 13485（医療機器品質マネジメントシステム）認証クリーンルーム環境下で製造され、すべてのテストロットはマスター出荷台帳にて厳格にトレーサビリティ管理されています。"
   },
   "SISTAR Dx Diagnostics serves as the rapid clinical detection vanguard across multiple operational sectors within the Signal Star Universe:": {
-    "ko": "SISTAR Dx Diagnostics는 Signal Star Universe의 다각적 운영 부문을 아우르는 신속 임상 진단 및 탐지 선봉 플랫폼으로 기능합니다."
+    "ko": "SISTAR Dx Diagnostics는 Signal Star Universe의 다각적 운영 부문을 아우르는 신속 임상 진단 및 탐지 선봉 플랫폼으로 기능합니다.",
+    "ja": "SISTAR Dxは、Signal Star Universe内の多様な事業セクターを横断し、迅速臨床検出の前衛（ヴァンガード）として機能します。"
   },
   "By uniting advanced microfluidics with cloud intelligence, SISTAR Dx ensures that the entire *SC commercial constellation is safeguarded by an impenetrable, real-time diagnostic shield.": {
-    "ko": "첨단 미세유체공학과 클라우드 인텔리전스의 결합을 통해, SISTAR Dx는 전체 *SC 커머셜 콘스텔레이션(commercial constellation)을 난공불락의 실시간 진단 쉴드로 완벽히 수호합니다."
+    "ko": "첨단 미세유체공학과 클라우드 인텔리전스의 결합을 통해, SISTAR Dx는 전체 *SC 커머셜 콘스텔레이션(commercial constellation)을 난공불락의 실시간 진단 쉴드로 완벽히 수호합니다.",
+    "ja": "最先端のマイクロ流体工学とクラウドインテリジェンスを融合させることで、SISTAR Dxは*SCの商業コンステレーション全体を、極めて強固なリアルタイム診断シールドにより防護します。"
   },
   "Canine Acute Emergency Panel: Parvovirus (CPV Ag), Coronavirus (CCV Ag), Distemper (CDV Ag), and Giardia (GIA Ag) in fecal or nasal secretions.": {
-    "ko": "반려견 급성 응급 패널: 분변 또는 비강 분비물 내 파보바이러스(CPV Ag), 코로나바이러스(CCV Ag), 디스템퍼(CDV Ag) 및 지아디아(GIA Ag) 신속 검출."
+    "ko": "반려견 급성 응급 패널: 분변 또는 비강 분비물 내 파보바이러스(CPV Ag), 코로나바이러스(CCV Ag), 디스템퍼(CDV Ag) 및 지아디아(GIA Ag) 신속 검출.",
+    "ja": "犬用急性救急パネル：糞便または鼻腔分泌物中のパルボウイルス（CPV Ag）、コロナウイルス（CCV Ag）、ジステンパー（CDV Ag）、およびジアルジア（GIA Ag）。"
   },
   "Feline Critical Care Panel: Feline Panleukopenia (FPV Ag), Feline Leukemia & Immunodeficiency (FeLV Ag / FIV Ab), and Feline Coronavirus / FIP antigen/antibody ratio.": {
-    "ko": "반려묘 중환자 케어 패널: 범백혈구감소증(FPV Ag), 백혈병 및 면역결핍증(FeLV Ag / FIV Ab), 고양이 코로나바이러스/복막염(FIP) 항원·항체 비율 정밀 분석."
+    "ko": "반려묘 중환자 케어 패널: 범백혈구감소증(FPV Ag), 백혈병 및 면역결핍증(FeLV Ag / FIV Ab), 고양이 코로나바이러스/복막염(FIP) 항원·항체 비율 정밀 분석.",
+    "ja": "猫用クリティカルケアパネル：猫汎白血球減少症（FPV Ag）、猫白血病・免疫不全症（FeLV Ag / FIV Ab）、および猫コロナウイルス／FIP抗原抗体比。"
   },
   "Cardiovascular & Thromboembolic Panel: Cardiac Troponin I (cTnI), N-terminal pro-B-type Natriuretic Peptide (NT-proBNP), and D-Dimer for early detection of congestive heart failure.": {
-    "ko": "심혈관 및 혈전색전증 패널: 울혈성 심부전의 조기 진단을 위한 심근 트로포닌 I(cTnI), N-말단 B형 나트륨이뇨펩티드(NT-proBNP) 및 D-다이머(D-Dimer) 검출."
+    "ko": "심혈관 및 혈전색전증 패널: 울혈성 심부전의 조기 진단을 위한 심근 트로포닌 I(cTnI), N-말단 B형 나트륨이뇨펩티드(NT-proBNP) 및 D-다이머(D-Dimer) 검출.",
+    "ja": "心血管・血栓塞栓症パネル：うっ血性心不全の早期検出を目的とした心筋トロポニンI（cTnI）、N末端プロB型ナトリウム利尿ペプチド（NT-proBNP）、およびDダイマー。"
   },
   "Acute Inflammation & Sepsis Panel: Canine C-Reactive Protein (cCRP), Feline Serum Amyloid A (fSAA), and Procalcitonin (PCT) for monitoring surgical recovery and antibiotic efficacy.": {
-    "ko": "급성 염증 및 패혈증 패널: 수술 후 회복 경과 및 항생제 치료 효능 모니터링을 위한 반려견 C-반응성 단백질(cCRP), 반려묘 혈청 아밀로이드 A(fSAA) 및 프로칼시토닌(PCT) 검출."
+    "ko": "급성 염증 및 패혈증 패널: 수술 후 회복 경과 및 항생제 치료 효능 모니터링을 위한 반려견 C-반응성 단백질(cCRP), 반려묘 혈청 아밀로이드 A(fSAA) 및 프로칼시토닌(PCT) 검출.",
+    "ja": "急性炎症・敗血症パネル：術後回復状況および抗菌薬有効性のモニタリングを目的とした犬C反応性タンパク（cCRP）、猫血清アミロイドA（fSAA）、プロカルシトニン（PCT）。"
   },
   "Direct Synchronization with SISTAR MedIX Petclinic: Every test executed at partner clinics automatically populates the patient's electronic health record, guiding veterinarians in selecting between botanical therapies (Botanical Edition) or intensive pharmaceutical care (Clinical Edition).": {
-    "ko": "SISTAR MedIX Petclinic과의 직접 동기화: 파트너 클리닉에서 수행되는 모든 검사 데이터는 환자의 전자의무기록(EHR)에 자동 반영되어, 수의사가 천연물 테라피(Botanical Edition) 또는 집중 약물 치료(Clinical Edition)를 결정하도록 지원합니다."
+    "ko": "SISTAR MedIX Petclinic과의 직접 동기화: 파트너 클리닉에서 수행되는 모든 검사 데이터는 환자의 전자의무기록(EHR)에 자동 반영되어, 수의사가 천연물 테라피(Botanical Edition) 또는 집중 약물 치료(Clinical Edition)를 결정하도록 지원합니다.",
+    "ja": "SISTAR MedIX Petclinicとの直接同期：提携クリニックで実施されたすべての検査結果は自動的に電子カルテへ反映され、獣医師による植物性療法（Botanical Edition）または集中薬物療法（Clinical Edition）の最適な意思決定を支援します。"
   },
   "Biosecurity Shield for SISPharm Livestock: High-throughput lateral flow strips are deployed across commercial poultry, swine, and aquaculture farms, detecting pathogen outbreaks (such as Avian Influenza or African Swine Fever) before clinical symptoms propagate through entire herds.": {
-    "ko": "SISPharm 축산 부문을 위한 바이오시큐리티 쉴드: 산업용 가금류, 양돈 및 수산 양식장에 고처리량 래피드 플로우(lateral flow) 스트립을 전면 배치하여, 임상 증상이 군집 전체로 확산되기 전에 조류인플루엔자나 아프리카돼지열병 등의 병원체 발병을 조기 감지합니다."
+    "ko": "SISPharm 축산 부문을 위한 바이오시큐리티 쉴드: 산업용 가금류, 양돈 및 수산 양식장에 고처리량 래피드 플로우(lateral flow) 스트립을 전면 배치하여, 임상 증상이 군집 전체로 확산되기 전에 조류인플루엔자나 아프리카돼지열병 등의 병원체 발병을 조기 감지합니다.",
+    "ja": "SISPharm Livestock向けバイオセキュリティシールド：ハイスループット型ラテラルフローストリップを商業用家禽・養豚・養殖施設へ展開し、臨床症状が群全体へ蔓延する前に病原体アウトブレイク（鳥インフルエンザやアフリカ豚熱等）を検知します。"
   },
   "Marine Biome Monitoring (Aquasis): Custom microfluidic dipsticks test for bacterial pathogen blooms (Vibrio) and critical chemical parameters in closed-loop marine coral ecosystems.": {
-    "ko": "해양 바이옴 모니터링 (Aquasis): 폐쇄형 해양 산호 생태계 내 세균성 병원체 증식(비브리오균) 및 핵심 화학적 지표를 맞춤형 미세유체 딥스틱으로 정밀 측정."
+    "ko": "해양 바이옴 모니터링 (Aquasis): 폐쇄형 해양 산호 생태계 내 세균성 병원체 증식(비브리오균) 및 핵심 화학적 지표를 맞춤형 미세유체 딥스틱으로 정밀 측정.",
+    "ja": "海洋バイオームモニタリング（Aquasis）：カスタム仕様のマイクロ流体ディップスティックにより、閉鎖循環式海洋サンゴ生態系における細菌性病原体（ビブリオ属等）の異常増殖および主要化学パラメータを精密測定します。"
   },
   "Sample-to-Answer Time": {
-    "ko": "검체 투입부터 결과 도출까지 소요 시간 (Sample-to-Answer)"
+    "ko": "검체 투입부터 결과 도출까지 소요 시간 (Sample-to-Answer)",
+    "ja": "検査所要時間（Sample-to-Answer Time）"
   },
   "24 to 72 Hours (Courier dependent)": {
-    "ko": "24~72시간 (물류 운송 의존)"
+    "ko": "24~72시간 (물류 운송 의존)",
+    "ja": "24〜72時間（輸送日数依存）"
   },
   "15 to 20 Minutes": {
-    "ko": "15~20분"
+    "ko": "15~20분",
+    "ja": "15〜20分"
   },
   "8 to 10 Minutes (Bedside instantaneous)": {
-    "ko": "8~10분 (현장 즉각 판독)"
+    "ko": "8~10분 (현장 즉각 판독)",
+    "ja": "8〜10分（即時ベッドサイド判定）"
   },
   "Quantification Output": {
-    "ko": "정량 분석 산출 방식"
+    "ko": "정량 분석 산출 방식",
+    "ja": "定量出力形式"
   },
   "Exact Numerical Concentration": {
-    "ko": "정밀 수치 농도"
+    "ko": "정밀 수치 농도",
+    "ja": "正確な数値濃度"
   },
   "Subjective Yes/No Faint Line": {
-    "ko": "주관적 양성/음성 판정 (미세 밴드선)"
+    "ko": "주관적 양성/음성 판정 (미세 밴드선)",
+    "ja": "目視による主観的判定／微細ライン（Yes/No）"
   },
   "Quantitative Numerical Readout (&plusmn;3% CV)": {
-    "ko": "정량적 수치 판독값 (&plusmn;3% CV)"
+    "ko": "정량적 수치 판독값 (&plusmn;3% CV)",
+    "ja": "定量的数値読取精度（&plusmn;3% CV）"
   },
   "Sample Volume Required": {
-    "ko": "필요 검체량"
+    "ko": "필요 검체량",
+    "ja": "必要検体量"
   },
   "2,000 to 5,000 μL Whole Blood": {
-    "ko": "전혈 2,000~5,000 μL"
+    "ko": "전혈 2,000~5,000 μL",
+    "ja": "全血 2,000〜5,000 μL"
   },
   "100 μL Serum/Plasma": {
-    "ko": "혈청/혈장 100 μL"
+    "ko": "혈청/혈장 100 μL",
+    "ja": "100 μL 血清／血漿"
   },
   "20 to 30 μL (Single capillary puncture)": {
-    "ko": "20~30 μL (단일 모세혈관 천자)"
+    "ko": "20~30 μL (단일 모세혈관 천자)",
+    "ja": "20〜30 μL（単回毛細血管穿刺）"
   },
   "Centrifuge Requirement": {
-    "ko": "원심분리 공정 요건"
+    "ko": "원심분리 공정 요건",
+    "ja": "遠心分離処理の要否"
   },
   "Mandatory Laboratory Centrifuge": {
-    "ko": "실험실 규격 원심분리기 필수"
+    "ko": "실험실 규격 원심분리기 필수",
+    "ja": "ラボ用遠心分離機が必須"
   },
   "Often Required for Plasma": {
-    "ko": "혈장 분리 시 필수 수반"
+    "ko": "혈장 분리 시 필수 수반",
+    "ja": "血漿検体において頻繁に要求"
   },
   "Zero (Integrated red blood cell filter membrane)": {
-    "ko": "불요(Zero) (일체형 적혈구 필터 멤브레인 내장)"
+    "ko": "불요(Zero) (일체형 적혈구 필터 멤브레인 내장)",
+    "ja": "不要（赤血球分離フィルターメンブレン内蔵）"
   },
   "Cloud Telemetry Integration": {
-    "ko": "클라우드 텔레메트리 통합 연동"
+    "ko": "클라우드 텔레메트리 통합 연동",
+    "ja": "クラウドテレメトリー統合"
   },
   "Manual PDF report upload": {
-    "ko": "수동 PDF 보고서 업로드"
+    "ko": "수동 PDF 보고서 업로드",
+    "ja": "手動によるPDFレポートのアップロード"
   },
   "Manual notebook entry": {
-    "ko": "수기 연구노트 기재"
+    "ko": "수기 연구노트 기재",
+    "ja": "手動によるノート／台帳転記"
   },
   "Automatic EMR & Epidemiological Sync": {
-    "ko": "전자의무기록(EMR) 및 역학 데이터 자동 동기화"
+    "ko": "전자의무기록(EMR) 및 역학 데이터 자동 동기화",
+    "ja": "EMR（電子カルテ）および疫学データの自動同期"
   },
   "Canine Parvo & Corona Viral Ag": {
-    "ko": "개 파보 및 코로나 바이러스 항원(Ag)"
+    "ko": "개 파보 및 코로나 바이러스 항원(Ag)",
+    "ja": "イヌパルボウイルスおよびコロナウイルス抗原（Ag）"
   },
   "99.6% (Zero rotavirus cross-rx)": {
-    "ko": "99.6% (로타바이러스 교차반응 제로)"
+    "ko": "99.6% (로타바이러스 교차반응 제로)",
+    "ja": "99.6%（ロタウイルス交差反応性ゼロ）"
   },
   "24 Months (2°C - 30°C)": {
-    "ko": "24개월 (2°C - 30°C)"
+    "ko": "24개월 (2°C - 30°C)",
+    "ja": "24ヶ月（2°C〜30°C）"
   },
   "0.1 ng/mL Ag / 1:16 titer": {
-    "ko": "0.1 ng/mL Ag / 1:16 역가(Titer)"
+    "ko": "0.1 ng/mL Ag / 1:16 역가(Titer)",
+    "ja": "0.1 ng/mL（抗原）/ 1:16（抗体価）"
   },
   "99.2% clinical correlation": {
-    "ko": "99.2% 임상적 상관성"
+    "ko": "99.2% 임상적 상관성",
+    "ja": "臨床相関性 99.2%"
   },
   "24 Months (Desiccant sealed)": {
-    "ko": "24개월 (방습 밀봉 패키징)"
+    "ko": "24개월 (방습 밀봉 패키징)",
+    "ja": "24ヶ月（乾燥剤密封包装）"
   },
   "Canine/Feline Cardiac Troponin I": {
-    "ko": "개/고양이 심근 트로포닌 I(cTnI)"
+    "ko": "개/고양이 심근 트로포닌 I(cTnI)",
+    "ja": "イヌ／ネコ心筋トロポニンI（cTnI）"
   },
   "99.7% (Zero skeletal troponin cross)": {
-    "ko": "99.7% (골격근 트로포닌 교차 반응 전무)"
+    "ko": "99.7% (골격근 트로포닌 교차 반응 전무)",
+    "ja": "99.7%（骨格筋トロポニン交差反応ゼロ）"
   },
   "18 Months (Cold foil pouch)": {
-    "ko": "18개월 (콜드 포일 파우치 보관)"
+    "ko": "18개월 (콜드 포일 파우치 보관)",
+    "ja": "18ヶ月（冷蔵アルミ防湿パウチ）"
   },
   "fSAA (Cat) & cCRP (Dog) Ratio": {
-    "ko": "fSAA (고양이) 및 cCRP (반려견) 비율"
+    "ko": "fSAA (고양이) 및 cCRP (반려견) 비율",
+    "ja": "fSAA（猫）＆ cCRP（犬）比率"
   },
   "99.4% (Linear up to 200 mg/L)": {
-    "ko": "99.4% (최대 200 mg/L 구간 선형성 보장)"
+    "ko": "99.4% (최대 200 mg/L 구간 선형성 보장)",
+    "ja": "99.4%（最大200 mg/Lまでの直線性）"
   },
   "24 Months room temperature": {
-    "ko": "24개월 실온 보관"
+    "ko": "24개월 실온 보관",
+    "ja": "24ヶ月（室温保存）"
   },
   "Leptospira, Lyme & Anaplasma": {
-    "ko": "렙토스피라, 라임병 및 아나플라즈마"
+    "ko": "렙토스피라, 라임병 및 아나플라즈마",
+    "ja": "レプトスピラ、ライム病、アナプラズマ"
   },
   "1:32 antibody titer": {
-    "ko": "1:32 항체가"
+    "ko": "1:32 항체가",
+    "ja": "1:32 抗体価"
   },
   "98.9% reference IFA match": {
-    "ko": "표준 IFA 대비 98.9% 일치율"
+    "ko": "표준 IFA 대비 98.9% 일치율",
+    "ja": "98.9%（基準IFA法一致率）"
   },
   "24 Months foil barrier": {
-    "ko": "24개월 포일 배리어 밀봉 보관"
+    "ko": "24개월 포일 배리어 밀봉 보관",
+    "ja": "24ヶ月（高バリアアルミ包装）"
   },
   "Diagnostic Parameter": {
-    "ko": "진단 파라미터"
+    "ko": "진단 파라미터",
+    "ja": "診断パラメータ"
   },
   "Central Reference Lab": {
-    "ko": "중앙 레퍼런스 검사실"
+    "ko": "중앙 레퍼런스 검사실",
+    "ja": "中央基準検査機関（セントラルリファレンスラボ）"
   },
   "Standard Visual Rapid Test": {
-    "ko": "표준 육안 신속 검사"
+    "ko": "표준 육안 신속 검사",
+    "ja": "標準目視型迅速検査（ラピッドテスト）"
   },
   "SISTAR Dx Microfluidic AI System": {
-    "ko": "SISTAR Dx 미세유체 AI 시스템"
+    "ko": "SISTAR Dx 미세유체 AI 시스템",
+    "ja": "SISTAR Dx マイクロ流体AIシステム"
   },
   "Diagnostic Assay Name": {
-    "ko": "진단 어세이 명칭"
+    "ko": "진단 어세이 명칭",
+    "ja": "診断アッセイ名称"
   },
   "Target Clinical Biomarker": {
-    "ko": "타깃 임상 바이오마커"
+    "ko": "타깃 임상 바이오마커",
+    "ja": "標的臨床バイオマーカー"
   },
   "Limit of Detection (LoD)": {
-    "ko": "검출 한계(LoD)"
+    "ko": "검출 한계(LoD)",
+    "ja": "検出限界（LoD）"
   },
   "Analytical Specificity": {
-    "ko": "분석적 특이도"
+    "ko": "분석적 특이도",
+    "ja": "分析特異性"
   },
   "Shelf-Life Stability": {
-    "ko": "저장 수명 안정성"
+    "ko": "저장 수명 안정성",
+    "ja": "保存安定性（シェルフライフ）"
   },
   "Rapid Test Runtime": {
-    "ko": "신속 진단 런타임"
+    "ko": "신속 진단 런타임",
+    "ja": "迅速検査ランタイム"
   },
   "Quantitative sample-to-answer diagnostic turnaround directly at the clinic bedside or field station.": {
-    "ko": "임상 침상(bedside) 또는 현장 스테이션에서 즉각적으로 구현되는 정량적 검체-결과 도출(sample-to-answer) 진단 턴어라운드."
+    "ko": "임상 침상(bedside) 또는 현장 스테이션에서 즉각적으로 구현되는 정량적 검체-결과 도출(sample-to-answer) 진단 턴어라운드.",
+    "ja": "臨床ベッドサイドまたはフィールドステーションで直ちに完結する、定量的サンプル・トゥ・アンサー診断ターンアラウンド。"
   },
   "Diagnostic Specificity": {
-    "ko": "진단적 특이도"
+    "ko": "진단적 특이도",
+    "ja": "診断特異度"
   },
   "High-affinity monoclonal gold nanoparticle conjugates preventing false positive cross-reactions.": {
-    "ko": "위양성 교차 반응을 원천 차단하는 고친화성 단일클론 금 나노입자 접합체."
+    "ko": "위양성 교차 반응을 원천 차단하는 고친화성 단일클론 금 나노입자 접합체.",
+    "ja": "偽陽性の交差反応を抑止する高親和性モノクローナル金ナノ粒子複合体。"
   },
   "Ultra-trace cardiac troponin (cTnI) and canine/feline inflammatory biomarker sensitivity.": {
-    "ko": "극미량 심근 트로포닌(cTnI) 및 개/고양이 염증성 바이오마커 고감도 검출능."
+    "ko": "극미량 심근 트로포닌(cTnI) 및 개/고양이 염증성 바이오마커 고감도 검출능.",
+    "ja": "超微量心筋トロポニン（cTnI）およびイヌ・ネコ炎症性バイオマーカーの高感度検出性能。"
   },
   "Automatic optical strip scanning via mobile camera, eliminating human visual reading subjectivity.": {
-    "ko": "모바일 카메라 기반 자동 광학 스트립 스캐닝을 통한 육안 판독의 주관성 배제."
+    "ko": "모바일 카메라 기반 자동 광학 스트립 스캐닝을 통한 육안 판독의 주관성 배제.",
+    "ja": "モバイルカメラ経由の光学ストリップ自動スキャンにより、目視判定に伴う人的主観を完全排除。"
   },
   "Core Diagnostic Creed: Speed saves lives. Every minute saved between symptom onset and confirmed diagnosis drastically expands the therapeutic window for successful medical intervention.": {
-    "ko": "핵심 진단 신조: 속도가 생명을 구합니다. 증상 발현부터 확진까지 단축된 매 1분은 성공적인 의료적 개입을 위한 치료적 유효 시간(therapeutic window)을 획기적으로 확장합니다."
+    "ko": "핵심 진단 신조: 속도가 생명을 구합니다. 증상 발현부터 확진까지 단축된 매 1분은 성공적인 의료적 개입을 위한 치료적 유효 시간(therapeutic window)을 획기적으로 확장합니다.",
+    "ja": "診断における中核信条：迅速性が生命を救う。症状発現から確定診断までの時間を1分短縮するごとに、医療介入の成功を導く治療ウィンドウは劇的に拡大する。"
   },
   "Biosensing Technology": {
-    "ko": "바이오센싱 테크놀로지"
+    "ko": "바이오센싱 테크놀로지",
+    "ja": "バイオセンシング技術"
   },
   "Clinical Diagnostic Panels": {
-    "ko": "임상 진단 패널"
+    "ko": "임상 진단 패널",
+    "ja": "臨床診断パネル"
   },
   "Where: • TP = True Positives, FN = False Negatives, TN = True Negatives, FP = False Positives • S_e = Diagnostic Sensitivity (ability to correctly identify infected or affected patients) • S_p = Diagnostic Specificity (ability to correctly identify healthy non-affected patients) • C_analyte = Quantitative serum biomarker concentration (e.g. ng/mL or mg/L) • I_test / I_control = Relative pixel intensity ratio between the target test line and reference control line • α_calib, γ = Batch-specific lot calibration coefficients embedded in cartridge 2D QR codes • β_temp = Ambient temperature correction factor compensating for viscosity variations (15°C to 35°C)": {
-    "ko": "변수 정의: • TP = 진양성(True Positives), FN = 위음성(False Negatives), TN = 진음성(True Negatives), FP = 위양성(False Positives) • S_e = 진단 민감도(감염 또는 이환 환자를 정확히 식별하는 능력) • S_p = 진단 특이도(비감염 정상 개체를 정확히 식별하는 능력) • C_analyte = 정량적 혈청 바이오마커 농도(예: ng/mL 또는 mg/L) • I_test / I_control = 표적 검사선과 기준 대조선 간 상대적 픽셀 강도 비율 • α_calib, γ = 카트리지 2D QR 코드에 임베딩된 배치별 로트 교정 계수 • β_temp = 점도 변화를 보정하는 주변 온도 보정 계수(15°C ~ 35°C)"
+    "ko": "변수 정의: • TP = 진양성(True Positives), FN = 위음성(False Negatives), TN = 진음성(True Negatives), FP = 위양성(False Positives) • S_e = 진단 민감도(감염 또는 이환 환자를 정확히 식별하는 능력) • S_p = 진단 특이도(비감염 정상 개체를 정확히 식별하는 능력) • C_analyte = 정량적 혈청 바이오마커 농도(예: ng/mL 또는 mg/L) • I_test / I_control = 표적 검사선과 기준 대조선 간 상대적 픽셀 강도 비율 • α_calib, γ = 카트리지 2D QR 코드에 임베딩된 배치별 로트 교정 계수 • β_temp = 점도 변화를 보정하는 주변 온도 보정 계수(15°C ~ 35°C)",
+    "ja": "【各変数の定義】• TP = 真陽性（True Positives）、FN = 偽陰性（False Negatives）、TN = 真陰性（True Negatives）、FP = 偽陽性（False Positives） • S_e = 診断感度（感染・罹患患者を正しく同定する性能） • S_p = 診断特異度（非罹患の健康体を正しく同定する性能） • C_analyte = 定量血清バイオマーカー濃度（例：ng/mLまたはmg/L） • I_test / I_control = 標的テストラインとリファレンスコントロールライン間の相対ピクセル輝度比 • α_calib, γ = カートリッジの2次元QRコードに組み込まれたバッチ固有ロット較正係数 • β_temp = 粘性変動を補正する環境温度補正係数（15°C〜35°C）"
   },
   "The Antimicrobial Resistance Crisis & the Sustainable Agri-Transition": {
-    "ko": "항균제 내성 위기 및 지속 가능한 농축산으로의 전환"
+    "ko": "항균제 내성 위기 및 지속 가능한 농축산으로의 전환",
+    "ja": "薬剤耐性（AMR）の危機と持続可能な農業への構造転換（アグリ・トランジション）"
   },
   "Micro-Encapsulated Phytogenics & Organic Acid Engineering": {
-    "ko": "마이크로캡슐화 식물생리활성물질(Phytogenics) 및 유기산 엔지니어링"
+    "ko": "마이크로캡슐화 식물생리활성물질(Phytogenics) 및 유기산 엔지니어링",
+    "ja": "マイクロカプセル化フィトジェニクスおよび有機酸エンジニアリング"
   },
   "Feed Conversion Optimization & Biosecurity Efficacy Models": {
-    "ko": "사료요구율(FCR) 최적화 및 생체보안 유효성 모델"
+    "ko": "사료요구율(FCR) 최적화 및 생체보안 유효성 모델",
+    "ja": "飼料要求率（FCR）最適化およびバイオセキュリティ有効性モデル"
   },
   "Industrial Aquaculture & Nitrifying Probiotic Consortium": {
-    "ko": "산업용 양식업 및 질화 프로바이오틱스 컨소시엄"
+    "ko": "산업용 양식업 및 질화 프로바이오틱스 컨소시엄",
+    "ja": "産業水産養殖および硝化プロバイオティクス・コンソーシアム"
   },
   "Agricultural Intervention Modality Benchmarks": {
-    "ko": "농축산 중재 모달리티 벤치마크"
+    "ko": "농축산 중재 모달리티 벤치마크",
+    "ja": "農業介入モダリティ・ベンチマーク"
   },
   "Industrial SKU Portfolio & Application Protocol": {
-    "ko": "산업용 SKU 포트폴리오 및 적용 프로토콜"
+    "ko": "산업용 SKU 포트폴리오 및 적용 프로토콜",
+    "ja": "産業用SKUポートフォリオおよび適用プロトコル"
   },
   "1. Synergistic Phytochemical Spectrum (Thymol, Carvacrol & Cinnamaldehyde)": {
-    "ko": "1. 시너지 파이토케미컬 스펙트럼 (티몰, 카바크롤 및 신남알데하이드)"
+    "ko": "1. 시너지 파이토케미컬 스펙트럼 (티몰, 카바크롤 및 신남알데하이드)",
+    "ja": "1. 相乗的ファイトケミカル・スペクトラム（チモール、カルバクロール、シンナムアルデヒド）"
   },
   "2. Esterified Organic Acid Matrix (Protected Tributyrin & Monolaurin)": {
-    "ko": "2. 에스테르화 유기산 매트릭스 (보호형 트리부티린 및 모노라우린)"
+    "ko": "2. 에스테르화 유기산 매트릭스 (보호형 트리부티린 및 모노라우린)",
+    "ja": "2. エステル化有機酸マトリクス（保護型トリブチリンおよびモノラウリン）"
   },
   "3. Mycotoxin Adsorption & Chelation": {
-    "ko": "3. 마이코톡신(곰팡이독소) 흡착 및 킬레이션"
+    "ko": "3. 마이코톡신(곰팡이독소) 흡착 및 킬레이션",
+    "ja": "3. マイコトキシン吸着およびキレート化"
   },
   "L2 Command Hub & Antimicrobial-Free Bio-Security Pharmaceuticals. Driving sustainable commercial agriculture and high-yield aquaculture through micro-encapsulated phytogenics, organic acid blends, and bio-remediating microbial consortia.": {
-    "ko": "L2 커맨드 허브 및 무항생제 바이오시큐리티 제약 솔루션. 마이크로 캡슐화된 파이토제닉(phytogenics), 유기산 블렌드, 바이오 레메디에이션 미생물 컨소시엄을 통해 지속 가능한 상업적 축산업 및 고수율 수산양식을 견인합니다."
+    "ko": "L2 커맨드 허브 및 무항생제 바이오시큐리티 제약 솔루션. 마이크로 캡슐화된 파이토제닉(phytogenics), 유기산 블렌드, 바이오 레메디에이션 미생물 컨소시엄을 통해 지속 가능한 상업적 축산업 및 고수율 수산양식을 견인합니다.",
+    "ja": "L2コマンドハブ＆抗生物質フリー・バイオセキュリティ製薬。マイクロカプセル化ファイトジェニック、有機酸ブレンド、バイオリメディエーション微生物コンソーシアムを通じ、持続可能な商業農業および高収量水産養殖を牽引。"
   },
   "For over half a century, global industrial animal agriculture relied heavily on the continuous sub-therapeutic administration of prophylactic antibiotics to stimulate growth and suppress filth-borne enteric infections. This practice has generated a catastrophic global health emergency: the emergence of multi-drug-resistant superbugs and stringent regulatory bans (EU Regulation 2019/6, US FDA VFD, and ASEAN AMR roadmaps). Farmers worldwide face a precarious paradox: how to maintain massive herd productivity without resorting to banned antimicrobial drugs.": {
-    "ko": "반세기가 넘는 기간 동안 글로벌 산업 축산업은 성장 촉진과 오염 매개 장내 감염 억제를 위해 예방적 항생제를 아치료적(sub-therapeutic) 수준으로 지속 투여하는 방식에 크게 의존해 왔습니다. 이러한 관행은 다제내성 슈퍼박테리아의 출현 및 엄격한 규제적 금지 조치(EU Regulation 2019/6, 미국 FDA VFD, 아세안 AMR 로드맵 등)라는 파국적인 글로벌 공중보건 비상사태를 초래했습니다. 전 세계 축산 농가는 금지된 항균제에 의존하지 않고 대규모 가축 생산성을 어떻게 유지할 것인가라는 위태로운 역설에 직면해 있습니다."
+    "ko": "반세기가 넘는 기간 동안 글로벌 산업 축산업은 성장 촉진과 오염 매개 장내 감염 억제를 위해 예방적 항생제를 아치료적(sub-therapeutic) 수준으로 지속 투여하는 방식에 크게 의존해 왔습니다. 이러한 관행은 다제내성 슈퍼박테리아의 출현 및 엄격한 규제적 금지 조치(EU Regulation 2019/6, 미국 FDA VFD, 아세안 AMR 로드맵 등)라는 파국적인 글로벌 공중보건 비상사태를 초래했습니다. 전 세계 축산 농가는 금지된 항균제에 의존하지 않고 대규모 가축 생산성을 어떻게 유지할 것인가라는 위태로운 역설에 직면해 있습니다.",
+    "ja": "半世紀以上にわたり、世界の産業的畜産は成長促進および不衛生環境起因の腸内感染症抑制を目的とした、予防的抗生物質の継続的な亜治療用量投与に過度に依存してきました。この慣行は、多剤耐性スーパーバグの出現という破滅的なグローバル・ヘルス危機と、厳格な規制強化（EU規制2019/6、米国FDA VFD、ASEAN AMRロードマップ等）をもたらしました。世界中の生産者は、禁止された抗菌剤に依拠することなく、いかに大規模な家畜集団の生産性を維持するかという深刻なパラドックスに直面しています。"
   },
   "SISPharm Livestock operates as *SC's L2 commercial command hub dedicated to large-scale animal health, industrial livestock, and commercial aquaculture. Our biopharmaceutical platform completely replaces synthetic antibiotics with scientifically engineered, micro-encapsulated phytogenic compounds, protected organic acid blends, and multi-strain probiotic consortia, ensuring sovereign food security with zero chemical residues.": {
-    "ko": "SISPharm Livestock은 대규모 동물의 건강, 산업 축산 및 상업 양식업에 특화된 *SC의 L2 상업 커맨드 허브로 기능합니다. 당사의 바이오제약 플랫폼은 정밀하게 엔지니어링된 마이크로 캡슐화 파이토제닉 화합물, 보호형 유기산 블렌드, 복합 균주 프로바이오틱스 컨소시엄을 통해 합성 항생제를 완전히 대체하여, 화학적 잔류물이 전혀 없는 자주적 식량 안보를 보장합니다."
+    "ko": "SISPharm Livestock은 대규모 동물의 건강, 산업 축산 및 상업 양식업에 특화된 *SC의 L2 상업 커맨드 허브로 기능합니다. 당사의 바이오제약 플랫폼은 정밀하게 엔지니어링된 마이크로 캡슐화 파이토제닉 화합물, 보호형 유기산 블렌드, 복합 균주 프로바이오틱스 컨소시엄을 통해 합성 항생제를 완전히 대체하여, 화학적 잔류물이 전혀 없는 자주적 식량 안보를 보장합니다.",
+    "ja": "SISPharm Livestockは、大規模アニマルヘルス、産業畜産、商業養殖水産に特化した*SCのL2商業コマンドハブとして機能します。当社のバイオファーマシューティカル・プラットフォームは、科学的に設計されたマイクロカプセル化ファイトジェニック化合物、保護型有機酸ブレンド、およびマルチ株プロバイオティクス・コンソーシアムによって合成抗生物質を完全に代替し、化学物質ゼロ残留による確固たる食料安全保障を確立します。"
   },
   "Raw essential oils and organic acids are volatile, caustic, and rapidly metabolized in the upper digestive tract (stomach and crop), rendering them ineffective against pathogens lurking in the ileum, cecum, and colon. SISPharm Livestock resolves this via advanced Lipid Matrix Slow-Release Micro-Encapsulation:": {
-    "ko": "비가공 에센셜 오일과 유기산은 휘발성 및 부식성을 지니며 상부 소화관(위 및 소낭)에서 급속히 대사되므로 회장, 맹장, 결장에 잠복한 병원체에 대한 유효성을 상실합니다. SISPharm Livestock은 첨단 지질 매트릭스 서방형 마이크로 캡슐화(Lipid Matrix Slow-Release Micro-Encapsulation) 기술을 통해 이를 근본적으로 해결합니다:"
+    "ko": "비가공 에센셜 오일과 유기산은 휘발성 및 부식성을 지니며 상부 소화관(위 및 소낭)에서 급속히 대사되므로 회장, 맹장, 결장에 잠복한 병원체에 대한 유효성을 상실합니다. SISPharm Livestock은 첨단 지질 매트릭스 서방형 마이크로 캡슐화(Lipid Matrix Slow-Release Micro-Encapsulation) 기술을 통해 이를 근본적으로 해결합니다:",
+    "ja": "未処理のエッセンシャルオイルや有機酸は揮発性および腐食性が高く、上部消化管（胃や素嚢）で急速に代謝・分解されるため、回腸、盲腸、結腸に潜伏する病原体に対して無効化されます。SISPharm Livestockは、高度な脂質マトリクス徐放性マイクロカプセル化技術によりこの課題を解決します："
   },
   "Extracted from oregano, thyme, and cinnamon bark, these phenolic molecules disrupt bacterial cell membranes via hydrophobic pore formation, dissipating intracellular ATP without creating selective evolutionary pressure for resistance mutations.": {
-    "ko": "오레가노, 타임, 계피 수피에서 추출된 이 페놀성 분자들은 소수성 기공(hydrophobic pore) 형성을 통해 세균 세포막을 파괴하며, 내성 돌연변이를 유발하는 선택적 진화 압력을 가하지 않으면서 세포 내 ATP를 고갈시킵니다."
+    "ko": "오레가노, 타임, 계피 수피에서 추출된 이 페놀성 분자들은 소수성 기공(hydrophobic pore) 형성을 통해 세균 세포막을 파괴하며, 내성 돌연변이를 유발하는 선택적 진화 압력을 가하지 않으면서 세포 내 ATP를 고갈시킵니다.",
+    "ja": "オレガノ、タイム、シナモン樹皮から抽出されたこれらフェノール系分子は、疎水性ポア形成を通じて細菌の細胞膜を破壊し、耐性変異を促す選択的進化圧をかけることなく細胞内ATPを散逸させます。"
   },
   "Encapsulated in a hydrogenated vegetable lipid shell, tributyrin safely transits the low pH gastric environment. Upon entering the small intestine, pancreatic lipase gradually hydrolyzes the triglyceride bond, releasing pure butyric acid directly at the enterocyte surface to fuel epithelial cell regeneration and tighten intestinal gap junctions.": {
-    "ko": "수소화된 식물성 지질 셸로 캡슐화된 트리부티린은 낮은 pH의 위 환경을 안전하게 통과합니다. 소장에 도달하면 췌장 리파아제가 트리글리세리드 결합을 점진적으로 가수분해하여, 장세포 표면에 고순도 낙산(butyric acid)을 직접 방출함으로써 상피세포 재생을 촉진하고 장내 간극결합(gap junctions) 및 밀착연접을 강화합니다."
+    "ko": "수소화된 식물성 지질 셸로 캡슐화된 트리부티린은 낮은 pH의 위 환경을 안전하게 통과합니다. 소장에 도달하면 췌장 리파아제가 트리글리세리드 결합을 점진적으로 가수분해하여, 장세포 표면에 고순도 낙산(butyric acid)을 직접 방출함으로써 상피세포 재생을 촉진하고 장내 간극결합(gap junctions) 및 밀착연접을 강화합니다.",
+    "ja": "水素添加植物性脂質シェルに封入されたトリブチリンは、低pHの胃環境を安全に通過します。小腸へ到達すると、膵リパーゼがトリグリセリド結合を段階的に加水分解し、高純度酪酸を腸細胞表面に直接放出することで、上皮細胞の再生を促進し、腸管タイトジャンクション（間隙結合）を強固にします。"
   },
   "Incorporates modified montmorillonite clay and yeast cell-wall beta-glucans that irreversibly bind fungal aflatoxins, ochratoxins, and zearalenone, expelling them safely in manure before systemic absorption can occur.": {
-    "ko": "개질된 몬모릴로나이트 점토와 효모 세포벽 베타글루칸을 통합하여 진균성 아플라톡신, 오크라톡신, 제아랄레논을 비가역적으로 흡착·결합하며, 체내 전신 흡수가 발생하기 전에 분변을 통해 안전하게 체외로 배출시킵니다."
+    "ko": "개질된 몬모릴로나이트 점토와 효모 세포벽 베타글루칸을 통합하여 진균성 아플라톡신, 오크라톡신, 제아랄레논을 비가역적으로 흡착·결합하며, 체내 전신 흡수가 발생하기 전에 분변을 통해 안전하게 체외로 배출시킵니다.",
+    "ja": "修飾モンモリロナイト粘土および酵母細胞壁由来のβ-グルカンを配合し、真菌毒素であるアフラトキシン、オクラトキシン、ゼアラレノンと不可逆的に結合。体内への全身吸収が生じる前に糞便とともに安全に体外へ排出します。"
   },
   "Livestock enterprise viability is dictated by feed conversion efficiency. SISPharm formulators track the Biosecurity Efficacy Index ($BEI$) alongside the economic Feed Conversion Ratio ($FCR$):": {
-    "ko": "축산 기업의 생존력은 사료요구율(FCR)에 의해 좌우됩니다. SISPharm의 제형 연구진은 경제적 사료요구율($FCR$)과 함께 바이오시큐리티 효능 지수($BEI$)를 면밀히 추적합니다:"
+    "ko": "축산 기업의 생존력은 사료요구율(FCR)에 의해 좌우됩니다. SISPharm의 제형 연구진은 경제적 사료요구율($FCR$)과 함께 바이오시큐리티 효능 지수($BEI$)를 면밀히 추적합니다:",
+    "ja": "畜産エンタープライズの存続可能性は飼料転換効率によって決定付けられます。SISPharmのフォーミュレーターは、経済的飼料要求率（$FCR$）と並行してバイオセキュリティ有効性指数（$BEI$）を追跡・評価します："
   },
   "Achieving a $\\Delta FCR \\ge 14.2\\%$ yields massive economic gains, saving thousands of metric tons of feed across industrial broiler flocks and swine finishing barns while entirely omitting antibiotic expenditure.": {
-    "ko": "$\\Delta FCR \\ge 14.2\\%$의 개선을 달성하면 대규모 산업용 육계 사육군 및 비육돈 사육장 전반에서 수천 미터톤의 사료를 절감하는 막대한 경제적 수익을 창출하는 동시에, 항생제 지출 비용을 원천적으로 배제할 수 있습니다."
+    "ko": "$\\Delta FCR \\ge 14.2\\%$의 개선을 달성하면 대규모 산업용 육계 사육군 및 비육돈 사육장 전반에서 수천 미터톤의 사료를 절감하는 막대한 경제적 수익을 창출하는 동시에, 항생제 지출 비용을 원천적으로 배제할 수 있습니다.",
+    "ja": "$\\Delta FCR \\ge 14.2\\%$の達成は甚大な経済的利益をもたらし、抗生物質関連コストを完全に排除しつつ、産業規模のブロイラー群および肥育豚舎全体で数千メトリックトンにおよぶ飼料消費を削減します。"
   },
   "Commercial shrimp (Litopenaeus vannamei) and finfish farming across Southeast Asia (Indonesia SCI base, Vietnam SCV base) are perpetually threatened by acute hepatopancreatic necrosis disease (AHPND / Early Mortality Syndrome - EMS) and toxic ammonia accumulation. SISPharm deploys an industrial Water Bioremediation & Immune Priming Suite:": {
-    "ko": "동남아시아(인도네시아 SCI 거점, 베트남 SCV 거점) 전역의 상업용 흰다리새우(Litopenaeus vannamei) 및 어류 양식 산업은 급성 간췌장 괴사병(AHPND / 조기 폐사 증후군 - EMS) 및 독성 암모니아 축적으로 인해 지속적인 위협에 직면해 있습니다. SISPharm은 이에 대응하여 산업용 수질 생물정화(Bioremediation) 및 면역 프라이밍 슈트(Suite)를 전격 배포합니다:"
+    "ko": "동남아시아(인도네시아 SCI 거점, 베트남 SCV 거점) 전역의 상업용 흰다리새우(Litopenaeus vannamei) 및 어류 양식 산업은 급성 간췌장 괴사병(AHPND / 조기 폐사 증후군 - EMS) 및 독성 암모니아 축적으로 인해 지속적인 위협에 직면해 있습니다. SISPharm은 이에 대응하여 산업용 수질 생물정화(Bioremediation) 및 면역 프라이밍 슈트(Suite)를 전격 배포합니다:",
+    "ja": "東南アジア全域（インドネシアSCI拠点、ベトナムSCV拠点）における商業用バナメイエビ（Litopenaeus vannamei）および魚類養殖は、急性肝膵臓壊死症（AHPND／早期死亡症候群 - EMS）や有毒アンモニアの蓄積という恒常的な脅威に晒されています。SISPharmは、産業グレードの水質バイオリメディエーション＆免疫プライミング・スイートを展開します："
   },
   "A head-to-head comparison demonstrating why micro-encapsulated biosecurity formulations outperform legacy antibiotics and crude generic feed additives:": {
-    "ko": "마이크로 캡슐화된 바이오시큐리티 제형이 기존 항생제 및 미가공 범용 사료 첨가제를 기술적으로 압도함을 입증하는 정밀 비교 분석:"
+    "ko": "마이크로 캡슐화된 바이오시큐리티 제형이 기존 항생제 및 미가공 범용 사료 첨가제를 기술적으로 압도함을 입증하는 정밀 비교 분석:",
+    "ja": "マイクロカプセル化バイオセキュリティ製剤が、従来の抗生物質や粗製ジェネリック飼料添加物を凌駕する定量的優位性を示す直接比較："
   },
   "Formulations are produced in metric-ton batches inside ISO 9001 and FAMI-QS certified animal feed facilities for bulk agricultural distribution:": {
-    "ko": "해당 제형들은 대규모 농축산 유통을 지원하기 위해 ISO 9001 및 FAMI-QS 인증 동물 사료 제조 시설 내에서 메트릭톤(MT) 배치 단위로 양산됩니다:"
+    "ko": "해당 제형들은 대규모 농축산 유통을 지원하기 위해 ISO 9001 및 FAMI-QS 인증 동물 사료 제조 시설 내에서 메트릭톤(MT) 배치 단위로 양산됩니다:",
+    "ja": "本製剤は、バルクアグリカルチャー流通に対応すべく、ISO 9001およびFAMI-QS認証を取得した飼料製造施設においてメトリックトン単位のバッチで生産されます："
   },
   "SISPharm Livestock anchors the agricultural foundation of the Signal Star Universe (*SC), orchestrating deep industrial synergies across multiple commercial divisions:": {
-    "ko": "SISPharm Livestock은 시그널스타 유니버스(*SC)의 농축산 기저를 공고히 확립하며, 복합 상업 사업부 전반에 걸쳐 심층적인 산업적 시너지를 주도합니다:"
+    "ko": "SISPharm Livestock은 시그널스타 유니버스(*SC)의 농축산 기저를 공고히 확립하며, 복합 상업 사업부 전반에 걸쳐 심층적인 산업적 시너지를 주도합니다:",
+    "ja": "SISPharm LivestockはSignal Star Universe (*SC)のアグリカルチャー基盤を強固に支え、複数の事業部門間における高度な産業シナジーを統括・創出しています："
   },
   "Through SISPharm Livestock, *SC proves that high-yield industrial food production can thrive in complete harmony with biological health, environmental sustainability, and consumer food safety.": {
-    "ko": "*SC는 SISPharm Livestock을 통해 고수율 산업형 식량 생산이 생물학적 건전성, 환경적 지속가능성, 그리고 소비자의 식품 안전성과 완벽한 조화를 이루며 양립할 수 있음을 실증합니다."
+    "ko": "*SC는 SISPharm Livestock을 통해 고수율 산업형 식량 생산이 생물학적 건전성, 환경적 지속가능성, 그리고 소비자의 식품 안전성과 완벽한 조화를 이루며 양립할 수 있음을 실증합니다.",
+    "ja": "SISPharm Livestockを通じ、*SCは高収率な工業的食料生産が、生物学的健全性、環境の持続可能性、そして消費者の食の安全と完全に調和しながら発展可能であることを実証します。"
   },
   "Nitrifying & Denitrifying Consortia: High-density liquid formulations of Nitrosomonas, Nitrobacter, and Bacillus subtilis that digest unconsumed feed and organic pond sludge, rapidly converting toxic ammonia ($NH_3$) and nitrite ($NO_2^-$) into harmless nitrogen gas.": {
-    "ko": "질화 및 탈질 컨소시엄: 섭취되지 않은 사료 및 양식장 유기 슬러지를 분해하고, 독성 암모니아($NH_3$)와 아질산염($NO_2^-$)을 무해한 질소 가스로 신속히 전환하는 고밀도 니트로소모나스(Nitrosomonas), 니트로박터(Nitrobacter) 및 바실러스 서브틸리스(Bacillus subtilis) 액상 제형."
+    "ko": "질화 및 탈질 컨소시엄: 섭취되지 않은 사료 및 양식장 유기 슬러지를 분해하고, 독성 암모니아($NH_3$)와 아질산염($NO_2^-$)을 무해한 질소 가스로 신속히 전환하는 고밀도 니트로소모나스(Nitrosomonas), 니트로박터(Nitrobacter) 및 바실러스 서브틸리스(Bacillus subtilis) 액상 제형.",
+    "ja": "硝化・脱窒コンソーシア：Nitrosomonas、Nitrobacter、Bacillus subtilisの高密度液体製剤。残餌や養殖池の有機汚泥を分解・資化し、有毒なアンモニア（$NH_3$）および亜硝酸（$NO_2^-$）を無害な窒素ガスへと迅速に変換します。"
   },
   "Quorum-Quenching Bacterial Antagonists: Probiotic strains that enzymatically degrade the acyl-homoserine lactone (AHL) signaling molecules of pathogenic Vibrio parahaemolyticus, preventing toxin gene activation without chemical bactericides.": {
-    "ko": "쿼럼 센싱 억제(Quorum-Quenching) 박테리아 길항제: 화학 살균제 없이 병원성 비브리오 파라헤몰리티쿠스(Vibrio parahaemolyticus)의 아실-호모세린 락톤(AHL) 신호전달 분자를 효소적으로 분해하여 독소 유전자 발현을 원천 억제하는 프로바이오틱 균주."
+    "ko": "쿼럼 센싱 억제(Quorum-Quenching) 박테리아 길항제: 화학 살균제 없이 병원성 비브리오 파라헤몰리티쿠스(Vibrio parahaemolyticus)의 아실-호모세린 락톤(AHL) 신호전달 분자를 효소적으로 분해하여 독소 유전자 발현을 원천 억제하는 프로바이오틱 균주.",
+    "ja": "クオラムクエンチング細菌拮抗剤：病原性Vibrio parahaemolyticusのアシルホモセリンラクトン（AHL）シグナル伝達分子を酵素的に分解し、化学殺菌剤に依存することなく毒素遺伝子の活性化を阻害するプロバイオティクス菌株。"
   },
   "Shrimp Post-Larvae Gut Priming: Micro-pellet postbiotic coatings fortified with yeast mannooligosaccharides (MOS) that stimulate shrimp phenoloxidase and hemocyte phagocytic activity.": {
-    "ko": "새우 포스트라바(후기 유생) 장내 프라이밍: 새우의 페놀산화효소(phenoloxidase) 및 혈구 식균 활성을 촉진하는 효모 만난올리고당(MOS) 강화 마이크로 펠릿 포스트바이오틱 코팅."
+    "ko": "새우 포스트라바(후기 유생) 장내 프라이밍: 새우의 페놀산화효소(phenoloxidase) 및 혈구 식균 활성을 촉진하는 효모 만난올리고당(MOS) 강화 마이크로 펠릿 포스트바이오틱 코팅.",
+    "ja": "エビポストラリー（稚エビ）腸内プライミング：酵母マンナンオリゴ糖（MOS）で強化されたマイクロペレット・ポストバイオティクスコーティングにより、エビのフェノールオキシダーゼ活性および血球貪食作用を促進。"
   },
   "Rapid Field Diagnostics (SISTAR Dx): Farm veterinarians utilize SISTAR Dx portable microfluidic test kits to detect early viral infections in barn pens, allowing targeted SISPharm nutritional interventions before herd contagion spreads.": {
-    "ko": "신속 현장 진단(SISTAR Dx): 현장 수의사는 SISTAR Dx 휴대용 미세유체 테스트 키트를 활용하여 축사 내 초기 바이러스 감염을 조기 식별함으로써, 군집 확산 전 SISPharm 표적 영양학적 개입을 단행합니다."
+    "ko": "신속 현장 진단(SISTAR Dx): 현장 수의사는 SISTAR Dx 휴대용 미세유체 테스트 키트를 활용하여 축사 내 초기 바이러스 감염을 조기 식별함으로써, 군집 확산 전 SISPharm 표적 영양학적 개입을 단행합니다.",
+    "ja": "迅速オンサイト診断（SISTAR Dx）：農場獣医師がSISTAR Dxポータブルマイクロ流体検査キットを活用し、畜舎内における初期ウイルス感染を検知。群れ全体への感染拡大に先立ち、SISPharmによるピンポイントの栄養介入を実現。"
   },
   "Marine Aquaculture Synergy (Aquasis): Nitrifying bacterial strains and biological filtration methods developed for commercial shrimp farms are adapted for Aquasis's closed-loop coral reef and marine aquarium ecosystems.": {
-    "ko": "해양 양식 시너지(Aquasis): 상업용 새우 양식장을 위해 개발된 질화 박테리아 균주 및 생물학적 여과 프로토콜을 Aquasis의 폐쇄 루프 산호초 및 해양 수족관 생태계에 최적화하여 적용."
+    "ko": "해양 양식 시너지(Aquasis): 상업용 새우 양식장을 위해 개발된 질화 박테리아 균주 및 생물학적 여과 프로토콜을 Aquasis의 폐쇄 루프 산호초 및 해양 수족관 생태계에 최적화하여 적용.",
+    "ja": "海洋養殖シナジー（Aquasis）：商業用エビ養殖場向けに開発された硝化細菌株および生物学的ろ過手法を、Aquasisの閉鎖循環型サンゴ礁および海洋アクアリウムエコシステムへと展開。"
   },
   "Cross-Border Trade with K-SURE Insurance: Bulk metric-ton shipments of SISPharm feed additives manufactured in Korea (SCK) are exported to agricultural conglomerates across Indonesia (SCI), Vietnam (SCV), and India (SCIND) backed by 3-Month Rolling Purchasing Forecasts (RPF) and K-SURE trade risk guarantees.": {
-    "ko": "K-SURE 무역보험 연계 크로스보더 무역: 한국(SCK)에서 제조된 SISPharm 사료 첨가제의 메트릭톤 단위 대량 화물은 3개월 롤링 구매 예측(RPF) 및 한국무역보험공사(K-SURE)의 무역 리스크 보증을 기반으로 인도네시아(SCI), 베트남(SCV), 인도(SCIND) 전역의 농축산 복합 대기업으로 수출됩니다."
+    "ko": "K-SURE 무역보험 연계 크로스보더 무역: 한국(SCK)에서 제조된 SISPharm 사료 첨가제의 메트릭톤 단위 대량 화물은 3개월 롤링 구매 예측(RPF) 및 한국무역보험공사(K-SURE)의 무역 리스크 보증을 기반으로 인도네시아(SCI), 베트남(SCV), 인도(SCIND) 전역의 농축산 복합 대기업으로 수출됩니다.",
+    "ja": "K-SURE保証付きクロスボーダー貿易：韓国（SCK）で製造されたSISPharm飼料添加物のメトリックトン規模バルク出荷は、3ヶ月ローリング購買予測（RPF）とK-SURE貿易リスク保証を背景に、インドネシア（SCI）、ベトナム（SCV）、インド（SCIND）のアグリコングロマリットへ輸出されます。"
   },
   "AMR Superbug Generation": {
-    "ko": "항생제 내성(AMR) 슈퍼박테리아 유발"
+    "ko": "항생제 내성(AMR) 슈퍼박테리아 유발",
+    "ja": "AMR（薬剤耐性菌／スーパーバグ）の発生"
   },
   "High (Direct selective pressure)": {
-    "ko": "높음 (직접적 선택 압력)"
+    "ko": "높음 (직접적 선택 압력)",
+    "ja": "高（直接的な選択圧）"
   },
   "Zero": {
-    "ko": "전무 (Zero)"
+    "ko": "전무 (Zero)",
+    "ja": "ゼロ"
   },
   "Zero (Non-selective physical membrane lysis)": {
-    "ko": "전무 (비선택적 물리적 세포막 용해)"
+    "ko": "전무 (비선택적 물리적 세포막 용해)",
+    "ja": "ゼロ（非選択的物理膜溶解）"
   },
   "Thermal Pelleting Stability": {
-    "ko": "펠릿 가공 열안정성"
+    "ko": "펠릿 가공 열안정성",
+    "ja": "ペレット化工程における熱安定性"
   },
   "Degrades at >75°C conditioning": {
-    "ko": ">75°C 컨디셔닝 조건에서 분해"
+    "ko": ">75°C 컨디셔닝 조건에서 분해",
+    "ja": "75℃超のコンディショニングで失活・分解"
   },
   "Volatilization >60% loss": {
-    "ko": "휘발로 인한 >60% 손실"
+    "ko": "휘발로 인한 >60% 손실",
+    "ja": "揮発により60%以上の損失"
   },
   "Protected up to 95°C (High-melting lipid matrix)": {
-    "ko": "최대 95°C 환경 보호 유지 (고융점 지질 매트릭스)"
+    "ko": "최대 95°C 환경 보호 유지 (고융점 지질 매트릭스)",
+    "ja": "最大95℃まで耐熱保護（高融点脂質マトリックス）"
   },
   "Target Gastrointestinal Release": {
-    "ko": "표적 위장관 방출"
+    "ko": "표적 위장관 방출",
+    "ja": "消化管標的放出"
   },
   "Absorbed early in upper GI tract": {
-    "ko": "상부 위장관 내 조기 흡수"
+    "ko": "상부 위장관 내 조기 흡수",
+    "ja": "上部消化管における早期吸収"
   },
   "Stomach / Crop transit loss": {
-    "ko": "위 및 소낭 통과 중 유효 성분 손실"
+    "ko": "위 및 소낭 통과 중 유효 성분 손실",
+    "ja": "胃・素嚢通過時における有効成分の損失"
   },
   "Targeted Pancreatic Lipase Release in Hindgut": {
-    "ko": "후장(Hindgut) 내 췌장 리파아제 표적 방출"
+    "ko": "후장(Hindgut) 내 췌장 리파아제 표적 방출",
+    "ja": "後腸における膵リパーゼ標的放出"
   },
   "Withdrawal Period Required": {
-    "ko": "휴약 기간 의무 준수"
+    "ko": "휴약 기간 의무 준수",
+    "ja": "休薬期間の設定が必須"
   },
   "7 to 28 Days before slaughter": {
-    "ko": "도축 전 7일~28일 소요"
+    "ko": "도축 전 7일~28일 소요",
+    "ja": "出荷前7〜28日間"
   },
   "Zero Days (Completely chemical residue-free)": {
-    "ko": "휴약 기간 0일 (화학적 잔류 물질 완전 배제)"
+    "ko": "휴약 기간 0일 (화학적 잔류 물질 완전 배제)",
+    "ja": "休薬期間ゼロ日数（完全化学残留物フリー）"
   },
   "Export Regulatory Clearance": {
-    "ko": "수출 규제 적격성 통과"
+    "ko": "수출 규제 적격성 통과",
+    "ja": "輸出規制クリアランス"
   },
   "Banned in EU, US, Japan & Korea": {
-    "ko": "EU, 미국, 일본 및 한국 내 사용 금지"
+    "ko": "EU, 미국, 일본 및 한국 내 사용 금지",
+    "ja": "EU、米国、日本、韓国にて使用禁止"
   },
   "Inconsistent assay specs": {
-    "ko": "불균일한 역가 시험 규격"
+    "ko": "불균일한 역가 시험 규격",
+    "ja": "アッセイ規格値の不整合・ばらつき"
   },
   "100% Compliant across all international trade borders": {
-    "ko": "글로벌 전 무역 관세선 대상 규제 100% 충족"
+    "ko": "글로벌 전 무역 관세선 대상 규제 100% 충족",
+    "ja": "すべての国際貿易規制へ100%完全適合"
   },
   "Weaner & Finishing Pigs": {
-    "ko": "이유돈 및 비육돈"
+    "ko": "이유돈 및 비육돈",
+    "ja": "離乳豚および肥育豚"
   },
   "Micro-Encapsulated Thymol + Tributyrin": {
-    "ko": "마이크로캡슐화 티몰 + 트리부티린"
+    "ko": "마이크로캡슐화 티몰 + 트리부티린",
+    "ja": "マイクロカプセル化チモール ＋ トリブチリン"
   },
   "1.0 - 1.5 kg / Metric Ton Feed": {
-    "ko": "사료 톤(MT)당 1.0 - 1.5 kg"
+    "ko": "사료 톤(MT)당 1.0 - 1.5 kg",
+    "ja": "飼料1メトリックトン（MT）あたり1.0〜1.5 kg"
   },
   "-72% post-weaning diarrhea, +8% ADG": {
-    "ko": "이유 후 설사 -72% 억제, 일당증체량(ADG) +8% 향상"
+    "ko": "이유 후 설사 -72% 억제, 일당증체량(ADG) +8% 향상",
+    "ja": "離乳後下痢症 -72%、ADG（1日平均増体量）+8%"
   },
   "Broilers & Commercial Layers": {
-    "ko": "육계 및 실용 산란계"
+    "ko": "육계 및 실용 산란계",
+    "ja": "ブロイラーおよび採卵鶏"
   },
   "Carvacrol + Cinnamaldehyde + Monolaurin": {
-    "ko": "카바크롤 + 신남알데하이드 + 모노라우린"
+    "ko": "카바크롤 + 신남알데하이드 + 모노라우린",
+    "ja": "カルバクロール ＋ シンナムアルデヒド ＋ モノラウリン"
   },
   "0.5 - 1.0 kg / Metric Ton Feed": {
-    "ko": "사료 톤(MT)당 0.5 - 1.0 kg"
+    "ko": "사료 톤(MT)당 0.5 - 1.0 kg",
+    "ja": "飼料1メトリックトン（MT）あたり0.5〜1.0 kg"
   },
   "FCR 1.48 baseline, controls necrotic enteritis": {
-    "ko": "사료요구율(FCR) 1.48 기준선 달성 및 괴사성 장염 제어"
+    "ko": "사료요구율(FCR) 1.48 기준선 달성 및 괴사성 장염 제어",
+    "ja": "FCR（飼料要求率）1.48をベースラインとし、壊死性腸炎を抑制"
   },
   "Penaeus Vannamei Shrimp": {
-    "ko": "흰다리새우(Penaeus Vannamei)"
+    "ko": "흰다리새우(Penaeus Vannamei)",
+    "ja": "バナメイエビ（Penaeus Vannamei）"
   },
   "Nitrifying Consortium (10^9 CFU/g)": {
-    "ko": "질화균 복합 컨소시엄 (10^9 CFU/g)"
+    "ko": "질화균 복합 컨소시엄 (10^9 CFU/g)",
+    "ja": "硝化細菌コンソーシアム（10^9 CFU/g）"
   },
   "500 g / Hectare-meter pond / wk": {
-    "ko": "500 g / 헥타르미터(Hectare-meter) 수조 / 주"
+    "ko": "500 g / 헥타르미터(Hectare-meter) 수조 / 주",
+    "ja": "500 g / ヘクタール・メートル（ha·m）池 / 週"
   },
   "Eliminates ammonia, clears Vibrio biofilms": {
-    "ko": "암모니아 완전 제거 및 비브리오(Vibrio) 바이오필름 박멸"
+    "ko": "암모니아 완전 제거 및 비브리오(Vibrio) 바이오필름 박멸",
+    "ja": "アンモニア態窒素を完全除去、ビブリオ属菌バイオフィルムを分解・消散"
   },
   "Ruminants & Dairy Cattle": {
-    "ko": "반추동물 및 젖소(착유우)"
+    "ko": "반추동물 및 젖소(착유우)",
+    "ja": "反芻家畜および乳牛"
   },
   "Organically Activated Bentonite + MOS": {
-    "ko": "유기 활성화 벤토나이트 + MOS"
+    "ko": "유기 활성화 벤토나이트 + MOS",
+    "ja": "有機活性化ベントナイト ＋ MOS（マンナンオリゴ糖）"
   },
   "1.0 - 2.0 kg / Metric Ton TMR": {
-    "ko": "1.0 - 2.0 kg / 메트릭톤(Metric Ton) TMR"
+    "ko": "1.0 - 2.0 kg / 메트릭톤(Metric Ton) TMR",
+    "ja": "1.0 - 2.0 kg / TMR（完全混合飼料）メトリックトン"
   },
   "Aflatoxin B1 binding >96%, protects milk purity": {
-    "ko": "아플라톡신 B1 흡착률 >96%, 원유 순도 및 안전성 보장"
+    "ko": "아플라톡신 B1 흡착률 >96%, 원유 순도 및 안전성 보장",
+    "ja": "アフラトキシンB1結合吸着率96%超、生乳の純度・安全性を担保"
   },
   "Prophylactic Antibiotics": {
-    "ko": "예방적 항생제"
+    "ko": "예방적 항생제",
+    "ja": "予防的投与抗菌薬"
   },
   "Raw Uncoated Herbal Powders": {
-    "ko": "비코팅 생약 분말 원료"
+    "ko": "비코팅 생약 분말 원료",
+    "ja": "未被覆粗製ハーブ粉末"
   },
   "SISPharm Micro-Encapsulated Bio-Solutions": {
-    "ko": "SISPharm 마이크로 캡슐화 바이오 솔루션"
+    "ko": "SISPharm 마이크로 캡슐화 바이오 솔루션",
+    "ja": "SISPharm マイクロカプセル化バイオソリューション"
   },
   "Active Biochemical Matrix": {
-    "ko": "활성 생화학 매트릭스"
+    "ko": "활성 생화학 매트릭스",
+    "ja": "生化学的活性マトリックス"
   },
   "Standard Inclusion Rate": {
-    "ko": "표준 첨가율"
+    "ko": "표준 첨가율",
+    "ja": "標準添加比率"
   },
   "Primary Production Benefit": {
-    "ko": "주요 생산 효익"
+    "ko": "주요 생산 효익",
+    "ja": "中核的生産性向上便益"
   },
   "100% antibiotic-free herd and flock health management eliminating drug-resistant microbial superbugs.": {
-    "ko": "다제내성 슈퍼박테리아를 원천 차단하는 100% 무항생제 가축군 통합 헬스케어 관리"
+    "ko": "다제내성 슈퍼박테리아를 원천 차단하는 100% 무항생제 가축군 통합 헬스케어 관리",
+    "ja": "薬剤耐性スーパーバグ（耐性菌）を根絶する、完全抗生物質フリー（100% ABF）の家畜・家禽群健康統御。"
   },
   "FCR Improvement": {
-    "ko": "사료요구율(FCR) 개선"
+    "ko": "사료요구율(FCR) 개선",
+    "ja": "FCR（飼料要求率）の改善"
   },
   "Enhanced feed conversion ratio in swine and poultry via optimized intestinal villi nutrient absorption.": {
-    "ko": "장 융모의 영양소 흡수 최적화를 통한 양돈 및 가금류 사료요구율(FCR) 획기적 개선"
+    "ko": "장 융모의 영양소 흡수 최적화를 통한 양돈 및 가금류 사료요구율(FCR) 획기적 개선",
+    "ja": "腸管絨毛における栄養素吸収の最適化を通じた、養豚・養禽における飼料要求率（FCR）の高度改善。"
   },
   "Mortality Reduction": {
-    "ko": "폐사율 감소"
+    "ko": "폐사율 감소",
+    "ja": "斃死率（死亡率）の低減"
   },
   "Dramatic suppression of enteric and respiratory outbreaks in commercial farming cohorts.": {
-    "ko": "상업용 축산 코호트 내 장관 및 호흡기 질환 발병률의 획기적 억제."
+    "ko": "상업용 축산 코호트 내 장관 및 호흡기 질환 발병률의 획기적 억제.",
+    "ja": "商業的畜産・養殖コホートにおける消化器系および呼吸器系疾患アウトブレイクの劇的抑制。"
   },
   "Aquaculture Water Treated": {
-    "ko": "수처리 완료 양식 수역"
+    "ko": "수처리 완료 양식 수역",
+    "ja": "水産養殖処理水総量"
   },
   "Closed-loop shrimp and fish pond bio-remediation across Indonesia, Vietnam, and Southeast Asia.": {
-    "ko": "인도네시아, 베트남 및 동남아시아 전역의 폐쇄형 새우 및 어류 양식장 생물학적 정화(Bio-Remediation)."
+    "ko": "인도네시아, 베트남 및 동남아시아 전역의 폐쇄형 새우 및 어류 양식장 생물학적 정화(Bio-Remediation).",
+    "ja": "インドネシア、ベトナム、東南アジア全域におけるエビ・魚類養殖池の完全循環型バイオレメディエーション。"
   },
   "Core Agricultural Creed: True animal welfare and farm profitability are perfectly aligned. Healthy gut microbiomes yield superior feed conversion ratios, zero drug residues, and resilient sustainable food production.": {
-    "ko": "농업 핵심 신조: 진정한 동물 복지와 농가 수익성은 완벽하게 부합합니다. 건강한 장내 마이크로바이옴은 탁월한 사료요구율(FCR), 잔류 의약품 제로화, 그리고 회복탄력적이고 지속 가능한 식품 생산을 견인합니다."
+    "ko": "농업 핵심 신조: 진정한 동물 복지와 농가 수익성은 완벽하게 부합합니다. 건강한 장내 마이크로바이옴은 탁월한 사료요구율(FCR), 잔류 의약품 제로화, 그리고 회복탄력적이고 지속 가능한 식품 생산을 견인합니다.",
+    "ja": "アグリテック中核信条：真のアニマルウェルフェアと農場収益性は完全に軌を一にする。健全な腸内マイクロバイオームは、卓越した飼料要求率（FCR）、完全無投薬（残留薬剤ゼロ）、および強靭で持続可能な食料生産を実現する。"
   },
   "Phytogenic Science": {
-    "ko": "식물성 생리활성(Phytogenic) 과학"
+    "ko": "식물성 생리활성(Phytogenic) 과학",
+    "ja": "ファイトジェニック・サイエンス（植物性生理活性物質科学）"
   },
   "Aquaculture Bio-Remediation": {
-    "ko": "수산양식 생물학적 정화(Bio-Remediation)"
+    "ko": "수산양식 생물학적 정화(Bio-Remediation)",
+    "ja": "水産養殖バイオレメディエーション"
   },
   "Master Product Ledger": {
-    "ko": "마스터 제품 원장"
+    "ko": "마스터 제품 원장",
+    "ja": "製品マスター台帳"
   },
   "Where: • W_feed = Total dry feed consumed per animal batch over the production cycle (kg) • ΔW_liveweight = Net weight gain of herd/flock over the cycle (kg) • MRR_cohort = Observed mortality reduction rate compared to historical flock baselines • VH_crypt = Ratio of ileal villus height to crypt depth (higher ratio indicates superior absorptive area) • CFU_pathogen = Colony Forming Units of enteric pathogens (Salmonella enterica, Clostridium perfringens) per gram of cecal digesta": {
-    "ko": "변수 정의: • W_feed = 생산 주기 동안 개체군(배치)당 소비된 총 건식 사료량(kg) • ΔW_liveweight = 해당 주기 동안 가축군/가금군의 순 체중 증가량(kg) • MRR_cohort = 과거 군집 기준선 대비 관측된 폐사율 감소율 • VH_crypt = 회장 융모 높이 대 음와 깊이 비율(비율이 높을수록 우수한 흡수 표면적을 나타냄) • CFU_pathogen = 맹장 내용물 그램당 장내 병원균(Salmonella enterica, Clostridium perfringens) 집락형성단위(CFU)"
+    "ko": "변수 정의: • W_feed = 생산 주기 동안 개체군(배치)당 소비된 총 건식 사료량(kg) • ΔW_liveweight = 해당 주기 동안 가축군/가금군의 순 체중 증가량(kg) • MRR_cohort = 과거 군집 기준선 대비 관측된 폐사율 감소율 • VH_crypt = 회장 융모 높이 대 음와 깊이 비율(비율이 높을수록 우수한 흡수 표면적을 나타냄) • CFU_pathogen = 맹장 내용물 그램당 장내 병원균(Salmonella enterica, Clostridium perfringens) 집락형성단위(CFU)",
+    "ja": "【パラメータ定義】: • W_feed = 生産サイクルを通じた動物バッチあたりの総乾燥飼料消費量（kg） • ΔW_liveweight = サイクル期間中の群純増体重（kg） • MRR_cohort = 過去ベースライン比における観測死亡低減率 • VH_crypt = 回腸絨毛高/陰窩深度比（高値ほど優れた吸収表面積を示す） • CFU_pathogen = 盲腸消化物1gあたりの腸内病原体（Salmonella enterica、Clostridium perfringens）のコロニー形成単位（CFU）"
   },
   "Redefining Textiles: The Intersection of Biotechnology and Wearable Performance": {
-    "ko": "섬유의 재정의: 생명공학과 웨어러블 퍼포먼스의 교차점"
+    "ko": "섬유의 재정의: 생명공학과 웨어러블 퍼포먼스의 교차점",
+    "ja": "テキスタイルの再定義：バイオテクノロジーとウェアラブル・パフォーマンスの融合"
   },
   "On-Demand Zero-Waste Agile Micro-Manufacturing": {
-    "ko": "온디맨드 제로 웨이스트 애자일 마이크로 매뉴팩처링"
+    "ko": "온디맨드 제로 웨이스트 애자일 마이크로 매뉴팩처링",
+    "ja": "オンデマンド・廃棄ゼロ・アジャイル型マイクロマニュファクチャリング"
   },
   "Antimicrobial Log Reduction & Breathability Kinetics": {
-    "ko": "항균 로그 감소율(Log Reduction) 및 통기성 동역학"
+    "ko": "항균 로그 감소율(Log Reduction) 및 통기성 동역학",
+    "ja": "抗菌対数減少率（Log Reduction）および通気性キネティクス"
   },
   "Specialized Product Architectures: Medical, Technical & Outdoor": {
-    "ko": "특화 제품 아키텍처: 메디컬, 테크니컬 및 아웃도어"
+    "ko": "특화 제품 아키텍처: 메디컬, 테크니컬 및 아웃도어",
+    "ja": "特化型製品アーキテクチャ：メディカル、テクニカル、アウトドア"
   },
   "Textile Performance & Manufacturing Comparison": {
-    "ko": "섬유 성능 및 제조 공정 비교 분석"
+    "ko": "섬유 성능 및 제조 공정 비교 분석",
+    "ja": "テキスタイル性能および製造プロセス比較分析"
   },
   "Fabric Quality Specifications & Material Testing Ledger": {
-    "ko": "원단 품질 규격 및 재료 시험 원장"
+    "ko": "원단 품질 규격 및 재료 시험 원장",
+    "ja": "生地品質仕様および材料試験台帳"
   },
   "1. 3D Digital Pattern Drafting & Algorithmic Nesting": {
-    "ko": "1. 3D 디지털 패턴 제도 및 알고리즘 기반 네스팅"
+    "ko": "1. 3D 디지털 패턴 제도 및 알고리즘 기반 네스팅",
+    "ja": "1. 3Dデジタルパターン製図およびアルゴリズミック・ネスティング"
   },
   "2. Precision CNC Laser Cutting": {
-    "ko": "2. 정밀 CNC 레이저 커팅"
+    "ko": "2. 정밀 CNC 레이저 커팅",
+    "ja": "2. 高精度CNCレーザーカッティング"
   },
   "3. Rapid Local Assembly & 72-Hour Dispatch": {
-    "ko": "3. 신속 로컬 어셈블리 및 72시간 내 출하"
+    "ko": "3. 신속 로컬 어셈블리 및 72시간 내 출하",
+    "ja": "3. 迅速ローカルアセンブリおよび72時間以内出荷体制"
   },
   "L2 Command Hub & Smart Functional Textiles. Revolutionizing pet and human performance wear through silver-ion antimicrobial micro-weaves, thermoregulating phase-change materials, and on-demand zero-waste agile micro-manufacturing.": {
-    "ko": "L2 커맨드 허브 및 스마트 기능성 텍스타일. 은이온 항균 마이크로 위브, 체온 조절 상변화물질(PCM), 온디맨드 제로 웨이스트 애자일 마이크로 매뉴팩처링을 통해 반려동물 및 인체용 퍼포먼스 웨어의 패러다임을 혁신합니다."
+    "ko": "L2 커맨드 허브 및 스마트 기능성 텍스타일. 은이온 항균 마이크로 위브, 체온 조절 상변화물질(PCM), 온디맨드 제로 웨이스트 애자일 마이크로 매뉴팩처링을 통해 반려동물 및 인체용 퍼포먼스 웨어의 패러다임을 혁신합니다.",
+    "ja": "L2コマンドハブ＆スマート機能性テキスタイル。銀イオン抗菌マイクロ織編技術、相変化材料（PCM）による温度制御、オンデマンド型ゼロウェイスト・アジャイルマイクロマニュファクチャリングを通じ、ペットおよび人間向けパフォーマンスウェアにパラダイムシフトをもたらします。"
   },
   "The global fast-fashion apparel industry is plagued by colossal structural waste, environmental destruction, and cheap synthetic fabrics that trap moisture and incubate pathogenic bacteria. For companion animals recovering from surgery, suffering from severe atopic dermatitis, or braving extreme climates, conventional pet clothing is worse than useless—it rubs surgical incisions, traps filth, and causes severe heat stress.": {
-    "ko": "글로벌 패스트 패션 어패럴 산업은 막대한 구조적 폐기물, 환경 파괴, 수분을 가두어 병원성 박테리아를 증식시키는 저가 합성 섬유 등의 치명적 결함에 직면해 있습니다. 수술 후 회복기이거나 중증 아토피 피부염을 앓고 있거나 극한 기후 환경에 노출된 반려동물에게 기존 펫 의류는 무용지물을 넘어 유해합니다. 수술 절개 부위를 마찰시키고 오염 물질을 가두며 심각한 열 스트레스를 유발하기 때문입니다."
+    "ko": "글로벌 패스트 패션 어패럴 산업은 막대한 구조적 폐기물, 환경 파괴, 수분을 가두어 병원성 박테리아를 증식시키는 저가 합성 섬유 등의 치명적 결함에 직면해 있습니다. 수술 후 회복기이거나 중증 아토피 피부염을 앓고 있거나 극한 기후 환경에 노출된 반려동물에게 기존 펫 의류는 무용지물을 넘어 유해합니다. 수술 절개 부위를 마찰시키고 오염 물질을 가두며 심각한 열 스트레스를 유발하기 때문입니다.",
+    "ja": "世界のファストファッションアパレル業界は、莫大な構造的廃棄ロス、環境破壊、そして湿気を閉じ込めて病原菌を増殖させる安価な合成繊維といった深刻な構造的課題に直面しています。術後回復期にある伴侶動物や、重度のアトピー性皮膚炎に苦しむ個体、過酷な気候下に晒されるペットにとって、従来のペット衣類は無用であるばかりか有害です。手術創を摩擦し、汚染物質を滞留させ、重篤なヒートストレスを誘発します。"
   },
   "Sisloa Apparel operates as *SC's L2 commercial command hub for smart textiles, technical wear, and agile apparel manufacturing. We discard fast-fashion waste in favor of high-performance bio-functional engineering. By integrating silver and copper micro-filaments directly into yarn matrices, embedding phase-change thermoregulating polymers, and operating automated on-demand micro-factories, Sisloa manufactures protective apparel for pets and active humans that actively enhances physiological well-being.": {
-    "ko": "Sisloa Apparel은 스마트 텍스타일, 테크니컬 웨어 및 애자일 의류 제조를 총괄하는 *SC의 L2 상용 커맨드 허브로 기능합니다. 당사는 패스트 패션의 폐기물 양산 체제를 배제하고 고성능 바이오 기능성 엔지니어링을 구현합니다. 원사 매트릭스에 은 및 구리 마이크로 필라멘트를 직접 결합하고, 상변화 열 조절 폴리머를 내장하며, 자동화된 온디맨드 마이크로 팩토리를 가동함으로써, Sisloa는 반려동물과 액티브 휴먼의 생리적 웰빙을 능동적으로 향상시키는 보호 의류를 제조합니다."
+    "ko": "Sisloa Apparel은 스마트 텍스타일, 테크니컬 웨어 및 애자일 의류 제조를 총괄하는 *SC의 L2 상용 커맨드 허브로 기능합니다. 당사는 패스트 패션의 폐기물 양산 체제를 배제하고 고성능 바이오 기능성 엔지니어링을 구현합니다. 원사 매트릭스에 은 및 구리 마이크로 필라멘트를 직접 결합하고, 상변화 열 조절 폴리머를 내장하며, 자동화된 온디맨드 마이크로 팩토리를 가동함으로써, Sisloa는 반려동물과 액티브 휴먼의 생리적 웰빙을 능동적으로 향상시키는 보호 의류를 제조합니다.",
+    "ja": "Sisloa Apparelは、スマートテキスタイル、テクニカルウェア、およびアジャイル型アパレル製造を統括する*SCのL2コマース・コマンドハブとして機能します。ファストファッション由来の非効率な廃棄モデルを完全に排除し、高性能バイオファンクショナル・エンジニアリングを採用。銀・銅マイクロフィラメントを糸マトリックスへ直接複合化し、相変化調温ポリマーを包摂するとともに、自動化されたオンデマンド・マイクロファクトリーを運用することで、Sisloaはペットおよびアクティブパーソンの生理的ウェルビーイングを能動的に向上させる高機能保護ウェアを創出します。"
   },
   "Traditional apparel supply chains force brands to order 10,000 units per style 6 to 9 months in advance, resulting in massive inventory write-offs, dead stock burning, and heavy warehouse carrying costs. Sisloa Apparel completely re-engineers this broken model through Cloud-Synchronized Local Micro-Factories:": {
-    "ko": "전통적인 의류 공급망은 브랜드로 하여금 스타일당 10,000단위를 6~9개월 전에 선발주하도록 강제하여, 대규모 재고 상각, 악성 재고 소각, 막대한 창고 보관 비용을 초래합니다. Sisloa Apparel은 '클라우드 동기화 로컬 마이크로 팩토리'를 통해 이러한 결함투성이 모델을 근본적으로 재설계합니다:"
+    "ko": "전통적인 의류 공급망은 브랜드로 하여금 스타일당 10,000단위를 6~9개월 전에 선발주하도록 강제하여, 대규모 재고 상각, 악성 재고 소각, 막대한 창고 보관 비용을 초래합니다. Sisloa Apparel은 '클라우드 동기화 로컬 마이크로 팩토리'를 통해 이러한 결함투성이 모델을 근본적으로 재설계합니다:",
+    "ja": "従来の衣料サプライチェーンは、1型あたり10,000着の発注を6〜9ヶ月前に確定することを強いるため、巨額の棚卸評価損、滞留在庫の焼却処分、莫大な保管コストをもたらしてきました。Sisloa Apparelは、クラウド同期型ローカル・マイクロファクトリーを通じて、この破綻した構造を抜本的に再構築（リエンジニアリング）します。"
   },
   "Customer orders placed online (or veterinary hospital bulk re-orders) trigger automated 3D parametric pattern generation tailored to exact animal or human anatomical measurements. Automated nesting software arranges pattern pieces with >94% fabric utilization, eliminating textile scrap waste.": {
-    "ko": "온라인으로 접수된 고객 주문(또는 동물병원의 대량 재주문)은 동물 또는 인체의 정밀 해부학적 측정치에 최적화된 3D 파라메트릭 패턴 자동 생성을 트리거합니다. 자동 네스팅 소프트웨어는 94% 이상의 원단 활용률로 패턴 조각을 배열하여 직물 스크랩 폐기를 원천 차단합니다."
+    "ko": "온라인으로 접수된 고객 주문(또는 동물병원의 대량 재주문)은 동물 또는 인체의 정밀 해부학적 측정치에 최적화된 3D 파라메트릭 패턴 자동 생성을 트리거합니다. 자동 네스팅 소프트웨어는 94% 이상의 원단 활용률로 패턴 조각을 배열하여 직물 스크랩 폐기를 원천 차단합니다.",
+    "ja": "オンラインでの顧客注文（または動物病院からのバルクリオーダー）をトリガーに、対象動物または人間の精密な解剖学的計測値に最適化された3Dパラメトリックパターンを自動生成。自動ネスティングソフトウェアが94％超の生地歩留まり（ファブリック利用率）を達成するようパターンを配置し、裁断端材の廃棄を徹底排除します。"
   },
   "High-speed dual-head CNC lasers seal synthetic fiber edges while cutting, preventing thread fraying and eliminating the need for overlock stitching on delicate post-operative recovery garments.": {
-    "ko": "초고속 듀얼 헤드 CNC 레이저는 재단과 동시에 합성 섬유 가장자리를 융착 실링하여 올 풀림을 방지하며, 섬세한 수술 후 회복용 의류에서 오버록 봉제의 필요성을 완전히 배제합니다."
+    "ko": "초고속 듀얼 헤드 CNC 레이저는 재단과 동시에 합성 섬유 가장자리를 융착 실링하여 올 풀림을 방지하며, 섬세한 수술 후 회복용 의류에서 오버록 봉제의 필요성을 완전히 배제합니다.",
+    "ja": "高速デュアルヘッドCNCレーザーが裁断と同時に合成繊維のエッジを熱溶着・シーリングすることで糸のほつれを防止し、繊細な術後ケア衣料におけるオーバーロック縫製の工程を不要にします。"
   },
   "Micro-factories situated near primary urban hubs (Seoul SCK, Jakarta SCI, Singapore SCS) sew and finish garments in flexible micro-batches of 10 to 50 units, shipping directly to end users within 72 hours of digital order placement.": {
-    "ko": "주요 도심 허브(서울 SCK, 자카르타 SCI, 싱가포르 SCS) 인근에 위치한 마이크로 팩토리는 10~50단위의 유연한 마이크로 배치로 의류를 봉제 및 마감하여, 디지털 주문 접수 후 72시간 이내에 최종 사용자에게 직배송합니다."
+    "ko": "주요 도심 허브(서울 SCK, 자카르타 SCI, 싱가포르 SCS) 인근에 위치한 마이크로 팩토리는 10~50단위의 유연한 마이크로 배치로 의류를 봉제 및 마감하여, 디지털 주문 접수 후 72시간 이내에 최종 사용자에게 직배송합니다.",
+    "ja": "主要都市拠点近郊（ソウルSCK、ジャカルタSCI、シンガポールSCS）に戦略配置されたマイクロファクトリーが、10〜50着単位の機動的なマイクロロットで縫製・仕上げを行い、デジタル発注から72時間以内にエンドユーザーへダイレクト配送を実現します。"
   },
   "Performance validation across Sisloa fabrics is governed by the Antimicrobial Log Reduction ($ALR$) and Moisture Vapor Transmission Rate ($MVTR$):": {
-    "ko": "Sisloa 패브릭 전반의 성능 검증은 항균 로그 감소율($ALR$)과 투습도($MVTR$)를 기준으로 엄격히 통제됩니다:"
+    "ko": "Sisloa 패브릭 전반의 성능 검증은 항균 로그 감소율($ALR$)과 투습도($MVTR$)를 기준으로 엄격히 통제됩니다:",
+    "ja": "Sisloaテキスタイルの性能検証は、抗菌活性値（$ALR$：Antimicrobial Log Reduction）および透湿度（$MVTR$：Moisture Vapor Transmission Rate）を主要指標として厳格に管理されています。"
   },
   "Unlike surface-dipped chemical biocides that wash out after 5 laundry cycles, Sisloa’s co-extruded silver-copper filament core retains an $ALR \\ge 3.2$ after 100 industrial wash cycles.": {
-    "ko": "5회의 세탁 사이클만으로 씻겨 나가는 표면 침적형 화학 살균제와 달리, Sisloa의 공압출 은-구리 필라멘트 코어는 100회의 산업 세탁 사이클 후에도 $ALR \\ge 3.2$를 유지합니다."
+    "ko": "5회의 세탁 사이클만으로 씻겨 나가는 표면 침적형 화학 살균제와 달리, Sisloa의 공압출 은-구리 필라멘트 코어는 100회의 산업 세탁 사이클 후에도 $ALR \\ge 3.2$를 유지합니다.",
+    "ja": "わずか5回の洗濯で効果が流出する表面浸漬型化学殺菌剤とは異なり、Sisloaの共押出銀・銅フィラメントコア構造は、工業用洗濯を100サイクル反復した後も$ALR \\ge 3.2$（対数減少値）を維持します。"
   },
   "Sisloa Apparel engineers specialized collections tailored for demanding medical and outdoor environments:": {
-    "ko": "Sisloa Apparel은 가혹한 의료 및 아웃도어 환경에 최적화된 특화 컬렉션을 엔지니어링합니다:"
+    "ko": "Sisloa Apparel은 가혹한 의료 및 아웃도어 환경에 최적화된 특화 컬렉션을 엔지니어링합니다:",
+    "ja": "Sisloa Apparelは、要求水準の高い医療環境および過酷なアウトドアフィールドに最適化された特化型コレクションを設計・開発しています。"
   },
   "A head-to-head comparison evaluating conventional mass-market fashion against Sisloa’s smart technical bio-textiles:": {
-    "ko": "기존 대량 생산 매스 패션과 Sisloa의 스마트 테크니컬 바이오 텍스타일을 일대일로 비교 평가한 분석 지표입니다:"
+    "ko": "기존 대량 생산 매스 패션과 Sisloa의 스마트 테크니컬 바이오 텍스타일을 일대일로 비교 평가한 분석 지표입니다:",
+    "ja": "従来のマスマーケット向けファストファッションとSisloaのスマート・テクニカル・バイオテキスタイルにおける比較検証（Head-to-Head分析）："
   },
   "Every fabric blend engineered by Sisloa undergoes rigorous laboratory testing under international standards (AATCC, ASTM, and ISO):": {
-    "ko": "Sisloa가 엔지니어링한 모든 혼방 직물은 국제 표준 규격(AATCC, ASTM, ISO)에 의거한 엄격한 공인 실험실 테스트를 거칩니다:"
+    "ko": "Sisloa가 엔지니어링한 모든 혼방 직물은 국제 표준 규격(AATCC, ASTM, ISO)에 의거한 엄격한 공인 실험실 테스트를 거칩니다:",
+    "ja": "Sisloaが開発するすべてのブレンド素材は、国際規格（AATCC、ASTM、ISO）に準拠した厳格なラボ試験・性能検証を経て製品化されます。"
   },
   "Sisloa Apparel functions as the tactile physical shield of the Signal Star Universe (*SC), interlocking seamlessly with sister commercial verticals:": {
-    "ko": "Sisloa Apparel은 시그널 스타 유니버스(*SC)의 촉각적 물리 쉴드(Tactile Physical Shield)로 기능하며, 자매 상용 버티컬 부문들과 완벽하게 연동됩니다:"
+    "ko": "Sisloa Apparel은 시그널 스타 유니버스(*SC)의 촉각적 물리 쉴드(Tactile Physical Shield)로 기능하며, 자매 상용 버티컬 부문들과 완벽하게 연동됩니다:",
+    "ja": "Sisloa Apparelは、Signal Star Universe（*SC）における「触覚的・物理的防護シールド」として機能し、グループ傘下の各商業バーティカルとシームレスに連動します。"
   },
   "Through Sisloa Apparel, *SC demonstrates that smart functional materials can eliminate fast-fashion waste while providing healing, dignity, and superior performance to animals and humans alike.": {
-    "ko": "Sisloa Apparel을 통해, *SC는 스마트 기능성 소재가 패스트 패션의 폐기물을 근본적으로 저감하는 동시에 동물과 인간 모두에게 치유, 존엄성 및 탁월한 고기능성을 제공할 수 있음을 입증합니다."
+    "ko": "Sisloa Apparel을 통해, *SC는 스마트 기능성 소재가 패스트 패션의 폐기물을 근본적으로 저감하는 동시에 동물과 인간 모두에게 치유, 존엄성 및 탁월한 고기능성을 제공할 수 있음을 입증합니다.",
+    "ja": "*SCはSisloa Apparelを通じ、高機能スマートテキスタイルがファストファッションに起因する廃棄ロスを根絶すると同時に、人間と動物の双方に治癒、尊厳、そして卓越した機能性をもたらし得ることを実証します。"
   },
   "Post-Op Recovery Pet Suit: Replaces the stressful and traumatic \"cone of shame\" (Elizabethan collar). Breathable, frictionless bamboo-silver fabric shields surgical abdominal and orthopedic incisions from self-licking and infection while allowing full mobility.": {
-    "ko": "수술 후 회복용 펫 슈트: 스트레스와 트라우마를 유발하는 일명 '수치심의 원뿔(엘리자베스 칼라)'을 혁신적으로 대체합니다. 통기성이 뛰어나고 마찰을 최소화한 뱀부-실버 복합 섬유가 복부 및 정형외과적 수술 절개 부위를 핥거나 감염되는 것으로부터 완벽히 보호하며, 완전한 관절 가동성을 보장합니다."
+    "ko": "수술 후 회복용 펫 슈트: 스트레스와 트라우마를 유발하는 일명 '수치심의 원뿔(엘리자베스 칼라)'을 혁신적으로 대체합니다. 통기성이 뛰어나고 마찰을 최소화한 뱀부-실버 복합 섬유가 복부 및 정형외과적 수술 절개 부위를 핥거나 감염되는 것으로부터 완벽히 보호하며, 완전한 관절 가동성을 보장합니다.",
+    "ja": "術後回復用ペットスーツ：多大なストレスとトラウマを与えるエリザベスカラー（cone of shame）を代替。通気性に優れ摩擦を極小化した竹繊維・銀イオン混紡ファブリックが、運動性を完全に担保しながら、患部への自傷（舐め壊し）や感染から腹部・整形外科領域の術後創傷を保護。"
   },
   "Veterinary Hospital Scrub Pro: Pathogen-resistant, fluid-repellent medical apparel designed for veterinary surgeons and clinical staff, preventing zoonotic cross-contamination between patients.": {
-    "ko": "동물병원 전용 스크럽 프로: 수의과 외과의 및 임상 의료진을 위해 설계된 병원체 차단 및 체액 반발성 특수 의료 의류로, 환축 간 인수공통감염의 교차 오염을 원천 차단합니다."
+    "ko": "동물병원 전용 스크럽 프로: 수의과 외과의 및 임상 의료진을 위해 설계된 병원체 차단 및 체액 반발성 특수 의료 의류로, 환축 간 인수공통감염의 교차 오염을 원천 차단합니다.",
+    "ja": "動物医療用スクラブPro：獣医外科医および臨床スタッフ向けに設計された、病原体耐性・撥液性を有する医療アパレル。患者間の人獣共通感染症（ズーノーシス）による交差汚染を防止。"
   },
   "Canine All-Weather Expedition Parka: Waterproof 10,000 mm ripstop shell with phase-change thermal lining and 3M Scotchlite reflective piping for high-altitude search-and-rescue canines and adventure pets.": {
-    "ko": "반려견용 전천후 탐험 파카: 고고도 수색구조견 및 익스트림 아웃도어 탐험 반려견을 위한 10,000mm 내수압 립스탑 쉘, 상변화 보온 안감 및 3M Scotchlite 반사 파이핑 탑재 하이엔드 테크니컬 웨어입니다."
+    "ko": "반려견용 전천후 탐험 파카: 고고도 수색구조견 및 익스트림 아웃도어 탐험 반려견을 위한 10,000mm 내수압 립스탑 쉘, 상변화 보온 안감 및 3M Scotchlite 반사 파이핑 탑재 하이엔드 테크니컬 웨어입니다.",
+    "ja": "全天候型ケイナイン・エクスペディション・パーカ：高所山岳救命救助犬およびアドベンチャーペット向けに、耐水圧10,000mmのリップストップシェル、相変化蓄熱ライニング（PCM）、3M Scotchlite反射パイピングを統合。"
   },
   "Active Human Technical Wear: Odor-free antimicrobial base layers and compression garments engineered for extreme endurance athletes and outdoor expeditions.": {
-    "ko": "휴먼 액티브 테크니컬 웨어: 극한의 지구력을 요구하는 프로 운동선수 및 극한지 원정대를 위해 정밀 엔지니어링된 무취 항균 베이스 레이어 및 고기능성 압박 의류입니다."
+    "ko": "휴먼 액티브 테크니컬 웨어: 극한의 지구력을 요구하는 프로 운동선수 및 극한지 원정대를 위해 정밀 엔지니어링된 무취 항균 베이스 레이어 및 고기능성 압박 의류입니다.",
+    "ja": "アクティブ・ヒューマン・テクニカルウェア：極限環境に挑むエンデュランス・アスリートおよびアウトドア遠征隊向けに設計された、防臭・抗菌ベースレイヤーおよびコンプレッションウェア。"
   },
   "Clinical Recovery Synergy (SISTAR MedIX Petclinic): When veterinary surgeons perform orthopedic or abdominal surgery, patients are discharged wearing custom-fitted Sisloa post-op recovery suits, eliminating surgical complications and post-op wound licking.": {
-    "ko": "임상 회복 시너지 (SISTAR MedIX Petclinic): 수의과 외과의가 정형외과 또는 복부 수술을 집도한 후 환축에게 맞춤형 Sisloa 수술 후 회복 슈트를 착용시켜 퇴원하도록 조치함으로써, 수술 후 창상 핥기 및 감염 합병증을 원천 배제합니다."
+    "ko": "임상 회복 시너지 (SISTAR MedIX Petclinic): 수의과 외과의가 정형외과 또는 복부 수술을 집도한 후 환축에게 맞춤형 Sisloa 수술 후 회복 슈트를 착용시켜 퇴원하도록 조치함으로써, 수술 후 창상 핥기 및 감염 합병증을 원천 배제합니다.",
+    "ja": "臨床的リカバリー・シナジー（SISTAR MedIX Petclinic）：獣医外科医による整形外科または腹部手術の施行時、個別適合化されたSisloa術後リカバリースーツを着用させて退院させることで、術後合併症や創傷部位の舐小リスクを根絶。"
   },
   "Therapeutic Botanical Infusions (SISMii & SisAyurvedic): Co-developing micro-encapsulated textile finishes that gradually release soothing botanical postbiotics (Centella Asiatica, Lavender) from fabric fibers to calm canine anxiety and soothe contact dermatitis.": {
-    "ko": "치유형 보태니컬 인퓨전 (SISMii & SisAyurvedic): 섬유 원사에서 진정 효과를 지닌 식물성 포스트바이오틱스(병풀, 라벤더)를 점진적으로 방출하는 마이크로 캡슐 가공 기술을 공동 개발하여, 반려견의 불안 완화 및 접촉성 피부염을 효과적으로 개선합니다."
+    "ko": "치유형 보태니컬 인퓨전 (SISMii & SisAyurvedic): 섬유 원사에서 진정 효과를 지닌 식물성 포스트바이오틱스(병풀, 라벤더)를 점진적으로 방출하는 마이크로 캡슐 가공 기술을 공동 개발하여, 반려견의 불안 완화 및 접촉성 피부염을 효과적으로 개선합니다.",
+    "ja": "治療用ボタニカル・インフュージョン（SISMii & SisAyurvedic）：繊維組織から鎮静作用を有する植物由来ポストバイオティクス（ツボクサエキス、ラベンダー等）を徐放するマイクロカプセル化テキスタイル加工を共同開発し、イヌ科動物の不安軽減および接触皮膚炎を緩和。"
   },
   "Livestock Worker Protection (SISPharm): Supplying antimicrobial bio-security coveralls and boots for agricultural technicians working in high-density livestock facilities, preventing zoonotic disease transmission.": {
-    "ko": "축산 작업자 생물학적 방역 솔루션 (SISPharm): 고밀도 축산 시설에 종사하는 농업 기술 인력을 위한 항균 바이오시큐리티 방역복 및 부츠를 공급하여, 인수공통전염병의 전파 경로를 선제적으로 차단합니다."
+    "ko": "축산 작업자 생물학적 방역 솔루션 (SISPharm): 고밀도 축산 시설에 종사하는 농업 기술 인력을 위한 항균 바이오시큐리티 방역복 및 부츠를 공급하여, 인수공통전염병의 전파 경로를 선제적으로 차단합니다.",
+    "ja": "畜産従事者生体防護（SISPharm）：過密飼育環境下で稼働する農業・畜産技術者向けに抗菌バイオセキュリティ・カバーオールおよびブーツを供給し、人獣共通感染症の伝播を遮断。"
   },
   "Antimicrobial Efficacy": {
-    "ko": "항균 효능"
+    "ko": "항균 효능",
+    "ja": "抗菌性能・効果"
   },
   "Zero (Bacterial breeding ground)": {
-    "ko": "전무 (박테리아 증식 환경)"
+    "ko": "전무 (박테리아 증식 환경)",
+    "ja": "ゼロ（細菌繁殖の温床）"
   },
   "Surface-sprayed biocide (5 washes)": {
-    "ko": "표면 분사형 살균제 코팅 (세탁 5회 내구성)"
+    "ko": "표면 분사형 살균제 코팅 (세탁 5회 내구성)",
+    "ja": "表面スプレー殺生物剤（耐洗濯性5回未満）"
   },
   "Co-Extruded Ag+/Cu+ Core (100+ washes)": {
-    "ko": "Ag+/Cu+ 복합 코어 공압출 기술 (세탁 100회 이상 지속)"
+    "ko": "Ag+/Cu+ 복합 코어 공압출 기술 (세탁 100회 이상 지속)",
+    "ja": "共押出Ag+/Cu+複合コア（耐洗濯性100回以上）"
   },
   "Breathability (MVTR)": {
-    "ko": "통기성 (수분투과율, MVTR)"
+    "ko": "통기성 (수분투과율, MVTR)",
+    "ja": "透湿性（MVTR）"
   },
   "< 2,000 g/m²/24hr (Traps heat)": {
-    "ko": "< 2,000 g/m²/24hr (체열 및 습기 정체)"
+    "ko": "< 2,000 g/m²/24hr (체열 및 습기 정체)",
+    "ja": "< 2,000 g/m²/24hr（熱気滞留・鬱熱リスク）"
   },
   "8,500+ g/m²/24hr (Optimal canine comfort)": {
-    "ko": "8,500+ g/m²/24hr (반려견 생체 최적 쾌적성 보장)"
+    "ko": "8,500+ g/m²/24hr (반려견 생체 최적 쾌적성 보장)",
+    "ja": "8,500+ g/m²/24hr（イヌ科生体に最適化された快適性）"
   },
   "Manufacturing Lead Time": {
-    "ko": "제조 리드타임"
+    "ko": "제조 리드타임",
+    "ja": "製造リードタイム"
   },
   "6 to 9 Months (Offshore bulk)": {
-    "ko": "6~9개월 (해외 대량 외주 생산)"
+    "ko": "6~9개월 (해외 대량 외주 생산)",
+    "ja": "6〜9ヶ月（オフショア大量生産）"
   },
   "3 to 6 Months": {
-    "ko": "3~6개월"
+    "ko": "3~6개월",
+    "ja": "3〜6ヶ月"
   },
   "72 Hours (Local agile micro-factory)": {
-    "ko": "72시간 (로컬 애자일 마이크로 팩토리)"
+    "ko": "72시간 (로컬 애자일 마이크로 팩토리)",
+    "ja": "72時間（アジャイル型ローカル・マイクロファクトリー）"
   },
   "Inventory Waste & Write-Offs": {
-    "ko": "재고 폐기 손실 및 상각(Write-Offs)"
+    "ko": "재고 폐기 손실 및 상각(Write-Offs)",
+    "ja": "在庫廃棄および評価損"
   },
   "25% to 40% unsold dead stock": {
-    "ko": "25%~40%에 달하는 미판매 악성 재고"
+    "ko": "25%~40%에 달하는 미판매 악성 재고",
+    "ja": "25%〜40%の未販売不動在庫"
   },
   "15% overproduction": {
-    "ko": "15% 초과 생산"
+    "ko": "15% 초과 생산",
+    "ja": "15%の過剰生産"
   },
   "Near Zero (< 1.5%) via on-demand cutting": {
-    "ko": "온디맨드(On-demand) 재단을 통한 제로 수렴(< 1.5%) 달성"
+    "ko": "온디맨드(On-demand) 재단을 통한 제로 수렴(< 1.5%) 달성",
+    "ja": "オンデマンド裁断によるニアゼロ（1.5%未満）"
   },
   "End-of-Life Circularity": {
-    "ko": "제품 생애주기 종료(End-of-Life) 자원 순환성"
+    "ko": "제품 생애주기 종료(End-of-Life) 자원 순환성",
+    "ja": "製品寿命終了時（EoL）のサーキュラリティ"
   },
   "100% Landfill / Incineration": {
-    "ko": "100% 매립 및 소각"
+    "ko": "100% 매립 및 소각",
+    "ja": "100% 埋立・焼却処分"
   },
   "Mixed cotton/poly landfill": {
-    "ko": "면/폴리에스터 혼방 섬유 전량 매립"
+    "ko": "면/폴리에스터 혼방 섬유 전량 매립",
+    "ja": "綿・ポリエステル混紡素材の埋立処分"
   },
   "Closed-Loop Polymer De-polymerization": {
-    "ko": "폐쇄 루프형(Closed-Loop) 고분자 해중합(De-polymerization)"
+    "ko": "폐쇄 루프형(Closed-Loop) 고분자 해중합(De-polymerization)",
+    "ja": "クローズドループ型ポリマー解重合"
   },
   "65% Bamboo, 30% Recycled Poly, 5% Ag+": {
-    "ko": "대나무 섬유 65%, 리사이클 폴리에스터 30%, Ag+(은 이온) 5%"
+    "ko": "대나무 섬유 65%, 리사이클 폴리에스터 30%, Ag+(은 이온) 5%",
+    "ja": "竹繊維 65%、リサイクルポリエステル 30%、Ag+ 5%"
   },
   ">99.9% S. aureus & P. aeruginosa": {
-    "ko": ">99.9% 황색포도상구균(S. aureus) 및 녹농균(P. aeruginosa) 억제율"
+    "ko": ">99.9% 황색포도상구균(S. aureus) 및 녹농균(P. aeruginosa) 억제율",
+    "ja": "黄色ブドウ球菌および緑膿菌に対する99.9%超の抑制率"
   },
   "520 N (High tear resilience)": {
-    "ko": "520 N (우수한 고인열 저항 탄성도)"
+    "ko": "520 N (우수한 고인열 저항 탄성도)",
+    "ja": "520 N（高引裂強度）"
   },
   "Post-Operative Recovery Pet Wear": {
-    "ko": "외과 수술 후 회복용 펫 웨어"
+    "ko": "외과 수술 후 회복용 펫 웨어",
+    "ja": "術後回復用ペットウェア"
   },
   "55% Combed Cotton, 40% Poly, 5% Cu+": {
-    "ko": "고급 코마사(Combed Cotton) 55%, 폴리에스터 40%, Cu+(구리 이온) 5%"
+    "ko": "고급 코마사(Combed Cotton) 55%, 폴리에스터 40%, Cu+(구리 이온) 5%",
+    "ja": "コーマ綿 55%、ポリエステル 40%、Cu+ 5%"
   },
   ">99.8% MRSA & E. coli suppression": {
-    "ko": ">99.8% MRSA(슈퍼박테리아) 및 대장균(E. coli) 사멸 억제율"
+    "ko": ">99.8% MRSA(슈퍼박테리아) 및 대장균(E. coli) 사멸 억제율",
+    "ja": "MRSA（メチシリン耐性黄色ブドウ球菌）および大腸菌に対する99.8%超の抑制率"
   },
   "680 N (Hospital grade laundry safe)": {
-    "ko": "680 N (의료 전문 세탁 멸균 내구성 충족)"
+    "ko": "680 N (의료 전문 세탁 멸균 내구성 충족)",
+    "ja": "680 N（病院基準の耐洗濯性能）"
   },
   "Veterinary Surgeon Clinical Scrubs": {
-    "ko": "수의외과 전문의 임상 수술복(Scrubs)"
+    "ko": "수의외과 전문의 임상 수술복(Scrubs)",
+    "ja": "獣医外科医用クリニカルスクラブ"
   },
   "100% Recycled PET + Micro-PCM Layer": {
-    "ko": "100% 리사이클 PET + 마이크로-PCM(상변화물질) 레이어"
+    "ko": "100% 리사이클 PET + 마이크로-PCM(상변화물질) 레이어",
+    "ja": "100% 再生PET ＋ マイクロPCM（相変化材料）層"
   },
   "Hydrophobic DWR > 10,000 mm": {
-    "ko": "소수성 DWR > 10,000 mm"
+    "ko": "소수성 DWR > 10,000 mm",
+    "ja": "疎水性DWR（耐久撥水）> 10,000 mm"
   },
   "820 N (Extreme mountain test)": {
-    "ko": "820 N (극한 산악 테스트)"
+    "ko": "820 N (극한 산악 테스트)",
+    "ja": "820 N（極限山岳環境耐性試験済）"
   },
   "All-Weather Canine Expedition Gear": {
-    "ko": "전천후 반려견 익스페디션 기어"
+    "ko": "전천후 반려견 익스페디션 기어",
+    "ja": "全天候型ケイナイン・エクスペディションギア"
   },
   "Sis-FlexSkin Compression": {
-    "ko": "Sis-FlexSkin 컴프레션"
+    "ko": "Sis-FlexSkin 컴프레션",
+    "ja": "Sis-FlexSkin コンプレッション"
   },
   "78% Recycled Nylon, 22% Spandex-Ag": {
-    "ko": "78% 리사이클 나일론, 22% 스판덱스-Ag"
+    "ko": "78% 리사이클 나일론, 22% 스판덱스-Ag",
+    "ja": "リサイクルナイロン 78%、スパンデックス-Ag 22%"
   },
   "Odor-neutralizing bacteriostatic": {
-    "ko": "악취 중화 및 정균 제어"
+    "ko": "악취 중화 및 정균 제어",
+    "ja": "悪臭中和型静菌性能"
   },
   "450 N (4-way omnidirectional stretch)": {
-    "ko": "450 N (4방향 전방위 스트레치)"
+    "ko": "450 N (4방향 전방위 스트레치)",
+    "ja": "450 N（4方向全方位ストレッチ）"
   },
   "Human Athletic & Endurance Base Layers": {
-    "ko": "휴먼 애슬레틱 & 엔듀런스 베이스 레이어"
+    "ko": "휴먼 애슬레틱 & 엔듀런스 베이스 레이어",
+    "ja": "高機能アスレチック＆エンデュランス向けベースレイヤー"
   },
   "Fast-Fashion Pet Apparel": {
-    "ko": "패스트 패션 펫 어패럴"
+    "ko": "패스트 패션 펫 어패럴",
+    "ja": "ファストファッション型ペットアパレル"
   },
   "Standard Medical Scratches": {
-    "ko": "표준 의료용 스크래치"
+    "ko": "표준 의료용 스크래치",
+    "ja": "標準的医療用スクラブ／対擦過ウェア"
   },
   "Sisloa Smart Bio-Textiles": {
-    "ko": "Sisloa 스마트 바이오 텍스타일"
+    "ko": "Sisloa 스마트 바이오 텍스타일",
+    "ja": "Sisloa スマート・バイオテキスタイル"
   },
   "Proprietary Fabric Blend": {
-    "ko": "독자 개발 원단 블렌드"
+    "ko": "독자 개발 원단 블렌드",
+    "ja": "独自開発ファブリックブレンド"
   },
   "Composition & Weave": {
-    "ko": "혼용률 및 직조 구조"
+    "ko": "혼용률 및 직조 구조",
+    "ja": "素材組成および織構造"
   },
   "Antimicrobial Assay (AATCC 100)": {
-    "ko": "항균 시험 분석 (AATCC 100)"
+    "ko": "항균 시험 분석 (AATCC 100)",
+    "ja": "抗菌性評価試験（AATCC 100規格）"
   },
   "Tensile Strength (ASTM D5034)": {
-    "ko": "인장 강도 (ASTM D5034)"
+    "ko": "인장 강도 (ASTM D5034)",
+    "ja": "引張強度（ASTM D5034規格）"
   },
   "Primary Application": {
-    "ko": "주요 적용처"
+    "ko": "주요 적용처",
+    "ja": "主要用途・展開領域"
   },
   "Antimicrobial Log Kill": {
-    "ko": "항균 로그 사멸 지수(Log Kill)"
+    "ko": "항균 로그 사멸 지수(Log Kill)",
+    "ja": "抗菌対数減少率（Log Kill値）"
   },
   "Permanent silver and copper micro-fiber weave suppressing bacteria, yeast, and odor-causing microbes.": {
-    "ko": "박테리아, 효모균 및 악취 유발 미생물을 억제하는 영구적 은·구리 마이크로파이버 교직 원단."
+    "ko": "박테리아, 효모균 및 악취 유발 미생물을 억제하는 영구적 은·구리 마이크로파이버 교직 원단.",
+    "ja": "細菌、真菌（酵母菌）、および悪臭原因菌を抑制する、半永久的銀・銅マイクロファイバー交織構造。"
   },
   "Micro-Batch Turnaround": {
-    "ko": "마이크로 배치 생산 턴어라운드"
+    "ko": "마이크로 배치 생산 턴어라운드",
+    "ja": "マイクロバッチ生産納期（ターンアラウンドタイム）"
   },
   "From digital 3D pattern drafting to physical cut-and-sew dispatch via agile localized micro-factories.": {
-    "ko": "디지털 3D 패턴 드래프팅부터 민첩한 거점형 마이크로 팩토리를 통한 실물 재단·봉제 출하까지 전 과정 구축."
+    "ko": "디지털 3D 패턴 드래프팅부터 민첩한 거점형 마이크로 팩토리를 통한 실물 재단·봉제 출하까지 전 과정 구축.",
+    "ja": "俊敏な地域分散型マイクロファクトリーを通じ、3Dデジタルパターン設計から実製品の裁断・縫製、出荷までを一貫完結。"
   },
   "High moisture vapor transmission rate ensuring optimal thermo-comfort for companion pets and athletes.": {
-    "ko": "반려동물 및 전문 운동선수에게 최적의 열적 쾌적성(thermo-comfort)을 보장하는 고투습율(High MVTR)."
+    "ko": "반려동물 및 전문 운동선수에게 최적의 열적 쾌적성(thermo-comfort)을 보장하는 고투습율(High MVTR).",
+    "ja": "高い透湿度（MVTR）を達成し、コンパニオンアニマルおよびアスリート双方に最適な熱的快適性（サーモコンフォート）を担保。"
   },
   "Circular Recycled Yarn": {
-    "ko": "순환형 리사이클 원사"
+    "ko": "순환형 리사이클 원사",
+    "ja": "サーキュラーリサイクルヤーン（循環型再生糸）"
   },
   "Constructed from certified ocean-bound plastic polymers and non-toxic closed-loop vegetable dyes.": {
-    "ko": "공인된 해양 유입 플라스틱(ocean-bound plastic) 폴리머 및 무독성 폐쇄 루프(closed-loop) 식물성 염료 기반 설계."
+    "ko": "공인된 해양 유입 플라스틱(ocean-bound plastic) 폴리머 및 무독성 폐쇄 루프(closed-loop) 식물성 염료 기반 설계.",
+    "ja": "認証取得済みのオーシャンバウンドプラスチックポリマーおよび無毒性クローズドループ植物性染料にて構成。"
   },
   "Core Textile Creed: Fabric is not merely decorative covering; it is the organism's secondary skin. Our smart bio-weaves shield against pathogens, regulate temperature, and support cellular healing with zero toxic chemical runoff.": {
-    "ko": "핵심 섬유 철학: 직물은 단순한 장식적 피복재가 아닌 유기체의 '제2의 피부'입니다. 당사의 스마트 바이오 직조물은 독성 화학물질 배출(Zero-Runoff) 없이 병원체를 차단하고 체온을 제어하며 세포 치유를 촉진합니다."
+    "ko": "핵심 섬유 철학: 직물은 단순한 장식적 피복재가 아닌 유기체의 '제2의 피부'입니다. 당사의 스마트 바이오 직조물은 독성 화학물질 배출(Zero-Runoff) 없이 병원체를 차단하고 체온을 제어하며 세포 치유를 촉진합니다.",
+    "ja": "テキスタイルの中核信条：布地は単なる装飾的被覆にあらず、有機体の「第二の皮膚」である。当社のスマートバイオ織布は、有害化学物質の流出を完全にゼロ化しつつ、病原体からの防御、精密な体温調節、および細胞レベルの治癒プロセスを支援する。"
   },
   "Agile Micro-Manufacturing": {
-    "ko": "민첩형 마이크로 제조 체계(Agile Micro-Manufacturing)"
+    "ko": "민첩형 마이크로 제조 체계(Agile Micro-Manufacturing)",
+    "ja": "アジャイル型マイクロマニュファクチャリング"
   },
   "Product Lines": {
-    "ko": "제품군(Product Lines)"
+    "ko": "제품군(Product Lines)",
+    "ja": "プロダクトライン"
   },
   "Technical Specifications": {
-    "ko": "기술 사양(Technical Specifications)"
+    "ko": "기술 사양(Technical Specifications)",
+    "ja": "技術仕様（テクニカルスペック）"
   },
   "Where: • CFU_{control} = Colony Forming Units of Staphylococcus aureus or MRSA on untreated standard fabric after 24hr incubation • CFU_{treated} = Colony Forming Units on Sisloa silver-copper woven fabric under identical ASTM E2149 testing • Δm = Mass of moisture vapor permeating through the fabric membrane (grams) • A = Active test area of fabric cup (m²) • Δt = Time interval of vapor transmission measurement (hours) • Thermoregulating Comfort Index ($TCI$): Balanced heat flux maintained between 37.5°C and 39.2°C body temperature.": {
-    "ko": "변수 정의: • CFU_{control} = 24시간 배양 후 미처리 표준 직물 상의 황색포도상구균 또는 MRSA 집락형성단위(CFU) • CFU_{treated} = 동일 ASTM E2149 시험 하의 Sisloa 은-구리 복합 직조 직물 집락형성단위 • Δm = 직물 멤브레인을 투과한 수증기 질량(g) • A = 직물 컵의 유효 시험 면적(m²) • Δt = 투습도 측정 시간 간격(hr) • 체온 조절 쾌적성 지수($TCI$): 체온 37.5°C~39.2°C 범위 내에서 유지되는 균형 열유속(Balanced heat flux)."
+    "ko": "변수 정의: • CFU_{control} = 24시간 배양 후 미처리 표준 직물 상의 황색포도상구균 또는 MRSA 집락형성단위(CFU) • CFU_{treated} = 동일 ASTM E2149 시험 하의 Sisloa 은-구리 복합 직조 직물 집락형성단위 • Δm = 직물 멤브레인을 투과한 수증기 질량(g) • A = 직물 컵의 유효 시험 면적(m²) • Δt = 투습도 측정 시간 간격(hr) • 체온 조절 쾌적성 지수($TCI$): 체온 37.5°C~39.2°C 범위 내에서 유지되는 균형 열유속(Balanced heat flux).",
+    "ja": "【定義】: • CFU_{control} = 24時間培養後における未処理標準布地上の黄色ブドウ球菌またはMRSAのコロニー形成単位（CFU） • CFU_{treated} = 同一のASTM E2149試験条件下におけるSisloa銀銅混織布上のコロニー形成単位（CFU） • Δm = 布地メンブレンを透過した水蒸気質量（g） • A = ファブリックカップの有効試験面積（m²） • Δt = 透湿測定の時間間隔（hr） • 温度調節快適性指数（$TCI$）：体温37.5°C〜39.2°Cの間で維持される平衡熱流束。"
   },
   "The Grand Commercial Architecture of the Signal Star Universe": {
-    "ko": "Signal Star 유니버스의 대규모 상업 아키텍처"
+    "ko": "Signal Star 유니버스의 대규모 상업 아키텍처",
+    "ja": "Signal Star Universe のグランドコマーシャルアーキテクチャ"
   },
   "Comprehensive Overview of the 10 Industry Constellations": {
-    "ko": "10대 산업 컨스텔레이션(Industry Constellations) 총람"
+    "ko": "10대 산업 컨스텔레이션(Industry Constellations) 총람",
+    "ja": "10の産業コンステレーションに関する包括的概要"
   },
   "The Cosmo Seed Engine & Dual-Track Legal Firewall": {
-    "ko": "COSMO SEED™ 엔진 및 듀얼 트랙 법적 방화벽"
+    "ko": "COSMO SEED™ 엔진 및 듀얼 트랙 법적 방화벽",
+    "ja": "Cosmo Seed エンジンおよびデュアルトラック・リーガルファイアウォール"
   },
   "The 8-Base Global Operational Matrix": {
-    "ko": "8대 글로벌 거점 운영 매트릭스"
+    "ko": "8대 글로벌 거점 운영 매트릭스",
+    "ja": "世界8拠点グローバルオペレーショナルマトリクス"
   },
   "The 10-Vertical Cross-Functional Synergy Matrix": {
-    "ko": "10대 버티컬 교차 기능(Cross-Functional) 시너지 매트릭스"
+    "ko": "10대 버티컬 교차 기능(Cross-Functional) 시너지 매트릭스",
+    "ja": "10業種バーティカル・クロスファンクショナルシナジーマトリクス"
   },
   "Consolidated Financial Metrics & Operational Cadence": {
-    "ko": "연결 재무 지표 및 운영 케이던스(Operational Cadence)"
+    "ko": "연결 재무 지표 및 운영 케이던스(Operational Cadence)",
+    "ja": "連結財務メトリクスおよびオペレーショナルケイデンス"
   },
   "Expanding the Universe: The Vision for Biz Galaxy": {
-    "ko": "유니버스 확장: Biz Galaxy 비전"
+    "ko": "유니버스 확장: Biz Galaxy 비전",
+    "ja": "ユニバースの拡張：Biz Galaxy の将来構想"
   },
   "01. SISTAR Mind Company": {
     "ko": "01. SISTAR 마인드 컴퍼니"
@@ -101812,322 +104051,428 @@ window.SC_TRANSLATIONS = {
     "ko": "02. SISPet 펫푸드 제너럴"
   },
   "03. SISTAR MedIX Petclinic": {
-    "ko": "03. SISTAR MedIX 펫클리닉"
+    "ko": "03. SISTAR MedIX 펫클리닉",
+    "ja": "03. SISTAR MedIX 動物医療クリニック（Petclinic）"
   },
   "04. Aquasis Marine Aquarium": {
-    "ko": "04. Aquasis 해양 아쿠아리움"
+    "ko": "04. Aquasis 해양 아쿠아리움",
+    "ja": "04. Aquasis 海洋アクアリウム（Marine Aquarium）"
   },
   "05. SisAyurvedic Ayurveda": {
-    "ko": "05. SisAyurvedic 아유르베다"
+    "ko": "05. SisAyurvedic 아유르베다",
+    "ja": "05. SisAyurvedic アーユルヴェーダ（Ayurveda）"
   },
   "06. SISTAR Edu Education": {
-    "ko": "06. SISTAR Edu 교육"
+    "ko": "06. SISTAR Edu 교육",
+    "ja": "06. SISTAR Edu 教育ソリューション（Education）"
   },
   "07. SISMii Beauty": {
-    "ko": "07. SISMii 뷰티"
+    "ko": "07. SISMii 뷰티",
+    "ja": "07. SISMii ビューティー・コスメシューティカル（Beauty）"
   },
   "08. SISTAR Dx Diagnostics": {
-    "ko": "08. SISTAR Dx 진단 의학"
+    "ko": "08. SISTAR Dx 진단 의학",
+    "ja": "08. SISTAR Dx 臨床検査・診断ソリューション（Diagnostics）"
   },
   "09. SISPharm Livestock": {
-    "ko": "09. SISPharm 축산 바이오"
+    "ko": "09. SISPharm 축산 바이오",
+    "ja": "09. SISPharm 畜産・動物薬理（Livestock）"
   },
   "10. Sisloa Apparel": {
-    "ko": "10. Sisloa 어패럴"
+    "ko": "10. Sisloa 어패럴",
+    "ja": "10. Sisloa 高機能アパレル（Apparel）"
   },
   "The Master Commercial Constellation of Industry Verticals & Operating Entities. Orchestrating 10 specialized industry divisions across 8 international bases, unified by the Cosmo Seed commercial engine, shared intelligence core, and impenetrable legal risk firewalls.": {
-    "ko": "산업 버티컬 및 운영 법인들의 마스터 상업 컨스텔레이션. Cosmo Seed 상업 엔진, 공유 인텔리전스 코어, 견고한 법적 리스크 방화벽으로 통합되어, 8개 글로벌 거점에 걸친 10개 특화 산업 부문을 오케스트레이션합니다."
+    "ko": "산업 버티컬 및 운영 법인들의 마스터 상업 컨스텔레이션. Cosmo Seed 상업 엔진, 공유 인텔리전스 코어, 견고한 법적 리스크 방화벽으로 통합되어, 8개 글로벌 거점에 걸친 10개 특화 산업 부문을 오케스트레이션합니다.",
+    "ja": "産業バーティカルおよび事業法人からなる中核的商業コングロマリット構想（Master Commercial Constellation）。世界8拠点を跨ぐ10の特化型産業ディビジョンを統括し、Cosmo Seed™コマーシャルエンジン、共有インテリジェンスコア、ならびに堅牢無比な法務リスクファイアウォールによって統合・統制。"
   },
   "In traditional corporate conglomerates, business units operate either as bureaucratic, sluggish monopolies or as fragmented, uncoordinated subsidiaries that duplicate administrative overhead and fail to share strategic intelligence. Biz Galaxy represents *SC's radical architectural breakthrough: an interconnected commercial constellation where autonomous operating companies thrive within specialized industry verticals while drawing kinetic power from a unified computational and supply-chain core.": {
-    "ko": "전통적인 복합 기업 체제에서 각 사업 부문은 관료적이고 정체된 독점체로 운영되거나, 관리 간접비를 중복 발생시키고 전략적 인텔리전스를 공유하지 못하는 분절화된 자회사 형태로 운영됩니다. Biz Galaxy는 *SC의 혁신적인 아키텍처적 도약을 제시합니다. 자율적 운영 기업들이 특화된 산업 버티컬 내에서 번영하는 동시에, 통합된 연산 및 공급망 코어로부터 동역학적 추진력을 확보하는 유기적 상업 컨스텔레이션입니다."
+    "ko": "전통적인 복합 기업 체제에서 각 사업 부문은 관료적이고 정체된 독점체로 운영되거나, 관리 간접비를 중복 발생시키고 전략적 인텔리전스를 공유하지 못하는 분절화된 자회사 형태로 운영됩니다. Biz Galaxy는 *SC의 혁신적인 아키텍처적 도약을 제시합니다. 자율적 운영 기업들이 특화된 산업 버티컬 내에서 번영하는 동시에, 통합된 연산 및 공급망 코어로부터 동역학적 추진력을 확보하는 유기적 상업 컨스텔레이션입니다.",
+    "ja": "従来の企業コングロマリットにおいて、各事業部門は官僚的で鈍重な独占体制に陥るか、あるいは統制を欠き細分化された子会社群として管理オーバーヘッドを重複させ、戦略的インテリジェンスの共有不全を露呈してきました。Biz Galaxyは、*SCによる抜本的なアーキテクチャの革新を具現化したものです。すなわち、自律的な事業会社が各特化産業バーティカルにおいて躍進を遂げつつ、統合された計算基盤およびサプライチェーン・コアから強力な動的推進力を獲得する、相互連環型商業コンステレーションを構築しています。"
   },
   "Spanning 10 distinct commercial verticals—from veterinary medicine and precision pet nutrition to marine biotechnology, quantum business education, and smart functional textiles—Biz Galaxy proves that diverse physical industries can achieve extraordinary operational velocity when integrated into a semantic web matrix powered by 24/7 autonomous data factories and standardized Google Workspace ERPs.": {
-    "ko": "수의학 및 정밀 반려동물 영양학에서부터 해양 생명공학, 양자 비즈니스 교육, 스마트 기능성 텍스타일에 이르기까지 10개의 독립적인 상업 버티컬을 포괄하는 Biz Galaxy는, 24/7 자율 데이터 팩토리와 표준화된 Google Workspace ERP로 구동되는 시맨틱 웹 매트릭스에 통합될 때 이종(異種)의 실물 산업들이 극적인 운영 속도를 달성할 수 있음을 입증합니다."
+    "ko": "수의학 및 정밀 반려동물 영양학에서부터 해양 생명공학, 양자 비즈니스 교육, 스마트 기능성 텍스타일에 이르기까지 10개의 독립적인 상업 버티컬을 포괄하는 Biz Galaxy는, 24/7 자율 데이터 팩토리와 표준화된 Google Workspace ERP로 구동되는 시맨틱 웹 매트릭스에 통합될 때 이종(異種)의 실물 산업들이 극적인 운영 속도를 달성할 수 있음을 입증합니다.",
+    "ja": "獣医療や高精度ペット栄養学から、海洋バイオテクノロジー、量子ビジネス教育、スマート機能性テキスタイルに至るまで、10の独立した商用バーティカルを網羅するBiz Galaxy。これは、多様な実体産業が、24時間365日稼働の自律型データファクトリーおよび標準化されたGoogle Workspace ERPに支えられたセマンティックWebマトリクスへと統合されることで、卓越したオペレーショナル・ベロシティ（事業推進速度）を実現できることを実証しています。"
   },
   "Each vertical within Biz Galaxy commands a distinct commercial territory while contributing to the collective strength of the federation:": {
-    "ko": "Biz Galaxy 내의 각 버티컬은 고유한 상업적 영토를 장악하는 동시에 연합체의 집단적 역량에 기여합니다:"
+    "ko": "Biz Galaxy 내의 각 버티컬은 고유한 상업적 영토를 장악하는 동시에 연합체의 집단적 역량에 기여합니다:",
+    "ja": "Biz Galaxy内の各バーティカルは、それぞれ独自の商圏を確立・支配しながら、連邦組織全体の総合力向上に寄与しています："
   },
   "Cognitive architecture, psychological wellness assessments, and mental navigation algorithms (Mind Navi, NFQ, Mind Test) providing human equilibrium in an accelerated digital age.": {
-    "ko": "가속화된 디지털 시대 속 인간의 균형을 제공하는 인지 아키텍처, 심리적 웰니스 평가 및 멘탈 내비게이션 알고리즘(Mind Navi, NFQ, Mind Test)."
+    "ko": "가속화된 디지털 시대 속 인간의 균형을 제공하는 인지 아키텍처, 심리적 웰니스 평가 및 멘탈 내비게이션 알고리즘(Mind Navi, NFQ, Mind Test).",
+    "ja": "認知アーキテクチャ、心理的ウェルネス評価、メンタルナビゲーション・アルゴリズム（Mind Navi、NFQ、Mind Test）により、加速するデジタル時代において人間の精神的均衡（イクイリブリアム）を実現。"
   },
   "Feline-specific super-premium nutrition (Scarlet The Cat), canine longevity formulations (Forever Young Dog), natural holistic supplements (NBS), functional wet patés (Dazzle), and certified clean Asian-Pacific distribution (CA-KR).": {
-    "ko": "고양이 전용 슈퍼 프리미엄 영양식(Scarlet The Cat), 반려견 장수 포뮬러(Forever Young Dog), 천연 홀리스틱 보충제(NBS), 기능성 습식 파테(Dazzle), 공인된 클린 아시아-태평양 유통망(CA-KR)."
+    "ko": "고양이 전용 슈퍼 프리미엄 영양식(Scarlet The Cat), 반려견 장수 포뮬러(Forever Young Dog), 천연 홀리스틱 보충제(NBS), 기능성 습식 파테(Dazzle), 공인된 클린 아시아-태평양 유통망(CA-KR).",
+    "ja": "猫専用スーパープレミアム栄養食（Scarlet The Cat）、犬用長寿フォーミュレーション（Forever Young Dog）、天然ホリスティックサプリメント（NBS）、機能性ウェットパテ（Dazzle）、および認証クリーンなアジア太平洋流通網（CA-KR）。"
   },
   "Comprehensive veterinary clinical ecosystem uniting advanced canine/feline heart failure therapy (CHD), evidence-based pharmaceuticals (Clinical Edition), and botanical phytotherapies (Botanical Edition).": {
-    "ko": "첨단 반려견/반려묘 심부전 치료제(CHD), 근거 중심 의약품(Clinical Edition), 식물성 파이토테라피(Botanical Edition)를 통합한 포괄적 수의 임상 생태계."
+    "ko": "첨단 반려견/반려묘 심부전 치료제(CHD), 근거 중심 의약품(Clinical Edition), 식물성 파이토테라피(Botanical Edition)를 통합한 포괄적 수의 임상 생태계.",
+    "ja": "犬・猫の高度心不全治療（CHD）、エビデンスに基づく医薬品（Clinical Edition）、および植物性フィトセラピー（Botanical Edition）を統合した包括的獣医臨床エコシステム。"
   },
   "Pristine closed-loop marine coral ecosystems, live marine biological imports, SPS coral aquaculture, and automated closed-cycle marine bio-filtration (SIS Marine).": {
-    "ko": "무결점 폐쇄형 해양 산호 생태계, 살아있는 해양 생물 수입, SPS 산호 양식 및 자동화된 폐쇄 순환형 해양 바이오 여과 시스템(SIS Marine)."
+    "ko": "무결점 폐쇄형 해양 산호 생태계, 살아있는 해양 생물 수입, SPS 산호 양식 및 자동화된 폐쇄 순환형 해양 바이오 여과 시스템(SIS Marine).",
+    "ja": "高純度閉鎖循環型サンゴ海洋生態系、海洋生物の生体輸入、SPSサンゴ養殖、および自動閉鎖循環式海洋バイオろ過システム（SIS Marine）。"
   },
   "Classical Ayurvedic botanical standardization, HPLC-verified therapeutic marker compounds, and ethical cross-border herbal supply chains linking India with global nutraceutical markets.": {
-    "ko": "고전 아유르베다 식물성 표준화, HPLC 검증 치료 지표 화합물, 인도를 글로벌 뉴트라슈티컬 시장과 연결하는 윤리적 크로스보더 허브 공급망."
+    "ko": "고전 아유르베다 식물성 표준화, HPLC 검증 치료 지표 화합물, 인도를 글로벌 뉴트라슈티컬 시장과 연결하는 윤리적 크로스보더 허브 공급망.",
+    "ja": "古典アーユルヴェーダ生薬の標準化、HPLC（高速液体クロマトグラフィー）検証済み治療用指標化合物、ならびにインドと世界各国のニュートラシューティカル市場を結ぶ高倫理的クロスボーダー・ハーブサプライチェーン。"
   },
   "The cognitive talent infrastructure of *SC, uniting adult executive quantum business engineering (Knowledge To Flex) with next-generation youth AI literacy (FlexKids AI).": {
-    "ko": "성인 경영진 대상 양자 비즈니스 엔지니어링(Knowledge To Flex)과 차세대 청소년 AI 리터러시(FlexKids AI)를 융합한 *SC의 인지 인재 인프라."
+    "ko": "성인 경영진 대상 양자 비즈니스 엔지니어링(Knowledge To Flex)과 차세대 청소년 AI 리터러시(FlexKids AI)를 융합한 *SC의 인지 인재 인프라.",
+    "ja": "社会人・エグゼクティブ向け量子ビジネスエンジニアリング（Knowledge To Flex）と、次世代ユース向けAIリテラシー（FlexKids AI）を融合した、*SCの認知的タレントインフラストラクチャ。"
   },
   "Scientific cosmeceutical derma-luxury, bridging recombinant bio-identical growth factor peptides (Sis Proteins) with 720-hour organic symbiotic ferments (Jave Nature Premium).": {
-    "ko": "재조합 생체동일 성장인자 펩타이드(Sis Proteins)와 720시간 유기농 공생 발효물(Jave Nature Premium)을 결합한 과학적 코스메슈티컬 더마 럭셔리."
+    "ko": "재조합 생체동일 성장인자 펩타이드(Sis Proteins)와 720시간 유기농 공생 발효물(Jave Nature Premium)을 결합한 과학적 코스메슈티컬 더마 럭셔리.",
+    "ja": "組換え生体同一増殖因子ペプチド（Sis Proteins）と720時間有機共生発酵エキス（Jave Nature Premium）を架橋する、科学的コスメシューティカル・ダーマラグジュアリー。"
   },
   "Decentralized point-of-care testing (POCT), multi-analyte lateral flow microfluidics, and cloud-based AI optical interpretation delivering clinical answers in under 10 minutes.": {
-    "ko": "탈중앙화 현장진단(POCT), 다중 분석물 래터럴 플로우 미세유체학, 10분 이내에 임상적 결론을 도출하는 클라우드 기반 AI 광학 판독 기술."
+    "ko": "탈중앙화 현장진단(POCT), 다중 분석물 래터럴 플로우 미세유체학, 10분 이내에 임상적 결론을 도출하는 클라우드 기반 AI 광학 판독 기술.",
+    "ja": "分散型ポイントオブケア検査（POCT）、マルチアナライト対応ラテラルフロー・マイクロ流体技術、およびクラウドベースのAI光学的解析により、10分未満で確定的な臨床診断を提供。"
   },
   "Industrial-scale animal health, antibiotic-free phytogenic feed additives, protected organic acids, and commercial aquaculture water bio-remediation.": {
-    "ko": "산업적 규모의 동물의약 및 건강, 무항생제 식물성 사료 첨가제, 보호 처리된 유기산, 상업용 수산양식 수질 바이오 레메디에이션(생물정화)."
+    "ko": "산업적 규모의 동물의약 및 건강, 무항생제 식물성 사료 첨가제, 보호 처리된 유기산, 상업용 수산양식 수질 바이오 레메디에이션(생물정화).",
+    "ja": "産業規模の動物衛生管理、抗生物質不使用の植物性飼料添加物（ファイトジェニック）、コーティング保護有機酸、および商業養殖向け水質バイオリメディエーション。"
   },
   "Smart technical textiles, silver-ion antimicrobial fabrics, agile on-demand micro-manufacturing, and circular recycled performance wear for pets and humans.": {
-    "ko": "스마트 테크니컬 텍스타일, 은이온 항균 원단, 민첩한 온디맨드 마이크로 제조, 그리고 반려동물 및 인류를 위한 순환형 리사이클 퍼포먼스 웨어."
+    "ko": "스마트 테크니컬 텍스타일, 은이온 항균 원단, 민첩한 온디맨드 마이크로 제조, 그리고 반려동물 및 인류를 위한 순환형 리사이클 퍼포먼스 웨어.",
+    "ja": "スマート・テクニカルテキスタイル、銀イオン抗菌ファブリック、アジャイル型オンデマンド・マイクロマニュファクチャリング、ならびにペットおよび人間向けの循環型リサイクル・パフォーマンスウェア。"
   },
   "Commercial enterprises often collapse because operational liabilities in one volatile business line contaminate the foundational intellectual property of the parent entity. Biz Galaxy operates under an impenetrable Dual-Track Corporate and Legal Firewall governed by the Cosmo Seed Engine:": {
-    "ko": "상업 기업들은 흔히 변동성이 높은 특정 사업 부문의 운영상 부채가 모기업의 핵심 지식재산권을 오염시킴으로써 도산에 직면합니다. Biz Galaxy는 COSMO SEED™ 엔진에 의해 통제되는 난공불락의 이원화 기업 및 법적 방화벽(Dual-Track Corporate and Legal Firewall) 체제하에서 운용됩니다."
+    "ko": "상업 기업들은 흔히 변동성이 높은 특정 사업 부문의 운영상 부채가 모기업의 핵심 지식재산권을 오염시킴으로써 도산에 직면합니다. Biz Galaxy는 COSMO SEED™ 엔진에 의해 통제되는 난공불락의 이원화 기업 및 법적 방화벽(Dual-Track Corporate and Legal Firewall) 체제하에서 운용됩니다.",
+    "ja": "一般的な企業組織の破綻は、ボラティリティの高い一事業部門における事業負債が親法人の基盤的知的所有権（IP）を毀損・侵食することに起因します。Biz Galaxyは、Cosmo Seed Engineによって統制される不可侵の「デュアルトラック型企業・法的ファイアウォール」のもとで運用されています。"
   },
   "Biz Galaxy does not operate from a single centralized headquarters; it runs across an interconnected constellation of Eight International Command Bases, each commanding specialized regional roles:": {
-    "ko": "Biz Galaxy는 단일 중앙집중형 본사 체제로 운영되지 않으며, 상호 연결된 8대 국제 사령 기지의 콘스텔레이션 전반에 걸쳐 구동되어 각 기지별 특화된 역내 역할을 총괄 지휘합니다."
+    "ko": "Biz Galaxy는 단일 중앙집중형 본사 체제로 운영되지 않으며, 상호 연결된 8대 국제 사령 기지의 콘스텔레이션 전반에 걸쳐 구동되어 각 기지별 특화된 역내 역할을 총괄 지휘합니다.",
+    "ja": "Biz Galaxyは単一の集中型本社構造をとらず、各地域で専門的機能を統括する8つの国際コマンドベース（拠点）が相互接続された「コンステレーション（星座型ネットワーク）」として稼働しています。"
   },
   "A structured evaluation of the primary core technologies, target markets, and synergistic handoffs across all 10 Biz Galaxy commercial verticals:": {
-    "ko": "Biz Galaxy 10대 상업 버티컬 전반에 걸친 핵심 기반 기술, 타깃 시장 및 시너지 핸드오프에 대한 체계적 구조 평가:"
+    "ko": "Biz Galaxy 10대 상업 버티컬 전반에 걸친 핵심 기반 기술, 타깃 시장 및 시너지 핸드오프에 대한 체계적 구조 평가:",
+    "ja": "Biz Galaxyの全10の商業バーティカルにおける主要コア技術、ターゲット市場、およびシナジー創出を促す機能連携の構造的評価："
   },
   "Operating performance across the entire 10-vertical galaxy is governed by standardized operational rhythms and margin targets:": {
-    "ko": "10대 버티컬 은하 전반의 운영 성과는 표준화된 운영 리듬과 마진 목표 체계에 의해 통제됩니다."
+    "ko": "10대 버티컬 은하 전반의 운영 성과는 표준화된 운영 리듬과 마진 목표 체계에 의해 통제됩니다.",
+    "ja": "10のバーティカルからなるギャラクシー全体の事業パフォーマンスは、標準化されたオペレーショナル・リズムおよび利益率ターゲットに基づいて統制されています。"
   },
   "Biz Galaxy represents a living, breathing proof-of-concept for the future of sovereign global enterprise. In an era marked by geopolitical friction, volatile supply chains, and rapid technological disruption, our decentralized constellation architecture provides unmatched stability, speed, and creative liberty:": {
-    "ko": "Biz Galaxy는 자주적 글로벌 기업의 미래를 구현하는 살아 숨 쉬는 개념 증명(Proof-of-Concept)입니다. 지정학적 마찰, 공급망의 변동성, 급격한 기술적 단절로 점철된 현시대에 당사의 탈중앙화 콘스텔레이션 아키텍처는 비견할 수 없는 안정성, 기민성, 그리고 창의적 자유를 제공합니다."
+    "ko": "Biz Galaxy는 자주적 글로벌 기업의 미래를 구현하는 살아 숨 쉬는 개념 증명(Proof-of-Concept)입니다. 지정학적 마찰, 공급망의 변동성, 급격한 기술적 단절로 점철된 현시대에 당사의 탈중앙화 콘스텔레이션 아키텍처는 비견할 수 없는 안정성, 기민성, 그리고 창의적 자유를 제공합니다.",
+    "ja": "Biz Galaxyは、主権性を有する次世代グローバルエンタープライズの具現化されたPoC（概念実証）です。地政学的摩擦、サプライチェーンの不安定化、そして急速な技術的ディスラプションが顕著な現代において、当社の分散型コンステレーション・アーキテクチャは、比類なき堅牢性、機動性、および創造的自由度を提供します。"
   },
   "Biz Galaxy warmly invites partners, researchers, founders, and global Challengers to join us in shaping this expansive commercial universe. Together, our constellations illuminate the horizon of tomorrow's global economy.": {
-    "ko": "Biz Galaxy는 파트너, 연구진, 창업자 및 글로벌 챌린저 여러분이 이 광대한 상업적 유니버스를 함께 구축해 나갈 것을 정중히 초대합니다. 우리의 성좌는 함께 모여 내일의 글로벌 경제의 지평을 환히 밝힐 것입니다."
+    "ko": "Biz Galaxy는 파트너, 연구진, 창업자 및 글로벌 챌린저 여러분이 이 광대한 상업적 유니버스를 함께 구축해 나갈 것을 정중히 초대합니다. 우리의 성좌는 함께 모여 내일의 글로벌 경제의 지평을 환히 밝힐 것입니다.",
+    "ja": "Biz Galaxyは、この広大なる商業ユニバースを共創すべく、パートナー、研究者、創業者、そして世界中のチャレンジャーを心より歓迎いたします。我々のコンステレーションは、次世代グローバル経済の地平を共に照らし出します。"
   },
   "Holding IP Partitioning: All core patents, molecular formulas, trade secrets, software algorithms, and brand trademarks are owned exclusively by *SC Index (Holding IP Foundation) in sovereign jurisdictions.": {
-    "ko": "지주사 IP 격리화: 모든 핵심 특허, 분자 화학식, 영업 비밀, 소프트웨어 알고리즘 및 브랜드 상표는 독립된 관할권 내의 *SC Index (Holding IP Foundation)가 독점 소유합니다."
+    "ko": "지주사 IP 격리화: 모든 핵심 특허, 분자 화학식, 영업 비밀, 소프트웨어 알고리즘 및 브랜드 상표는 독립된 관할권 내의 *SC Index (Holding IP Foundation)가 독점 소유합니다.",
+    "ja": "ホールディングスIP分離：中核となるすべての特許、分子構造式、営業秘密、ソフトウェアアルゴリズム、およびブランド商標は、主権法域に所在する*SC Index（ホールディングスIP基盤）によって独占的に保有されています。"
   },
   "Operating Entity Insulation: Commercial subsidiaries in Biz Galaxy license IP under non-exclusive, revocable operating agreements. Commercial, customs, or lease liabilities incurred by an operating vertical are strictly partitioned within that entity’s corporate boundary.": {
-    "ko": "운영 법인 절연화: Biz Galaxy 산하 상업 자회사들은 비독점적·철회 가능한 운영 계약을 통해 IP를 라이선스합니다. 특정 운영 버티컬에서 발생하는 상거래, 관세 또는 리스 관련 채무는 해당 법인의 기업 경계 내에 엄격히 격리됩니다."
+    "ko": "운영 법인 절연화: Biz Galaxy 산하 상업 자회사들은 비독점적·철회 가능한 운영 계약을 통해 IP를 라이선스합니다. 특정 운영 버티컬에서 발생하는 상거래, 관세 또는 리스 관련 채무는 해당 법인의 기업 경계 내에 엄격히 격리됩니다.",
+    "ja": "事業法人（オペレーティング・エンティティ）の遮断・隔離：Biz Galaxy内の事業子会社は、非独占的かつ取消可能な運用契約に基づいてIPのライセンス供与を受けます。個別の事業バーティカルで生じた商業債務、通関負債、または賃貸借債務等は、当該法人の法的境界内に厳格に隔離されます。"
   },
   "Settlement Firewalls & K-SURE Escrows: Cross-border trade is secured via 3-Month Rolling Purchasing Forecasts (RPF), automated 70/30 PG webhook split settlements, and K-SURE export credit insurance guarantees, completely eliminating accounts receivable default risks.": {
-    "ko": "결제 방화벽 및 K-SURE 에스크로: 3개월 롤링 구매 예측(RPF), 자동화된 70/30 PG 웹훅 분할 정산, K-SURE 수출신용보증을 통해 국경 간 무역을 안전하게 보호함으로써 매출채권 채무불이행(디폴트) 리스크를 원천 차단합니다."
+    "ko": "결제 방화벽 및 K-SURE 에스크로: 3개월 롤링 구매 예측(RPF), 자동화된 70/30 PG 웹훅 분할 정산, K-SURE 수출신용보증을 통해 국경 간 무역을 안전하게 보호함으로써 매출채권 채무불이행(디폴트) 리스크를 원천 차단합니다.",
+    "ja": "決済ファイアウォール＆K-SUREエスクロー：クロスボーダー貿易取引は、3ヶ月ローリング購買予測（RPF）、自動化された70/30 PG Webhookスプリット決済、およびK-SURE貿易信用保険保証によって担保され、売掛債権のデフォルトリスクを完全に排除しています。"
   },
   "Autonomous Agentic Governance: By delegating routine procurement tracking, customs filing audits, and financial ledger balancing to 24/7 autonomous software pipelines, human executives focus 100% of their energy on deep innovation and genuine customer relationships.": {
-    "ko": "자율 에이전트 거버넌스: 일상적인 조달 추적, 통관 신고 감사, 재무 원장 조정을 24/7 무중단 자율 소프트웨어 파이프라인에 위임함으로써, 경영진은 심층적 혁신과 진정성 있는 고객 관계 구축에 100%의 역량을 집중합니다."
+    "ko": "자율 에이전트 거버넌스: 일상적인 조달 추적, 통관 신고 감사, 재무 원장 조정을 24/7 무중단 자율 소프트웨어 파이프라인에 위임함으로써, 경영진은 심층적 혁신과 진정성 있는 고객 관계 구축에 100%의 역량을 집중합니다.",
+    "ja": "自律型エージェント・ガバナンス：定型的な調達追跡、通関申告監査、財務元帳の照合作業を24時間365日稼働の自律型ソフトウェアパイプラインに委譲することで、経営陣のリソースを100%抜本的イノベーションの創出と本質的な顧客関係性の構築へと集中させます。"
   },
   "Decentralized Multi-Hub Resilience: A disruption in one base (e.g. shipping congestion in the Malacca Strait) is immediately compensated by rerouting production to Vietnam (SCV) or Korea (SCK), ensuring zero downtime for customers worldwide.": {
-    "ko": "탈중앙화 다중 허브 복원력: 특정 기지의 공급망 장애(예: 말라카 해협의 해운 적체) 발생 시, 생산 경로를 베트남(SCV) 또는 한국(SCK)으로 즉각 재배치하여 상쇄함으로써 전 세계 고객을 위한 무중단 서비스를 보장합니다."
+    "ko": "탈중앙화 다중 허브 복원력: 특정 기지의 공급망 장애(예: 말라카 해협의 해운 적체) 발생 시, 생산 경로를 베트남(SCV) 또는 한국(SCK)으로 즉각 재배치하여 상쇄함으로써 전 세계 고객을 위한 무중단 서비스를 보장합니다.",
+    "ja": "分散型マルチハブ・レジリエンス：特定拠点における不測の事態（例：マラッカ海峡での海上輸送停滞など）が生じた場合でも、ベトナム（SCV）または韓国（SCK）への生産リルートにより即座に補完され、世界中の顧客に対するゼロ・ダウンタイムを保証します。"
   },
   "Continuous Cosmic Expansion: As new industries emerge—such as orbital agricultural systems, neuro-digital interfaces, and synthetic biology—new commercial stars will ignite within Biz Galaxy, nurtured by the same Cosmo Seed engine and shared institutional memory.": {
-    "ko": "지속적인 우주적 확장: 궤도 농업 시스템, 신경-디지털 인터페이스, 합성 생물학 등 신산업이 태동함에 따라, 동일한 COSMO SEED™ 엔진과 공유된 제도적 기억을 양분 삼아 Biz Galaxy 내에서 새로운 상업의 별들이 점화될 것입니다."
+    "ko": "지속적인 우주적 확장: 궤도 농업 시스템, 신경-디지털 인터페이스, 합성 생물학 등 신산업이 태동함에 따라, 동일한 COSMO SEED™ 엔진과 공유된 제도적 기억을 양분 삼아 Biz Galaxy 내에서 새로운 상업의 별들이 점화될 것입니다.",
+    "ja": "継続的なコズミック・エクスパンション：軌道農業システム、ニューロ・デジタル・インターフェース、合成生物学といった新産業の台頭に伴い、同一のCosmo Seedエンジンと共有された制度的知見に支えられ、Biz Galaxy内に新たな事業領域が創出・点火されます。"
   },
   "Cognitive Algorithms & Vector Mental AI": {
-    "ko": "인지 알고리즘 및 벡터 멘탈 AI"
+    "ko": "인지 알고리즘 및 벡터 멘탈 AI",
+    "ja": "認知アルゴリズム ＆ ベクトル・メンタルAI"
   },
   "Human Mental Health & Executive Focus": {
-    "ko": "인간 정신 건강 및 최고경영진 집중력 관리"
+    "ko": "인간 정신 건강 및 최고경영진 집중력 관리",
+    "ja": "ヒューマン・メンタルヘルス ＆ エグゼクティブ・フォーカス"
   },
   "Powers organizational resilience & Challenger onboarding": {
-    "ko": "조직 복원력 강화 및 Challenger 온보딩 주도"
+    "ko": "조직 복원력 강화 및 Challenger 온보딩 주도",
+    "ja": "組織レジリエンスの強化およびチャレンジャー人材のオンボーディングを牽引"
   },
   "Species-Specific Clinical Nutrition": {
-    "ko": "종 특이적 임상 영양학"
+    "ko": "종 특이적 임상 영양학",
+    "ja": "種特異的臨床栄養学"
   },
   "Companion Animal Consumer Nutrition": {
-    "ko": "반려동물 컨슈머 영양학"
+    "ko": "반려동물 컨슈머 영양학",
+    "ja": "コンパニオンアニマル向けコンシューマー栄養科学"
   },
   "Supplies clinical pet food to MedIX hospital networks": {
-    "ko": "MedIX 병원 네트워크 대상 임상 처방 사료 공급"
+    "ko": "MedIX 병원 네트워크 대상 임상 처방 사료 공급",
+    "ja": "MedIX提携病院ネットワークへ臨床用ペットフードを供給"
   },
   "Cardiovascular CHD & Botanical Rx": {
-    "ko": "심혈관계 CHD 및 천연물 처방(Botanical Rx)"
+    "ko": "심혈관계 CHD 및 천연물 처방(Botanical Rx)",
+    "ja": "心血管系疾患（CHD）および植物由来処方薬（Botanical Rx）"
   },
   "Veterinary Clinics & Emergency Care": {
-    "ko": "수의과 임상 진료 및 응급 케어(Emergency Care)"
+    "ko": "수의과 임상 진료 및 응급 케어(Emergency Care)",
+    "ja": "動物病院・獣医クリニックおよび救命救急医療"
   },
   "Prescribes SISPet, validates Dx test assays in clinical practice": {
-    "ko": "SISPet 처방 및 임상 환경 내 Dx 진단 분석(Assay) 유효성 검증"
+    "ko": "SISPet 처방 및 임상 환경 내 Dx 진단 분석(Assay) 유효성 검증",
+    "ja": "SISPetの処方および臨床現場におけるDx検査アッセイのバリデーションを推進"
   },
   "Closed-Loop Coral Reef Bio-Filtration": {
-    "ko": "폐쇄 루프(Closed-Loop) 산호초 바이오 필트레이션"
+    "ko": "폐쇄 루프(Closed-Loop) 산호초 바이오 필트레이션",
+    "ja": "閉鎖循環型サンゴ礁バイオフィルトレーション技術"
   },
   "Marine Aquarium & Coral Restoration": {
-    "ko": "해양 아쿠아리움 및 산호 생태계 복원"
+    "ko": "해양 아쿠아리움 및 산호 생태계 복원",
+    "ja": "海洋水族エコシステムおよびサンゴ礁再生"
   },
   "Shares nitrifying consortium tech with SISPharm aquaculture": {
-    "ko": "SISPharm 양식 부문 대상 질화 미생물 컨소시엄 기술 공유"
+    "ko": "SISPharm 양식 부문 대상 질화 미생물 컨소시엄 기술 공유",
+    "ja": "SISPharm水産養殖部門へ硝化菌コンソーシアム技術を供与"
   },
   "Standardized Molecular Pharmacognosy": {
-    "ko": "표준화 분자 생약학(Molecular Pharmacognosy)"
+    "ko": "표준화 분자 생약학(Molecular Pharmacognosy)",
+    "ja": "標準化分子生薬学"
   },
   "Nutraceutical & Holistic Medicine": {
-    "ko": "뉴트라슈티컬 및 홀리스틱 의학(Holistic Medicine)"
+    "ko": "뉴트라슈티컬 및 홀리스틱 의학(Holistic Medicine)",
+    "ja": "ニュートラシューティカルおよびホリスティック医療"
   },
   "Supplies organic active extracts to SISMii Beauty & MedIX": {
-    "ko": "SISMii Beauty 및 MedIX 대상 유기농 활성 추출물 공급"
+    "ko": "SISMii Beauty 및 MedIX 대상 유기농 활성 추출물 공급",
+    "ja": "SISMii BeautyおよびMedIXへ有機高活性抽出成分を供給"
   },
   "Quantum Business & Youth AI Literacy": {
-    "ko": "양자 비즈니스 및 미래 세대 AI 리터러시"
+    "ko": "양자 비즈니스 및 미래 세대 AI 리터러시",
+    "ja": "量子ビジネスおよび次世代AIリテラシー"
   },
   "Lifelong Executive & Youth Education": {
-    "ko": "최고경영자(Executive) 평생 교육 및 차세대 인재 육성"
+    "ko": "최고경영자(Executive) 평생 교육 및 차세대 인재 육성",
+    "ja": "エグゼクティブ向け生涯教育およびユース人材育成"
   },
   "Supplies verified engineering talent to all 10 verticals": {
-    "ko": "전 10대 버티컬 전반에 검증된 엔지니어링 전문 인재 공급"
+    "ko": "전 10대 버티컬 전반에 검증된 엔지니어링 전문 인재 공급",
+    "ja": "全10のバーティカル事業へ検証済み高度エンジニア人材を供給"
   },
   "Recombinant Peptides & Bio-Ferments": {
-    "ko": "재조합 펩타이드 및 바이오 발효 소재"
+    "ko": "재조합 펩타이드 및 바이오 발효 소재",
+    "ja": "組換えペプチドおよびバイオ発酵代謝物"
   },
   "Aesthetic Dermatology & Eco-Luxury": {
-    "ko": "에스테틱 피부의학 및 에코 럭셔리(Eco-Luxury)"
+    "ko": "에스테틱 피부의학 및 에코 럭셔리(Eco-Luxury)",
+    "ja": "美容皮膚科学およびエコ・ラグジュアリー"
   },
   "Formulates clinical post-op balms for MedIX and pet wear": {
-    "ko": "MedIX 및 펫웨어용 임상 수술 후 케어 밤(Balm) 포뮬레이션 개발"
+    "ko": "MedIX 및 펫웨어용 임상 수술 후 케어 밤(Balm) 포뮬레이션 개발",
+    "ja": "MedIX向け術後臨床バームおよびペットウェア用処方開発"
   },
   "Microfluidic POCT & Cloud Vision AI": {
-    "ko": "미세유체(Microfluidic) POCT 및 클라우드 비전 AI"
+    "ko": "미세유체(Microfluidic) POCT 및 클라우드 비전 AI",
+    "ja": "マイクロ流体POCT＆クラウドビジョンAI"
   },
   "Rapid Clinical & Veterinary Biosensing": {
-    "ko": "초고속 임상 및 수의학 바이오센싱(Biosensing)"
+    "ko": "초고속 임상 및 수의학 바이오센싱(Biosensing)",
+    "ja": "臨床および獣医領域向け迅速バイオセンシング"
   },
   "Bedside diagnostic screening for MedIX and livestock farms": {
-    "ko": "MedIX 및 축산 농가 대상 현장 즉시 진단(Bedside) 스크리닝"
+    "ko": "MedIX 및 축산 농가 대상 현장 즉시 진단(Bedside) 스크리닝",
+    "ja": "SISTAR MedIXおよび畜産農場向けベッドサイド診断スクリーニング"
   },
   "Antimicrobial-Free Phytogenics": {
-    "ko": "무항생제 파이토제닉 제제"
+    "ko": "무항생제 파이토제닉 제제",
+    "ja": "抗生物質フリー・フィトジェニクス（植物由来添加物）"
   },
   "Industrial Swine, Poultry & Aquaculture": {
-    "ko": "산업형 양돈·가금류 및 수산양식"
+    "ko": "산업형 양돈·가금류 및 수산양식",
+    "ja": "産業用養豚・養鶏・水産養殖ソリューション"
   },
   "Prevents foodborne epidemics, secures food supply chain": {
-    "ko": "식품 매개 전염병 예방 및 식량 공급망 안보 확보"
+    "ko": "식품 매개 전염병 예방 및 식량 공급망 안보 확보",
+    "ja": "食中毒・伝染病を未然に防止し、食糧サプライチェーンの安全性を担保"
   },
   "Smart Silver-Ion Bio-Textiles": {
-    "ko": "스마트 은이온 바이오 텍스타일"
+    "ko": "스마트 은이온 바이오 텍스타일",
+    "ja": "スマート銀イオン・バイオテキスタイル"
   },
   "Medical Recovery & Performance Wear": {
-    "ko": "의료용 리커버리 및 퍼포먼스 웨어"
+    "ko": "의료용 리커버리 및 퍼포먼스 웨어",
+    "ja": "メディカルリカバリー＆高機能パフォーマンスウェア"
   },
   "Protects surgical patients (MedIX) and farm bio-security teams": {
-    "ko": "수술 환자(MedIX) 및 농가 바이오시큐리티 방역팀 보호"
+    "ko": "수술 환자(MedIX) 및 농가 바이오시큐리티 방역팀 보호",
+    "ja": "術後患者（SISTAR MedIX）および農場バイオセキュリティチームの防護"
   },
   "Psychometric API latency & corporate wellness benchmarks": {
-    "ko": "심리측정 API 레이턴시 및 기업 웰니스 벤치마크"
+    "ko": "심리측정 API 레이턴시 및 기업 웰니스 벤치마크",
+    "ja": "サイコメトリックAPIレイテンシー＆企業ウェルネスベンチマーク"
   },
   "Monthly SaaS Stripe billing": {
-    "ko": "월 단위 SaaS Stripe 과금 체계"
+    "ko": "월 단위 SaaS Stripe 과금 체계",
+    "ja": "Stripe決済基盤による月額SaaS請求"
   },
   "Shopee/Tokopedia competitor SKU pricing & protein raw costs": {
-    "ko": "Shopee/Tokopedia 경쟁사 SKU 가격 전략 및 단백질 원자재 원가"
+    "ko": "Shopee/Tokopedia 경쟁사 SKU 가격 전략 및 단백질 원자재 원가",
+    "ja": "Shopee／Tokopedia競合SKU価格戦略およびタンパク質原料原価"
   },
   "K-SURE credit insurance (70/30 split)": {
-    "ko": "K-SURE 신용보험(70/30 분할 배분)"
+    "ko": "K-SURE 신용보험(70/30 분할 배분)",
+    "ja": "K-SURE信用保険（引受比率70/30）"
   },
   "Veterinary pharmaceutical HS-tariffs & cold-chain freight rates": {
-    "ko": "동물의약품 HS 품목분류 관세 및 콜드체인 운임률"
+    "ko": "동물의약품 HS 품목분류 관세 및 콜드체인 운임률",
+    "ja": "動物用医薬品HS関税率およびコールドチェーン輸送運賃"
   },
   "CITES coral export quotas & airline livestock cargo rates": {
-    "ko": "CITES 산호 수출 쿼터 및 항공 생체 화물 운임 요율"
+    "ko": "CITES 산호 수출 쿼터 및 항공 생체 화물 운임 요율",
+    "ja": "CITESサンゴ輸出割当枠および航空生体貨物運賃レート"
   },
   "Pre-cleared letters of credit": {
-    "ko": "사전 승인 신용장"
+    "ko": "사전 승인 신용장",
+    "ja": "事前承認済信用状（Pre-cleared L/C）"
   },
   "Indian agricultural mandi prices & HPLC standard availability": {
-    "ko": "인도 농산물 만디(Mandi) 시세 및 HPLC 표준물질 수급 가용성"
+    "ko": "인도 농산물 만디(Mandi) 시세 및 HPLC 표준물질 수급 가용성",
+    "ja": "インド農業市場（Mandi）取引価格およびHPLC標準物質調達性"
   },
   "Direct cooperative forward contracts": {
-    "ko": "생산자 협동조합 직거래 선도계약"
+    "ko": "생산자 협동조합 직거래 선도계약",
+    "ja": "協同組合直接先渡契約"
   },
   "Global edtech tuition benchmarks & AI model API token costs": {
-    "ko": "글로벌 에듀테크 수강료 벤치마크 및 AI 모델 API 토큰 단가"
+    "ko": "글로벌 에듀테크 수강료 벤치마크 및 AI 모델 API 토큰 단가",
+    "ja": "グローバルEdTech受講料ベンチマークおよびAIモデルAPIトークンコスト"
   },
   "Tuition upfront & enterprise sponsorship": {
-    "ko": "수강료 사전 납부 및 기업 스폰서십"
+    "ko": "수강료 사전 납부 및 기업 스폰서십",
+    "ja": "受講料前払いモデルおよび企業スポンサーシップ契約"
   },
   "1688 cosmetic raw material index & international INCI updates": {
-    "ko": "1688 화장품 원료 지수 및 국제 INCI 갱신 현황"
+    "ko": "1688 화장품 원료 지수 및 국제 INCI 갱신 현황",
+    "ja": "1688化粧品原料インデックスおよび国際INCI最新データ"
   },
   "K-SURE backed wholesale exports": {
-    "ko": "K-SURE 보증 기반 도매 수출"
+    "ko": "K-SURE 보증 기반 도매 수출",
+    "ja": "K-SURE保証付き卸売輸出スキーム"
   },
   "Microfluidic injection tooling lead times & antibody batch QA": {
-    "ko": "미세유체 사출 금형 리드타임 및 항체 배치 품질보증(QA)"
+    "ko": "미세유체 사출 금형 리드타임 및 항체 배치 품질보증(QA)",
+    "ja": "マイクロ流体射出成形金型リードタイムおよび抗体ロット別品質保証（QA）"
   },
   "Distributor minimum inventory pledges": {
-    "ko": "유통사 최소 보유재고 확약"
+    "ko": "유통사 최소 보유재고 확약",
+    "ja": "ディストリビューター最低在庫誓約"
   },
   "Global bulk feed additive prices (lysine, methionine, essential oils)": {
-    "ko": "글로벌 벌크 사료 첨가제 시세(라이신, 메티오닌, 에센셜 오일)"
+    "ko": "글로벌 벌크 사료 첨가제 시세(라이신, 메티오닌, 에센셜 오일)",
+    "ja": "グローバルバルク飼料添加物市況（リジン、メチオニン、精油）"
   },
   "Commercial bank trade escrows": {
-    "ko": "시중은행 무역 에스크로"
+    "ko": "시중은행 무역 에스크로",
+    "ja": "商業銀行貿易エスクロー"
   },
   "Recycled ocean PET filament market rates & laser cutter upkeep": {
-    "ko": "해양 재활용 PET 필라멘트 시장 시세 및 레이저 커터 유지보수 비용"
+    "ko": "해양 재활용 PET 필라멘트 시장 시세 및 레이저 커터 유지보수 비용",
+    "ja": "海洋回収PETフィラメント市場相場動向およびレーザー加工機保守管理"
   },
   "Direct-to-consumer & hospital contracts": {
-    "ko": "D2C(소비자 직접 판매) 및 병원 공급 계약"
+    "ko": "D2C(소비자 직접 판매) 및 병원 공급 계약",
+    "ja": "D2C（消費者直販）および医療機関向け供給契約"
   },
   "Vertical Code & Brand": {
-    "ko": "버티컬 코드 및 브랜드"
+    "ko": "버티컬 코드 및 브랜드",
+    "ja": "バーティカルコード＆ブランド"
   },
   "Primary Core Technology": {
-    "ko": "핵심 원천 기술"
+    "ko": "핵심 원천 기술",
+    "ja": "主要コア技術"
   },
   "Target Market Sector": {
-    "ko": "타깃 시장 부문"
+    "ko": "타깃 시장 부문",
+    "ja": "ターゲット市場セクター"
   },
   "Internal Synergistic Contribution": {
-    "ko": "내부 시너지 창출 기여도"
+    "ko": "내부 시너지 창출 기여도",
+    "ja": "内部シナジー創出寄与度"
   },
   "Commercial Vertical": {
-    "ko": "상업적 버티컬"
+    "ko": "상업적 버티컬",
+    "ja": "商業バーティカル"
   },
   "Primary Operating Hub": {
-    "ko": "주요 운영 거점 허브"
+    "ko": "주요 운영 거점 허브",
+    "ja": "主要事業統括ハブ"
   },
   "Gross Margin Benchmark": {
-    "ko": "매출총이익률(Gross Margin) 벤치마크"
+    "ko": "매출총이익률(Gross Margin) 벤치마크",
+    "ja": "売上総利益率（グロスマージン）ベンチマーク"
   },
   "Overnight Data Scraper Focus": {
-    "ko": "오버나이트 데이터 스크래퍼 핵심 영역"
+    "ko": "오버나이트 데이터 스크래퍼 핵심 영역",
+    "ja": "夜間データスクレイピング重点領域"
   },
   "Trade Guarantee Mechanism": {
-    "ko": "무역 보증 메커니즘"
+    "ko": "무역 보증 메커니즘",
+    "ja": "貿易信用保証メカニズム"
   },
   "Operating Constellations": {
-    "ko": "운영 콘스텔레이션(Operating Constellations)"
+    "ko": "운영 콘스텔레이션(Operating Constellations)",
+    "ja": "事業展開コンステレーション（事業群）"
   },
   "International Operations Matrix": {
-    "ko": "글로벌 운영 매트릭스"
+    "ko": "글로벌 운영 매트릭스",
+    "ja": "グローバル・オペレーション・マトリクス"
   },
   "Korea SCK, Indonesia SCI, Singapore SCS, USA SCU, Vietnam SCV, India SCIND, China SCC, Japan SCJ.": {
-    "ko": "한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ."
+    "ko": "한국 SCK, 인도네시아 SCI, 싱가포르 SCS, 미국 SCU, 베트남 SCV, 인도 SCIND, 중국 SCC, 일본 SCJ.",
+    "ja": "韓国 SCK、インドネシア SCI、シンガポール SCS、米国 SCU、ベトナム SCV、インド SCIND、中国 SCC、日本 SCJ。"
   },
   "Legal & IP Firewall": {
-    "ko": "법률 및 지식재산권(IP) 방화벽"
+    "ko": "법률 및 지식재산권(IP) 방화벽",
+    "ja": "法務および知財（IP）ファイアウォール"
   },
   "100% legal isolation partitioning SC Index IP holdings from commercial operating liabilities.": {
-    "ko": "상업적 운영 부채로부터 SC Index의 IP 보유 자산을 완벽히 차단하는 100% 법적 격리 체계."
+    "ko": "상업적 운영 부채로부터 SC Index의 IP 보유 자산을 완벽히 차단하는 100% 법적 격리 체계.",
+    "ja": "SC Indexが保有する知的財産を事業運営上の法的責任・負債から100%法的に遮断・隔離。"
   },
   "Autonomous Intelligence Core": {
-    "ko": "자율 지능 코어"
+    "ko": "자율 지능 코어",
+    "ja": "自律型インテリジェンス・コア"
   },
   "Overnight scrapers, zero-hallucination RAG, and automated 70/30 export payment settlements.": {
-    "ko": "오버나이트 스크래퍼, 제로 할루시네이션(Zero-Hallucination) RAG 및 70/30 수출 대금 자동 결제 정산."
+    "ko": "오버나이트 스크래퍼, 제로 할루시네이션(Zero-Hallucination) RAG 및 70/30 수출 대금 자동 결제 정산.",
+    "ja": "夜間自律スクレイピング、ゼロ・ハルシネーションRAG、および70/30輸出決済の自動執行プロセス。"
   },
   "Galaxy Master Creed: We turn bold ideas into enduring commercial stars. Every vertical within Biz Galaxy is engineered for sovereign cashflow generation, clinical or technical excellence, and zero reliance on venture debt.": {
-    "ko": "Galaxy Master 신조: 당사는 대담한 아이디어를 영속적인 상업적 항성으로 변혁합니다. Biz Galaxy의 모든 버티컬은 독자적인 현금흐름 창출, 임상적·기술적 탁월성 확보, 벤처 부채 의존도 제로를 목표로 정밀 설계되었습니다."
+    "ko": "Galaxy Master 신조: 당사는 대담한 아이디어를 영속적인 상업적 항성으로 변혁합니다. Biz Galaxy의 모든 버티컬은 독자적인 현금흐름 창출, 임상적·기술적 탁월성 확보, 벤처 부채 의존도 제로를 목표로 정밀 설계되었습니다.",
+    "ja": "Galaxy Master Creed：我々は大胆な構想を、永続的な商業的恒星へと昇華させる。Biz Galaxy傘下の各バーティカルは、自律的キャッシュフロー創出、臨床的・技術的卓越性、そしてベンチャーデットへの依存度ゼロを貫徹すべく設計されている。"
   },
   "The 10 Operating Verticals": {
-    "ko": "10대 운영 버티컬"
+    "ko": "10대 운영 버티컬",
+    "ja": "主要10事業バーティカル"
   },
   "Global Operations Grid": {
-    "ko": "글로벌 오퍼레이션 그리드"
+    "ko": "글로벌 오퍼레이션 그리드",
+    "ja": "グローバル・オペレーション・グリッド"
   },
   "Vertical Master Matrix": {
-    "ko": "버티컬 마스터 매트릭스"
+    "ko": "버티컬 마스터 매트릭스",
+    "ja": "バーティカル・マスター・マトリクス"
   },
   "Consolidated Economics": {
-    "ko": "통합 경제성 모델"
+    "ko": "통합 경제성 모델",
+    "ja": "連結エコノミクス"
   },
   "Future Horizons": {
-    "ko": "미래 성장 지평"
+    "ko": "미래 성장 지평",
+    "ja": "将来展望（フューチャー・ホライズン）"
   },
   "Where: • GEM = Galaxy Ecosystem Multiplier (aggregate amplified valuation of interconnected verticals) • Rev_v = Annual top-line sovereign revenue generated by vertical v • N_synergy = Number of active pairwise inter-vertical supply contracts (out of 45 maximum pairings) • Ψ_cross = Cross-pollination yield coefficient (measured efficiency gains in shared procurement) • RIR = Risk Isolation Ratio (ensuring >99.8% of core foundational assets remain insulated from operational risk)": {
-    "ko": "수식 정의: • GEM = 은하 생태계 승수(Galaxy Ecosystem Multiplier, 상호 연결된 버티컬의 총괄 증폭 기업가치) • Rev_v = 버티컬 v에서 창출되는 연간 총 주권 매출(Annual top-line sovereign revenue) • N_synergy = 활성화된 버티컬 간 쌍별 공급 계약 수(최대 45개 조합 기준) • Ψ_cross = 상호 교차 수분 산출 계수(공동 조달을 통한 실측 효율성 증대분) • RIR = 리스크 격리 비율(Risk Isolation Ratio, 핵심 기초 자산의 99.8% 이상을 운영 리스크로부터 원천 격리 보장)"
+    "ko": "수식 정의: • GEM = 은하 생태계 승수(Galaxy Ecosystem Multiplier, 상호 연결된 버티컬의 총괄 증폭 기업가치) • Rev_v = 버티컬 v에서 창출되는 연간 총 주권 매출(Annual top-line sovereign revenue) • N_synergy = 활성화된 버티컬 간 쌍별 공급 계약 수(최대 45개 조합 기준) • Ψ_cross = 상호 교차 수분 산출 계수(공동 조달을 통한 실측 효율성 증대분) • RIR = 리스크 격리 비율(Risk Isolation Ratio, 핵심 기초 자산의 99.8% 이상을 운영 리스크로부터 원천 격리 보장)",
+    "ja": "【定義】 • GEM = Galaxy Ecosystem Multiplier（相互接続された各バーティカルの統合・増幅評価倍率） • Rev_v = 各バーティカルvが創出する年間トップライン自律収益 • N_synergy = 有効なバーティカル間相互供給契約数（最大45ペアリング中） • Ψ_cross = 相互波及イールド係数（リソース共有・共同調達における実証済み効率改善率） • RIR = Risk Isolation Ratio（リスク遮断比率：中核基盤資産の99.8%以上を事業運用リスクから完全に隔離・保護することを担保）"
   },
   "QUBIT ALGORITHM™ > ONE SPARK, INFINITE GALAXIFYING > SOLVE CHALLENGES": {
     "ko": "QUBIT ALGORITHM™ > ONE SPARK, INFINITE GALAXIFYING > 핵심 과제 해결 (SOLVE CHALLENGES)",
@@ -105531,7 +107876,8 @@ window.SC_TRANSLATIONS = {
     "ko": "위타니아 솜니페라 (Withania somnifera)"
   },
   "+115% in vitro": {
-    "ko": "in vitro 기준 +115%"
+    "ko": "in vitro 기준 +115%",
+    "ja": "+115%（in vitro）"
   },
   "Sis-CopperGuard Scrub": {
     "ko": "Sis-CopperGuard 스크럽"
@@ -105540,7 +107886,8 @@ window.SC_TRANSLATIONS = {
     "ko": "Sis-ThermoVapor 멤브레인"
   },
   "Mind, Petfood, MedIX, Marine, Ayurveda, Education, Beauty, Diagnostics, Livestock, and Apparel.": {
-    "ko": "마인드, 펫푸드, MedIX, 해양, 아유르베다, 교육, 뷰티, 진단, 축산 및 어패럴."
+    "ko": "마인드, 펫푸드, MedIX, 해양, 아유르베다, 교육, 뷰티, 진단, 축산 및 어패럴.",
+    "ja": "Mind、Petfood、MedIX、Marine、Ayurveda、Education、Beauty、Diagnostics、Livestock、およびApparel。"
   },
   "SCK + SCI": {
     "ja": "SCK ＋ SCI"
@@ -106415,5 +108762,47 @@ window.SC_TRANSLATIONS = {
   },
   "*SC EXECUTIVE COCKPIT": {
     "ja": "*SC エグゼクティブコックピット"
+  },
+  "Workspace CRM + Telegram AI": {
+    "ko": "워크스페이스 CRM + 텔레그램 인공지능(AI)",
+    "ja": "ワークスペースCRM ＋ Telegram AI"
+  },
+  "Official Site: sistar-medix.sistarcompany.com ↗": {
+    "ko": "공식 사이트: sistar-medix.sistarcompany.com ↗",
+    "ja": "公式サイト: sistar-medix.sistarcompany.com ↗"
+  },
+  "Dedicated veterinary R&D, clinical formulations, and hospital prescription lines operate on our standalone platform.": {
+    "ko": "전담 수의학 R&D, 임상 제형 및 병원 전문 처방 라인은 당사의 독자적(Standalone) 플랫폼을 기반으로 가동됩니다.",
+    "ja": "専門的な獣医R&D、臨床フォーミュレーション、および院内処方ラインは、当社のスタンドアローン・プラットフォーム上で自律的に運用されます。"
+  },
+  "LIVE COMMERCIAL PLATFORM": {
+    "ko": "실운영 상용 플랫폼",
+    "ja": "本稼働商用プラットフォーム"
+  },
+  "Visit sistar-medix.sistarcompany.com ↗": {
+    "ko": "sistar-medix.sistarcompany.com 바로가기 ↗",
+    "ja": "sistar-medix.sistarcompany.com へアクセス ↗"
+  },
+  "Maintains 430ppm Ca, 8.4 dKH, 1350ppm Mg": {
+    "ko": "Ca 430ppm, 8.4 dKH, Mg 1,350ppm 수준 유지",
+    "ja": "Ca 430ppm、8.4 dKH、Mg 1350ppmの精密維持"
+  },
+  "SCK / SCI": {
+    "ja": "SCK ＋ SCI"
+  },
+  "CYP1A2, CYP2C9, CYP3A4": {
+    "ja": "CYP1A2、CYP2C9、CYP3A4"
+  },
+  "CYP2E1, CYP3A4": {
+    "ja": "CYP2E1、CYP3A4"
+  },
+  "CYP2C9, CYP3A4": {
+    "ja": "CYP2C9、CYP3A4"
+  },
+  "FPV Ag / FeLV Ag / FIV Ab": {
+    "ja": "FPV抗原／FeLV抗原／FIV抗体"
+  },
+  "~4,500 g/m²/24hr": {
+    "ja": "約4,500 g/m²/24hr"
   }
 };
