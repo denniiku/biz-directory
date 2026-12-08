@@ -399,3 +399,18 @@ foreach ($d in $orderedDomains) {
         Copy-Item -Path "$masterCommon\nav_new.js" -Destination "$dCommon\nav_new.js" -Force
     }
 }
+
+# Custom label override for link- download
+$navJsTarget = "C:\projects\sc_web\common_assets\nav_new.js"
+if (Test-Path $navJsTarget) {
+    $njTxt = [System.IO.File]::ReadAllText($navJsTarget, [System.Text.UTF8Encoding]::new($false))
+    $njTxt = $njTxt.Replace('"label": "link download"', '"label": "link- download"')
+    $njTxt = $njTxt.Replace('"label":"link download"', '"label":"link- download"')
+    [System.IO.File]::WriteAllText($navJsTarget, $njTxt, [System.Text.UTF8Encoding]::new($false))
+    Get-ChildItem -Path "C:\projects\sc_web" -Directory | ForEach-Object {
+        $dAss = Join-Path $_.FullName "common_assets"
+        if (Test-Path $dAss) {
+            Copy-Item -Path $navJsTarget -Destination "$dAss\nav_new.js" -Force
+        }
+    }
+}
