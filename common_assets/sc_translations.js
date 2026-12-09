@@ -110170,7 +110170,8 @@ window.SC_TRANSLATIONS = {
     "ja": "ベトナム公式コーポレートポータル（sistar.com.vn）およびインドシナ広域商用ネットワーク。"
   },
   "Rp 1,320 (~$0.08)": {
-    "ja": "1,320ルピア（約0.08ドル）"
+    "ja": "1,320ルピア（約0.08ドル）",
+    "ko": "Rp 1,320 (약 $0.08)"
   },
   "FPV Ag • FCoV Ag • FCoV Ab • FHV Ag • FIV Ab / FeLV Ag Combo • FeLV Ag • FCV Ag • FIV Ab": {
     "ja": "FPV Ag • FCoV Ag • FCoV Ab • FHV Ag • FIV Ab / FeLV Agコンボ • FeLV Ag • FCV Ag • FIV Ab"
@@ -110195,5 +110196,56 @@ window.SC_TRANSLATIONS = {
   "▸ sistar medix": {
     "ko": "▸ SISTAR MedIX",
     "ja": "▸ SISTAR MedIX"
+  },
+  "Onshore Import & Licensing": {
+    "ko": "온쇼어(Onshore) 수입 및 인허가",
+    "ja": "オンショア輸入・許認可登録"
+  },
+  "Veterinary & Consumer Distribution": {
+    "ko": "동물의료 및 컨슈머 유통",
+    "ja": "動物医療・コンシューマーディストリビューション"
+  },
+  "Indochina Cross-Border Hub": {
+    "ko": "인도차이나 크로스보더(Cross-Border) 허브",
+    "ja": "インドシナ・クロスボーダー統轄ハブ"
+  },
+  "SISTAR Vietnam Co., Ltd. serves as *SC's licensed onshore operating corporation in Vietnam, driving Indochina B2B distribution, veterinary & bio-health import registration, and omnichannel commerce execution.": {
+    "ko": "SISTAR Vietnam Co., Ltd.는 베트남 현지에서 정식 인허가를 보유한 *SC의 온쇼어(onshore) 사업 운영 법인으로서, 인도차이나 B2B 유통 전개, 동물의료 및 바이오헬스 품목 수입 허가 등록, 옴니채널 커머스 실행을 주도하고 있습니다.",
+    "ja": "SISTAR Vietnam Co., Ltd.は、ベトナムにおける*SCの正規認可オンショア事業法人として機能し、インドシナ全域におけるB2Bディストリビューション、動物薬事・バイオヘルス領域の輸入登録、およびオムニチャネルコマースの遂行を牽引しています。"
+  },
+  "Access the dedicated standalone website of SISTAR Vietnam Co., Ltd. for local product registrations, veterinary & consumer brand portfolios, and Vietnam partner inquiries.": {
+    "ko": "현지 품목 인허가 등록 현황, 동물의료 및 컨슈머 브랜드 포트폴리오 검토, 베트남 현지 파트너십 제휴 문의는 SISTAR Vietnam Co., Ltd. 공식 독립 웹사이트를 통해 확인하시기 바랍니다.",
+    "ja": "ベトナム現地での製品登録、動物医療・コンシューマーブランドのポートフォリオ、現地パートナーシップに関するお問い合わせは、SISTAR Vietnam Co., Ltd.の専用単独ウェブサイトをご覧ください。"
+  },
+  "Direct regulatory compliance, product registration, customs clearance, and local tax/invoice settlement within Vietnam.": {
+    "ko": "베트남 역내 규제 컴플라이언스 직접 수행, 제품 인허가 등록, 통관 및 현지 세무·인보이스 정산.",
+    "ja": "ベトナム国内における直接的な法規制遵守（コンプライアンス）、製品認可登録、通関業務、および現地税務・インボイス決済の完結。"
+  },
+  "Nationwide B2B clinic, pet shop, and retail distribution network connecting Korean GMP manufacturers with the Vietnamese market.": {
+    "ko": "한국 GMP 제조사와 베트남 시장을 직결하는 전국 단위 B2B 클리닉, 펫숍 및 리테일 유통 네트워크.",
+    "ja": "韓国GMP認証製造メーカーとベトナム市場を直結する、全国規模の動物病院・ペットショップ・リテール向けB2B流通ネットワーク。"
+  },
+  "Integrated with *SC's 8-country trade network and Scarlet-AI commerce engine for rapid brand localization and O2O fulfillment.": {
+    "ko": "*SC의 8개국 무역 네트워크 및 Scarlet-AI 커머스 엔진과 연동되어 신속한 브랜드 현지화 및 O2O 풀필먼트 수행.",
+    "ja": "*SCの8カ国貿易ネットワークおよびScarlet-AIコマースエンジンとの統合による、迅速なブランドローカライゼーションとO2Oフルフィルメントの実現。"
+  },
+  "Official Site: sistar.com.vn ↗": {
+    "ko": "공식 사이트: sistar.com.vn ↗",
+    "ja": "公式サイト: sistar.com.vn ↗"
+  },
+  "ONSHORE OPERATING CORPORATION • VIETNAM [SC.VN / SCV]": {
+    "ko": "온쇼어 운영 법인 • 베트남 [SC.VN / SCV]",
+    "ja": "オンショア事業法人 • ベトナム [SC.VN / SCV]"
+  },
+  "OFFICIAL CORPORATE WEBSITE": {
+    "ko": "공식 기업 웹사이트",
+    "ja": "公式コーポレートウェブサイト"
+  },
+  "Launch sistar.com.vn ↗": {
+    "ko": "sistar.com.vn 바로가기 ↗",
+    "ja": "sistar.com.vn へアクセス ↗"
+  },
+  "DUAL": {
+    "ja": "デュアル"
   }
 };
