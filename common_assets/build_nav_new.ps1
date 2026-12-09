@@ -414,3 +414,20 @@ if (Test-Path $navJsTarget) {
         }
     }
 }
+
+# Custom label overrides for sistar intl operating entities
+$navJsTarget = "C:\projects\sc_web\common_assets\nav_new.js"
+if (Test-Path $navJsTarget) {
+    $njTxt = [System.IO.File]::ReadAllText($navJsTarget, [System.Text.UTF8Encoding]::new($false))
+    $njTxt = $njTxt.Replace('"label": "pt sistar indonesia"', '"label": "pt. sistar indonesia"')
+    $njTxt = $njTxt.Replace('"label":"pt sistar indonesia"', '"label":"pt. sistar indonesia"')
+    $njTxt = $njTxt.Replace('"label": "sistar vietnam co ltd"', '"label": "sistar vietnam co., ltd."')
+    $njTxt = $njTxt.Replace('"label":"sistar vietnam co ltd"', '"label":"sistar vietnam co., ltd."')
+    [System.IO.File]::WriteAllText($navJsTarget, $njTxt, [System.Text.UTF8Encoding]::new($false))
+    Get-ChildItem -Path "C:\projects\sc_web" -Directory | ForEach-Object {
+        $dAss = Join-Path $_.FullName "common_assets"
+        if (Test-Path $dAss) {
+            Copy-Item -Path $navJsTarget -Destination "$dAss\nav_new.js" -Force
+        }
+    }
+}

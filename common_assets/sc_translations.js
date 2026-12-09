@@ -108816,5 +108816,1372 @@ window.SC_TRANSLATIONS = {
   "biz-directory - link- download": {
     "ko": "비즈니스 디렉토리 - 다운로드 링크",
     "ja": "ビジネスディレクトリ - リンク - ダウンロード"
+  },
+  "← SISTAR Int'l": {
+    "ko": "씨스타 인터내셔널"
+  },
+  "COMPANY": {
+    "ko": "기업명",
+    "ja": "企業情報"
+  },
+  "/ / / PT. SISTAR INDONESIA": {
+    "ko": "PT 씨스타 인도네시아"
+  },
+  "PT. SISTAR Indonesia →": {
+    "ko": "PT 씨스타 인도네시아"
+  },
+  "PT. SISTAR Indonesia 270M+ Market Gateway: Nationwide Cold-Chain Distribution, Regulatory Licensing & 9-Division Ecosystem.": {
+    "ko": "PT. SISTAR Indonesia 2억 7천만 이상 시장 관문: 전국 단위 콜드체인 유통망, 규제 인허가 및 9대 사업 부문 에코시스템.",
+    "ja": "PT. SISTAR Indonesia 2.7億人市場へのゲートウェイ：全国コールドチェーン流通、規制許認可、および9部門からなるエコシステム。"
+  },
+  "Southeast Asia's #1 Ranked Animal Health Market & Fastest-Humanizing Companion Economy.": {
+    "ko": "동남아시아 1위 동물의약품 시장 및 최고속 펫 휴머니제이션(반려동물 의인화) 소비 경제.",
+    "ja": "東南アジア第1位のアニマルヘルス市場、および最速でヒューマナイゼーションが進むコンパニオンエコノミー。"
+  },
+  "Five Strategic Distribution Centers Delivering 98% In-Stock Availability & 1–3 Day Archipelago Coverage.": {
+    "ko": "98%의 재고 가용률과 1~3일 군도 전역 직배송을 구현하는 5대 전략 거점 물류센터 인프라.",
+    "ja": "98%の在庫即応率と群島全域への1〜3日配送を実現する5大戦略的流通センター。"
+  },
+  "Proven Kementan (Ditjen PKH), BPOM CDOB & Halal Regulatory Tunneling for Global Healthcare Brands.": {
+    "ko": "글로벌 헬스케어 브랜드를 위한 농무부(Kementan Ditjen PKH), 식약청(BPOM CDOB) 및 할랄 인허가 패스트트랙(Tunneling) 독점 역량.",
+    "ja": "グローバルヘルスケアブランドのための実証済みKementan（Ditjen PKH）、BPOM CDOBおよびハラール規制トンネリング。"
+  },
+  "Nine Specialized Operating Divisions Driving Demand, Clinical Adoption & Last-Mile Delivery.": {
+    "ko": "수요 창출, 임상 현장 도입 및 라스트마일 공급을 가속화하는 9대 전문 사업본부 체제.",
+    "ja": "需要創出、臨床導入、およびラストマイル配送を牽引する9つの特化型事業部門。"
+  },
+  "Six Specialized Marketplaces & Clinic SaaS Operating on One Shared AI, QRIS & Cold-Chain Backbone.": {
+    "ko": "통합 AI 알고리즘, QRIS 전자결제, 콜드체인 백본(Backbone) 단일 인프라 기반의 6대 버티컬 마켓플레이스 및 동물병원 SaaS 솔루션.",
+    "ja": "単一の共有AI、QRIS、およびコールドチェーン基盤上で稼働する6つの特化型マーケットプレイスとクリニック向けSaaS。"
+  },
+  "How PT. SISTAR Indonesia Captures Both Veterinary Clinics & Mass Retail Without Price Cannibalization.": {
+    "ko": "PT. SISTAR Indonesia가 가격 자기잠식(Cannibalization) 없이 동물병원 B2B와 매스 리테일 B2C 시장을 동시 장악하는 전략적 메커니즘.",
+    "ja": "PT. SISTAR Indonesiaが価格カニバリゼーションを伴わずに動物病院とマスリテールの双方を掌握する戦略的メカニズム。"
+  },
+  "Sistar Fair: Connecting Veterinarians, Groomers, Breeders & Global Suppliers Across Indonesia.": {
+    "ko": "Sistar Fair: 인도네시아 전역의 수의사, 그루머, 브리더 및 글로벌 제조사를 직접 잇는 업계 최대 B2B 엑스포 플랫폼.",
+    "ja": "Sistar Fair：インドネシア全土の獣医師、トリマー、ブリーダー、およびグローバルサプライヤーを連結するプラットフォーム。"
+  },
+  "Four Partnership Pathways with PT. SISTAR Indonesia": {
+    "ko": "PT. SISTAR Indonesia와의 4대 핵심 전략 파트너십 채널.",
+    "ja": "PT. SISTAR Indonesiaとの4つのパートナーシップ・パスウェイ"
+  },
+  "Authorized Vet Clinic & Hospital Supply": {
+    "ko": "공식 인증 동물병원 및 2차 종합병원 독점 조달 공급 체계.",
+    "ja": "公認動物病院・獣医クリニック向け正規サプライチェーン"
+  },
+  "Provincial Sub-Distribution & Livestock": {
+    "ko": "인도네시아 주(Provincial) 단위 서브 유통망 및 산업동물·축산 통합 관리 체계.",
+    "ja": "州別二次流通ネットワークおよび畜産事業"
+  },
+  "Indonesia Market-Entry & MAH Hosting": {
+    "ko": "인도네시아 시장 진입(GTM) 및 의약품 제조판매품목허가(MAH) 보유·대행 서비스.",
+    "ja": "インドネシア市場参入支援およびMAH（製造販売承認保有）ホスティング"
+  },
+  "6-Marketplace Vendor & Groomer Cert": {
+    "ko": "6대 마켓플레이스 공식 벤더 입점 및 프로페셔널 그루머 인증 라이선스.",
+    "ja": "主要6大ECマーケットプレイス展開およびトリマー認定ライセンス事業"
+  },
+  "Launch or Distribute Across Indonesia's Nationwide Veterinary & Cold-Chain Network.": {
+    "ko": "인도네시아 전국 단위 수의학 진료망 및 초정밀 콜드체인 유통망을 통한 성공적인 시장 진입과 스케일업.",
+    "ja": "インドネシア全土の動物医療および高度コールドチェーン網を活用した製品ローンチと流通展開。"
+  },
+  "Operating not as a heavy factory, but as the flagship Southeast Asian commercial, regulatory, and nationwide distribution corporation of *SC - SISTAR COMPANY. For over 13 years, PT. SISTAR Indonesia has united licensed veterinary & biopharmaceutical importing, 5 nationwide CDOB-aligned distribution hubs, S-Quick cold-chain delivery, 9 specialized business divisions, and 6 digital marketplaces—connecting Korean & global healthcare innovations directly to veterinary hospitals, commercial farms, retailers, and pet owners across all 38 Indonesian provinces.": {
+    "ko": "*SC - SISTAR COMPANY의 동남아시아 총괄 플래그십 법인으로서, 자산 집약적 공장이 아닌 고부가가치 상업화, 규제 인허가 및 전국 유통을 전담하는 핵심 컨트롤 타워 역할을 수행합니다. 13년 이상 축적된 전문성을 기반으로 PT. SISTAR Indonesia는 인허가된 수의학·바이오 의약품 공식 수입권, 전국 5개 거점의 CDOB(의약품 유통관리기준) 표준 허브, S-Quick 콜드체인 직배송 체계, 9대 전문 사업본부, 6대 디지털 마켓플레이스를 유기적으로 결합하여, 대한민국 및 글로벌 헬스케어 혁신 기업들을 인도네시아 38개 주 전역의 동물병원, 산업 축산 농가, 대형 유통망 및 최종 반려가구와 직결하고 있습니다.",
+    "ja": "重厚長大な製造工場モデルを脱却し、*SC - SISTAR COMPANYの東南アジア中核を担う商業・レギュラトリー・全国流通法人として機能。PT. SISTAR Indonesiaは13年以上にわたり、正規の動物用医薬品・バイオ医薬品輸入ライセンス、全国5拠点のCDOB（医薬品適正流通基準）準拠ハブ、S-Quick定温コールドチェーン配送網、9つの専門事業部門、そして6大デジタルマーケットプレイスを統合。韓国およびグローバルの先進ヘルスケア・イノベーションを、インドネシア全38州の動物病院、商業農場、リテール事業者、そしてペットオーナーへダイレクトに供給しています。"
+  },
+  "Home to over 270 million citizens across 17,000+ islands, Indonesia commands the #1 largest animal health and veterinary care market among ASEAN peers (USD 1.58 Billion) alongside a rapidly expanding USD 3.07 Billion companion pet care market projected to reach USD 7.60 Billion by 2036 (9.5% CAGR).": {
+    "ko": "17,000개 이상의 도서 지역과 2억 7천만 이상의 인구를 보유한 인도네시아는 아세안(ASEAN) 최대 규모의 동물의약품 및 수의 임상 시장(15억 8천만 달러)을 장악하고 있으며, 현재 30억 7천만 달러 규모에서 2036년까지 연평균 9.5% 성장해 76억 달러에 도달할 것으로 전망되는 반려동물 케어 시장을 보유하고 있습니다.",
+    "ja": "1万7,000以上の島嶼部に2億7,000万人超の人口を抱えるインドネシアは、ASEAN地域最大規模を誇る動物医療・アニマルヘルス市場（15.8億米ドル）を形成。さらに急成長を遂げるコンパニオンペットケア市場（30.7億米ドル）は、年平均成長率（CAGR）9.5%で推移し、2036年までに76.0億米ドル規模へ拡大すると予測されています。"
+  },
+  "Crucially, 75% of Indonesian pet-owning households own cats—creating explosive urban clinical demand for feline-safe hypoallergenic dermatology (Premier Cat Shampoo), UroScan FLUTD diagnostic silica litter, and Nephtone renal care—while ~13,500 licensed veterinarians (PDHI), Southeast Asia's largest poultry sector, and a 15.75-million-ton aquaculture base require reliable cold-chain pharmaceutical supply.": {
+    "ko": "특히, 인도네시아 반려가구의 75%가 고양이를 양육함에 따라 안전성이 입증된 고양이 전용 저자극 피부 치료제(Premier Cat Shampoo), FLUTD(하부요로기계질환) 조기진단 실리카 모래 UroScan, 신장질환 관리제 Nephtone에 대한 도심형 동물병원의 임상 수요가 폭발적으로 급증하고 있습니다. 아울러 약 13,500명의 공인 수의사(PDHI), 동남아 최대 규모의 양계 산업, 연간 1,575만 톤 규모의 수산양식 인프라는 무결점 정밀 콜드체인 바이오 의약품 공급망을 필수적으로 요구합니다.",
+    "ja": "特筆すべき点として、インドネシアのペット飼育世帯の75%が猫を飼育しており、都市部では猫専用低刺激性皮膚科治療（Premier Cat Shampoo）、UroScan FLUTD（猫下部尿路疾患）診断用シリカ猫砂、Nephtone腎機能ケアなどに対する臨床需要が爆発的に拡大しています。並行して、約1万3,500名の公認獣医師（PDHI）、東南アジア最大の養鶏産業、および年間1,575万トン規模の水産業界からは、極めて厳格かつ高信頼性のコールドチェーン医薬品供給網が不可欠とされています。"
+  },
+  "Over 70% of Indonesia's specialty veterinary therapeutics rely on imports, yet foreign manufacturers cannot ship directly to Indonesian animal hospitals due to strict statutory import licensing, multi-island equatorial heat degradation, and fragmented sub-dealer credit risk. PT. SISTAR Indonesia solves all four structural bottlenecks:": {
+    "ko": "현재 인도네시아 전문 동물의약품의 70% 이상이 해외 수입에 의존하고 있으나, 엄격한 법정 수입 인허가 장벽, 열대 적도 기후 하의 다도해 환경에서 발생하는 품질 변질 리스크, 영세한 지역 딜러들의 여신 리스크로 인해 해외 제조사의 로컬 병원 직접 공급은 불가능에 가깝습니다. PT. SISTAR Indonesia는 이 4대 구조적 병목 현상을 완벽히 해결합니다.",
+    "ja": "インドネシアにおける動物用特殊治療薬の70%以上は輸入に依存していますが、厳格な法定輸入ライセンス規制、赤道直下の多島海気候による熱劣化リスク、多層化された二次卸ディーラーの与信リスクにより、海外メーカーが直接動物病院へ納入することは実質的に不可能です。PT. SISTAR Indonesiaは、これら4大構造的ボトルネックを完全に解消します。"
+  },
+  "Our physical distribution engine pairs centralized ERP inventory forecasting with five regional fulfillment hubs and S-Quick—our dedicated GPS-tracked, temperature-controlled delivery fleet moving biopharmaceuticals and pet healthcare from warehouse to veterinary clinic doorstep within hours.": {
+    "ko": "당사의 피지컬 유통 엔진은 중앙 집중형 ERP 기반 재고 예측 모델, 전국 5대 권역별 풀필먼트 허브, 그리고 GPS 기반 실시간 관제 및 온도 유지 시스템을 탑재한 S-Quick 전용 직배송 플릿(Fleet)을 동기화하여, 고부가가치 바이오 의약품과 헬스케어 제품을 물류창고에서 동물병원 현장까지 수 시간 내에 공급합니다.",
+    "ja": "当社のフィジカル・ディストリビューション・エンジンは、ERP統合型の高度な在庫予測アルゴリズムと、国内5箇所の戦略的フルフィルメントハブ、そしてGPS追跡・温度監視機能を備えた専用定温配送フリート「S-Quick」を同期。バイオ医薬品や先端ペットヘルスケア製品を、倉庫から動物病院の現場へと数時間以内に迅速配送します。"
+  },
+  "Importing veterinary medicines, medicated dermatology shampoos, diagnostics, and pet nutrition into Indonesia requires navigating strict multi-ministry licensing under Government Regulation PP No. 26/2021 and Permentan No. 45/2019.": {
+    "ko": "인도네시아로 동물의약품, 처방 피부 샴푸, 체외진단 시약 및 기능성 영양제 등을 수입·유통하기 위해서는 정부 규정 PP No. 26/2021 및 농무부령 Permentan No. 45/2019에 명시된 엄격한 범부처 복합 라이선스 승인을 필히 통과해야 합니다.",
+    "ja": "インドネシアへの動物用医薬品、薬用皮膚治療シャンプー、診断薬、高機能ペット栄養食品の輸入には、政府規則PP No. 26/2021および農業大臣規則Permentan No. 45/2019に基づく、複数省庁を跨ぐ厳格な許認可プロセスのクリアが義務付けられています。"
+  },
+  "PT. SISTAR Indonesia acts as the official Indonesian Marketing Authorization Holder (MAH) and licensed importer—backed by documented Korea-to-Indonesia APQA Certificates of Free Sales (No. M2016915 & M2016190) and established onshore import distribution of USPTO-patented UroScan feline diagnostic litter (\"Diimpor oleh: PT. SISTAR Indonesia\").": {
+    "ko": "PT. SISTAR Indonesia는 한-인도네시아 APQA 자유판매증명서(제M2016915호 및 제M2016190호)와 미국 특허청(USPTO) 특허를 획득한 고양이 진단용 모래 UroScan의 검증된 온쇼어 수입 유통망(\"Diimpor oleh: PT. SISTAR Indonesia\")을 기반으로, 공식 인도네시아 품목허가권자(MAH) 및 인허가 수입사로서의 독점적 지위를 확보하고 있습니다.",
+    "ja": "PT. SISTAR Indonesiaは、韓国農林畜産検疫本部（APQA）発行の正規自由販売証明書（No. M2016915およびM2016190）を保持し、米国特許庁（USPTO）登録の猫専用診断シリカ猫砂「UroScan」の国内輸入総代理店（表示：「Diimpor oleh: PT. SISTAR Indonesia」）として、インドネシア公式MAH（製造販売承認保有機関）および公認輸入事業者の地位を確立しています。"
+  },
+  "Unlike passive traditional importers that merely warehouse boxes, PT. SISTAR Indonesia operates nine interconnected business units—generating veterinary prescriptions, educating certified groomers, running clinic SaaS software, producing live-stream media, and executing cold-chain fulfillment:": {
+    "ko": "단순 물류 창고 보관에 그치는 수동적인 전통 수입사와 달리, PT. SISTAR Indonesia는 수의학적 처방 창출, 공인 미용사 양성 교육, 동물병원 전용 SaaS 소프트웨어 운영, 라이브 스트리밍 미디어 제작 및 정밀 콜드체인 풀필먼트 실행에 이르는 유기적으로 연계된 9대 비즈니스 유닛을 가동합니다.",
+    "ja": "単に商品を保管・通過させるだけの受動的な旧来型輸入業者とは一線を画し、PT. SISTAR Indonesiaは相互補完的な9つの独立事業ユニットを展開。獣医臨床処方の創出から認定トリマーの育成、クリニック向けSaaSソリューションの提供、ライブコマース・メディア運営、高精度コールドチェーン・フルフィルメントの完結までを一貫して実行します。"
+  },
+  "Advances the One Health Initiative linking human, companion animal, and environmental health. Focuses on preventative vaccines, rapid point-of-care diagnostics (19 DFU vet POCT panels), and regional regulatory localization entangled with Veterinary Clinical Decision Support Systems (Vet CDSS).": {
+    "ko": "인간, 반려동물 및 생태 환경의 건강을 융합하는 '원 헬스(One Health)' 이니셔티브를 고도화합니다. 예방 백신, 현장 신속 진단(19종 DFU 수의학 POCT 패널), 그리고 수의임상 의사결정 지원 시스템(Vet CDSS)과 긴밀히 결합된 지역 규제 로컬라이제이션에 전략적 역량을 집중합니다.",
+    "ja": "ヒト、伴侶動物、環境衛生を統合的に連環させる「ワンヘルス・イニシアチブ」を推進。予防ワクチン、迅速ポイント・オブ・ケア診断（19種のDFU獣医用POCTパネル）、ならびに獣医臨床意思決定支援システム（Vet CDSS）と緊密に連動する地域規制ローカライゼーションに注力。"
+  },
+  "Dedicated veterinary and agricultural pharmaceutical division serving animal hospitals plus small family farms to commercial poultry, cattle, and aquaculture integrators. Delivers 4 pillars: Preventative Vaccination, Nutritional Feed Supplements, Clinical Medications (SISTAR MedIX), and Digital Herd Management.": {
+    "ko": "동물병원을 비롯하여 소규모 가족농가부터 기업형 가금류, 축우 및 양식업 계열화 사업자에 이르기까지 전 영역을 전담 지원하는 수의·농업 의약품 사업부입니다. 예방 백신 접종, 기능성 영양 사료 보조제, 임상 전문 치료제(SISTAR MedIX), 디지털 개체군·가축 관리(Digital Herd Management)라는 4대 핵심 축을 공급합니다.",
+    "ja": "動物病院から小規模家族経営農場、さらには商業用養鶏・肉牛・水産インテグレーターまでを包括支援する獣医・農業薬学専門部門。「予防ワクチン」「栄養飼料添加剤」「臨床治療薬（SISTAR MedIX）」「デジタル群管理（Herd Management）」の4大ピラーを提供。"
+  },
+  "Streamlined specialty commerce and demand-resell engine optimized for high-margin healthcare, veterinary adjuncts, and zero-wastage inventory velocity—connecting institutional buyers, clinics, and specialty retailers with frictionless checkout and automated replenishment.": {
+    "ko": "고마진 헬스케어, 동물용 보조제, 무폐기(Zero-wastage) 기반의 재고 회전 속도에 최적화된 고도화 전문 커머스 및 수요-재판매(demand-resell) 엔진입니다. 기관 바이어, 동물병원, 전문 리테일러를 마찰 없는 결제(frictionless checkout)와 자동 재주문 리플레니시먼트 시스템으로 유기적으로 연결합니다.",
+    "ja": "高マージンなヘルスケア商材、動物用補助療法品、および廃棄ロス・ゼロを実現する在庫回転率（Inventory Velocity）に最適化された、高効率スペシャリティ・コマース＆需要再販エンジン。機関バイヤー、クリニック、専門小売業者をフリクションレスな決済と自動補充システムでシームレスに接続。"
+  },
+  "\"Smooth like digital.\" In-house technology division executing strategic IT Sourcing, specialized mobile App Trading & Monetization, and custom-built Digital Marketplace Platforms powering PT. SISTAR Indonesia's six interconnected commerce portals.": {
+    "ko": "\"Smooth like digital.\" PT. SISTAR Indonesia의 상호 연결된 6대 커머스 포털을 구동하는 인하우스 테크놀로지 사업부로서, 전략적 IT 소싱, 특화된 모바일 앱 트레이딩 및 수익화(Monetization), 맞춤형 디지털 마켓플레이스 플랫폼 구축을 총괄합니다.",
+    "ja": "「Smooth like digital」。戦略的ITソーシング、特化型モバイルアプリのトレーディング＆マネタイゼーション、ならびにPT. SISTAR Indonesiaの相互連結された6つのコマースポータルを駆動するカスタム構築デジタルマーケットプレイス・プラットフォームを統括・執行する内製技術部門。"
+  },
+  "Three-tier mobile SaaS ecosystem locking in clinic & farm loyalty: Petcentric (consumer pet health records & nearby clinic booking), Petcentric Pro (veterinary hospital patient EMR, appointment & formulary reordering), and FarmCentric (commercial livestock & farm operations).": {
+    "ko": "동물병원 및 농장의 락인(Lock-in) 로열티를 확보하는 3계층(Three-tier) 모바일 SaaS 에코시스템: Petcentric(반려인용 반려동물 건강 기록 및 인근 병원 예약), Petcentric Pro(동물병원 환자 EMR, 진료 예약 및 원내 처방 의약품 재주문 관리), FarmCentric(기업형 축산 및 농장 운영 솔루션).",
+    "ja": "クリニックおよび農場のロイヤルティを強固にロックインする3層構造のモバイルSaaSエコシステム：Petcentric（一般消費者向けペット健康カルテ＆近隣クリニック予約）、Petcentric Pro（動物病院向け電子カルテ/EMR、予約管理＆処方薬再発注）、およびFarmCentric（商業畜産・農場オペレーション統括）。"
+  },
+  "\"Speed When It Matters.\" On-demand B2B & B2C logistics division featuring Same-Day Metro Delivery (within hours), minute-by-minute GPS Real-Time Tracking, and Temperature-Controlled Vehicles & Packaging safeguarding vaccines, diagnostics, and medicated pet care.": {
+    "ko": "\"Speed When It Matters.\" 수시간 내 당일 도심권 특송, 분 단위 실시간 GPS 추적, 백신·진단 키트·치료 보조 펫케어 제품의 안정성을 완벽히 수호하는 온도 제어 차량 및 특수 패키징을 갖춘 온디맨드 B2B 및 B2C 정밀 물류 사업부입니다.",
+    "ja": "「Speed When It Matters（即応こそ競争力）」。都市圏即日配送（数時間以内）、分単位のGPSリアルタイム追跡、ならびにワクチン、診断試薬、医薬品ペットケア製品の完全性を担保する温度管理車両・包装技術を兼ね備えた、オンデマンドB2B＆B2C物流部門。"
+  },
+  "\"Smooth like butter.\" Full-scale creative media production house behind sisTV and mall.sisTV—delivering commercial video production, veterinary clinical tutorials, real-time interactive product launch live-streaming, and high-conversion social community campaigns.": {
+    "ko": "\"Smooth like butter.\" sisTV 및 mall.sisTV를 총괄하는 풀스케일 크리에이티브 미디어 프로덕션 하우스로서, 상업 영상 제작, 수의학 임상 튜토리얼, 신제품 런칭을 위한 실시간 인터랙티브 라이브 스트리밍, 고전환 소셜 커뮤니티 캠페인을 주도합니다.",
+    "ja": "「Smooth like butter」。sisTVおよびmall.sisTVの基盤を担う本格派クリエイティブ・メディアプロダクション。コマーシャル映像制作、獣医臨床チュートリアル、リアルタイム双方向型プロダクトローンチ・ライブコマース、ならびに高コンバージョン率を創出するソーシャルコミュニティ・キャンペーンを展開。"
+  },
+  "Korean pet care specialist brand (\"Bubble, Caring, Protecting\" — iloveiruka.com) paired with our professional Grooming School & Groomer Certification Program recognized by regional associations (ipsa.id)—training hundreds of Indonesian groomers in proper dermal/coat care.": {
+    "ko": "대한민국 프리미엄 펫케어 전문 브랜드(\"Bubble, Caring, Protecting\" — iloveiruka.com)와 현지 공인 협회(ipsa.id)의 공식 인가를 획득한 전문 그루밍 스쿨 및 미용사 인증 프로그램을 결합하여, 수백 명의 인도네시아 전문 미용사들에게 정밀한 피부·피모 케어 기술을 체계적으로 전수하고 있습니다.",
+    "ja": "韓国発のペットケア専門ブランド（「Bubble, Caring, Protecting」— iloveiruka.com）と、地域業界団体（ipsa.id）公認のプロフェッショナル・グルーミングスクール＆トリマー認定プログラムを統合。適切な皮膚・被毛ケアに関する専門教育を通じ、インドネシア全土で数百名規模の認定トリマーを育成。"
+  },
+  "Retail • Services • Community • Healthcare. Unites physical stores and sistarpetworld.id across 4 pillars: Curated Retail Excellence, Safe Pet Transportation (pettravelindonesia.com), Korean Premium Nutrition (iskhan.id), and our Veterinarians & Breeders Members Club.": {
+    "ko": "Retail • Services • Community • Healthcare. 엄선된 큐레이션 리테일(Curated Retail Excellence), 안전한 반려동물 운송(pettravelindonesia.com), 대한민국 프리미엄 영양 솔루션(iskhan.id), 수의사 및 브리더 멤버스 클럽이라는 4대 축을 중심으로 오프라인 매장과 sistarpetworld.id를 유기적으로 통합합니다.",
+    "ja": "リテール・サービス・コミュニティ・ヘルスケアの統合。実店舗とsistarpetworld.idを「厳選された最高水準のリテール」「安全なペット輸送（pettravelindonesia.com）」「韓国発プレミアム栄養食（iskhan.id）」「獣医師＆ブリーダー・メンバーズクラブ」の4大ピラーにより包括的に融合。"
+  },
+  "Our signature Sistar Fair events and ongoing partnerships with Indonesian professional associations (ipsa.id, veterinary educators, and breeder clubs) accelerate clinical product adoption through hands-on Product Showcases, continuing-education Veterinary & Groomer Certification Seminars, and structured B2B Dealership Networking.": {
+    "ko": "당사의 시그니처 SISTAR Fair 행사 및 인도네시아 전문 협회(ipsa.id, 수의학 교육기관, 브리더 협회 등)와의 지속적인 파트너십은 실습형 제품 쇼케이스(Product Showcases), 수의사 및 그루머 보수교육 인증 세미나(Veterinary & Groomer Certification Seminars), 체계화된 B2B 딜러십 네트워킹을 통해 임상 제품의 시장 도입을 가속화합니다.",
+    "ja": "当社の旗艦イベント「Sistar Fair」およびインドネシアの専門職協会（ipsa.id、獣医学教育機関、ブリーダーズクラブ）との継続的アライアンスを通じ、実践型プロダクト展示、獣医・トリマー向け継続教育認定セミナー、体系化されたB2Bディーラー網ネットワーキングを展開し、臨床製品の市場導入を加速。"
+  },
+  "Stock SISTAR MedIX 38 clinical SKUs & DFU POCT kits with 45–65% protected margins, S-Quick cold delivery, and Petcentric Pro listing.": {
+    "ko": "45~65%의 보장 마진율, S-Quick 콜드 배송, Petcentric Pro 리스팅 혜택을 기반으로 SISTAR MedIX 38개 임상 SKU 및 DFU POCT 키트 재고를 확보하십시오.",
+    "ja": "45〜65%の保護マージンを担保したSISTAR MedIXの臨床用38 SKUおよびDFU POCTキットの在庫供給体制、S-Quick定温コールドチェーン配送、ならびにPetcentric Proへの登録・掲載を完全網羅。"
+  },
+  "Regional veterinary, poultry, and pet wholesale dealerships across Sumatra, Kalimantan, Sulawesi, Java, and Bali backed by our 5 hubs.": {
+    "ko": "당사의 5대 거점 허브를 기반으로 수마트라, 칼리만탄, 술라웨시, 자바, 발리 전역에 걸친 지역별 수의학·양계·반려동물 도매 딜러십 네트워크를 지원합니다.",
+    "ja": "当社が展開する5大ハブに支えられた、スマトラ、カリマンタン、スラウェシ、ジャワ、バリの全域を網羅する獣医・養鶏・ペット領域の地域卸売ディーラーシップ・ネットワーク。"
+  },
+  "International veterinary & healthcare manufacturers seeking a licensed Indonesian Kementan/BPOM importer and turnkey national distributor.": {
+    "ko": "인도네시아 농무부(Kementan)/식약청(BPOM) 인허가를 획득한 수입사 및 턴키(Turnkey) 전국 단위 유통 파트너를 모색 중인 글로벌 수의학 및 헬스케어 제조사 대상.",
+    "ja": "インドネシア農業省（Kementan）および国家食品医薬品監督庁（BPOM）許認可を保有する正規輸入業者、ならびに全国規模のターンキー流通パートナーを求めるグローバル獣医・ヘルスケアメーカー向け。"
+  },
+  "Onboard onto sisPet.id / sisMarket.id, Studio Butter live commerce, and Iruka / IPSA professional certification programs.": {
+    "ko": "sisPet.id / sisMarket.id 플랫폼 온보딩, Studio Butter 라이브 커머스 진출 및 Iruka / IPSA 전문가 인증 프로그램 연계.",
+    "ja": "sisPet.id / sisMarket.idプラットフォーム、Studio Butterライブコマース、およびIruka / IPSAプロフェッショナル認定プログラムへの参画・統合。"
+  },
+  "Coordinate directly with CEO Dennii Ku and our Jakarta operational command for Indonesian veterinary hospital distribution, regional sub-dealerships, or ASEAN market-entry partnerships.": {
+    "ko": "인도네시아 동물병원 유통망 확대, 지역 서브 딜러십 구축 또는 아세안(ASEAN) 시장 진출 파트너십 추진을 위해 Dennii Ku CEO 및 자카르타 운영 커맨드 센터와 직접 조율하십시오.",
+    "ja": "インドネシア全土の動物病院流通網の構築、地域サブディーラー網の展開、あるいはASEAN市場参入パートナーシップの締結に向け、CEO Dennii Kuおよびジャカルタ運営統轄本部と直接連携いたします。"
+  },
+  "Hub 01: Jabodetabek HQ Jakarta Central & Port": {
+    "ko": "허브 01: 자보데타벡(Jabodetabek) HQ 자카르타 센트럴 및 항만",
+    "ja": "ハブ01：ジャボデタベック本部（ジャカルタ中央・港湾地区）"
+  },
+  "Greater Jakarta, Tangerang, Bekasi, Depok, Bogor": {
+    "ko": "광역 자카르타, 탕에랑, 브카시, 데폭, 보고르",
+    "ja": "ジャカルタ首都圏、タンゲラン、ブカシ、デポック、ボゴール"
+  },
+  "Flagship Vet Hospitals, Modern Pet Chains, Tanjung Priok Customs": {
+    "ko": "플래그십 동물병원, 현대적 펫 체인, 탄중 프리옥(Tanjung Priok) 세관",
+    "ja": "旗艦動物病院網、大手モダンペットチェーン、タンジュンプリオク税関"
+  },
+  "Same-Day (2–6h) S-Quick Cold Fleet": {
+    "ko": "당일(2~6시간) S-Quick 콜드 물류 선단",
+    "ja": "即日配送（2〜6時間）S-Quickコールドチェーンフリート"
+  },
+  "Hub 02: Bandung West & Central Java": {
+    "ko": "허브 02: 반둥 서부 및 중부 자바",
+    "ja": "ハブ02：バンドン（西ジャワ・中部ジャワ統轄）"
+  },
+  "Bandung, Cirebon, Semarang, Yogyakarta": {
+    "ko": "반둥, 치레본, 세마랑, 족자카르타",
+    "ja": "バンドン、チルボン、スマラン、ジョグジャカルタ"
+  },
+  "Vet University Clinics, Commercial Dairy & Layer Poultry Belts": {
+    "ko": "수의과대학 부속병원, 상업용 낙농 및 산란계 산업 벨트",
+    "ja": "獣医系大学付属病院、商業用酪農および採卵養鶏産業ベルト"
+  },
+  "Same-Day / Next-Day (24h)": {
+    "ko": "당일 / 익일(24시간 이내) 배송",
+    "ja": "即日配送 / 翌日配送（24時間以内）"
+  },
+  "Hub 03: Surabaya East Java Gateway": {
+    "ko": "허브 03: 수라바야 동부 자바 관문",
+    "ja": "ハブ03：スラバヤ（東ジャワ・ゲートウェイ）"
+  },
+  "Surabaya, Malang, Kediri, Tanjung Perak Port": {
+    "ko": "수라바야, 말랑, 케디리, 탄중 페락(Tanjung Perak) 항만",
+    "ja": "スラバヤ、マラン、クディリ、タンジュンペラク港"
+  },
+  "2nd Largest Urban Pet Market, Broiler Integrators & Shrimp Aqua": {
+    "ko": "제2 대도시 펫 시장, 육계 인티그레이션 및 새우 양식 산업군",
+    "ja": "国内第2位の都市型ペット市場、ブロイラー・インテグレーターおよびエビ養殖産業"
+  },
+  "Same-Day Metro / 24h East Java": {
+    "ko": "도심 당일 / 동부 자바 24시간 배송",
+    "ja": "大都市圏即日配送 / 東ジャワ全域24時間配送"
+  },
+  "Hub 04: Medan Sumatra Corridor": {
+    "ko": "허브 04: 메단 수마트라 코리도(Corridor)",
+    "ja": "ハブ04：メダン（スマトラ・コリドー）"
+  },
+  "North/South Sumatra, Pekanbaru, Palembang, Batam": {
+    "ko": "북/남 수마트라, 페칸바루, 팔렘방, 바탐",
+    "ja": "北・南スマトラ、プカンバル、パレンバン、バタム"
+  },
+  "Regional Vet Pharmacies, Livestock Dealers & Pet Retailers": {
+    "ko": "지역 거점 동물약국, 가축 유통상 및 반려동물 리테일러",
+    "ja": "地域獣医薬品卸・薬局、畜産ディーラー、ペットリテール事業者"
+  },
+  "1 – 2 Business Days (Air/Land)": {
+    "ko": "영업일 기준 1~2일 (항공/육상)",
+    "ja": "1〜2営業日（空輸／陸送）"
+  },
+  "Hub 05: Bali & Makassar East Indonesia (+10.2%)": {
+    "ko": "Hub 05: 발리 & 마카사르 동인도네시아 권역 (+10.2%)",
+    "ja": "ハブ05：バリ＆マカッサル（東インドネシア拠点：+10.2%）"
+  },
+  "Denpasar (Bali), Lombok, Makassar, Balikpapan (IKN)": {
+    "ko": "덴파사르(발리), 롬복, 마카사르, 발릭파판(신수도 IKN)",
+    "ja": "デンパサール（バリ）、ロンボク、マカッサル、バリクパパン（IKN）"
+  },
+  "High-Spend Expat/Resort Vet Clinics, Marine Aqua & Tier-2/3 Cities": {
+    "ko": "고소득 외국인·리조트 특화 동물병원, 해양 수산 양식 및 2·3차 거점 도시",
+    "ja": "高消費富裕層・駐在員／リゾート向け動物病院、海洋・水産アクアカルチャー、地方主要都市（Tier-2/3）"
+  },
+  "1 – 3 Days Thermal Air Cargo": {
+    "ko": "온도제어 항공 화물 기준 1~3일",
+    "ja": "1〜3日 温度管理航空貨物輸送（サーマル・エアカーゴ）"
+  },
+  "Kementan RI — Ditjen PKH & BBPMSOH": {
+    "ko": "인도네시아 농무부(Kementan RI) — 축산수의총국(Ditjen PKH) 및 동물용의약품품질표준시험원(BBPMSOH)",
+    "ja": "インドネシア農業省（Kementan RI）— 畜産・動物衛生総局（Ditjen PKH）および動物用生物学的製剤標準試験所（BBPMSOH）"
+  },
+  "13-Digit Nomor Pendaftaran Obat Hewan (DEPTAN RI No. I...) • 10-Yr Validity": {
+    "ko": "13자리 동물용의약품 등록번호(DEPTAN RI No. I...) • 10년 유효기간",
+    "ja": "13桁 動物用医薬品登録番号（DEPTAN RI No. I...）• 有効期間10年"
+  },
+  "Veterinary Pharmaceuticals (Farmasetik/PK/PT), Medicated Shampoos, Vaccines (Biologik), Premixes & Herbal Vet (Obat Alami)": {
+    "ko": "동물용 의약품(Farmasetik/PK/PT), 약용 샴푸, 백신류(Biologik), 프리믹스 및 천연물 수의약품(Obat Alami)",
+    "ja": "動物用医薬品（Farmasetik/PK/PT）、薬用シャンプー、ワクチン（Biologik）、プレミックスおよび生薬・ハーブ動物用製剤（Obat Alami）"
+  },
+  "Direct Korean APQA CFS + KVGMP dossier alignment & BBPMSOH national assay lab sample coordination.": {
+    "ko": "한국 농림축산검역본부(APQA) CFS 및 KVGMP 인허가 도시에(Dossier) 정합화 & BBPMSOH 국립검정연구소 표준 검체 연계 공조",
+    "ja": "韓国農林畜産検疫本部（APQA）CFS＋KVGMPドシエの直接整合化、およびBBPMSOH国家検定ラボ向け検体調整"
+  },
+  "BPOM RI & CDOB (GDP Standard)": {
+    "ko": "인도네시아 식약청(BPOM RI) 및 의약품유통관리기준(CDOB / GDP 표준)",
+    "ja": "インドネシア国家食品医薬品監督庁（BPOM RI）および医薬品適正流通基準（CDOB／GDP規格）"
+  },
+  "Cara Distribusi Obat yang Baik (CDOB) & SKI / HS 3004 Clearance": {
+    "ko": "우수의약품유통관리기준(CDOB) 및 수입통관허가(SKI) / HS 3004 통관",
+    "ja": "医薬品適正流通基準（CDOB）およびSKI輸入承認／HS 3004通関"
+  },
+  "Human Biopharma, Clinical K-Beauty (sismii.id), Cold-Chain Biologics & Quasi-Drugs": {
+    "ko": "인체용 바이오의약품, 임상 K-뷰티(sismii.id), 콜드체인 생물학적 제제 및 의약외품",
+    "ja": "ヒト用バイオ医薬品、クリニカルK-Beauty（sismii.id）、コールドチェーン生物学的製剤および医薬部外品"
+  },
+  "Validated 2–8&deg;C & 15–25&deg;C storage SOPs, batch recall traceability, and customs Lartas clearance.": {
+    "ko": "검증된 2–8&deg;C 및 15–25&deg;C 보관 표준운영절차(SOP), 배치(Batch) 단위 리콜 추적성 및 수출입규제(Lartas) 통관",
+    "ja": "バリデーション検証済み2〜8℃および15〜25℃保管SOP、バッチリコール追跡性（トレーサビリティ）、税関Lartas（規制対象品）通関"
+  },
+  "Ministry of Trade & OSS-RBA (KBLI)": {
+    "ko": "인도네시아 무역부 및 통합위험기반인허가시스템 OSS-RBA (KBLI)",
+    "ja": "商業省およびOSS-RBA（リスクベース事業許認可／KBLI）"
+  },
+  "KBLI 46444 • 46445 • 46446 Wholesale Import Permits & API-U": {
+    "ko": "KBLI 46444 • 46445 • 46446 도매 수입 면허 및 일반수입업면허(API-U)",
+    "ja": "KBLI 46444・46445・46446 卸売輸入許可およびAPI-U（一般輸入識別番号）"
+  },
+  "Wholesale Veterinary Medicines, Traditional/Ayurvedic Vet Tonics & Pet Grooming Cosmetics": {
+    "ko": "동물용 의약품 도매, 전통/아유르베다 수의학 강장제 및 반려동물 미용 위생용품",
+    "ja": "動物用医薬品卸売、伝統・アーユルヴェーダ系動物用強壮剤、ペットグルーミング化粧品"
+  },
+  "Immediate legal onshore import & invoicing capability across all 38 Indonesian provinces.": {
+    "ko": "인도네시아 전역 38개 주 대상 즉각적인 법적 온쇼어 직수입 통관 및 인보이싱 역량",
+    "ja": "インドネシア全38州における即時かつ適法なオンショア輸入および請求（インボイス発行）能力"
+  },
+  "BPJPH Halal & IK-CEPA Customs": {
+    "ko": "인도네시아 할랄보장청(BPJPH) 할랄 인증 및 IK-CEPA 특혜관세 통관",
+    "ja": "BPJPHハラール認証およびIK-CEPA税関枠組"
+  },
+  "Halal Compliance + Indonesia–Korea CEPA Form IKCOO": {
+    "ko": "할랄 규정 준수(Halal Compliance) + 한-인도네시아 CEPA 원산지증명서(Form IKCOO)",
+    "ja": "ハラールコンプライアンス ＋ インドネシア・韓国CEPA原産地証明書（Form IKCOO）"
+  },
+  "Botanical/Herbal Grooming, Pet Nutrition, Supplements & Localized Micro-Sachets": {
+    "ko": "보태니컬/허브 그루밍, 반려동물 영양식, 보충제 및 현지화 마이크로 사셰(Micro-Sachets)",
+    "ja": "ボタニカル／ハーブ系グルーミング、ペット栄養製品、サプリメントおよび現地市場向けマイクロパウチ製剤"
+  },
+  "0%–5% preferential tariff tunneling + Bahasa Indonesia compliant labeling & QR verification.": {
+    "ko": "0%~5% 특혜관세 터널링 + 인도네시아어 규제 준수 라벨링 및 QR 검증",
+    "ja": "0%〜5%特恵関税トンネリング ＋ インドネシア語（Bahasa Indonesia）準拠ラベリングおよびQR検証"
+  },
+  "Track A: Veterinary Medical & Hospital Exclusive": {
+    "ko": "트랙 A: 수의학 의료 및 동물병원 전용",
+    "ja": "トラックA：獣医療・動物病院専売ライン"
+  },
+  "PDHI Veterinary Hospitals, Pet Clinics, Vet Universities & Petcentric Pro B2B": {
+    "ko": "PDHI 동물병원, 반려동물 클리닉, 수의과대학 및 Petcentric Pro B2B",
+    "ja": "PDHI認定動物病院、ペットクリニック、獣医科大学およびペットセントリック・プロB2B"
+  },
+  "SISTAR MedIX (38 SKUs: Clinical, Botanical, Ayurvedic, VetRx/Otic) + 19 DFU Rapid POCT Kits + UroScan Litter": {
+    "ko": "SISTAR MedIX (38개 SKU: 임상, 보태니컬, 아유르베다, 처방의약품(VetRx)/점이제) + 19종 DFU 신속 POCT 키트 + UroScan 리터",
+    "ja": "SISTAR MedIX（38 SKU：クリニカル、ボタニカル、アーユルヴェーダ、動物用処方薬/耳科用薬）＋ 19種DFU迅速POCTキット ＋ UroScan Litter"
+  },
+  "45%–65% Clinic Gross Margin • Zero Discount E-Commerce Leakage": {
+    "ko": "45%~65% 병원 매출총이익률(Gross Margin) • 무할인 이커머스 유출 원천 차단",
+    "ja": "クリニック粗利益率 45%～65% • EC市場へのディスカウント流出ゼロ"
+  },
+  "Track B: Pet Retail, Grooming & Consumer O2O": {
+    "ko": "트랙 B: 반려동물 리테일, 그루밍 및 소비자 O2O",
+    "ja": "トラックB：ペットリテール、グルーミング＆コンシューマーO2O"
+  },
+  "Sistar Pet World, sisPet.id, Grooming Salons, Pet Shops & Tokopedia/Shopee Official": {
+    "ko": "Sistar Pet World, sisPet.id, 그루밍 살롱, 펫샵 및 Tokopedia/Shopee 공식 스토어",
+    "ja": "Sistar Pet World、sisPet.id、グルーミングサロン、ペットショップおよびTokopedia/Shopee公式ストア"
+  },
+  "SISPET Daily Nutrition, Iruka Grooming Line, Iskhan.id & Rp 1,320 Micro-Sachets": {
+    "ko": "SISPET Daily Nutrition, Iruka 그루밍 라인, Iskhan.id 및 Rp 1,320 마이크로 사셰",
+    "ja": "SISPET Daily Nutrition、Iruka Grooming Line、Iskhan.idおよびRp 1,320マイクロサシェ"
+  },
+  "High-Velocity Mass Volume + Certified Groomer Advocacy": {
+    "ko": "초고속 대량 판매(High-Velocity Mass Volume) + 공인 전문 그루머 옹호(Advocacy)",
+    "ja": "高回転マスボリューム ＋ 認定グルーマーによるアドボカシー"
+  },
+  "Track C: Commercial Livestock & Aquaculture": {
+    "ko": "트랙 C: 상업용 축산 및 수산양식",
+    "ja": "トラックC：産業用畜産・水産養殖"
+  },
+  "Poultry/Cattle Integrators, District Vet Drug Depots, Shrimp/Fish Farms & Sispharm.id": {
+    "ko": "가금류/축우 계열화 사업체(Integrators), 지역 동물약품 거점 디포, 양식장(새우/어류) 및 Sispharm.id",
+    "ja": "養鶏・養牛インテグレーター、地域動物用医薬品デポ、エビ・魚類養殖場およびSispharm.id"
+  },
+  "Sispharm Biologics, Herd Medications, Feed Premixes, ASFV/FMDV Diagnostics & FarmCentric": {
+    "ko": "Sispharm Biologics, 군집 투약제, 사료 프리믹스, ASFV/FMDV 진단 솔루션 및 FarmCentric",
+    "ja": "Sispharm Biologics、産業動物群管理薬、飼料プレミックス、ASFV/FMDV診断キットおよびFarmCentric"
+  },
+  "Container-Scale B2B Contracts & Cold-Chain Biosecurity": {
+    "ko": "컨테이너 단위 대규모 B2B 계약 및 콜드체인 바이오시큐리티(생물보안)",
+    "ja": "コンテナ規模のB2B大口契約 ＆ コールドチェーン・バイオセキュリティ"
+  },
+  "Territory Covered": {
+    "ko": "적용 권역(Territory Covered)",
+    "ja": "対象管轄地域"
+  },
+  "Primary B2B Channels": {
+    "ko": "핵심 B2B 유통 채널",
+    "ja": "主要B2Bチャネル"
+  },
+  "Delivery SLA": {
+    "ko": "납기 SLA (서비스 수준 협약)",
+    "ja": "配送SLA（サービス水準合意）"
+  },
+  "Indonesian Regulatory Authority": {
+    "ko": "인도네시아 규제 당국",
+    "ja": "インドネシア所轄規制当局"
+  },
+  "Statutory License / Registration Scope": {
+    "ko": "법정 라이선스 / 인허가 등록 범위",
+    "ja": "法定許認可／登録適用範囲"
+  },
+  "Product Categories Covered": {
+    "ko": "적용 제품 카테고리",
+    "ja": "対象製品カテゴリー"
+  },
+  "PT. SISTAR Indonesia Execution Advantage": {
+    "ko": "PT. SISTAR Indonesia 실행 경쟁력 및 우위 역량",
+    "ja": "PT. SISTAR Indonesia 執行上の競争優位性"
+  },
+  "Indonesian Distribution Track": {
+    "ko": "인도네시아 유통 트랙 레코드",
+    "ja": "インドネシア流通トラック"
+  },
+  "Authorized Indonesian Channels": {
+    "ko": "인도네시아 공식 인가 채널",
+    "ja": "インドネシア正規認可流通チャネル"
+  },
+  "Brand & Product Portfolio Deployed": {
+    "ko": "전개 완료된 브랜드 및 제품 포트폴리오",
+    "ja": "展開済ブランド・製品ポートフォリオ"
+  },
+  "Partner Margin & Governance": {
+    "ko": "파트너 마진 및 거버넌스",
+    "ja": "パートナーマージンおよびガバナンス統轄"
+  },
+  "HOME": {
+    "ko": "홈",
+    "ja": "ホーム"
+  },
+  "GLOBAL NETWORK": {
+    "ko": "글로벌 네트워크",
+    "ja": "グローバルネットワーク"
+  },
+  "ASEAN PRIMARY OPERATING ANCHOR • [SC.ID / SCI] • 13+ YEARS LICENSED ONSHORE CORPORATION": {
+    "ko": "아세안 핵심 운영 앵커 • [SC.ID / SCI] • 13년 이상 정식 인가 역내 법인",
+    "ja": "ASEAN統轄基幹事業拠点 • [SC.ID / SCI] • 認可取得済オンショア法人（業歴13年以上）"
+  },
+  "01. 5-Hub Nationwide Logistics": {
+    "ko": "01. 5대 거점 기반 전국 물류망",
+    "ja": "01. 全国5大ハブ物流網"
+  },
+  "02. 9 Business Divisions": {
+    "ko": "02. 9대 핵심 사업 부문",
+    "ja": "02. 9大事業部門"
+  },
+  "Official *SC Indonesia Portal ->": {
+    "ko": "공식 *SC Indonesia 포털 ->",
+    "ja": "公式 *SC インドネシア・ポータル ->"
+  },
+  "JAKARTA HQ • 5 HUBS • 38 PROVINCES": {
+    "ko": "자카르타 본사 • 5대 허브 • 38개 주",
+    "ja": "ジャカルタ本社 • 5大物流ハブ • 全38州網羅"
+  },
+  "24HR • 98% IN-STOCK SLA": {
+    "ko": "24시간 • 재고 보유율 98% SLA",
+    "ja": "24時間以内出荷 • 在庫充足率98% SLA保証"
+  },
+  "YRS": {
+    "ko": "년",
+    "ja": "年（業歴）"
+  },
+  "Licensed Indonesian Importer & Operating Entity": {
+    "ko": "정식 인가 인도네시아 수입업체 및 운영 법인",
+    "ja": "正規ライセンス取得済インドネシア輸入・事業運営法人"
+  },
+  "HUBS": {
+    "ko": "개 허브",
+    "ja": "物流ハブ"
+  },
+  "Major Distribution Centers Across Archipelago": {
+    "ko": "군도 전역에 구축된 주요 물류 유통 센터",
+    "ja": "群島全域を網羅する基幹物流センター群"
+  },
+  "In-Stock Availability & 24-Hr Order Processing": {
+    "ko": "즉각적 재고 가용성 및 24시간 내 주문 처리 체계",
+    "ja": "即納在庫確保体制および24時間以内の受注・出荷処理"
+  },
+  "DIVS": {
+    "ko": "개 사업부문",
+    "ja": "事業部門"
+  },
+  "Biopharma, Vet, SaaS, Grooming, Media & 3PL": {
+    "ko": "바이오제약, 동물약품, SaaS, 그루밍, 미디어 및 3PL",
+    "ja": "バイオ医薬品、動物医療、SaaS、グルーミング、メディア、3PL"
+  },
+  "MALLS": {
+    "ko": "통합 커머스 몰",
+    "ja": "提携モール"
+  },
+  "Unified B2B & B2C Digital Marketplaces": {
+    "ko": "통합 B2B 및 B2C 디지털 마켓플레이스",
+    "ja": "統合型B2B・B2Cデジタルマーケットプレイス"
+  },
+  "ASEAN #1 Animal Health & Pet Growth Market": {
+    "ko": "아세안(ASEAN) 1위 동물의약품 및 펫 성장 시장",
+    "ja": "ASEAN首位のアニマルヘルス＆ペット高成長市場"
+  },
+  "SCI-01 // INDONESIA MACRO MARKET INTELLIGENCE (2026 – 2036)": {
+    "ko": "SCI-01 // 인도네시아 거시 시장 인텔리전스 (2026 – 2036)",
+    "ja": "SCI-01 // インドネシア・マクロ市場インテリジェンス（2026年〜2036年）"
+  },
+  "75% FELINE HOUSEHOLD SHARE": {
+    "ko": "반려묘 양육 가구 점유율 75%",
+    "ja": "猫飼育世帯シェア 75%"
+  },
+  "High-ARPU Urban Cat & Dog Clinic Care": {
+    "ko": "도시형 고(高) ARPU 반려묘 및 반려견 전문 임상 케어",
+    "ja": "高ARPU都市型犬猫クリニックケア"
+  },
+  "#1 ASEAN LIVESTOCK & AQUA": {
+    "ko": "아세안(ASEAN) 1위 축산 및 수산 시장",
+    "ja": "ASEAN首位の畜産・水産養殖市場"
+  },
+  "15.75M-Ton Aquaculture & Commercial Poultry": {
+    "ko": "1,575만 톤 규모 수산업 및 상업용 양계",
+    "ja": "1,575万トン規模の水産養殖および商業養鶏"
+  },
+  "WHY FOREIGN BRANDS REQUIRE AN ONSHORE INDONESIAN ANCHOR": {
+    "ko": "해외 브랜드에 인도네시아 역내(Onshore) 앵커가 필수적인 전략적 이유",
+    "ja": "外資系ブランドがインドネシア現地アンカーを必要とする理由"
+  },
+  "1. Statutory Onshore License Holder (Kementan & BPOM): Holds active KBLI veterinary & pharmaceutical import/wholesale licenses, eliminating 18–24 month greenfield entity setup delays.": {
+    "ko": "1. 법적 온쇼어 인허가 보유 기관 (Kementan & BPOM): 유효한 KBLI 동물용 의약품 및 의약품 수입·도매 라이선스를 보유하여, 18~24개월이 소요되는 그린필드 법인 설립 지연 리스크 원천 배제.",
+    "ja": "1. 法定オンショアライセンス保有機関（Kementan＆BPOM）：有効なKBLI動物用医薬品および医薬品の輸入・卸売ライセンスを保有し、グリーンフィールド法人の新規立ち上げに伴う18〜24ヶ月の遅延を解消。"
+  },
+  "2. Archipelago Equatorial Cold-Chain Integrity: Protects heat-sensitive vaccines, rapid POCT test strips, and stabilized dermatology actives across 32&deg;C+ tropical island transit via 5 CDOB-managed hubs.": {
+    "ko": "2. 군도 열대 기후 콜드체인 무결성: 5대 CDOB 관리 거점 허브를 통해 32°C를 웃도는 열대 도서 간 운송 전반에서 열에 취약한 백신, 신속 POCT 진단 스트립 및 제형 안정화 피부 치료 유효성분의 변질을 완벽 차단.",
+    "ja": "2. 赤道島嶼部におけるコールドチェーン完全性：CDOB管理下の5大ハブを経由し、外気温32℃を超える熱帯島嶼間輸送において熱感受性ワクチン、迅速POCT診断キット、安定化皮膚科有効成分の品質を保護。"
+  },
+  "3. Tier-1 to Tier-3 City Omnichannel Penetration: Reaches beyond Jakarta/Surabaya into rapidly growing East Indonesia (+10.2% CAGR) via 6 proprietary marketplaces + Tokopedia/Shopee/Lazada integration.": {
+    "ko": "3. 1선~3선 도시 전방위 옴니채널 침투: 6개 독점 마켓플레이스 및 Tokopedia/Shopee/Lazada 연동 인프라를 기반으로 자카르타/수라바야를 넘어 고성장 동인도네시아 권역(+10.2% CAGR)까지 공격적 시장 확장 전개.",
+    "ja": "3. Tier-1からTier-3都市へのオムニチャネル浸透：6つの独自マーケットプレイスとTokopedia/Shopee/Lazada連携を通じ、ジャカルタ／スラバヤを超えて急成長する東インドネシア（CAGR +10.2%）へリーチ。"
+  },
+  "SCI-02 // NATIONWIDE 5-HUB DISTRIBUTION NETWORK & S-QUICK COLD-CHAIN": {
+    "ko": "SCI-02 // 전국 5대 허브 유통 네트워크 및 S-Quick 콜드체인",
+    "ja": "SCI-02 // 全国5大ハブ流通ネットワーク＆S-Quickコールドチェーン"
+  },
+  "CDOB (GOOD DISTRIBUTION PRACTICE) ALIGNED": {
+    "ko": "CDOB(의약품 유통관리기준·GDP) 준수 체계",
+    "ja": "CDOB（医薬品適正流通基準：GDP）準拠"
+  },
+  "S-Quick Cold-Chain Telemetry: Continuous thermal data-logging (+2&deg;C to +8&deg;C CCP vaccines/diagnostics & 15&deg;C–25&deg;C controlled pharmaceuticals) with minute-by-minute GPS dispatch tracking.": {
+    "ko": "S-Quick 콜드체인 텔레메트리: 분 단위 실시간 GPS 출하 추적 및 중단 없는 온도 데이터 로깅(+2°C~+8°C CCP 백신/진단 키트 및 15°C~25°C 관리 대상 의약품).",
+    "ja": "S-Quickコールドチェーン・テレメトリー：分単位のGPS配車追跡を備えた継続的温度データロギング（+2℃〜+8℃のCCPワクチン／診断薬、および15℃〜25℃の管理医薬品）。"
+  },
+  "NATIONWIDE 5-HUB FULFILLMENT & CHANNEL COVERAGE MATRIX": {
+    "ko": "전국 5대 허브 풀필먼트 및 채널 커버리지 매트릭스",
+    "ja": "全国5大ハブ・フルフィルメント＆チャネル網羅マトリクス"
+  },
+  "SCI-03 // ONSHORE REGULATORY & IMPORT COMPLIANCE ENGINE": {
+    "ko": "SCI-03 // 온쇼어 규제 및 수입 컴플라이언스 엔진",
+    "ja": "SCI-03 // オンショア規制・輸入コンプライアンス・エンジン"
+  },
+  "SCI-04 // NINE COMPLEMENTARY BUSINESS DIVISIONS": {
+    "ko": "SCI-04 // 9대 상호보완 사업부문",
+    "ja": "SCI-04 // 9つの相互補完的事業部門"
+  },
+  "DIVISION 01": {
+    "ko": "사업부문 01",
+    "ja": "第1事業部門"
+  },
+  "ONE HEALTH BIOPHARMA": {
+    "ko": "원헬스 바이오파마",
+    "ja": "ワンヘルス・バイオファーマ"
+  },
+  "Vaccines • Rapid POCT • Clinical Localization": {
+    "ko": "백신 • 신속 현장진단(POCT) • 임상 현지화",
+    "ja": "ワクチン • 迅速POCT • 臨床ローカリゼーション"
+  },
+  "DIVISION 02": {
+    "ko": "제2사업본부",
+    "ja": "第2事業本部"
+  },
+  "VET & LIVESTOCK PHARMA": {
+    "ko": "수의 및 축산 바이오파마",
+    "ja": "動物・畜産医薬品"
+  },
+  "Companion Clinics • Poultry • Cattle • Aqua": {
+    "ko": "반려동물 임상 • 가금 • 축우 • 수산양식",
+    "ja": "伴侶動物クリニック • 家禽 • 畜牛 • 水産養殖"
+  },
+  "DIVISION 03": {
+    "ko": "제3사업본부",
+    "ja": "第3事業本部"
+  },
+  "SPECIALTY COMMERCE": {
+    "ko": "스페셜티 커머스",
+    "ja": "スペシャリティ・コマース"
+  },
+  "Specialty Checkout • Zero-Wastage Resell": {
+    "ko": "특화 체크아웃 • 무폐기(Zero-Wastage) 리셀",
+    "ja": "特化型チェックアウト • 廃棄ゼロ・リセール"
+  },
+  "DIVISION 04": {
+    "ko": "제4사업본부",
+    "ja": "第4事業本部"
+  },
+  "DIGITAL ENGINEERING": {
+    "ko": "디지털 엔지니어링",
+    "ja": "デジタルエンジニアリング"
+  },
+  "IT Sourcing • App Trading • Platform Tech": {
+    "ko": "IT 소싱 • 앱 트레이딩 • 플랫폼 테크",
+    "ja": "ITソーシング • アプリ・トレーディング • プラットフォーム技術"
+  },
+  "DIVISION 05": {
+    "ko": "제5사업본부",
+    "ja": "第5事業本部"
+  },
+  "MOBILE VET & FARM SaaS": {
+    "ko": "모바일 수의 및 농장 SaaS",
+    "ja": "モバイル獣医・営農SaaS"
+  },
+  "DIVISION 06": {
+    "ko": "제6사업본부",
+    "ja": "第6事業本部"
+  },
+  "COLD-CHAIN EXPRESS 3PL": {
+    "ko": "콜드체인 익스프레스 3PL",
+    "ja": "コールドチェーン・エクスプレス3PL"
+  },
+  "Same-Day Cold Fleet • Live GPS Telemetry": {
+    "ko": "당일 콜드 플릿 • 실시간 GPS 텔레메트리",
+    "ja": "当日保冷輸送フリート • リアルタイムGPSテレメトリ"
+  },
+  "DIVISION 07": {
+    "ko": "제7사업본부",
+    "ja": "第7事業本部"
+  },
+  "LIVE COMMERCE MEDIA": {
+    "ko": "라이브 커머스 미디어",
+    "ja": "ライブコマース・メディア"
+  },
+  "Video Studio • Live-Stream Sales • Social": {
+    "ko": "비디오 스튜디오 • 라이브 스트리밍 세일즈 • 소셜",
+    "ja": "動画スタジオ • ライブストリーミング販売 • ソーシャル"
+  },
+  "DIVISION 08": {
+    "ko": "DIVISION 08 (제8사업부문)",
+    "ja": "第8事業本部"
+  },
+  "GROOMING & ACADEMY": {
+    "ko": "그루밍 & 전문 아카데미",
+    "ja": "グルーミング＆専門アカデミー"
+  },
+  "iloveiruka.com • IPSA Certified Academy": {
+    "ko": "iloveiruka.com • IPSA 공식 인증 아카데미",
+    "ja": "iloveiruka.com • IPSA公認アカデミー"
+  },
+  "DIVISION 09": {
+    "ko": "DIVISION 09 (제9사업부문)",
+    "ja": "第09事業本部"
+  },
+  "HOLISTIC O2O PET HUB": {
+    "ko": "홀리스틱 O2O 펫 비즈니스 허브",
+    "ja": "包括的O2Oペットハブ"
+  },
+  "Retail Stores • Pet Travel • Iskhan • Club": {
+    "ko": "리테일 스토어 • 펫 트래블 • 이즈칸(Iskhan) • 프라이빗 클럽",
+    "ja": "直営リテール店舗 • ペットトラベル • Iskhan • メンバーシップクラブ"
+  },
+  "SISPHARM.ID // AQUA & HERD": {
+    "ko": "SISPHARM.ID // 수산양식(AQUA) & 축산·대동물(HERD)",
+    "ja": "SISPHARM.ID // 水産・畜産事業（AQUA & HERD）"
+  },
+  "IRUKA & IPSA.ID // ACADEMY": {
+    "ko": "IRUKA & IPSA.ID // 전문 아카데미",
+    "ja": "IRUKA & IPSA.ID // 専門アカデミー"
+  },
+  "SISTAR PET WORLD // O2O RETAIL": {
+    "ko": "SISTAR PET WORLD // O2O 리테일",
+    "ja": "SISTAR PET WORLD // O2Oリテール"
+  },
+  "SCI-05 // DIGITAL COMMERCE INFRASTRUCTURE & *SC QUBIT ENGINE": {
+    "ko": "SCI-05 // 디지털 커머스 인프라스트럭처 & *SC QUBIT ENGINE",
+    "ja": "SCI-05 // デジタルコマース・インフラストラクチャ ＆ *SC QUBIT ENGINE"
+  },
+  "*SC COORDINATED EXECUTION LOOP // POWERED BY SCARLET.AI & QUBIT ERP": {
+    "ko": "*SC 통합 실행 루프 // POWERED BY SCARLET.AI & QUBIT ERP",
+    "ja": "*SC協調実行ループ // POWERED BY SCARLET.AI & QUBIT ERP"
+  },
+  "Eliminates Sequential Distributor Friction": {
+    "ko": "다단계 유통망의 순차적 거래 마찰 및 지연 원천 제거",
+    "ja": "多段階流通における構造的摩擦と非効率性を完全排除"
+  },
+  "Real-time dermatology, POCT, and livestock demand signals enter Jakarta HQ via Petcentric Pro & 6 marketplaces.": {
+    "ko": "실시간 피부질환, 현장진단(POCT) 및 축산 수요 시그널이 Petcentric Pro 및 6대 마켓플레이스를 통해 자카르타 총괄본부로 직결 인입됩니다.",
+    "ja": "皮膚科・POCT（臨床現場即時検査）・産業動物需要のリアルタイムシグナルが、Petcentric Proおよび主要6大マーケットプレイス経由でジャカルタ本社へ直接流入。"
+  },
+  "Company RAG aligns Kementan/BPOM licensing, Korean KVGMP batch allocation, and dynamic pricing.": {
+    "ko": "사내 RAG 엔진이 인도네시아 농무부(Kementan)·식약청(BPOM) 인허가 규제, 한국 KVGMP 생산 배치(Batch) 할당 및 다이내믹 프라이싱을 실시간 정합·동기화합니다.",
+    "ja": "企業独自RAGが、Kementan／BPOM許認可、韓国KVGMP製造ロット引当、およびダイナミックプライシングを統合調整。"
+  },
+  "Simultaneous 24hr dispatch across veterinary clinics, B2B dealers, live commerce, and localized micro-sachet packs.": {
+    "ko": "동물병원 네트워크, B2B 공인 딜러망, 라이브 커머스 및 현지화 마이크로 샤쉐(소포장) 전반에 걸친 24시간 동시 출하(Dispatch) 인프라를 가동합니다.",
+    "ja": "動物病院、B2Bディーラー、ライブコマース、および現地特化型マイクロサシェ（小分け分包）へ向けた24時間同時の即応出荷体制。"
+  },
+  "Automated Indonesian PG/QRIS settlement feeds real-time sell-through telemetry into the next Korean ODM production batch.": {
+    "ko": "인도네시아 현지 PG/QRIS 자동 정산 데이터는 실시간 판매소진율(Sell-through) 텔레메트리로 전환되어 차기 한국 ODM 생산 배치에 즉각 피드백·반영됩니다.",
+    "ja": "インドネシア決済代行（PG）／QRISの自動決済データが、実消化（セルスルー）テレメトリーとして次期韓国ODM生産ロットへ即時フィードバック。"
+  },
+  "SCI-06 // STRICT B2B CHANNEL ARCHITECTURE IN INDONESIA": {
+    "ko": "SCI-06 // 인도네시아 시장 엄격 통제형 B2B 채널 아키텍처",
+    "ja": "SCI-06 // インドネシアにおける厳格なB2Bチャネル・アーキテクチャ"
+  },
+  "SCI-07 // SISTAR FAIR & PROFESSIONAL ASSOCIATIONS": {
+    "ko": "SCI-07 // SISTAR FAIR & 전문 학·협회 거버넌스",
+    "ja": "SCI-07 // SISTAR FAIR ＆ 専門職協会アライアンス"
+  },
+  "LET'S DO BUSINESS IN INDONESIA & ASEAN": {
+    "ko": "인도네시아 및 아세안(ASEAN) 시장 비즈니스 협력 제안",
+    "ja": "インドネシアおよびASEAN市場における事業展開・アライアンス推進"
+  },
+  "PATHWAY 01 // VET HOSPITALS": {
+    "ko": "PATHWAY 01 // 동물병원",
+    "ja": "PATHWAY 01 // 動物病院チャネル"
+  },
+  "Direct Clinic Dispensary": {
+    "ko": "원내 직영 조제 및 처방 공급망",
+    "ja": "クリニック直結型調剤ディスペンサリー"
+  },
+  "PATHWAY 02 // REGIONAL DEALERS": {
+    "ko": "PATHWAY 02 // 권역별 총판 딜러망",
+    "ja": "PATHWAY 02 // リージョナル・ディーラー"
+  },
+  "38-Province Wholesale": {
+    "ko": "38개 주 전역 홀세일 네트워크",
+    "ja": "全38州広域ホールセール"
+  },
+  "PATHWAY 03 // GLOBAL BRANDS": {
+    "ko": "PATHWAY 03 // 글로벌 브랜드",
+    "ja": "PATHWAY 03 // グローバル・ブランド"
+  },
+  "Turnkey ASEAN Launchpad": {
+    "ko": "턴키(Turnkey) 아세안 론치패드",
+    "ja": "ターンキー型ASEANローンチパッド"
+  },
+  "PATHWAY 04 // DIGITAL & ACADEMY": {
+    "ko": "PATHWAY 04 // 디지털 & 아카데미",
+    "ja": "PATHWAY 04 // デジタル＆アカデミー"
+  },
+  "Platform & O2O Synergy": {
+    "ko": "플랫폼 및 O2O 시너지",
+    "ja": "プラットフォーム＆O2Oシナジー"
+  },
+  "CONNECT WITH PT. SISTAR INDONESIA & *SC INTERNATIONAL DESK": {
+    "ko": "PT. SISTAR INDONESIA 및 *SC 인터내셔널 데스크 연계",
+    "ja": "PT. SISTAR INDONESIA および *SC INTERNATIONAL DESK との連携"
+  },
+  "Inquire Indonesia Distribution Desk ->": {
+    "ko": "인도네시아 유통 데스크 문의 ->",
+    "ja": "インドネシア流通デスクへのお問い合わせ ->"
+  },
+  "Visit Official *SC PT. SISTAR Indonesia ->": {
+    "ko": "*SC PT. SISTAR Indonesia 공식 채널 방문 ->",
+    "ja": "*SC PT. SISTAR Indonesia 公式ポータルへ ->"
+  },
+  "*SC (SISTAR Company) • Global Operating Entity Network": {
+    "ko": "*SC (SISTAR Company) • 글로벌 운영 법인 네트워크",
+    "ja": "*SC (SISTAR Company) • グローバル事業統括エンティティ・ネットワーク"
+  },
+  "4. Local Banking, QRIS PG Rails & Micro-Unit Affordability: Combines real-time IDR payment clearing with localized micro-sachet accessibility for mass-market adoption.": {
+    "ko": "4. 현지 뱅킹, QRIS PG 레일 및 소단량 경제성(Micro-Unit Affordability): 실시간 IDR 결제 정산과 현지화된 마이크로 사셰(소포장) 접근성을 결합하여 매스마켓 침투 견인.",
+    "ja": "4. 現地金融機関、QRIS決済ゲートウェイ・レイル＆マイクロユニット・アフォーダビリティ：マス市場への急速な浸透を実現するため、リアルタイムIDR決済クリアリングと現地特化型マイクロサシェ（小分け販売）の価格アクセシビリティを統合。"
+  },
+  "Clinic & Regional Demand": {
+    "ko": "클리닉 및 권역별 수요 창출",
+    "ja": "クリニックおよび地域需要（デマンド）"
+  },
+  "AI RAG & Regulatory Alignment": {
+    "ko": "AI RAG 기반 규제 정합성(Regulatory Alignment)",
+    "ja": "AI RAG＆レギュラトリー・アライメント（規制整合）"
+  },
+  "5-Hub & S-Quick Fulfillment": {
+    "ko": "5대 거점 허브 및 S-Quick 풀필먼트",
+    "ja": "5大拠点ハブ＆S-Quickフルフィルメント"
+  },
+  "70/30 QRIS Settlement & Re-Order": {
+    "ko": "70/30 QRIS 정산 및 재발주 체계",
+    "ja": "70/30 QRIS決済決済＆リオーダー"
+  },
+  "SISTAR Bio Health Korea Precision Diagnostics, Medical Devices & Dual-Shore GMP Manufacturing.": {
+    "ko": "SISTAR Bio Health Korea 정밀 진단, 의료기기 및 듀얼 쇼어(Dual-Shore) GMP 제조.",
+    "ja": "SISTAR Bio Health Korea：精密診断、医療機器およびデュアルショアGMP製造。"
+  },
+  "Precision Medical Device & In-Vitro Diagnostic Discipline Applied to Companion Animal Healthcare.": {
+    "ko": "반려동물 헬스케어에 적용된 정밀 의료기기 및 체외진단(IVD) 전문 규율.",
+    "ja": "伴侶動物ヘルスケアへと昇華される精密医療機器および体外診断（IVD）ディシプリン。"
+  },
+  "Korean Mother Plant & Multi-Disciplinary R&D Hub: Originating Core IP, Master Formulations & KVGMP Production.": {
+    "ko": "한국 마더 플랜트 및 다학제 R&D 허브: 원천 핵심 IP, 마스터 포뮬레이션 및 KVGMP 생산 거점",
+    "ja": "韓国マザープラントおよび学際的R&Dハブ：コアIP創出、マスターフォーミュレーション開発、KVGMP準拠製造"
+  },
+  "DFU (Diagnosis F Co., Ltd): Korean-Transferred Class 10,000 Cleanroom IVD & Medical Device Factory in Ho Chi Minh City.": {
+    "ko": "DFU (Diagnosis F Co., Ltd): 호치민 소재 한국 기술 이전 Class 10,000 클린룸 IVD 및 의료기기 제조 플랜트",
+    "ja": "DFU (Diagnosis F Co., Ltd)：韓国からの技術移転による、ホーチミン所在のクラス10,000クリーンルームIVD・医療機器製造工場"
+  },
+  "Onshore Legal Subsidiaries, Cold-Chain Logistics & 8-Country Cross-Border Execution.": {
+    "ko": "현지 법인 네트워크, 콜드체인 물류 인프라 및 8개국 크로스보더 실행 체계",
+    "ja": "オンショア現地法人、コールドチェーン・ロジスティクス、および8カ国におよぶクロスボーダー事業執行体制"
+  },
+  "Consolidate Your Veterinary Brand with a 25-Year Medical & GMP Manufacturer.": {
+    "ko": "25년 업력의 메디컬 및 GMP 전문 제조 역량을 결합한 수의학 브랜드 통합 솔루션",
+    "ja": "25年の実績を誇る医療・GMP製造パートナーによる、貴社獣医療ブランドの統合と事業基盤の強靭化"
+  },
+  "19 Vet & Livestock POCT Kits": {
+    "ko": "19종 수의·축산 POCT 키트",
+    "ja": "19品目の獣医・畜産用POCTキット"
+  },
+  "Fluorescence Readers": {
+    "ko": "형광 분석기",
+    "ja": "蛍光リーダー（測定装置）"
+  },
+  "ELISA & Real-Time PCR": {
+    "ko": "ELISA 및 Real-Time PCR",
+    "ja": "ELISAおよびリアルタイムPCR"
+  },
+  "Medical Devices & SafeCell™": {
+    "ko": "의료기기 및 SafeCell™",
+    "ja": "医療機器およびSafeCell™"
+  },
+  "USDA & AOAC Safety Kits": {
+    "ko": "USDA 및 AOAC 공인 안전성 분석 키트",
+    "ja": "USDAおよびAOAC認証セーフティキット"
+  },
+  "Korea Bio-Health Plant": {
+    "ko": "한국 바이오·헬스 생산 플랜트",
+    "ja": "韓国バイオ・ヘルス製造プラント"
+  },
+  "IVD Conjugation & Coating": {
+    "ko": "IVD 접합 및 코팅 공정",
+    "ja": "IVDコンジュゲーションおよびコーティング"
+  },
+  "Medical Device Assembly": {
+    "ko": "의료기기 어셈블리",
+    "ja": "医療機器アセンブリ（精密組立）"
+  },
+  "Vet Dermatology & Pharma": {
+    "ko": "수의 피부과 및 제약",
+    "ja": "獣医皮膚科領域製剤および動物用医薬品"
+  },
+  "Antigen & Antibody Lab": {
+    "ko": "항원·항체 엔지니어링 랩",
+    "ja": "抗原・抗体研究ラボ"
+  },
+  "Real-Time PCR & ELISA": {
+    "ko": "Real-Time PCR 및 ELISA 랩",
+    "ja": "リアルタイムPCRおよびELISA研究ラボ"
+  },
+  "Analyzer & Biosensor Lab": {
+    "ko": "분석기기 및 바이오센서 랩",
+    "ja": "分析装置＆バイオセンサー研究ラボ"
+  },
+  "Food Safety & Derm QC": {
+    "ko": "식품 안전 및 피부과학 QC",
+    "ja": "食品安全検査および皮膚科領域品質管理（QC）"
+  },
+  "Class 10,000 Cleanroom": {
+    "ko": "Class 10,000 클린룸",
+    "ja": "クラス10,000クリーンルーム"
+  },
+  "Semi-Automated IVD Line": {
+    "ko": "반자동화 IVD 제조 라인",
+    "ja": "半自動化IVD製造ライン"
+  },
+  "ISO 13485 & 17025 Lab": {
+    "ko": "ISO 13485 및 ISO/IEC 17025 공인 시험 랩",
+    "ja": "ISO 13485およびISO/IEC 17025認定ラボ"
+  },
+  "Behind every bottle and blister of SISTAR MedIX stands the industrial precision of SISTAR Bio Health Korea (SISTAR BH Korea). With 25+ years of manufacturing and global export excellence across In-Vitro Diagnostics (IVD), Medical Devices, Food Safety Assays, and Veterinary Pharmaceuticals, we operate a resilient Korea Mother Factory + Vietnam Hi-Tech Park Factory (DFU) supply chain backed by direct operating corporations in Indonesia, Vietnam, and 8 international hubs.": {
+    "ko": "SISTAR MedIX의 모든 보틀과 블리스터 패키징 이면에는 SISTAR Bio Health Korea(SISTAR BH Korea)의 고도화된 산업적 정밀성이 내재되어 있습니다. 체외진단(IVD), 의료기기, 식품안전 분석 키트, 동물의약품 전반에 걸친 25년 이상의 제조 및 글로벌 수출 역량을 바탕으로, 당사는 한국 마더 팩토리와 베트남 하이테크 파크 팩토리(DFU)를 유기적으로 연결한 견고한 공급망을 가동하고 있으며, 인도네시아, 베트남 및 8개 글로벌 허브의 직영 법인을 통해 이를 확고히 뒷받침하고 있습니다.",
+    "ja": "SISTAR MedIXのすべてのボトルおよびブリスター包装の根底には、SISTAR Bio Health Korea（SISTAR BH Korea）が誇る高度な産業的精密技術が存在します。体外診断用医薬品（IVD）、医療機器、食品安全検査アッセイ、動物用医薬品の各領域において25年以上にわたり培った卓越した製造・世界輸出実績を基盤に、韓国マザー工場とベトナム・ハイテクパーク工場（DFU）による強靭なサプライチェーンを構築。インドネシア、ベトナム、ならびに世界8拠点の直営現地法人により確固たるグローバル供給体制を確立しています。"
+  },
+  "Unlike cosmetic-only contract packagers, SISTAR Bio Health Korea was forged in high-precision medical diagnostics—where sensitivity, specificity, cleanroom humidity control, and international ISO/GMP compliance are mandatory. Explore our five core manufacturing divisions:": {
+    "ko": "단순 화장품 위탁 포장(임가공) 업체와 달리, SISTAR Bio Health Korea는 민감도, 특이도, 클린룸 온습도 제어, 그리고 국제 ISO/GMP 규제 준수가 필수적인 고정밀 의료 진단 분야에서 태동하였습니다. 당사의 5대 핵심 제조 디비전을 소개합니다:",
+    "ja": "単なる化粧品受託包装企業とは一線を画し、SISTAR Bio Health Koreaは高精度医療診断領域—すなわち感度、特異度、クリーンルームの厳格な湿度制御、および国際的なISO/GMP準拠が不可欠とされる過酷な環境下で技術を研鑽してまいりました。当社の5つのコア製造部門をご紹介します。"
+  },
+  "10–15 min immunochromatographic cassettes for Canine (CPV, CDV, Heartworm, E.canis), Feline (FPV, FCoV, FIV/FeLV) & Swine ASFV.": {
+    "ko": "개(CPV, CDV, 심장사상충, E.canis), 고양이(FPV, FCoV, FIV/FeLV) 및 양돈 ASFV 신속 진단을 위한 10–15분 면역크로마토그래피 카세트.",
+    "ja": "イヌ（CPV、CDV、フィラリア、E. canis）、ネコ（FPV、FCoV、FIV/FeLV）、および豚熱・アフリカ豚熱（ASFV）向け10〜15分迅速免疫クロマトグラフィーカセット。"
+  },
+  "Quantitative optical immunofluorescence analyzers (OPTIBIO platform) delivering high-precision clinical biomarker readouts.": {
+    "ko": "고정밀 임상 바이오마커 판독을 제공하는 정량 광학 형광면역분석기(OPTIBIO 플랫폼).",
+    "ja": "高精度な臨床バイオマーカー測定値を導出する定量的光学蛍光免疫分析装置（OPTIBIOプラットフォーム）。"
+  },
+  "96-well serological ELISA, nucleic acid extraction, and Real-Time PCR assays for veterinary reference labs and herd biosecurity.": {
+    "ko": "동물 임상병리 기준 검사실(Reference Lab) 및 가축 집단 방역을 위한 96웰 혈청학적 ELISA, 핵산 추출 및 Real-Time PCR 분석 키트.",
+    "ja": "獣医学リファレンスラボおよび集団バイオセキュリティ向け96穴血清ELISA、核酸抽出、ならびにリアルタイムPCRアッセイ。"
+  },
+  "Class A/B/C/D IVD devices, SafeCell zero-leak histopathology biopsy containers, H. pylori urease & clinical lab consumables.": {
+    "ko": "Class A/B/C/D IVD 의료기기, SafeCell 제로-리크 조직병리 생검 용기, H. pylori 유레아제 키트 및 임상 검사실용 소모품.",
+    "ja": "クラスA/B/C/D体外診断用医療機器（IVD）、SafeCell完全漏洩防止（zero-leak）病理組織生検容器、ヘリコバクター・ピロリウレアーゼ試験試薬および臨床検査消耗品。"
+  },
+  "USDA/FGIS certified mycotoxin (Aflatoxin/DON), AOAC PTM (#082502) Histamine, antibiotic residue & ATP hygiene testing.": {
+    "ko": "USDA/FGIS 인증 곰팡이독소(Aflatoxin/DON), AOAC PTM(#082502) 히스타민, 항생제 잔류물질 및 ATP 위생 모니터링 검사 체계.",
+    "ja": "USDA/FGIS認証マイコトキシン（アフラトキシン/DON）、AOAC PTM（#082502）ヒスタミン、抗生物質残留物およびATP衛生検査キット。"
+  },
+  "25-year export hub originating master concentrates, diagnostic reagents & KVGMP batches.": {
+    "ko": "마스터 농축액, 진단 시약 및 KVGMP 배치 생산을 주도하는 25년 전통의 수출 허브.",
+    "ja": "マスター濃縮原液、診断用試薬、およびKVGMP準拠ロットを供給する25年の実績を誇る輸出ハブ拠点。"
+  },
+  "Gold-nanoparticle/fluorescent antibody conjugation & nitrocellulose precision dispensing.": {
+    "ko": "골드 나노입자/형광 항체 접합체(Conjugation) 합성 및 니트로셀룰로오스 멤브레인 정밀 분주 공정.",
+    "ja": "金ナノ粒子／蛍光抗体コンジュゲーションおよびニトロセルロース膜への精密塗布（ディスペンシング）。"
+  },
+  "ISO 13485 automated molding, optical calibration & sterile medical consumable packaging.": {
+    "ko": "ISO 13485 인증 자동화 사출 성형, 광학 캘리브레이션 및 멸균 의료 소모품 패키징.",
+    "ja": "ISO 13485認証の自動成形、光学キャリブレーション、滅菌医療消耗品パッケージング。"
+  },
+  "316L vacuum reactors, CHX stabilization, HEPA liquid/foam filling & blister tableting.": {
+    "ko": "316L 진공 반응기, CHX(클로르헥시딘) 안정화 제형화, HEPA 등급 액상/폼 충진 및 블리스터 정제 타정 공정.",
+    "ja": "316Lステンレス製真空リアクター、CHX（クロルヘキシジン）安定化、HEPA清浄環境下での液体／フォーム充填およびブリスター打錠包装。"
+  },
+  "High-affinity monoclonal pair screening for rapid canine, feline & human POCT strips.": {
+    "ko": "반려견, 반려묘 및 인체 POCT 스트립을 위한 고친화성 단일클론항체 페어(Pair) 스크리닝.",
+    "ja": "イヌ、ネコ、ヒト向け迅速POCTストリップ用高親和性モノクローナル抗体ペアスクリーニング。"
+  },
+  "Primer/probe design for emerging viral genotypes (ASFV, PCV2d, FMDV, CPV/FPV).": {
+    "ko": "변이 바이러스 유전자형(ASFV, PCV2d, FMDV, CPV/FPV) 타깃 프라이머/프로브 설계.",
+    "ja": "新興ウイルス遺伝子型（ASFV、PCV2d、FMDV、CPV/FPV）に対応したプライマー／プローブ設計。"
+  },
+  "Fluorescence reader optics, embedded firmware, and veterinary clinic LIS connectivity.": {
+    "ko": "형광 리더기 광학계 설계, 임베디드 펌웨어 및 동물병원 LIS(검사실정보시스템) 연동 인터페이스.",
+    "ja": "蛍光リーダー光学系、組込みファームウェア、および動物病院向けLIS（臨床検査情報システム）接続インターフェース。"
+  },
+  "USDA/AOAC mycotoxin-histamine validation & SISTAR MedIX HPLC dermatology spin-off.": {
+    "ko": "USDA/AOAC 곰팡이독소-히스타민 분석 밸리데이션 및 SISTAR MedIX HPLC 피부과 포뮬레이션 스핀오프.",
+    "ja": "USDA/AOAC準拠マイコトキシン・ヒスタミン検証、およびSISTAR MedIXのHPLC皮膚科領域スピンオフ展開。"
+  },
+  "Established inside Saigon Hi-Tech Park (SHTP), Ho Chi Minh City through direct Korean technology transfer, our 1,300 m² Vietnam plant combines international TÜV Rheinland ISO 13485 / ISO 9001 / ISO 17025 quality assurance with tariff-advantaged ASEAN & global OEM/ODM scalability—showcased internationally at MEDICA (Düsseldorf, Germany) and Pharmedi.": {
+    "ko": "한국 본사의 직접적인 기술 이전을 통해 호치민시 사이공 하이테크 파크(SHTP) 내에 설립된 1,300m² 규모의 베트남 플랜트는 독일 TÜV Rheinland ISO 13485 / ISO 9001 / ISO 17025 품질 보증 체계와 무관세 혜택의 ASEAN 및 글로벌 OEM/ODM 확장성을 결합하였으며, 독일 뒤셀도르프 MEDICA 및 Pharmedi 등 글로벌 무대에서 그 경쟁력을 입증하고 있습니다.",
+    "ja": "韓国からの直接技術移転によりホーチミン市サイゴン・ハイテクパーク（SHTP）内に設立された1,300m²のベトナム工場は、TÜV RheinlandによるISO 13485 / ISO 9001 / ISO 17025の国際品質保証と、関税優遇措置を享受するASEANおよび世界向けOEM/ODM拡張性を高次元で融合しており、ドイツ・デュッセルドルフのMEDICAやPharmediなど世界的展示会でも高い評価を獲得しています。"
+  },
+  "Strictly segregated humidity-controlled zones preventing cross-contamination.": {
+    "ko": "교차 오염을 원천 차단하는 엄격히 분리된 항온항습 제어 구역(Cleanroom).",
+    "ja": "交差汚染を防止する厳格に区分された調湿・低湿度管理ゾーン。"
+  },
+  "Rapid strip cutting, cassette housing assembly, desiccant pouching & lot coding.": {
+    "ko": "신속 진단 스트립 커팅, 카세트 하우징 조립, 방습제 투입 파우치 밀봉 및 로트 번호 인쇄 공정.",
+    "ja": "迅速診断ストリップ切断、カセットハウジング組立、乾燥剤同封パウチング、およびロットナンバリング（コーディング）。"
+  },
+  "25+ core specialists conducting batch sensitivity, specificity & stability release.": {
+    "ko": "배치별 민감도, 특이도 및 안정성 출하 승인을 전담하는 25인 이상의 핵심 전문 인력.",
+    "ja": "各製造ロットの感度・特異度・安定性評価および出荷判定（リリース）を執行する25名以上の専属スペシャリスト陣。"
+  },
+  "Beyond manufacturing, the *SC - SISTAR COMPANY & SISTAR Bio Health group operates established onshore corporations with licensed pharmaceutical/medical device import rails, nationwide cold-chain fleets, and veterinary hospital sales teams:": {
+    "ko": "제조 역량을 넘어, *SC - SISTAR COMPANY 및 SISTAR Bio Health 그룹은 제약 및 의료기기 인허가 수입 레일, 전국 단위 콜드체인 물류망, 동물병원 직판 영업 조직을 완비한 현지 직영 법인을 운영하고 있습니다:",
+    "ja": "単なる受託製造の枠組みを超え、*SC - SISTAR COMPANYおよびSISTAR Bio Healthグループは、医薬品・医療機器輸入ライセンス枠組み、全土を網羅するコールドチェーン輸送網、ならびに動物病院専任営業部隊を完備した現地法人網を自社運用しています："
+  },
+  "270M+ market flagship uniting 9 specialized divisions (Sistar Biopharm, Sispharm.id, Petcentric Pro, S-Quick Cold-Chain, Iruka, Sistar Pet World) and 6 digital marketplaces (sisPet.id, sisMarket.id) on one shared logistics backbone.": {
+    "ko": "단일 공유 물류 백본을 기반으로 9대 전문 사업부문(Sistar Biopharm, Sispharm.id, Petcentric Pro, S-Quick Cold-Chain, Iruka, Sistar Pet World)과 6대 디지털 마켓플레이스(sisPet.id, sisMarket.id)를 통합한 2억 7천만 시장 규모의 플래그십 플랫폼.",
+    "ja": "2億7,000万人規模の市場を牽引するフラッグシップとして、9つの専門事業部門（Sistar Biopharm、Sispharm.id、Petcentric Pro、S-Quick Cold-Chain、Iruka、Sistar Pet World）および6つのデジタルマーケットプレイス（sisPet.id、sisMarket.id）を単一の統合物流バックボーン上に集約。"
+  },
+  "Over 15 years of trusted distribution across 63 Vietnamese provinces from dual offices in Ho Chi Minh City (Orchard ParkView) and Hanoi (Ladeco Building)—bridging human medical devices, veterinary biologics, and food safety.": {
+    "ko": "호치민(Orchard ParkView) 및 하노이(Ladeco Building) 듀얼 오피스를 거점으로 베트남 63개 성 전역에 걸쳐 15년 이상 검증된 유통망—인체용 의료기기, 동물용 바이오의약품 및 식품 안전을 통합 연계.",
+    "ja": "ホーチミン（Orchard ParkView）およびハノイ（Ladeco Building）の2大拠点を軸に、ベトナム全63省で15年以上にわたり高信頼の流通網を構築――ヒト用医療機器、動物用生物学的製剤、食品安全領域を包括。"
+  },
+  "Synchronized cross-border manufacturing, regulatory tunneling, and AI-driven B2B trade clearing across eight strategic international bases under *SC - SISTAR COMPANY:": {
+    "ko": "*SC - SISTAR COMPANY 산하 8대 글로벌 전략 거점에 걸쳐 정밀 동기화된 크로스보더 제조, 규제 터널링 및 AI 기반 B2B 무역 결제·정산(Trade Clearing):",
+    "ja": "*SC - SISTAR COMPANY傘下の世界8大戦略拠点を横断する、高精度に同期化されたクロスボーダー製造、規制トンネリング（許認可迅速化）、およびAI駆動型B2B貿易決済クリアリング："
+  },
+  "Partner with SISTAR Bio Health Korea and SISTAR MedIX to source Korean KVGMP dermatology shampoos, herbal barrier care, Ayurvedic phytogenics, VetRx pharmaceuticals, AND ISO 13485 Canine/Feline Rapid POCT Diagnostic Kits from a single institutional manufacturing group.": {
+    "ko": "SISTAR Bio Health Korea 및 SISTAR MedIX와의 파트너십을 통해 단일 기관 제조 그룹으로부터 한국 KVGMP 인증 피부과 샴푸, 한방 피부장벽 케어, 아유르베다 피토제닉 제제, VetRx 의약품 및 ISO 13485 인증 반려견/반려묘 신속 POCT 진단 키트를 조달하십시오.",
+    "ja": "SISTAR Bio Health KoreaおよびSISTAR MedIXとの戦略的アライアンスを通じ、韓国KVGMP認定皮膚科用シャンプー、ハーブ系バリアケア、アーユルヴェーダ・フィトジェニクス、動物用処方薬（VetRx）、ならびにISO 13485準拠のイヌ／ネコ用迅速POCT診断キットを単一の統合製造グループから直接調達。"
+  },
+  "5 Distribution Hubs: 24-hr order processing & 98% in-stock availability.": {
+    "ko": "5대 유통 허브: 24시간 주문 처리 및 98% 즉시 출고 재고 가용률(In-stock Availability).",
+    "ja": "5大物流ハブ：24時間受注処理体制および98%の即納在庫可用性を確立。"
+  },
+  "S-Quick Cold-Chain: GPS-tracked temperature-controlled biopharma & vet delivery.": {
+    "ko": "S-Quick Cold-Chain: GPS 기반 실시간 관제 및 정밀 항온 바이오의약품·동물용 제제 배송 체계.",
+    "ja": "S-Quick Cold-Chain：GPS追跡および厳格な温度管理を施したバイオ医薬品・動物用医薬品コールドチェーン輸送。"
+  },
+  "Local GMP & Regulatory: BPOM / Kementan / Halal localization & micro-sachet ODM.": {
+    "ko": "현지 GMP 및 인허가 규제 대응: BPOM / Kementan / 할랄(Halal) 현지화 및 마이크로 사셰(micro-sachet) ODM.",
+    "ja": "現地GMPおよび薬事対応：BPOM／農業省（Kementan）／ハラール認証ローカライズおよびマイクロ分包ODM製造。"
+  },
+  "4 Core Portfolios: Medical Devices (ETC/OTC & OPTIBIO FIA), Veterinary Medicines/Vaccines, ELISA/PCR Diagnostics & Food Safety.": {
+    "ko": "4대 핵심 포트폴리오: 의료기기(ETC/OTC 및 OPTIBIO FIA), 동물용 의약품/백신, ELISA/PCR 진단 및 식품 안전 솔루션.",
+    "ja": "4大コアポートフォリオ：医療機器（ETC/OTC医薬品・OPTIBIO FIA）、動物用医薬品／ワクチン、ELISA／PCR体外診断、および食品安全。"
+  },
+  "Certified Assays: USDA/FGIS mycotoxin & AOAC PTM (#082502) seafood export kits.": {
+    "ko": "공인 검증 어세이: USDA/FGIS 인증 곰팡이독소(mycotoxin) 및 AOAC PTM (#082502) 수산물 수출 검증 키트.",
+    "ja": "認証取得済みアッセイ：USDA/FGIS認定マイコトキシン検査キットおよびAOAC PTM（#082502）認定水産物輸出検査キット。"
+  },
+  "Clinical Academic Presence: Active partner at Pharmedi & VILA scientific congresses.": {
+    "ko": "임상 학술 입지: Pharmedi 및 VILA 학술대회 공식 제휴 파트너십 구축.",
+    "ja": "臨床・学術的プレゼンス：PharmediおよびVILA学術コングレスにおけるアクティブパートナー。"
+  },
+  "Canine Rapid POCT (9 Panels)": {
+    "ko": "반려견 신속 현장진단 POCT (9개 패널)",
+    "ja": "イヌ用迅速POCT診断キット（9パネル）"
+  },
+  "In-clinic canine infectious & vector-borne screening (10–15 min)": {
+    "ko": "원내(In-clinic) 반려견 감염성 및 매개체 감염 질환 스크리닝 (10–15분)",
+    "ja": "院内イヌ感染症および媒介生物媒介性疾患（ベクター感染症）スクリーニング（所要時間：10〜15分）"
+  },
+  "Feline Rapid POCT (8 Panels)": {
+    "ko": "반려묘 신속 현장진단 POCT (8개 패널)",
+    "ja": "ネコ用迅速POCT診断キット（8パネル）"
+  },
+  "Feline viral enteritis, FIP coronavirus, retrovirus & upper respiratory POCT": {
+    "ko": "반려묘 바이러스성 장염, 전염성 복막염(FIP) 코로나바이러스, 레트로바이러스 및 상부 호흡기 질환 POCT",
+    "ja": "ネコウイルス性腸炎、FIPコロナウイルス、レトロウイルスおよび上気道感染症POCT"
+  },
+  "Canine & Feline Shared (2 Panels)": {
+    "ko": "반려견·반려묘 공용 (2개 패널)",
+    "ja": "イヌ・ネコ共用迅速POCT診断キット（2パネル）"
+  },
+  "Leptospira Ab Rapid Test • Canine/Feline TgAb (Thyroglobulin Autoantibody)": {
+    "ko": "렙토스피라 항체 신속 검사(Leptospira Ab Rapid Test) • 개/고양이 갑상선글로불린 자가항체(TgAb)",
+    "ja": "レプトスピラ抗体迅速テスト • イヌ／ネコ用サイログロブリン自己抗体（TgAb）"
+  },
+  "Zoonotic leptospirosis & autoimmune thyroiditis clinic screening": {
+    "ko": "인수공통감염병 렙토스피라증 및 자가면역성 갑상선염 임상 스크리닝",
+    "ja": "人獣共通感染症レプトスピラ症および自己免疫性甲状腺炎の院内スクリーニング"
+  },
+  "Livestock Biosecurity POCT": {
+    "ko": "가축 방역 및 바이오시큐리티 POCT",
+    "ja": "畜産バイオセキュリティ・迅速POCT診断ソリューション"
+  },
+  "ASFV Ag (15-Min African Swine Fever Whole-Blood Test) • PEDV Ag • ROTA A-Porcine": {
+    "ko": "ASFV Ag (아프리카돼지열병 전혈 15분 신속진단키트) • PEDV Ag • 돼지 로타바이러스 A형 (ROTA A-Porcine)",
+    "ja": "ASFV Ag（15分判定 アフリカ豚熱全血迅速検査） • PEDV Ag • 豚ロタウイルスA群抗原"
+  },
+  "Rapid farm-side herd outbreak containment & quarantine": {
+    "ko": "농가 현장 기반 군집 발병 신속 차단 및 방역 격리",
+    "ja": "農場現場における群単位の感染拡大迅速封じ込め・検疫管理"
+  },
+  "Human IVD & Medical Devices": {
+    "ko": "인체용 체외진단(IVD) 및 의료기기",
+    "ja": "ヒト用体外診断用医薬品（IVD）および医療機器"
+  },
+  "SafeCell™ Pathology Biopsy Specimen Containers • Helicobacter Urease Test • Reproductive Hormones • Multi-Drug DOA 5-in-1 / 4-in-1": {
+    "ko": "SafeCell™ 병리 생검 검체 용기 • 헬리코박터 유레아제 검사 키트 • 생식 호르몬 검사 키트 • 다종 약물 오남용(DOA) 5종/4종 복합 키트",
+    "ja": "SafeCell™ 病理生検検体容器 • ヘリコバクター・ウレアーゼ検査 • 生殖ホルモン検査 • 多剤乱用薬物（DOA）5-in-1 / 4-in-1"
+  },
+  "Class A/B/C/D hospital pathology, gastroenterology & point-of-care devices": {
+    "ko": "Class A/B/C/D 등급 병원 병리과, 소화기내과 및 현장진단(POCT) 의료기기",
+    "ja": "クラスA/B/C/D 病院病理診断・消化器科・ポイントオブケア（POCT）デバイス"
+  },
+  "Diagnostic / Device Category": {
+    "ko": "진단 / 의료기기 분류군",
+    "ja": "診断薬・医療機器カテゴリー"
+  },
+  "Manufactured Rapid Kits & Medical Consumables (EASY TEST / SafeCell)": {
+    "ko": "제조 신속진단키트 및 의료 소모품 (EASY TEST / SafeCell)",
+    "ja": "自社製造迅速検査キットおよび医療用消耗品（EASY TEST / SafeCell）"
+  },
+  "Clinical Target & Turnaround": {
+    "ko": "임상 타깃 및 검사 소요 시간(Turnaround)",
+    "ja": "臨床ターゲットおよびターンアラウンドタイム（TAT）"
+  },
+  "SISTAR BH KOREA = SISTAR BIO HEALTH KOREA • 25+ YEARS IVD & MEDICAL DEVICE MANUFACTURING": {
+    "ko": "SISTAR BH KOREA = SISTAR BIO HEALTH KOREA • 25년 이상의 체외진단(IVD) 및 의료기기 제조 전문 역량",
+    "ja": "SISTAR BH KOREA = SISTAR BIO HEALTH KOREA • 25年超のIVD・医療機器製造実績"
+  },
+  "01. Korea Factory & R&D": {
+    "ko": "01. 한국 제조 공장 및 R&D 센터",
+    "ja": "01. 韓国工場およびR&D拠点"
+  },
+  "02. Vietnam Factory (DFU)": {
+    "ko": "02. 베트남 생산 공장 (DFU)",
+    "ja": "02. ベトナム工場（DFU）"
+  },
+  "03. Indonesia, Vietnam & Int'l Branches ->": {
+    "ko": "03. 인도네시아, 베트남 및 글로벌 지사 망 ->",
+    "ja": "03. インドネシア・ベトナムおよび海外支社 ->"
+  },
+  "KOREA PLANT + VIETNAM SHTP CLEANROOM": {
+    "ko": "한국 생산 플랜트 + 베트남 SHTP 클린룸",
+    "ja": "韓国プラント ＋ ベトナムSHTPクリーンルーム"
+  },
+  "Diagnostics (IVD), Medical Device & Bio-Health Export": {
+    "ko": "체외진단(IVD), 의료기기 및 바이오헬스 글로벌 수출",
+    "ja": "体外診断用医薬品（IVD）・医療機器・バイオヘルス輸出"
+  },
+  "PLANTS": {
+    "ko": "생산 플랜트",
+    "ja": "製造プラント"
+  },
+  "Korea Mother Factory + Vietnam SHTP Cleanroom (1,300 m²)": {
+    "ko": "한국 마더 팩토리 + 베트남 SHTP 클린룸 (1,300 m²)",
+    "ja": "韓国マザーファクトリー ＋ ベトナムSHTPクリーンルーム（1,300 m²）"
+  },
+  "TRIPLE": {
+    "ko": "트리플 공인 인증 (TRIPLE)",
+    "ja": "トリプル認証"
+  },
+  "TÜV Rheinland ISO 13485 • ISO 9001 • ISO/IEC 17025 + KVGMP": {
+    "ko": "TÜV 라인란드 ISO 13485 • ISO 9001 • ISO/IEC 17025 + KVGMP",
+    "ja": "テュフ ラインランド（TÜV Rheinland）ISO 13485 • ISO 9001 • ISO/IEC 17025 ＋ KVGMP"
+  },
+  "Certified Mycotoxin, Histamine (#082502) & Vet POCT Assays": {
+    "ko": "공인 마이코톡신, 히스타민 (#082502) 및 수의학 현장진단(POCT) 분석 키트",
+    "ja": "認証取得済 マイコトキシン、ヒスタミン（#082502）および獣医用POCTアッセイ"
+  },
+  "BASES": {
+    "ko": "글로벌 운영 거점 (BASES)",
+    "ja": "グローバル拠点"
+  },
+  "KR, ID (13+ Yr PT), VN (15+ Yr), SG, CN, JP, US & IN Nodes": {
+    "ko": "KR, ID (13년 이상 현지법인), VN (15년 이상), SG, CN, JP, US 및 IN 거점 노드",
+    "ja": "KR、ID（PT 13年超）、VN（15年超）、SG、CN、JP、US、IN 拠点ノード"
+  },
+  "SBHK-01 // 25-YEAR DIAGNOSTIC & MEDICAL DEVICE MANUFACTURING PORTFOLIO": {
+    "ko": "SBHK-01 // 25개년 체외진단 및 의료기기 제조 포트폴리오",
+    "ja": "SBHK-01 // 25年の実績を誇る体外診断・医療機器製造ポートフォリオ"
+  },
+  "DIV 01 • VET RAPID POCT": {
+    "ko": "DIV 01 • 수의학 신속 현장진단 (VET RAPID POCT)",
+    "ja": "DIV 01 • 獣医用迅速POCT"
+  },
+  "ISO 13485 OEM / ODM": {
+    "ko": "ISO 13485 기반 OEM / ODM"
+  },
+  "DIV 02 • FIA ANALYZERS": {
+    "ko": "DIV 02 • 형광면역분석기 (FIA ANALYZERS)",
+    "ja": "DIV 02 • FIA（蛍光免疫測定）アナライザー"
+  },
+  "Medical Instrument Line": {
+    "ko": "의료 기기 및 장비 라인",
+    "ja": "医療機器・装置ライン"
+  },
+  "DIV 03 • ELISA & PCR": {
+    "ko": "DIV 03 • ELISA 및 PCR 진단",
+    "ja": "DIV 03 • ELISA ＆ PCR"
+  },
+  "Molecular Diagnostics": {
+    "ko": "분자진단 (Molecular Diagnostics)",
+    "ja": "分子診断ソリューション"
+  },
+  "DIV 04 • MEDICAL DEVICES": {
+    "ko": "DIV 04 • 전문 의료기기 (MEDICAL DEVICES)",
+    "ja": "DIV 04 • 医療機器"
+  },
+  "Hospital Consumables": {
+    "ko": "원내 전문 의료 소모품",
+    "ja": "病院向け消耗品・ディスポーザブル医療資材"
+  },
+  "DIV 05 • FOOD & FEED SAFETY": {
+    "ko": "DIV 05 • 식품 및 사료 안전 검증",
+    "ja": "DIV 05 • 食品・飼料安全性検査"
+  },
+  "Petfood & Export QA": {
+    "ko": "펫푸드 품질 보증(QA) 및 수출 검역",
+    "ja": "ペットフード＆輸出品質保証（QA）"
+  },
+  "SBHK-02 // KOREA MOTHER FACTORY & CENTRAL R&D CENTER": {
+    "ko": "SBHK-02 // 한국 마더 팩토리 및 중앙 R&D 센터",
+    "ja": "SBHK-02 // 韓国マザーファクトリー＆中央R&Dセンター"
+  },
+  "REPUBLIC OF KOREA // IP, R&D & KVGMP EXPORT HUB": {
+    "ko": "대한민국 // IP, R&D 및 KVGMP 글로벌 수출 허브",
+    "ja": "大韓民国 // 知的財産（IP）、R&DおよびKVGMP輸出ハブ"
+  },
+  "A. KOREA MANUFACTURING INFRASTRUCTURE (IVD, MEDICAL DEVICE & KVGMP DERMATOLOGY)": {
+    "ko": "A. 대한민국 제조 인프라 (IVD 체외진단의료기기, 의료기기 및 KVGMP 피부질환치료제)",
+    "ja": "A. 韓国製造インフラストラクチャ（IVD、医療機器およびKVGMP皮膚科学）"
+  },
+  "KR-PLANT 01 • MOTHER CAMPUS": {
+    "ko": "KR-PLANT 01 • 마더 캠퍼스",
+    "ja": "KR-PLANT 01 • マザーキャンパス"
+  },
+  "KR-PLANT 02 • LOW-RH CLEANROOM": {
+    "ko": "KR-PLANT 02 • 저습도(Low-RH) 특화 클린룸",
+    "ja": "KR-PLANT 02 • 低湿度（Low-RH）クリーンルーム"
+  },
+  "KR-PLANT 03 • DEVICE AUTOMATION": {
+    "ko": "KR-PLANT 03 • 디바이스 자동화 공정 (DEVICE AUTOMATION)",
+    "ja": "KR-PLANT 03 • デバイス自動化生産"
+  },
+  "KR-PLANT 04 • KVGMP / CGMP": {
+    "ko": "KR-PLANT 04 • KVGMP / cGMP 인증 시설",
+    "ja": "KR-PLANT 04 • KVGMP / CGMP適合施設"
+  },
+  "B. CENTRAL R&D CENTER (IMMUNOASSAY, MOLECULAR PCR, MEDICAL OPTICS & DERMATOLOGY)": {
+    "ko": "B. 중앙 R&D 센터 (면역분석, 분자 PCR, 의료 광학 및 피부의학 연구원)",
+    "ja": "B. 中央R&Dセンター（免疫測定、分子PCR、医療光学、皮膚科学）"
+  },
+  "CORE IP & TECH TRANSFER": {
+    "ko": "핵심 IP(지식재산권) 및 기술이전(TECH TRANSFER)",
+    "ja": "コア知財（IP）および技術移転"
+  },
+  "R&D LAB 01 • IMMUNODIAGNOSTICS": {
+    "ko": "R&D LAB 01 • 면역진단 연구소 (IMMUNODIAGNOSTICS)",
+    "ja": "R&D LAB 01 • 免疫診断"
+  },
+  "R&D LAB 02 • MOLECULAR BIO": {
+    "ko": "R&D LAB 02 • 분자생물학 연구소 (MOLECULAR BIO)",
+    "ja": "R&D LAB 02 • 分子生物学"
+  },
+  "R&D LAB 03 • DEVICE OPTICS": {
+    "ko": "R&D LAB 03 • 디바이스 광학 연구소 (DEVICE OPTICS)",
+    "ja": "R&D LAB 03 • デバイス光学"
+  },
+  "R&D LAB 04 • ONE HEALTH ASSAY": {
+    "ko": "R&D LAB 04 • 원헬스 분석 연구소 (ONE HEALTH ASSAY)",
+    "ja": "R&D LAB 04 • ワンヘルス・アッセイ"
+  },
+  "SBHK-03 // VIETNAM MANUFACTURING PLANT — DFU (SAIGON HI-TECH PARK)": {
+    "ko": "SBHK-03 // 베트남 제조 플랜트 — DFU (사이공 하이테크 파크)",
+    "ja": "SBHK-03 // ベトナム製造拠点 — DFU（サイゴン・ハイテクパーク）"
+  },
+  "Visit Official DFU Factory Site (dfu.com.vn) ->": {
+    "ko": "공식 DFU 제조 공장 사이트 방문 (dfu.com.vn) ->",
+    "ja": "DFU公式工場サイトへアクセス (dfu.com.vn) ->"
+  },
+  "SHTP PLANT • 1,300 m²": {
+    "ko": "SHTP 플랜트 • 1,300 m²",
+    "ja": "SHTPプラント • 1,300 m²"
+  },
+  "HIGH-YIELD OEM / ODM": {
+    "ko": "고수율 파운드리 OEM / ODM (HIGH-YIELD OEM / ODM)",
+    "ja": "高歩留まり OEM / ODM受託製造"
+  },
+  "TÜV RHEINLAND CERTIFIED": {
+    "ko": "TÜV 라인란드(TÜV RHEINLAND) 공인 인증",
+    "ja": "TÜV RHEINLAND 認証取得"
+  },
+  "VIETNAM FACTORY OFFICIAL PROFILE": {
+    "ko": "베트남 제조 팩토리 공식 프로파일",
+    "ja": "ベトナム工場 公式プロファイル"
+  },
+  "Location: 5F, Factory No. 02, Lot I-3b-1, N6 St., Saigon Hi-Tech Park (SHTP), Tang Nhon Phu Ward, Ho Chi Minh City, Vietnam": {
+    "ko": "소재지: 5F, Factory No. 02, Lot I-3b-1, N6 St., Saigon Hi-Tech Park (SHTP), Tang Nhon Phu Ward, Ho Chi Minh City, Vietnam",
+    "ja": "所在地：ベトナム ホーチミン市 タンニョンフー街区 サイゴン・ハイテクパーク（SHTP）N6通り ロットI-3b-1 第02工場 5階"
+  },
+  "Cleanroom & Area: ~1,300 m² • Class 10,000 Cleanroom": {
+    "ko": "클린룸 규격 및 전용 면적: 약 1,300 m² • Class 10,000 클린룸",
+    "ja": "クリーンルームおよび延床面積：約1,300 m² • クラス10,000対応クリーンルーム"
+  },
+  "Certifications: TÜV Rheinland ISO 13485:2016 • ISO 9001:2015 • ISO/IEC 17025:2017": {
+    "ko": "취득 인증 규격: TÜV Rheinland ISO 13485:2016 • ISO 9001:2015 • ISO/IEC 17025:2017",
+    "ja": "認証実績：TÜV Rheinland ISO 13485:2016 • ISO 9001:2015 • ISO/IEC 17025:2017"
+  },
+  "Global Exhibitions: MEDICA (Germany) & Pharmedi": {
+    "ko": "글로벌 엑스포 출품 이력: MEDICA (독일) 및 Pharmedi",
+    "ja": "グローバル展示会出展実績：MEDICA（ドイツ）およびPharmedi"
+  },
+  "ACTIVE IVD & MEDICAL DEVICE PRODUCTION PORTFOLIO (AVAILABLE FOR CO-BRANDED VET CLINIC OEM / ODM)": {
+    "ko": "운용 중인 체외진단(IVD) 및 의료기기 제조 포트폴리오 (동물병원 코브랜디드 OEM / ODM 확장 공급 가능)",
+    "ja": "稼働中IVD（体外診断用医薬品）および医療機器製造ポートフォリオ（動物病院向け共同ブランドOEM / ODM対応可能）"
+  },
+  "19 COMPANION ANIMAL RAPID TESTS + MEDICAL DEVICES": {
+    "ko": "19종 반려동물 신속진단 키트 + 전문 의료기기 라인업",
+    "ja": "伴侶動物向け迅速診断キット（POCT）19品目 ＋ 医療機器"
+  },
+  "SBHK-04 // DIRECT INTERNATIONAL SUBSIDIARIES & 8-BASE GLOBAL NETWORK": {
+    "ko": "SBHK-04 // 해외 직속 자회사 및 8대 거점 글로벌 네트워크",
+    "ja": "SBHK-04 // 直轄海外現地法人群 ＆ 世界8拠点グローバルネットワーク"
+  },
+  "INDONESIA HQ • 13+ YRS OPERATING": {
+    "ko": "인도네시아 총괄 본사 • 13년 이상 연속 운영",
+    "ja": "インドネシア統括本社 • 13年超の事業稼働実績"
+  },
+  "ASEAN PRIMARY ANCHOR // [SC.ID]": {
+    "ko": "아세안 핵심 앵커 거점 // [SC.ID]",
+    "ja": "ASEAN最重要アンカー拠点 // [SC.ID]"
+  },
+  "Open Full PT. SISTAR Indonesia Dossier ->": {
+    "ko": "PT. SISTAR Indonesia 상세 도시에(Dossier) 열람 ->",
+    "ja": "PT. SISTAR Indonesia 詳細企業情報（ドシエ）を閲覧 ->"
+  },
+  "External *SC Corporate Portal ->": {
+    "ko": "외부 *SC 기업 포털 ->",
+    "ja": "*SC 外部コーポレートポータルへアクセス ->"
+  },
+  "VIETNAM HQ & HANOI • 15+ YRS": {
+    "ko": "베트남 총괄 본사 및 하노이 거점 • 15년 이상 연속 운영",
+    "ja": "ベトナム統括本社 ＆ ハノイ拠点 • 15年超の展開実績"
+  },
+  "INDOCHINA MEDICAL & VET DISTRIBUTION // [SC.VN]": {
+    "ko": "인도차이나 메디컬 및 동물 의료(Vet) 유통망 // [SC.VN]",
+    "ja": "インドシナ地域 医療・動物医療ディストリビューション // [SC.VN]"
+  },
+  "Open Official SISTAR Vietnam (sistar.com.vn) ->": {
+    "ko": "공식 SISTAR Vietnam (sistar.com.vn) 바로가기 ->",
+    "ja": "SISTAR Vietnam 公式サイト（sistar.com.vn）を開く ->"
+  },
+  "8 GLOBAL BASES • CROSS-BORDER AI": {
+    "ko": "8대 글로벌 거점 • 크로스보더 AI",
+    "ja": "世界8大拠点 • クロスボーダーAI"
+  },
+  "GLOBAL 8-NODE COMMAND NETWORK // [*SC INT'L]": {
+    "ko": "글로벌 8대 노드 통합 지휘 네트워크 // [*SC INT'L]",
+    "ja": "グローバル8ノード指揮統制ネットワーク // [*SC INT'L]"
+  },
+  "01 SC Korea (HQ/IP)": {
+    "ko": "01 SC Korea (글로벌 본사/지식재산권)",
+    "ja": "01 SC Korea (統括本社/知財・IP)"
+  },
+  "02 SC Indonesia (+PT)": {
+    "ko": "02 SC Indonesia (+현지법인 PT)",
+    "ja": "02 SC Indonesia (+現地法人PT)"
+  },
+  "04 SC Singapore (Fin)": {
+    "ko": "04 SC Singapore (글로벌 금융)",
+    "ja": "04 SC Singapore (金融・財務統括)"
+  },
+  "05 SC China (Device)": {
+    "ko": "05 SC China (의료기기·디바이스)",
+    "ja": "05 SC China (デバイス・機器)"
+  },
+  "06 SC Japan (Derma)": {
+    "ko": "06 SC Japan (더마 코스메슈티컬)",
+    "ja": "06 SC Japan (ダーマ・皮膚科学)"
+  },
+  "08 SC India (Ayurveda)": {
+    "ko": "08 SC India (아유르베다 바이오)",
+    "ja": "08 SC India (アーユルヴェーダ)"
+  },
+  "Open SISTAR Int'l 8-Base Command ->": {
+    "ko": "SISTAR Int'l 8대 거점 통합 커맨드 센터 열람 ->",
+    "ja": "SISTAR Int'l 8拠点統括コマンドを表示 ->"
+  },
+  "ONE-STOP VETERINARY HOSPITAL ODM // DIAGNOSTICS (Dx) + DERMATOLOGY & PHARMA (Rx)": {
+    "ko": "원스톱 동물병원 맞춤형 ODM // 진단(Dx) + 피부질환 치료 및 전문의약품(Rx)",
+    "ja": "動物病院向けワンストップODM // 診断（Dx）＋ 皮膚科学・医薬（Rx）"
+  },
+  "Inquire Manufacturer OEM / ODM ->": {
+    "ko": "제조사 OEM / ODM 제휴 문의 ->",
+    "ja": "OEM / ODM 製造受託・提携に関するお問い合わせ →"
+  },
+  "Download 14-Page Group Brochure (PDF)": {
+    "ko": "그룹 브로슈어 전문 다운로드 (14페이지, PDF)",
+    "ja": "グループ事業概要書（14ページ・PDF）をダウンロード"
+  },
+  "/ / MANUFACTURER: SISTAR BH KOREA": {
+    "ko": "/ / 제조원: SISTAR BH KOREA",
+    "ja": "// 製造元：SISTAR BH KOREA"
+  },
+  "Entity:": {
+    "ko": "법인:",
+    "ja": "管轄法人："
+  },
+  "Open sistar.com.vn in Full Tab ↗": {
+    "ko": "sistar.com.vn 새 탭에서 전체 보기 ↗",
+    "ja": "sistar.com.vn を新規タブで開く ↗"
+  },
+  "SISTAR Vietnam Co., Ltd. • Official Operating Entity": {
+    "ko": "SISTAR Vietnam Co., Ltd. • 공식 운영 법인",
+    "ja": "SISTAR Vietnam Co., Ltd. • 公式事業統括法人"
+  },
+  "Live View: https://sistar.com.vn/": {
+    "ko": "실시간 사이트 확인: https://sistar.com.vn/",
+    "ja": "ライブビュー：https://sistar.com.vn/"
+  },
+  "Regional Operating Subsidiaries & Bio-Health Hubs": {
+    "ko": "권역별 운영 자회사 및 바이오·헬스 허브",
+    "ja": "地域統括事業子会社およびバイオヘルス中核拠点（ハブ）"
+  },
+  "DEDICATED OPERATING ENTITIES": {
+    "ko": "핵심 전담 운영 법인",
+    "ja": "事業統括法人一覧"
+  },
+  "09 • INDONESIA ENTITY": {
+    "ko": "09 • 인도네시아 법인",
+    "ja": "09 • インドネシア事業法人"
+  },
+  "ASEAN market gateway, regulatory licensing (BPOM), and regional distribution operations.": {
+    "ko": "아세안(ASEAN) 시장 게이트웨이, 규제 인허가(BPOM) 및 역내 유통 거점 총괄 운영.",
+    "ja": "ASEAN市場への戦略的ゲートウェイ、薬事・規制許認可（BPOM）管理、および地域流通オペレーション統括。"
+  },
+  "10 • KOREA BIO-HEALTH ENTITY": {
+    "ko": "10 • 한국 바이오·헬스 법인",
+    "ja": "10 • 韓国バイオヘルス事業法人"
+  },
+  "Korean R&D, clinical bio-health formulations, and GMP OEM/ODM manufacturing headquarters.": {
+    "ko": "한국 R&D 거점, 임상 바이오·헬스 포뮬레이션 및 GMP 기반 OEM/ODM 생산 본부.",
+    "ja": "韓国における先端R&D、臨床バイオヘルス製剤処方開発、およびGMP認証OEM/ODM製造統括本部。"
+  },
+  "11 • VIETNAM ENTITY": {
+    "ko": "11 • 베트남 법인",
+    "ja": "11 • ベトナム事業法人"
+  },
+  "Official Vietnam corporate portal (sistar.com.vn) and Indochina commercial network.": {
+    "ko": "베트남 공식 기업 포털(sistar.com.vn) 및 인도차이나 상업 네트워크.",
+    "ja": "ベトナム公式コーポレートポータル（sistar.com.vn）およびインドシナ広域商用ネットワーク。"
+  },
+  "Rp 1,320 (~$0.08)": {
+    "ja": "1,320ルピア（約0.08ドル）"
+  },
+  "FPV Ag • FCoV Ag • FCoV Ab • FHV Ag • FIV Ab / FeLV Ag Combo • FeLV Ag • FCV Ag • FIV Ab": {
+    "ja": "FPV Ag • FCoV Ag • FCoV Ab • FHV Ag • FIV Ab / FeLV Agコンボ • FeLV Ag • FCV Ag • FIV Ab"
+  },
+  "USDA/AOAC": {
+    "ja": "USDA / AOAC"
+  },
+  "MADE IN KOREA": {
+    "ja": "MADE IN KOREA（韓国製造）"
+  },
+  "07 SC USA (FDA/B2B)": {
+    "ja": "07 SC USA (FDA/B2B展開)"
   }
 };
