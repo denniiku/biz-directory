@@ -110183,5 +110183,17 @@ window.SC_TRANSLATIONS = {
   },
   "07 SC USA (FDA/B2B)": {
     "ja": "07 SC USA (FDA/B2B展開)"
+  },
+  "links- Download": {
+    "ko": "관련 링크 — 다운로드",
+    "ja": "関連リンク - ダウンロード"
+  },
+  "biz-directory - links- download": {
+    "ko": "비즈니스 디렉터리 — 다운로드 링크",
+    "ja": "ビジネスディレクトリ - 関連リンク - ダウンロード"
+  },
+  "▸ sistar medix": {
+    "ko": "▸ SISTAR MedIX",
+    "ja": "▸ SISTAR MedIX"
   }
 };
