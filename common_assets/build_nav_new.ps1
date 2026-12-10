@@ -13,11 +13,12 @@ $orderedDomains = @(
     @{ repo = "challengers";       label = "\uD83D\uDD39 challengers" },
     @{ repo = "partnership";       label = "\uD83D\uDD39 partnership" },
     @{ repo = "ir-pitchdeck";      label = "\uD83D\uDD39 ir-pitchdeck" },
-    @{ repo = "biz-directory";     label = "\u25AB\uFE0Fbiz-directory" },
-    @{ repo = "media";             label = "\uD83D\uDD3A media" }
+    @{ repo = "media";             label = "\uD83D\uDD3A media" },
+    @{ repo = "family-sites";      label = "\uD83D\uDD3A family sites" },
+    @{ repo = "biz-directory";     label = "\u25AB\uFE0Fbiz-directory" }
 )
 
-$ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "varients", "reverse_engineering", "legacy_staging", "node_modules")
+$ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "varients", "reverse_engineering", "legacy_staging", "node_modules", "family-sites", "sc-korea", "sistar-bh-korea", "pt-sistar-indonesia")
 
 function Format-MenuTitle($folderName, $prefixIcon) {
     $clean = $folderName -replace '^\d+[_-]', ''
@@ -36,6 +37,21 @@ $menuTree = @()
 
 foreach ($d in $orderedDomains) {
     $repoName = $d.repo
+    if ($repoName -eq "family-sites") {
+        $menuTree += @{
+            title = $d.label
+            repo  = "family-sites"
+            children = @(
+                @{ title = "\uD83D\uDD38 sc korea ltd.";            path = "fs-sc-korea";     url = "https://sistarcompany.com/sc-korea/";            ext = $true; items = @() },
+                @{ title = "\uD83D\uDD38 sistar bh korea co. ltd."; path = "fs-sistar-bh";    url = "https://sistarcompany.com/sistar-bh-korea/";     ext = $true; items = @() },
+                @{ title = "\uD83D\uDD38 pt. sistar indonesia";     path = "fs-pt-sistar";    url = "https://sistarcompany.com/pt-sistar-indonesia/"; ext = $true; items = @() },
+                @{ title = "\uD83D\uDD38 sistar vietnam inc.";      path = "fs-sistar-vn";    url = "https://sistar.com.vn/";                         ext = $true; items = @() },
+                @{ title = "\uD83D\uDD38 sistar medix";             path = "fs-sistar-medix"; url = "https://sistar-medix.sistarcompany.com/";        ext = $true; items = @() },
+                @{ title = "\uD83D\uDD38 terranode";                path = "fs-terranode";    url = "https://terranode.sistarcompany.com/";           ext = $true; items = @() }
+            )
+        }
+        continue
+    }
     $dPath = Join-Path $root $repoName
     if (-not (Test-Path "$dPath\index.html")) { continue }
 
@@ -92,6 +108,7 @@ $navNewJs = @"
   const isTouchDevice = () => window.innerWidth <= 768 || ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
 
   function resolveUrl(repoFolder, subPath) {
+    if (repoFolder === 'family-sites') return resolveUrl('sc-sistarcompany', 'family-sites');
     const cleanSub = subPath ? subPath.replace(/^\/+|\/+$/g, '') : '';
     if (isFile) {
       const fullPath = location.pathname.replace(/\\/g, '/');
@@ -123,7 +140,7 @@ $navNewJs = @"
 
       let l2Html = '';
       (l1.children || []).forEach(l2 => {
-        const l2Url = resolveUrl(l1.repo, l2.path);
+        const l2Url = l2.url ? l2.url : resolveUrl(l1.repo, l2.path); const l2Target = l2.ext ? ' target="_blank" rel="noopener noreferrer"' : '';
         searchIndex.push({ title: l2.title, path: l1.title, url: l2Url });
 
         let l3Html = '';
@@ -138,7 +155,7 @@ $navNewJs = @"
             '</div></div>';
         }
 
-        l2Html += '<div class="sc-l2-item" data-l2="' + l2.path + '"><a class="sc-l2-link" href="' + l2Url + '">' + l2.title + '</a>' + l3Html + '</div>';
+        l2Html += '<div class="sc-l2-item" data-l2="' + l2.path + '"><a class="sc-l2-link" href="' + l2Url + '"' + l2Target + '>' + l2.title + '</a>' + l3Html + '</div>';
       });
 
       treeHtml += '<div class="sc-l1-item" data-repo="' + l1.repo + '"><a class="sc-l1-link" href="' + l1Url + '">' + l1.title + '</a><div class="sc-l2-wrap"><div class="sc-l2-inner">' + l2Html + '</div></div></div>';
@@ -329,7 +346,7 @@ $navNewJs = @"
 
 foreach ($d in $orderedDomains) {
     $dCommon = Join-Path $root "$($d.repo)\common_assets"
-    $null = New-Item -ItemType Directory -Path $dCommon -Force
+    if (-not (Test-Path (Join-Path $root $d.repo))) { continue }; $null = New-Item -ItemType Directory -Path $dCommon -Force
     Copy-Item -Path "$masterCommon\nav_new.js" -Destination "$dCommon\nav_new.js" -Force
 }
 
@@ -397,36 +414,5 @@ foreach ($d in $orderedDomains) {
     $dCommon = Join-Path $root "$($d.repo)\common_assets"
     if (Test-Path $dCommon) {
         Copy-Item -Path "$masterCommon\nav_new.js" -Destination "$dCommon\nav_new.js" -Force
-    }
-}
-
-# Custom label override for links- download
-$navJsTarget = "C:\projects\sc_web\common_assets\nav_new.js"
-if (Test-Path $navJsTarget) {
-    $njTxt = [System.IO.File]::ReadAllText($navJsTarget, [System.Text.UTF8Encoding]::new($false))
-    $njTxt = $njTxt.Replace('"label": "links download"', '"label": "links- download"')
-    $njTxt = $njTxt.Replace('"label":"links download"', '"label":"links- download"')
-    [System.IO.File]::WriteAllText($navJsTarget, $njTxt, [System.Text.UTF8Encoding]::new($false))
-    Get-ChildItem -Path "C:\projects\sc_web" -Directory | ForEach-Object {
-        $dAss = Join-Path $_.FullName "common_assets"
-        if (Test-Path $dAss) {
-            Copy-Item -Path $navJsTarget -Destination "$dAss\nav_new.js" -Force
-        }
-    }
-}
-
-# Custom label overrides for sistar intl operating entities
-$navJsTarget = "C:\projects\sc_web\common_assets\nav_new.js"
-if (Test-Path $navJsTarget) {
-    $njTxt = [System.IO.File]::ReadAllText($navJsTarget, [System.Text.UTF8Encoding]::new($false))
-    $njTxt = [regex]::Replace($njTxt, '("(?:label|title|name)"\s*:\s*)"pt sistar indonesia"', '$1"pt. sistar indonesia"')
-    $njTxt = [regex]::Replace($njTxt, '("(?:label|title|name)"\s*:\s*)"sistar vietnam co ltd"', '$1"sistar vietnam co., ltd."')
-    $njTxt = [regex]::Replace($njTxt, '("(?:label|title|name)"\s*:\s*)"links download"', '$1"links- download"')
-    [System.IO.File]::WriteAllText($navJsTarget, $njTxt, [System.Text.UTF8Encoding]::new($false))
-    Get-ChildItem -Path "C:\projects\sc_web" -Directory | ForEach-Object {
-        $dAss = Join-Path $_.FullName "common_assets"
-        if (Test-Path $dAss) {
-            Copy-Item -Path $navJsTarget -Destination "$dAss\nav_new.js" -Force
-        }
     }
 }

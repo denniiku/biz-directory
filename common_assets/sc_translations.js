@@ -110247,5 +110247,116 @@ window.SC_TRANSLATIONS = {
   },
   "DUAL": {
     "ja": "デュアル"
+  },
+  "PT. SISTAR Indonesia ↗": {
+    "ko": "PT 씨스타 인도네시아"
+  },
+  "▫ download": {
+    "ko": "다운로드"
+  },
+  "▸ pt. sistar indonesia": {
+    "ko": "PT 씨스타 인도네시아"
+  },
+  "▸ sc master brochure": {
+    "ko": "*SC 마스터 브로슈어"
+  },
+  "▸ sc founder projects": {
+    "ko": "*SC 파운더 프로젝트"
+  },
+  "Official Korean corporate portals operate independently for SC Korea Ltd. (HQ & Trade) and SISTAR BH Korea Co., Ltd. (GMP Manufacturing).": {
+    "ko": "SC Korea Ltd. (본사 및 무역) 및 SISTAR BH Korea Co., Ltd. (GMP 제조)의 공식 한국 법인 포털은 독립적으로 운영됩니다."
+  },
+  "Explore the official corporate websites of SC Korea Ltd. (AI & Global Trade HQ) and SISTAR BH Korea Co., Ltd. (IVD, Medical Device & Dual-Shore GMP Manufacturing).": {
+    "ko": "SC Korea Ltd. (AI 및 글로벌 무역 본부)와 SISTAR BH Korea Co., Ltd. (체외진단(IVD), 의료기기 및 듀얼 쇼어 GMP 제조)의 공식 기업 웹사이트를 확인하십시오."
+  },
+  "OPERATING ENTITY": {
+    "ko": "사업 운영 법인"
+  },
+  "KOREA OPERATING ENTITIES": {
+    "ko": "한국 사업 운영 법인"
+  },
+  "Access our licensed Indonesian operating corporation portal for BPOM licensing, clinical distribution, and ASEAN operations.": {
+    "ko": "BPOM 인허가, 임상 유통 및 ASEAN 사업 운영을 총괄하는 인도네시아 공인 운영 법인 포털에 접속하십시오."
+  },
+  "Visit the dedicated corporate portal of PT. SISTAR Indonesia — 13+ years licensed onshore ASEAN anchor, BPOM/Kementan regulatory licensing, and nationwide distribution.": {
+    "ko": "13년 이상의 공인 온쇼어 ASEAN 거점이자 BPOM/Kementan 규제 인허가 및 전국 유통망을 보유한 PT. SISTAR Indonesia 공식 기업 포털을 방문하십시오."
+  },
+  "Visit PT. SISTAR Indonesia ↗": {
+    "ko": "PT. SISTAR Indonesia 방문 ↗"
+  },
+  "INDONESIA OPERATING ENTITY": {
+    "ko": "인도네시아 사업 운영 법인"
+  },
+  "Access the official corporate website of SISTAR Vietnam Inc. (sistar.com.vn) for onshore Vietnam import & distribution.": {
+    "ko": "베트남 현지 온쇼어 수입 및 유통을 총괄하는 SISTAR Vietnam Inc. (sistar.com.vn)의 공식 기업 웹사이트에 접속하십시오."
+  },
+  "Visit the official corporate website of SISTAR Vietnam Inc. for licensed onshore import, veterinary & consumer health registrations, and Indochina B2B distribution.": {
+    "ko": "공인 온쇼어 수입, 동물의약품 및 컨슈머 헬스케어 인허가 등록, 인도차이나 B2B 유통을 관할하는 SISTAR Vietnam Inc.의 공식 기업 웹사이트를 방문하십시오."
+  },
+  "Visit sistar.com.vn ↗": {
+    "ko": "sistar.com.vn 방문 ↗"
+  },
+  "VIETNAM OPERATING ENTITY": {
+    "ko": "베트남 사업 운영 법인"
+  },
+  "family sites": {
+    "ko": "패밀리 사이트"
+  },
+  "▫ family sites": {
+    "ko": "▫ 패밀리 사이트"
+  },
+  "▫ apps": {
+    "ko": "▫ 애플리케이션"
+  },
+  "AI & Enterprise OS Engineering": {
+    "ko": "AI 및 엔터프라이즈 OS 엔지니어링"
+  },
+  "Export Origination & K-SURE Trade": {
+    "ko": "수출 오리지네이션 및 K-SURE 무역"
+  },
+  "Dual-Engine Synergy in Korea": {
+    "ko": "한국 거점의 듀얼 엔진 시너지"
+  },
+  "SC Korea Ltd. is the Korean headquarters for AI engineering, Qubit Algorithm™ software architecture, K-SURE backed export trade finance origination, and premium Korean OEM/ODM sourcing across the *SC global network.": {
+    "ko": "SC Korea Ltd.는 *SC 글로벌 네트워크 전반에 걸쳐 AI 엔지니어링, Qubit Algorithm™ 소프트웨어 아키텍처, K-SURE 기반 수출 무역금융 오리지네이션, 프리미엄 한국 OEM/ODM 소싱을 총괄하는 한국 본부입니다."
+  },
+  "Central R&D anchor powering Scarlet-AI commerce engines, Qubit ERP, Company RAG, and 24/7 autonomous trade intelligence.": {
+    "ko": "Scarlet-AI 커머스 엔진, Qubit ERP, Company RAG 및 24/7 자율 무역 인텔리전스를 구동하는 핵심 R&D 앵커입니다."
+  },
+  "Structuring cross-border B2B volume supply, export credit insurance, and direct factory alliances across veterinary, bio-health, K-beauty, and consumer verticals.": {
+    "ko": "수의학, 바이오 헬스, K-뷰티 및 컨슈머 버티컬 전반에 걸친 크로스보더 B2B 대량 공급, 수출신용보험 및 공장 직거래 얼라이언스를 구조화합니다."
+  },
+  "Operates alongside SISTAR BH Korea Co., Ltd. (dedicated IVD, medical device & veterinary GMP manufacturing) to unite software intelligence with physical production.": {
+    "ko": "체외진단(IVD), 의료기기 및 동물용 의약품 GMP 전담 제조사인 SISTAR BH Korea Co., Ltd.와의 유기적 공조를 통해 소프트웨어 인텔리전스와 피지컬 제조(Physical Production) 역량을 통합 운용합니다."
+  },
+  "25+ years of IVD diagnostics, medical devices, and veterinary GMP manufacturing.": {
+    "ko": "25년 이상의 체외진단(IVD), 의료기기 및 동물용 의약품 GMP 제조 역량."
+  },
+  "• *SC KOREA HQ": {
+    "ko": "• *SC KOREA 본사"
+  },
+  "*SC Flagship Portal →": {
+    "ko": "*SC 플래그십 포털 →"
+  },
+  "PRIMARY KOREAN OPERATING CORPORATION • [SC.KR / SCK]": {
+    "ko": "대한민국 핵심 사업 운영 법인 • [SC.KR / SCK]"
+  },
+  "Explore Manufacturing Partner: SISTAR BH Korea Co., Ltd.": {
+    "ko": "제조 파트너사 살펴보기: SISTAR BH Korea Co., Ltd."
+  },
+  "Visit SISTAR BH Korea →": {
+    "ko": "SISTAR BH Korea 방문 →"
+  },
+  "SISTAR MedIX": {
+    "ko": "▸ SISTAR MedIX"
+  },
+  "TerraNode is a dedicated commercial platform within the *SC Biz-Galaxy ecosystem, engineered to connect real-world physical infrastructure, cross-border supply networks, and AI-native operational intelligence on a standalone domain.": {
+    "ko": "TerraNode는 *SC Biz-Galaxy 생태계 내 전용 커머셜 플랫폼으로, 실물 물리 인프라, 국경 간 공급망 네트워크 및 AI-네이티브 운영 인텔리전스를 독립형 도메인 상에서 유기적으로 연계하도록 엔지니어링되었습니다."
+  },
+  "Explore TerraNode services, solutions, and partner programs on the dedicated standalone website.": {
+    "ko": "전용 독립 웹사이트에서 TerraNode의 서비스, 솔루션 및 파트너 프로그램을 확인하십시오."
+  },
+  "Official Site: terranode.sistarcompany.com ↗": {
+    "ko": "공식 사이트: terranode.sistarcompany.com ↗"
   }
 };
