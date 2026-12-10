@@ -110180,10 +110180,12 @@ window.SC_TRANSLATIONS = {
     "ja": "USDA / AOAC"
   },
   "MADE IN KOREA": {
-    "ja": "MADE IN KOREA（韓国製造）"
+    "ja": "MADE IN KOREA（韓国製造）",
+    "ko": "대한민국 제조"
   },
   "07 SC USA (FDA/B2B)": {
-    "ja": "07 SC USA (FDA/B2B展開)"
+    "ja": "07 SC USA (FDA/B2B展開)",
+    "ko": "07 SC 미국 (FDA/B2B)"
   },
   "links- Download": {
     "ko": "관련 링크 — 다운로드",
@@ -110246,7 +110248,8 @@ window.SC_TRANSLATIONS = {
     "ja": "sistar.com.vn へアクセス ↗"
   },
   "DUAL": {
-    "ja": "デュアル"
+    "ja": "デュアル",
+    "ko": "듀얼"
   },
   "PT. SISTAR Indonesia ↗": {
     "ko": "PT 씨스타 인도네시아"
@@ -110358,5 +110361,38 @@ window.SC_TRANSLATIONS = {
   },
   "Official Site: terranode.sistarcompany.com ↗": {
     "ko": "공식 사이트: terranode.sistarcompany.com ↗"
+  },
+  "▫family sites": {
+    "ko": "▫ 패밀리 사이트"
+  },
+  "▫apps": {
+    "ko": "▫ 애플리케이션"
+  },
+  "▫download": {
+    "ko": "다운로드"
+  },
+  "pt. sistar indonesia": {
+    "ko": "PT 씨스타 인도네시아"
+  },
+  "sistar medix": {
+    "ko": "▸ SISTAR MedIX"
+  },
+  "sc korea ltd.": {
+    "ko": "SC Korea Ltd."
+  },
+  "sistar bh korea co. ltd.": {
+    "ko": "SISTAR BH Korea Co. Ltd."
+  },
+  "sistar vietnam inc.": {
+    "ko": "SISTAR Vietnam Inc."
+  },
+  "terranode": {
+    "ko": "테라노드(Terranode)"
+  },
+  "03 SC Vietnam (+DFU)": {
+    "ko": "03 SC 베트남 (+DFU)"
+  },
+  "Web: | Tel: +84 28 7109 8734": {
+    "ko": "웹사이트: | 대표번호: +84 28 7109 8734"
   }
 };
