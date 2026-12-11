@@ -47,7 +47,7 @@ foreach ($d in $orderedDomains) {
                 @{ title = "\uD83D\uDD38 pt. sistar indonesia";     path = "fs-pt-sistar";    url = "https://sistarcompany.com/pt-sistar-indonesia/"; ext = $true; items = @() },
                 @{ title = "\uD83D\uDD38 sistar vietnam inc.";      path = "fs-sistar-vn";    url = "https://sistar.com.vn/";                         ext = $true; items = @() },
                 @{ title = "\uD83D\uDD38 sistar medix";             path = "fs-sistar-medix"; url = "https://sistar-medix.sistarcompany.com/";        ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 terranode";                path = "fs-terranode";    url = "https://terranode.sistarcompany.com/";           ext = $true; items = @() }
+                @{ title = "\uD83D\uDD38 cosmoseed inc.";                path = "fs-cosmoseed";    url = "https://cosmoseed.sistarcompany.com/";           ext = $true; items = @() }
             )
         }
         continue

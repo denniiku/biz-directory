@@ -110394,5 +110394,20 @@ window.SC_TRANSLATIONS = {
   },
   "Web: | Tel: +84 28 7109 8734": {
     "ko": "웹사이트: | 대표번호: +84 28 7109 8734"
+  },
+  "SC Korea Ltd. ↗": {
+    "ko": "SC Korea Ltd."
+  },
+  "SISTAR BH Korea Co., Ltd. ↗": {
+    "ko": "SISTAR BH Korea Co. Ltd."
+  },
+  "SC KOREA LTD.": {
+    "ko": "SC Korea Ltd."
+  },
+  "CosmoSeed Inc. is a dedicated commercial entity and venture platform within the *SC Biz-Galaxy ecosystem, scaling Cosmo Seed™ business models, AI-native operational workflows, and cross-border value networks on a standalone domain.": {
+    "ko": "CosmoSeed Inc.는 *SC 비즈-갤럭시(Biz-Galaxy) 생태계 산하의 독립 커머셜 법인이자 벤처 플랫폼으로서, 독립 도메인을 기반으로 Cosmo Seed™ 비즈니스 모델, AI 네이티브 운영 워크플로우, 그리고 크로스보더 밸류 네트워크의 스케일업을 주도합니다."
+  },
+  "Explore CosmoSeed Inc. services, solutions, and partner programs on the dedicated standalone website.": {
+    "ko": "독립 전용 웹사이트를 통해 CosmoSeed Inc.의 핵심 서비스, 엔터프라이즈 솔루션 및 파트너십 프로그램을 확인하십시오."
   }
 };
