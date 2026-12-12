@@ -724,3 +724,74 @@ main blockquote,
   .sc-btn-live-jump, .sc-live-jump-banner { display: none !important; }
 }
 /* === SC_LIVE_JUMP_COMPONENTS_END === */
+
+/* === SC_L1_CUSTOM_BADGES_START === */
+#sc-left-nav .sc-l1-link {
+  padding-left: 26px !important;
+  position: relative !important;
+}
+#sc-left-nav .sc-l1-link::after {
+  left: 26px !important;
+}
+#sc-left-nav .sc-l1-link::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 9px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  display: inline-block !important;
+  pointer-events: none !important;
+}
+/* 1) sistar company: 오렌지색 작은 삼각형 */
+#sc-left-nav .sc-l1-item[data-repo="sc-sistarcompany"] > .sc-l1-link::before {
+  width: 0 !important;
+  height: 0 !important;
+  border-left: 4.5px solid transparent !important;
+  border-right: 4.5px solid transparent !important;
+  border-bottom: 7.5px solid #f97316 !important;
+}
+/* 2) qubit-algorithm & intelligence-core: 기존 로즈/레드 삼각형 (소형 크기 통일) */
+#sc-left-nav .sc-l1-item[data-repo="qubit-algorithm"] > .sc-l1-link::before,
+#sc-left-nav .sc-l1-item[data-repo="intelligence-core"] > .sc-l1-link::before {
+  width: 0 !important;
+  height: 0 !important;
+  border-left: 4.5px solid transparent !important;
+  border-right: 4.5px solid transparent !important;
+  border-bottom: 7.5px solid #e11d48 !important;
+}
+/* 3) scarlet-ai & qubit-biz: 밝은 녹색 작은 동그라미 */
+#sc-left-nav .sc-l1-item[data-repo="scarlet-ai"] > .sc-l1-link::before,
+#sc-left-nav .sc-l1-item[data-repo="qubit-biz"] > .sc-l1-link::before {
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 50% !important;
+  background-color: #22c55e !important;
+}
+/* 4) biz-galaxy, biz-hub, biz-directory: 노란 계열 작은 사각형 */
+#sc-left-nav .sc-l1-item[data-repo="biz-galaxy"] > .sc-l1-link::before,
+#sc-left-nav .sc-l1-item[data-repo="biz-hub"] > .sc-l1-link::before,
+#sc-left-nav .sc-l1-item[data-repo="biz-directory"] > .sc-l1-link::before {
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 1.5px !important;
+  background-color: #eab308 !important;
+}
+/* 5) challengers, partnership, ir-pitchdeck: 기존 블루 다이아몬드 (소형 크기 통일) */
+#sc-left-nav .sc-l1-item[data-repo="challengers"] > .sc-l1-link::before,
+#sc-left-nav .sc-l1-item[data-repo="partnership"] > .sc-l1-link::before,
+#sc-left-nav .sc-l1-item[data-repo="ir-pitchdeck"] > .sc-l1-link::before {
+  width: 6.5px !important;
+  height: 6.5px !important;
+  border-radius: 1px !important;
+  background-color: #3b82f6 !important;
+  transform: translateY(-50%) rotate(45deg) !important;
+}
+/* 6) media & family sites: 밝은 보라색 계열 작은 사각형 */
+#sc-left-nav .sc-l1-item[data-repo="media"] > .sc-l1-link::before,
+#sc-left-nav .sc-l1-item[data-repo="family-sites"] > .sc-l1-link::before {
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 1.5px !important;
+  background-color: #a855f7 !important;
+}
+/* === SC_L1_CUSTOM_BADGES_END === */

@@ -6,16 +6,16 @@ $orderedDomains = @(
     @{ repo = "sc-sistarcompany";  label = "\uD83D\uDD3A sistar company" },
     @{ repo = "qubit-algorithm";   label = "\uD83D\uDD3A qubit-algorithm" },
     @{ repo = "intelligence-core"; label = "\uD83D\uDD3A intelligence-core" },
-    @{ repo = "scarlet-ai";        label = "\uD83D\uDD3A scarlet-ai" },
-    @{ repo = "qubit-biz";         label = "\uD83D\uDD3A qubit-biz" },
-    @{ repo = "biz-galaxy";        label = "\uD83D\uDD3A biz-galaxy" },
-    @{ repo = "biz-hub";           label = "\uD83D\uDD3A biz-hub" },
+    @{ repo = "scarlet-ai";        label = "\uD83D\uDFE2 scarlet-ai" },
+    @{ repo = "qubit-biz";         label = "\uD83D\uDFE2 qubit-biz" },
+    @{ repo = "biz-galaxy";        label = "\uD83D\uDFE8 biz-galaxy" },
+    @{ repo = "biz-hub";           label = "\uD83D\uDFE8 biz-hub" },
+    @{ repo = "biz-directory";     label = "\uD83D\uDFE8 biz-directory" },
     @{ repo = "challengers";       label = "\uD83D\uDD39 challengers" },
     @{ repo = "partnership";       label = "\uD83D\uDD39 partnership" },
     @{ repo = "ir-pitchdeck";      label = "\uD83D\uDD39 ir-pitchdeck" },
-    @{ repo = "media";             label = "\u25AB\uFE0F media" },
-    @{ repo = "family-sites";      label = "\u25AB\uFE0F family sites" },
-    @{ repo = "biz-directory";     label = "\u25AB\uFE0F biz-directory" }
+    @{ repo = "media";             label = "\uD83D\uDFEA media" },
+    @{ repo = "family-sites";      label = "\uD83D\uDFEA family sites" }
 )
 
 $ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "varients", "reverse_engineering", "legacy_staging", "node_modules", "family-sites", "sc-korea", "sistar-bh-korea", "pt-sistar-indonesia")
