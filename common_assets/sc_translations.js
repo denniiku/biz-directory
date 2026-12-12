@@ -110617,5 +110617,17 @@ window.SC_TRANSLATIONS = {
   },
   "Visit cosmoseed.sistarcompany.com ↗": {
     "ko": "cosmoseed.sistarcompany.com 바로가기 ↗"
+  },
+  "▫social networks": {
+    "ko": "소셜 네트워크 *"
+  },
+  "connect": {
+    "ko": "연계"
+  },
+  "chd medics": {
+    "ko": "CHD Medics"
+  },
+  "cosmoseed inc.": {
+    "ko": "COSMO SEED Inc."
   }
 };

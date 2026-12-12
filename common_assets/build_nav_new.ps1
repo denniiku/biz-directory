@@ -3,22 +3,22 @@ $masterCommon = "$root\common_assets"
 $utf8 = [System.Text.UTF8Encoding]::new($false)
 
 $orderedDomains = @(
-    @{ repo = "sc-sistarcompany";  label = "\uD83D\uDD3A sistar company" },
-    @{ repo = "qubit-algorithm";   label = "\uD83D\uDD3A qubit-algorithm" },
-    @{ repo = "intelligence-core"; label = "\uD83D\uDD3A intelligence-core" },
-    @{ repo = "scarlet-ai";        label = "\uD83D\uDFE2 scarlet-ai" },
-    @{ repo = "qubit-biz";         label = "\uD83D\uDFE2 qubit-biz" },
-    @{ repo = "biz-galaxy";        label = "\uD83D\uDFE8 biz-galaxy" },
-    @{ repo = "biz-hub";           label = "\uD83D\uDFE8 biz-hub" },
-    @{ repo = "biz-directory";     label = "\uD83D\uDFE8 biz-directory" },
-    @{ repo = "challengers";       label = "\uD83D\uDD39 challengers" },
-    @{ repo = "partnership";       label = "\uD83D\uDD39 partnership" },
-    @{ repo = "ir-pitchdeck";      label = "\uD83D\uDD39 ir-pitchdeck" },
-    @{ repo = "media";             label = "\uD83D\uDFEA media" },
-    @{ repo = "family-sites";      label = "\uD83D\uDFEA family sites" }
+    @{ repo = "sc-sistarcompany";  label = "sistar company" },
+    @{ repo = "qubit-algorithm";   label = "qubit-algorithm" },
+    @{ repo = "intelligence-core"; label = "intelligence-core" },
+    @{ repo = "scarlet-ai";        label = "scarlet-ai" },
+    @{ repo = "qubit-biz";         label = "qubit-biz" },
+    @{ repo = "biz-galaxy";        label = "biz-galaxy" },
+    @{ repo = "biz-hub";           label = "biz-hub" },
+    @{ repo = "biz-directory";     label = "biz-directory" },
+    @{ repo = "challengers";       label = "challengers" },
+    @{ repo = "partnership";       label = "partnership" },
+    @{ repo = "ir-pitchdeck";      label = "ir-pitchdeck" },
+    @{ repo = "media";             label = "media" },
+    @{ repo = "connect";           label = "connect" }
 )
 
-$ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "varients", "reverse_engineering", "legacy_staging", "node_modules", "family-sites", "sc-korea", "sistar-bh-korea", "pt-sistar-indonesia")
+$ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "varients", "reverse_engineering", "legacy_staging", "node_modules", "connect", "family-sites", "sc-korea", "sistar-bh-korea", "pt-sistar-indonesia")
 
 function Format-MenuTitle($folderName, $prefixIcon) {
     $clean = $folderName -replace '^\d+[_-]', ''
@@ -37,10 +37,10 @@ $menuTree = @()
 
 foreach ($d in $orderedDomains) {
     $repoName = $d.repo
-    if ($repoName -eq "family-sites") {
+    if ($repoName -eq "connect") {
         $menuTree += @{
             title = $d.label
-            repo  = "family-sites"
+            repo  = "connect"
             children = @(
                 @{ title = "\uD83D\uDD38 sc korea ltd.";            path = "fs-sc-korea";     url = "https://sistarcompany.com/sc-korea/";            ext = $true; items = @() },
                 @{ title = "\uD83D\uDD38 sistar bh korea co. ltd."; path = "fs-sistar-bh";    url = "https://sistarcompany.com/sistar-bh-korea/";     ext = $true; items = @() },
@@ -109,7 +109,7 @@ $navNewJs = @"
   const isTouchDevice = () => window.innerWidth <= 768 || ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
 
   function resolveUrl(repoFolder, subPath) {
-    if (repoFolder === 'family-sites') return resolveUrl('sc-sistarcompany', 'family-sites');
+    if (repoFolder === 'connect') return resolveUrl('sc-sistarcompany', 'connect');
     const cleanSub = subPath ? subPath.replace(/^\/+|\/+$/g, '') : '';
     if (isFile) {
       const fullPath = location.pathname.replace(/\\/g, '/');

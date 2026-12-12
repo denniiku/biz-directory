@@ -788,7 +788,7 @@ main blockquote,
 }
 /* 6) media & family sites: 밝은 보라색 계열 작은 사각형 */
 #sc-left-nav .sc-l1-item[data-repo="media"] > .sc-l1-link::before,
-#sc-left-nav .sc-l1-item[data-repo="family-sites"] > .sc-l1-link::before {
+#sc-left-nav .sc-l1-item[data-repo="connect"] > .sc-l1-link::before {
   width: 7px !important;
   height: 7px !important;
   border-radius: 1.5px !important;
