@@ -108800,7 +108800,8 @@ window.SC_TRANSLATIONS = {
     "ja": "CYP2C9、CYP3A4"
   },
   "FPV Ag / FeLV Ag / FIV Ab": {
-    "ja": "FPV抗原／FeLV抗原／FIV抗体"
+    "ja": "FPV抗原／FeLV抗原／FIV抗体",
+    "ko": "FPV 항원 / FeLV 항원 / FIV 항체"
   },
   "~4,500 g/m²/24hr": {
     "ja": "約4,500 g/m²/24hr"
@@ -110508,5 +110509,113 @@ window.SC_TRANSLATIONS = {
   },
   "with specialized nutritional needs.": {
     "ko": "특화된 임상 영양 공급이 요구되는 반려동물을 위해 설계되었습니다."
+  },
+  "CHD Medics × SISTAR MedIX — Korean Veterinary Clinical Partnership": {
+    "ko": "CHD Medics × SISTAR MedIX — 대한민국 수의 임상 파트너십"
+  },
+  "1. Strategic Import & Clinic Distribution Architecture": {
+    "ko": "1. 전략적 수입 및 동물병원 유통 아키텍처"
+  },
+  "2. Imported Korean Brand Portfolio (4 Core Pillars)": {
+    "ko": "2. 수입 한국 브랜드 포트폴리오 (4대 핵심 필러)"
+  },
+  "Dr. Healmedix — Veterinary Prescription Nutrition": {
+    "ko": "Dr. Healmedix — 수의 임상 처방 영양학"
+  },
+  "Prunus — Delicate Pet Skin & Otic Care": {
+    "ko": "Prunus — 민감성 반려동물 피부 및 이과(Otic) 케어"
+  },
+  "Anoredix — Intensive Recuperation Formulas": {
+    "ko": "Anoredix — 집중 회복식 포뮬러"
+  },
+  "LAMER — Functional Natural Pet Food": {
+    "ko": "LAMER — 기능성 천연 펫푸드"
+  },
+  "Through a strategic cross-border partnership between SISTAR MedIX (*SC) and Korea's leading veterinary healthcare specialist CHD Co., Ltd. (CHD Medics), we directly import, register, and supply proven Korean veterinary-exclusive prescription diets, intensive recovery nutrition, and dermatological care products to partner animal hospitals.": {
+    "ko": "SISTAR MedIX(*SC)와 대한민국 대표 수의 헬스케어 전문기업 (주)씨에이치디(CHD Medics) 간의 전략적 크로스보더 파트너십을 기반으로, 당사는 임상적으로 검증된 한국 동물병원 전용 처방식, 집중 회복 영양식 및 피부 임상 케어 솔루션을 직수입·인허가 등록하여 제휴 동물병원에 공급합니다."
+  },
+  "Browse the complete CHD Medics Korean veterinary product lineup and clinical specifications on our dedicated portal.": {
+    "ko": "전용 포털에서 CHD Medics의 한국 수의 임상 제품 전체 라인업 및 임상 규격서(Clinical Specifications)를 확인하십시오."
+  },
+  "Founded in 2003 in South Korea on veterinary diagnostic principles, CHD Co., Ltd. develops condition-matched companion animal healthcare solutions recognized by veterinarians and pet owners alike. Because pets cannot verbally express physical discomfort, CHD formulates every product exclusively for veterinary hospital prescription and consultation. In partnership with CHD Medics, SISTAR MedIX and *SC's licensed onshore corporations manage direct import registration, regulatory compliance, and protected clinic-direct supply across our international markets.": {
+    "ko": "2003년 대한민국에서 수의 진단학적 원칙을 기반으로 설립된 (주)씨에이치디(CHD Co., Ltd.)는 수의사와 반려인 모두에게 인정받은 질환 맞춤형 반려동물 헬스케어 솔루션을 개발해 왔습니다. 반려동물은 신체적 불편함을 언어로 표현할 수 없기에, CHD는 모든 제품을 동물병원 처방 및 수의사 상담 전용으로 설계합니다. CHD Medics와의 파트너십 하에, SISTAR MedIX 및 *SC의 글로벌 현지 인가 법인들은 직수입 인허가 등록, 규제 컴플라이언스(Regulatory Compliance), 그리고 해외 진출 시장 전반의 동물병원 직납 독점 유통 체계를 총괄 관리합니다."
+  },
+  "Tailored clinical dietary management, condition-specific dry & ACAN prescription wet diets (cardiac, intestinal, renal, urinary, hepatic), and veterinary-exclusive functional supplements engineered for long-term patient health.": {
+    "ko": "장기적인 환축 건강을 위해 설계된 맞춤형 임상 식이 관리 솔루션, 질환별(심장, 소화기, 신장, 비뇨기, 간) 건식 및 캔(ACAN) 처방 습식 사료, 그리고 동물병원 전용 기능성 영양제."
+  },
+  "CHD's pioneering veterinary dermatology brand combining clinical science with gentle barrier protection across medicated & hypoallergenic shampoos (AtopGo, Ceramide & Omega-3, Aroma Mild), creams, cleansing foams, and ear cleansers.": {
+    "ko": "약용 및 저자극 샴푸(아토프고, 세라마이드 & 오메가-3, 아로마 마일드), 크림, 클렌징 폼, 이어 클렌저 등 임상 과학과 섬세한 피부 장벽 보호 기술을 결합한 CHD의 독보적인 수의 피부과학 전문 브랜드."
+  },
+  "High-palatability, nutrient-dense recovery nutrition formulated specifically for hospitalized pets experiencing appetite loss due to surgery, acute illness, recuperation, or stress.": {
+    "ko": "수술, 급성 질환, 회복기 또는 스트레스로 인해 식욕 부진을 겪는 입원 환축을 위해 정밀 배합된 고기호성·고농축 영양 회복식 포뮬러."
+  },
+  "Nature-inspired functional nutrition and clinical rewards crafted from clean ingredients to promote balanced daily eating habits and sustainable companion animal wellness.": {
+    "ko": "청정 원료를 기반으로 설계되어 균형 잡힌 일상적 식이 습관과 지속 가능한 반려동물 웰니스를 촉진하는 자연 유래 기능성 영양식 및 임상 리워드 포뮬러."
+  },
+  "KOREA – GLOBAL VETERINARY IMPORT ALLIANCE • CLINIC-EXCLUSIVE PORTFOLIO": {
+    "ko": "한국 – 글로벌 수의학 수입 연합 • 동물병원 독점 포트폴리오"
+  },
+  "DEDICATED PRODUCT WEBSITE": {
+    "ko": "제품 공식 전용 웹사이트"
+  },
+  "Visit chd-medics.sistarcompany.com ↗": {
+    "ko": "chd-medics.sistarcompany.com 방문하기 ↗"
+  },
+  "Chosen & trusted by 96% of veterinary clinics nationwide across South Korea": {
+    "ko": "대한민국 전국 동물병원의 96%가 선택하고 신뢰하는 검증된 솔루션"
+  },
+  "Over two decades of industry–academic veterinary R&D and clinical diagnostic excellence": {
+    "ko": "20여 년간 축적된 수의학 산학 R&D 역량 및 임상 진단 분야의 탁월성"
+  },
+  "100% Vet-Only": {
+    "ko": "100% 수의사 전용 (Vet-Only)"
+  },
+  "Strictly distributed through licensed veterinary clinics under professional diagnostic guidance": {
+    "ko": "전문 임상 진단 지침에 의거하여 면허를 보유한 동물병원을 통해서만 엄격히 유통"
+  },
+  "Direct factory origination of CHD's flagship Korean veterinary brands validated across 96% of Korean animal clinics.": {
+    "ko": "대한민국 동물병원의 96%에서 검증된 CHD 대표 수의학 브랜드의 제조공장 직발주(Direct Factory Origination) 파이프라인."
+  },
+  "End-to-end local regulatory licensing, cold/ambient quality control, and direct import by PT. SISTAR Indonesia, SISTAR Vietnam Inc., and *SC regional hubs.": {
+    "ko": "PT. SISTAR Indonesia, SISTAR Vietnam Inc. 및 *SC 지역 허브를 통한 엔드투엔드 현지 규제 인허가, 콜드체인/상온 품질 관리, 그리고 직접 수입 체계."
+  },
+  "Strict veterinary-clinic-exclusive distribution protecting hospital dispensary margins and integrating seamlessly with Scarlet Vet CDSS prescriptions.": {
+    "ko": "동물병원 처방 조제 마진을 철저히 보호하고 Scarlet Vet CDSS 처방 체계와 원활히 연동되는 엄격한 동물병원 전용 유통망."
+  },
+  "BRAND 01 • PRESCRIBING HEALTH": {
+    "ko": "브랜드 01 • 건강 처방 (PRESCRIBING HEALTH)"
+  },
+  "BRAND 02 • DERMATOLOGY STANDARD SINCE 2005": {
+    "ko": "브랜드 02 • 2005년 이래 수의 피부과학의 표준 (DERMATOLOGY STANDARD SINCE 2005)"
+  },
+  "BRAND 03 • CRITICAL CARE & APPETITE RECOVERY": {
+    "ko": "브랜드 03 • 중증 환자 케어 및 식욕 회복 (CRITICAL CARE & APPETITE RECOVERY)"
+  },
+  "BRAND 04 • NATURE-DRIVEN WELLNESS": {
+    "ko": "브랜드 04 • 자연 유래 웰니스 (NATURE-DRIVEN WELLNESS)"
+  },
+  "01. Korean Industry–Academic R&D Sourcing (CHD Medics Korea)": {
+    "ko": "01. 대한민국 수의 산학 R&D 소싱 (CHD Medics Korea)"
+  },
+  "02. Direct Import Licensing & Customs Execution (*SC Onshore Entities)": {
+    "ko": "02. 직접 수입 인허가 및 통관 실행 (*SC 현지 법인)"
+  },
+  "03. Protected Veterinary Hospital Supply (SISTAR MedIX Network)": {
+    "ko": "03. 보호된 동물병원 공급 인프라 (SISTAR MedIX 네트워크)"
+  },
+  "SISPharm Livestock": {
+    "ko": "SISPharm 축산"
+  },
+  "SIS-PhytoShield Swine": {
+    "ko": "SIS-PhytoShield 양돈용"
+  },
+  "SIS-AvianArmor Broiler": {
+    "ko": "SIS-AvianArmor 육계용"
+  },
+  "Sisloa Apparel": {
+    "ko": "Sisloa 어패럴"
+  },
+  "Visit cosmoseed.sistarcompany.com ↗": {
+    "ko": "cosmoseed.sistarcompany.com 바로가기 ↗"
   }
 };
