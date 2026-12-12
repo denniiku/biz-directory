@@ -110409,5 +110409,8 @@ window.SC_TRANSLATIONS = {
   },
   "Explore CosmoSeed Inc. services, solutions, and partner programs on the dedicated standalone website.": {
     "ko": "독립 전용 웹사이트를 통해 CosmoSeed Inc.의 핵심 서비스, 엔터프라이즈 솔루션 및 파트너십 프로그램을 확인하십시오."
+  },
+  "\\text{AUC}_{0 \\to \\infty}^{\\text{Phytosome}} = \\int_0^\\infty C_p(t)\\,dt = \\frac{F_{\\text{phyt}} \\cdot D}{V_d \\cdot k_e} \\quad \\text{where} \\quad \\frac{F_{\\text{phyt}}}{F_{\\text{crude}}} \\approx 6.42": {
+    "ko": "\\text{AUC}_{0 \\to \\infty}^{\\text{Phytosome}} = \\int_0^\\infty C_p(t)\\,dt = \\frac{F_{\\text{phyt}} \\cdot D}{V_d \\cdot k_e} \\quad \\text{여기서} \\quad \\frac{F_{\\text{phyt}}}{F_{\\text{crude}}} \\approx 6.42"
   }
 };
