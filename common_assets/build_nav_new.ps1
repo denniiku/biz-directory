@@ -13,9 +13,9 @@ $orderedDomains = @(
     @{ repo = "challengers";       label = "\uD83D\uDD39 challengers" },
     @{ repo = "partnership";       label = "\uD83D\uDD39 partnership" },
     @{ repo = "ir-pitchdeck";      label = "\uD83D\uDD39 ir-pitchdeck" },
-    @{ repo = "media";             label = "\uD83D\uDD3A media" },
-    @{ repo = "family-sites";      label = "\uD83D\uDD3A family sites" },
-    @{ repo = "biz-directory";     label = "\u25AB\uFE0Fbiz-directory" }
+    @{ repo = "media";             label = "\u25AB\uFE0F media" },
+    @{ repo = "family-sites";      label = "\u25AB\uFE0F family sites" },
+    @{ repo = "biz-directory";     label = "\u25AB\uFE0F biz-directory" }
 )
 
 $ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "varients", "reverse_engineering", "legacy_staging", "node_modules", "family-sites", "sc-korea", "sistar-bh-korea", "pt-sistar-indonesia")
@@ -47,7 +47,8 @@ foreach ($d in $orderedDomains) {
                 @{ title = "\uD83D\uDD38 pt. sistar indonesia";     path = "fs-pt-sistar";    url = "https://sistarcompany.com/pt-sistar-indonesia/"; ext = $true; items = @() },
                 @{ title = "\uD83D\uDD38 sistar vietnam inc.";      path = "fs-sistar-vn";    url = "https://sistar.com.vn/";                         ext = $true; items = @() },
                 @{ title = "\uD83D\uDD38 sistar medix";             path = "fs-sistar-medix"; url = "https://sistar-medix.sistarcompany.com/";        ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 cosmoseed inc.";                path = "fs-cosmoseed";    url = "https://cosmoseed.sistarcompany.com/";           ext = $true; items = @() }
+                @{ title = "\uD83D\uDD38 chd medics";               path = "fs-chd-medics";   url = "https://chd-medics.sistarcompany.com/";          ext = $true; items = @() },
+                @{ title = "\uD83D\uDD38 cosmoseed inc.";           path = "fs-cosmoseed";    url = "https://cosmoseed.sistarcompany.com/";           ext = $true; items = @() }
             )
         }
         continue

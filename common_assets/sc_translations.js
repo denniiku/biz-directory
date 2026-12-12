@@ -110412,5 +110412,101 @@ window.SC_TRANSLATIONS = {
   },
   "\\text{AUC}_{0 \\to \\infty}^{\\text{Phytosome}} = \\int_0^\\infty C_p(t)\\,dt = \\frac{F_{\\text{phyt}} \\cdot D}{V_d \\cdot k_e} \\quad \\text{where} \\quad \\frac{F_{\\text{phyt}}}{F_{\\text{crude}}} \\approx 6.42": {
     "ko": "\\text{AUC}_{0 \\to \\infty}^{\\text{Phytosome}} = \\int_0^\\infty C_p(t)\\,dt = \\frac{F_{\\text{phyt}} \\cdot D}{V_d \\cdot k_e} \\quad \\text{여기서} \\quad \\frac{F_{\\text{phyt}}}{F_{\\text{crude}}} \\approx 6.42"
+  },
+  "Explore the complete SISTAR MedIX veterinary R&D, clinical formulations, and hospital prescription lines on our dedicated standalone website.": {
+    "ko": "전용 단독 웹사이트에서 SISTAR MedIX의 전체 수의학 R&D 파이프라인, 임상 포뮬레이션 및 동물병원 원내 처방 라인업을 확인하십시오."
+  },
+  "Terms and conditions | Privacy policy": {
+    "ko": "이용약관 | 개인정보처리방침"
+  },
+  "CHD specializes in the development and": {
+    "ko": "CHD는 헬스케어 및 일상생활과 직결된 제품의 연구개발과"
+  },
+  "distribution of products closely connected to health and daily living.": {
+    "ko": "유통을 전문으로 영위하고 있습니다."
+  },
+  "Since its establishment in 2003, CHD has expanded its business": {
+    "ko": "2003년 설립 이래, CHD는 사업 포트폴리오를 지속적으로 확장하여"
+  },
+  "into the pet products for veterinary clinics and the healthcare sectors": {
+    "ko": "동물병원 전용 펫 케어 제품 및 바이오 헬스케어 분야로 도약하였으며,"
+  },
+  "through research and development based on industry–academic collaboration.": {
+    "ko": "이는 산학협력 거버넌스 기반의 고도화된 R&D를 통해 견인되었습니다."
+  },
+  "We uphold our firm belief in creating the most trustworthy products,": {
+    "ko": "당사는 최고 수준의 신뢰성을 담보하는 제품 구현이라는 확고한 경영 철학을 바탕으로,"
+  },
+  "striving to build a brand that earns the trust of everyone.": {
+    "ko": "모든 이해관계자로부터 전폭적인 신뢰를 확보하는 선도적 브랜드 구축에 매진하고 있습니다."
+  },
+  "Founded on Veterinary Diagnostic Principles": {
+    "ko": "수의 임상 진단학적 메커니즘 기반"
+  },
+  "A Specialized Brand for Veterinary Clinics": {
+    "ko": "동물병원 전용 특화 전문 브랜드"
+  },
+  "When pets are in discomfort, they cannot tell us.": {
+    "ko": "반려동물은 신체적 이상 및 고통을 직접 발화하여 전달할 수 없습니다."
+  },
+  "That is why we began to ask deeper questions —": {
+    "ko": "이것이 바로 당사가 본질적인 의문에 천착하기 시작한 이유입니다 —"
+  },
+  "to understand the fundamental factors": {
+    "ko": "생체 건강에 작용하는 근원적 요인을 정밀히 규명하고,"
+  },
+  "that affect their health and to see from their perspective.": {
+    "ko": "반려동물의 관점에서 본질을 직시하기 위함이었습니다."
+  },
+  "To ensure pets enjoy longer and healthier lives": {
+    "ko": "반려동물이 더욱 장기적이고 건강한 생애를 영위할 수 있도록,"
+  },
+  "through products matched to their health conditions,": {
+    "ko": "개체별 임상 상태에 정밀 부합하는 솔루션을 제공하고자"
+  },
+  "a specialized brand for veterinary clinics was established,": {
+    "ko": "동물병원 전문 임상 처방 브랜드가 출범하였으며,"
+  },
+  "grounded in the diagnostic excellence and expertise of veterinarians.": {
+    "ko": "이는 수의학적 진단 역량과 전문성을 핵심 기반으로 구축되었습니다."
+  },
+  "Trusted": {
+    "ko": "입증된 신뢰"
+  },
+  "by Pet Owners and Veterinarians Alike": {
+    "ko": "반려인과 수의 임상의 모두에게 검증된 가치"
+  },
+  "Chosen by 96% of Veterinary Clinic Nationwide.": {
+    "ko": "전국 동물병원의 96%가 선택."
+  },
+  "The pursuit of healthy lives for pets lies": {
+    "ko": "반려동물의 건강한 생애를 지향하는 여정은"
+  },
+  "at the core of CHD’s philosophy and existence.": {
+    "ko": "CHD의 핵심 철학이자 존립의 근간입니다."
+  },
+  "With a strong foundation in veterinary expertise and mutual trust,": {
+    "ko": "수의학적 전문성과 상호 신뢰의 견고한 기틀 위에서,"
+  },
+  "we have developed products recognized by both veterinarians and pet owners.": {
+    "ko": "당사는 수의사와 반려인 모두에게 효능을 인정받은 제품군을 고도화해 왔습니다."
+  },
+  "Today, 96% of veterinary clinics across the country choose CHD": {
+    "ko": "현재 전국 동물병원의 96%가 CHD를"
+  },
+  "as their trusted brand.": {
+    "ko": "가장 신뢰할 수 있는 브랜드로 채택하고 있습니다."
+  },
+  "*Data as of year 2024.": {
+    "ko": "*2024년 기준 데이터."
+  },
+  "Prescribing Health": {
+    "ko": "건강을 처방하다"
+  },
+  "Dr. Healmedix is a professional veterinary brand developed for pets": {
+    "ko": "Dr. Healmedix는 전문 수의학 처방 브랜드로서,"
+  },
+  "with specialized nutritional needs.": {
+    "ko": "특화된 임상 영양 공급이 요구되는 반려동물을 위해 설계되었습니다."
   }
 };
