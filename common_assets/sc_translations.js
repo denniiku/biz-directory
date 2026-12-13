@@ -111446,5 +111446,12 @@ window.SC_TRANSLATIONS = {
     "vi": "Tích hợp trực tiếp với sispet.sistarcompany.com và công cụ thương mại Scarlet AI của *SC để vận hành chuỗi cung ứng container bán buôn B2B (tổng hợp khối lượng Buy4Me) song song với dịch vụ đăng ký nạp lại định kỳ D2C dành cho người nuôi thú cưng.",
     "zh-CN": "直接接入 sispet.sistarcompany.com 及 *SC 旗下的 Scarlet AI 商业引擎，强力支持 B2B 批发集装箱供应（Buy4Me 订单货量聚合），并协同驱动面向宠物主人的周期性 D2C 自动补货订阅服务。",
     "ja": "sispet.sistarcompany.com および *SC の Scarlet AI コマースエンジンと直接統合され、B2B コンテナ卸売供給（Buy4Me ボリューム集約）とペットオーナー向けの定期購入型 D2C リフィルサブスクリプションを同時に稼働させます。"
+  },
+  "proposals for partnership": {
+    "ko": "파트너십 제안서",
+    "id": "proposal kemitraan",
+    "vi": "đề xuất hợp tác",
+    "zh-CN": "合作伙伴提案",
+    "ja": "パートナーシップ提案書"
   }
 };

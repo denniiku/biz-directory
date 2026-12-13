@@ -39,17 +39,9 @@ foreach ($d in $orderedDomains) {
     $repoName = $d.repo
     if ($repoName -eq "connect") {
         $menuTree += @{
-            title = $d.label
-            repo  = "connect"
-            children = @(
-                @{ title = "\uD83D\uDD38 sc korea ltd.";            path = "fs-sc-korea";     url = "https://sistarcompany.com/sc-korea/";            ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 sistar bh korea co. ltd."; path = "fs-sistar-bh";    url = "https://sistarcompany.com/sistar-bh-korea/";     ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 pt. sistar indonesia";     path = "fs-pt-sistar";    url = "https://sistarcompany.com/pt-sistar-indonesia/"; ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 sistar vietnam inc.";      path = "fs-sistar-vn";    url = "https://sistar.com.vn/";                         ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 sistar medix";             path = "fs-sistar-medix"; url = "https://sistar-medix.sistarcompany.com/";        ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 chd medics";               path = "fs-chd-medics";   url = "https://chd-medics.sistarcompany.com/";          ext = $true; items = @() },
-                @{ title = "\uD83D\uDD38 cosmoseed inc.";           path = "fs-cosmoseed";    url = "https://cosmoseed.sistarcompany.com/";           ext = $true; items = @() }
-            )
+            title    = $d.label
+            repo     = "connect"
+            children = @()
         }
         continue
     }
@@ -87,6 +79,16 @@ foreach ($d in $orderedDomains) {
             }
         }
 
+        if ($repoName -eq "partnership" -and $l2.Name -eq "02_proposals-for-partnership") {
+            $childrenList += @{
+                title = $l2Title
+                path  = $l2.Name
+                url   = "https://proposal.sistarcompany.com/"
+                ext   = $true
+                items = @()
+            }
+            continue
+        }
         $childrenList += @{
             title = $l2Title
             path  = $l2.Name
