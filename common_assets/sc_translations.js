@@ -83180,8 +83180,11 @@ window.SC_TRANSLATIONS = {
     "ja": "防衛性の高いブランド評価額および譲渡権の確立"
   },
   "Packaging Format": {
-    "ko": "패키징 포맷",
-    "ja": "パッケージ仕様（形態）"
+    "ko": "패키징 제형",
+    "ja": "パッケージ形態",
+    "id": "Format Kemasan",
+    "vi": "Quy Cách Đóng Gói",
+    "zh-CN": "包装规格"
   },
   "Rigid bottles / pump dispensers (high cost)": {
     "ko": "리지드 보틀 / 펌프 디스펜서 (고비용 구조)",
@@ -87642,7 +87645,11 @@ window.SC_TRANSLATIONS = {
     "ja": "収集された未加工の非構造化ペイロードは、サニタイズ処理およびスキーマ検証を経て、社内Google DriveリポジトリやKeepメモと相互照合されます。このテレメトリーデータは即座に構造化JSONLアーティファクトへと正規化された後、セマンティック埋め込みエンジンへとフォワードされます。"
   },
   "CHAPTER 03 MATHEMATICAL FORMALISM": {
-    "ko": "CHAPTER 03 수학적 정식화"
+    "ko": "CHAPTER 03 MATHEMATICAL FORMALISM",
+    "id": "CHAPTER 03 FORMALISME MATEMATIS",
+    "vi": "CHAPTER 03 CƠ SỞ TOÁN HỌC HÌNH THỨC",
+    "zh-CN": "CHAPTER 03 数学形式体系",
+    "ja": "CHAPTER 03 数理的定式化"
   },
   "3. Mathematical Formalism of Cognitive Information Entropy & Retrieval Accuracy": {
     "ko": "3. 인지 정보 엔트로피 및 검색 정확도의 수학적 정식화",
@@ -90828,360 +90835,641 @@ window.SC_TRANSLATIONS = {
     "ja": "グローバル・プロミス"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-02 COMPANION ANIMAL NUTRITION • CLUSTER ARCHITECTURE": {
-    "ko": "L2 커맨드 허브 모노그래프 • BG-02 반려동물 영양학 • 클러스터 아키텍처"
+    "ko": "L2 커맨드 허브 모노그래프 • BG-02 반려동물 영양학 • 클러스터 아키텍처",
+    "id": "MONOGRAF HUB KOMANDO L2 • BG-02 NUTRISI HEWAN PENDAMPING • ARSITEKTUR KLASTER",
+    "vi": "CHUYÊN KHẢO TRUNG TÂM CHỈ HUY L2 • BG-02 DINH DƯỠNG ĐỘNG VẬT ĐỒNG HÀNH • KIẾN TRÚC CỤM",
+    "zh-CN": "L2 指挥枢纽专著 • BG-02 伴侣动物营养 • 集群架构",
+    "ja": "L2 コマンドハブ・モノグラフ • BG-02 伴侶動物栄養学 • クラスターアーキテクチャ"
   },
   "*SC — SISPet Petfood General: Companion Animal Nutrition Hub": {
-    "ko": "*SC — SISPet 펫푸드 제너럴: 반려동물 영양 허브",
-    "ja": "*SC — SISPet Petfood General：コンパニオンアニマル・ニュートリション・ハブ"
+    "ko": "*SC — SISPet Petfood General: 반려동물 영양 허브",
+    "ja": "*SC — SISPet Petfood General：伴侶動物栄養ハブ",
+    "id": "*SC — SISPet Petfood General: Hub Nutrisi Hewan Pendamping",
+    "vi": "*SC — SISPet Petfood General: Trung tâm Dinh dưỡng Động vật Đồng hành",
+    "zh-CN": "*SC — SISPet Petfood General：伴侣动物营养枢纽"
   },
   "SISPet Petfood General functions as the specialized companion animal nutrition command hub within Layer 4 (Ecosystem Arenas) of the Signal Star Universe. Integrating five complementary vertical nodes—Scarlet The Cat, Forever Young Dog, NBS, Dazzle, and CA-KR—SISPet democratizes clinical veterinary dietetics and orchestrates cross-border pet trade across 8 international bases.": {
-    "ko": "SISPet 펫푸드 제너럴은 Signal Star Universe의 레이어 4(생태계 아레나) 내에서 특화된 반려동물 영양 커맨드 허브 역할을 수행합니다. 5개의 상호보완적 버티컬 노드인 Scarlet The Cat, Forever Young Dog, NBS, Dazzle, CA-KR을 통합하여, SISPet은 임상 수의영양학을 대중화하고 8개 글로벌 거점에 걸친 크로스보더 반려동물 무역을 총괄 조율합니다.",
-    "ja": "SISPet Petfood Generalは、Signal Star Universeのレイヤー4（エコシステム・アリーナ）内において、特化型コンパニオンアニマル栄養統括ハブとして機能します。相互補完的な5つのバーティカルノード（Scarlet The Cat、Forever Young Dog、NBS、Dazzle、CA-KR）を統合することで、SISPetは臨床獣医栄養学を民主化し、世界8か国の国際拠点にまたがるクロスボーダー・ペット貿易を統制します。"
+    "ko": "SISPet Petfood General은 Signal Star Universe의 Layer 4(생태계 아레나) 내에서 특화된 반려동물 영양 커맨드 허브 역할을 수행합니다. 상호 보완적인 5개 버티컬 노드(Scarlet The Cat, Forever Young Dog, NBS, Dazzle, CA-KR)를 통합하여, SISPet은 임상 수의 영양학을 대중화하고 전 세계 8개 해외 거점에 걸친 크로스보더 펫 무역을 총괄 지휘합니다.",
+    "ja": "SISPet Petfood General は、Signal Star Universe のレイヤー 4（エコシステム・アリーナ）における特化型伴侶動物栄養コマンドハブとして機能します。5つの補完的な垂直ノード（Scarlet The Cat、Forever Young Dog、NBS、Dazzle、CA-KR）を統合し、SISPet は臨床獣医栄養学を大衆化するとともに、8つの国際拠点にまたがる国境を越えたペット貿易を統括します。",
+    "id": "SISPet Petfood General berfungsi sebagai hub komando nutrisi hewan pendamping terspesialisasi dalam Layer 4 (Ecosystem Arenas) dari Signal Star Universe. Mengintegrasikan lima nodus vertikal komplementer—Scarlet The Cat, Forever Young Dog, NBS, Dazzle, dan CA-KR—SISPet mendemokratisasi dietetika veteriner klinis dan mengorkestrasi perdagangan hewan peliharaan lintas batas di 8 pangkalan internasional.",
+    "vi": "SISPet Petfood General vận hành với vai trò là trung tâm chỉ huy dinh dưỡng động vật đồng hành chuyên biệt thuộc Layer 4 (Đấu trường Hệ sinh thái) của Signal Star Universe. Tích hợp năm nút ngành dọc bổ trợ—Scarlet The Cat, Forever Young Dog, NBS, Dazzle và CA-KR—SISPet phổ cập hóa dinh dưỡng thú y lâm sàng và điều phối thương mại thú cưng xuyên biên giới trên 8 căn cứ quốc tế.",
+    "zh-CN": "SISPet Petfood General 作为 Signal Star Universe 第 4 层（生态竞技场）内的专业伴侣动物营养指挥枢纽运作。通过整合五个互补的垂直节点——Scarlet The Cat、Forever Young Dog、NBS、Dazzle 和 CA-KR——SISPet 推动临床兽医营养学的普及，并统筹跨越 8 个国际基地的跨境宠物贸易。"
   },
   "Feline, Canine, Gut, Coat & Trade": {
-    "ko": "반려묘, 반려견, 장 건강, 피모 및 글로벌 무역",
-    "ja": "ネコ科・イヌ科、腸内環境、被毛および国際貿易"
+    "ko": "반려묘, 반려견, 장 건강, 피모 및 무역",
+    "ja": "猫、犬、腸内環境、被毛および貿易",
+    "id": "Feline, Canine, Saluran Cerna, Bulu & Perdagangan",
+    "vi": "Mèo, Chó, Đường ruột, Lông da & Thương mại",
+    "zh-CN": "猫科、犬科、肠道、皮毛与贸易"
   },
   "Accessible Mass Micro-Sachet Price": {
-    "ko": "대중 접근형 마이크로 사셰 가격 정책",
-    "ja": "マス市場普及型マイクロサシェ適正価格体系"
+    "ko": "대중적 접근성을 확보한 마이크로 사셰 가격",
+    "ja": "手頃な大衆向けマイクロサシェ価格",
+    "id": "Harga Saset Mikro Massal yang Terjangkau",
+    "vi": "Mức giá Gói vi lượng Định lượng Đại chúng Dễ tiếp cận",
+    "zh-CN": "亲民的大众化微袋装价格"
   },
   "Certified Korean Production Network": {
-    "ko": "인증된 한국 제조 네트워크",
-    "ja": "認証取得済み韓国生産ネットワーク"
+    "ko": "공인된 한국 생산 네트워크",
+    "ja": "認証済みの韓国生産ネットワーク",
+    "id": "Jaringan Produksi Korea Tersertifikasi",
+    "vi": "Mạng lưới Sản xuất Hàn Quốc Được Chứng nhận",
+    "zh-CN": "经认证的韩国生产网络"
   },
   "Insured Rolling Demand Forecasting": {
-    "ko": "보험 연계형 롤링 수요 예측",
-    "ja": "保険付保型ローリング需要予測"
+    "ko": "보증 연계형 롤링 수요 예측",
+    "ja": "保険担保型ローリング需要予測",
+    "id": "Prakiraan Permintaan Bergulir yang Diasuransikan",
+    "vi": "Dự báo Nhu cầu Luân chuyển Có bảo hiểm",
+    "zh-CN": "承保型滚动需求预测"
   },
   "CHAPTER 01 CLUSTER PORTFOLIO": {
-    "ko": "CHAPTER 01 클러스터 포트폴리오"
+    "ko": "CHAPTER 01 클러스터 포트폴리오",
+    "id": "BAB 01 PORTOFOLIO KLASTER",
+    "vi": "CHƯƠNG 01 DANH MỤC CỤM",
+    "zh-CN": "第 01 章 集群业务组合",
+    "ja": "CHAPTER 01 クラスター・ポートフォリオ"
   },
   "1. The 5 Specialized Verticals of the SISPet Constellation": {
-    "ko": "1. SISPet 콘스텔레이션의 5대 특화 버티컬",
-    "ja": "1. SISPetコンステレーションを構成する5大特化型バーティカル"
+    "ko": "1. SISPet 컨스텔레이션의 5대 특화 버티컬",
+    "ja": "1. SISPet コンステレーションを構成する5つの特化型バーティカル",
+    "id": "1. 5 Vertikal Khusus dari Konstelasi SISPet",
+    "vi": "1. 5 Ngành dọc Chuyên biệt của SISPet Constellation",
+    "zh-CN": "1. SISPet 星座体系的 5 大专业垂直领域"
   },
   "Each brand within the SISPet cluster addresses a distinct clinical, demographic, or logistical challenge in global companion animal health:": {
-    "ko": "SISPet 클러스터 내 각 브랜드는 글로벌 반려동물 건강 분야의 고유한 임상적, 인구통계학적 또는 물류적 과제를 해결합니다:",
-    "ja": "SISPetクラスター内の各ブランドは、グローバルなコンパニオンアニマル・ヘルスケアにおける固有の臨床的、人口動態的、またはロジスティクス上の課題を解決します："
+    "ko": "SISPet 클러스터 내의 각 브랜드는 글로벌 반려동물 헬스케어의 특정한 임상적, 인구통계학적 또는 물류적 과제를 해결합니다:",
+    "ja": "SISPet クラスター内の各ブランドは、世界の伴侶動物ヘルスケアにおける特定の臨床的、人口統計学的、またはロジスティクス上の課題に対処します：",
+    "id": "Setiap merek dalam klaster SISPet menjawab tantangan klinis, demografis, atau logistik yang berbeda dalam kesehatan hewan pendamping global:",
+    "vi": "Mỗi thương hiệu trong cụm SISPet giải quyết một thách thức riêng biệt về lâm sàng, nhân khẩu học hoặc logistics trong lĩnh vực sức khỏe động vật đồng hành toàn cầu:",
+    "zh-CN": "SISPet 集群内的各个品牌分别致力于解决全球伴侣动物健康领域中特定的临床、种群或物流挑战："
   },
   "Feline Clinical & FLUTD Care": {
-    "ko": "반려묘 임상 및 FLUTD 케어",
-    "ja": "猫科臨床およびFLUTD（猫下部尿路疾患）ケア"
+    "ko": "반려묘 임상 및 FLUTD(하부요로계 질환) 케어",
+    "ja": "猫科臨床＆FLUTD（猫下部尿路疾患）ケア",
+    "id": "Perawatan Klinis Feline & FLUTD",
+    "vi": "Chăm sóc Lâm sàng & FLUTD cho Mèo",
+    "zh-CN": "猫科临床与 FLUTD 护理"
   },
   "Strict urinary pH modulation (6.2 - 6.5) and low magnesium ash formulations that dissolve struvite stones and eliminate chronic feline idiopathic cystitis.": {
-    "ko": "스트루바이트 결석을 용해하고 만성 고양이 특발성 방광염을 근원적으로 제어하는 정밀 요로 pH 조절(6.2 - 6.5) 및 저마그네슘 조회분 포뮬러.",
-    "ja": "厳格な尿中pH調整（6.2〜6.5）および低マグネシウム灰分処方により、ストルバイト結石を溶解し、慢性的な猫特発性膀胱炎を根絶。"
+    "ko": "스트루바이트 결석을 용해하고 만성 고양이 특발성 방광염을 완화하는 엄격한 요 pH 조절(6.2 - 6.5) 및 저마그네슘 조회분 포뮬레이션.",
+    "ja": "ストルバイト結石を溶解し慢性の猫特発性膀胱炎を抑制する、厳格な尿pH調整（6.2 - 6.5）および低マグネシウム灰分配方。",
+    "id": "Modulasi pH urin yang ketat (6,2 - 6,5) dan formulasi abu magnesium rendah yang melarutkan batu struvit serta mengatasi sistitis idiopatik kucing kronis.",
+    "vi": "Điều biến pH nước tiểu nghiêm ngặt (6,2 - 6,5) và công thức tro magiê thấp giúp hòa tan sỏi struvite đồng thời loại trừ viêm bàng quang vô căn mãn tính ở mèo.",
+    "zh-CN": "严格的尿液 pH 值调控（6.2 - 6.5）及低镁粗灰分配方，有效溶解鸟粪石结石并消除慢性猫特发性膀胱炎。"
   },
   "Senior Canine Orthopedic Mobility": {
-    "ko": "노령견 정형외과적 관절 가동성",
-    "ja": "高齢犬の整形外科学的運動機能管理"
+    "ko": "노령견 정형외과적 보행성 케어",
+    "ja": "シニア犬の整形外科的運動機能ケア",
+    "id": "Mobilitas Ortopedi Anjing Senior",
+    "vi": "Khả năng Vận động Cơ xương khớp cho Chó Lớn tuổi",
+    "zh-CN": "高龄犬骨科关节运动机能"
   },
   "Geriatric longevity nutrition integrating undenatured type-II collagen (UC-II), MCT neuro-ketones, and anti-senescent plant polyphenols.": {
-    "ko": "비변성 2형 콜라겐(UC-II), MCT 뉴로 케톤, 항노화 식물성 폴리페놀을 결합한 노령견 장수 영양 솔루션.",
-    "ja": "非変性II型コラーゲン（UC-II）、MCTニューロケトン、および抗老化植物性ポリフェノールを統合した高齢動物向け長寿栄養学。"
+    "ko": "비변성 2형 콜라겐(UC-II), MCT 신경 케톤체 및 항노화 식물성 폴리페놀을 통합한 노령 동물 장수 영양 솔루션.",
+    "ja": "非変性II型コラーゲン（UC-II）、MCT神経ケトン体、抗老化植物ポリフェノールを統合した高齢動物向け長寿栄養ソリューション。",
+    "id": "Nutrisi umur panjang geriatrik yang mengintegrasikan kolagen tipe-II tanpa denaturasi (UC-II), neuro-keton MCT, dan polifenol tanaman anti-penuaan.",
+    "vi": "Dinh dưỡng trường thọ cho động vật cao tuổi tích hợp collagen loại II không biến tính (UC-II), neuro-ketone MCT và polyphenol thực vật chống lão hóa tế bào.",
+    "zh-CN": "整合非变性II型胶原蛋白（UC-II）、MCT神经酮与抗衰老植物多酚的老年期长寿营养方案。"
   },
   "Phytomedicine & Gut Microbiome": {
-    "ko": "식물성의약품 및 장내 마이크로바이옴",
-    "ja": "植物性医薬および腸内マイクロバイオーム"
+    "ko": "식물의학 및 장내 마이크로바이옴",
+    "ja": "植物医科学および腸内マイクロバイオーム",
+    "id": "Fitomedisin & Mikrobioma Usus",
+    "vi": "Y học Thực vật & Hệ vi sinh Đường ruột",
+    "zh-CN": "植物药物学与肠道微生物组"
   },
   "Antibiotic-free intestinal therapeutics utilizing standardized Andrographis, Moringa postbiotics, and prebiotic SCFAs for canine and feline IBD.": {
-    "ko": "표준화된 안드로그라피스, 모링가 포스트바이오틱스, 프리바이오틱 단쇄지방산(SCFA)을 활용한 반려견 및 반려묘 염증성 장질환(IBD) 무항생제 장내 치료 솔루션.",
-    "ja": "規格化アンドログラフィス、モリンガポストバイオティクス、プレバイオティクスSCFAを活用し、犬・猫のIBD（炎症性腸疾患）に対応する抗生物質フリーの腸内治療製剤。"
+    "ko": "반려견 및 반려묘 IBD 치료를 위해 표준화된 안드로그라피스, 모링가 포스트바이오틱스, 프리바이오틱 단쇄지방산(SCFA)을 활용한 무항생제 장 치료제.",
+    "ja": "犬および猫のIBDに対し、標準化アンドログラフィス、モリンガポストバイオティクス、およびプレバイオティクスSCFAを活用した抗生物質フリーの腸内治療製剤。",
+    "id": "Terapeutik intestinal bebas antibiotik yang memanfaatkan Andrographis terstandarisasi, postbiotik Moringa, dan SCFA prebiotik untuk IBD anjing dan kucing.",
+    "vi": "Liệu pháp điều trị đường ruột không kháng sinh ứng dụng Andrographis chuẩn hóa, postbiotic Moringa và prebiotic SCFA cho bệnh IBD ở chó và mèo.",
+    "zh-CN": "利用标准化穿心莲、辣木（Moringa）后生元及益生元短链脂肪酸（SCFA）治疗犬猫炎症性肠病（IBD）的无抗生素肠道治疗方案。"
   },
   "Dermatological Coat Conditioning": {
-    "ko": "피부과적 피모 컨디셔닝",
-    "ja": "皮膚科学的被毛コンディショニング"
+    "ko": "피부 및 피모 컨디셔닝",
+    "ja": "皮膚科学的被毛コンディショニング",
+    "id": "Kondisioning Mantel Dermatologis",
+    "vi": "Điều hòa Phục hồi Da & Lông Chuyên sâu",
+    "zh-CN": "皮肤屏障及被毛调理"
   },
   "Krill phospholipid EPA/DHA, rice phytoceramides, and zinc chelates that seal the stratum corneum barrier and eliminate atopic pruritus.": {
-    "ko": "각질층 장벽을 강화하고 아토피성 소양증을 근절하는 크릴 인지질 EPA/DHA, 쌀 추출 피토세라마이드 및 아연 킬레이트 복합체.",
-    "ja": "角質層バリアを密閉しアトピー性掻痒症を抑制する、クリルリン脂質結合型EPA/DHA、米由来フィトセラミド、および亜鉛キレート製剤。"
+    "ko": "각질층 장벽을 밀폐하고 아토피성 소양증을 억제하는 크릴 인지질 EPA/DHA, 쌀 유래 파이토세라마이드 및 아연 킬레이트 복합체.",
+    "ja": "角質層バリアを強固に密閉しアトピー性掻痒症を解消する、オキアミリン脂質EPA/DHA、米由来フィトセラミド、および亜鉛キレート化合物。",
+    "id": "Fosfolipid krill EPA/DHA, fitoseramida beras, dan kelat seng yang memperkuat sawar stratum korneum serta mengeliminasi pruritus atopik.",
+    "vi": "Phospholipid nhuyễn thể EPA/DHA, phytoceramide từ gạo và kẽm chelate giúp củng cố hàng rào lớp sừng và loại trừ triệu chứng ngứa do viêm da cơ địa.",
+    "zh-CN": "磷虾磷脂EPA/DHA、米源植物神经酰胺与螯合锌，紧密闭合角质层屏障并消除特应性瘙痒。"
   },
   "Cross-Border K-Pet Trade Corridor & Supply Chain": {
     "ko": "크로스보더 K-Pet 무역 회랑 및 공급망",
-    "ja": "クロスボーダーK-Pet貿易回廊およびサプライチェーン"
+    "ja": "国境を越えるK-Pet貿易回廊およびサプライチェーン",
+    "id": "Koridor Perdagangan & Rantai Pasok K-Pet Lintas Batas",
+    "vi": "Hành lang Thương mại & Chuỗi Cung ứng K-Pet Xuyên biên giới",
+    "zh-CN": "跨境K-Pet贸易走廊与供应链"
   },
   "The bilateral export backbone connecting 12 Korean certified extrusion/retort plants with high-growth destination hubs via bulk super-sack ocean freight, localized micro-packaging, and K-SURE credit insurance.": {
-    "ko": "벌크 슈퍼색(Super-sack) 해상 운송, 현지화된 마이크로 패키징, K-SURE 무역보험을 결합하여 한국의 12개 공인 익스트루전/레토르트 제조 시설과 고성장 대상 허브를 연결하는 양방향 수출 백본.",
-    "ja": "認証を取得した韓国の12のエクストルージョン／レトルト製造拠点と高成長仕向地ハブを、バルクスーパーサック海上輸送、現地マイクロパッケージング、およびK-SURE貿易保険によって直結する二国間輸出バックボーン。"
+    "ko": "대용량 수퍼색(Super-sack) 해상 운송, 현지화된 마이크로 패키징 및 K-SURE 수출신용보증을 통해 한국의 12개 공인 익스트루전/레토르트 플랜트와 고성장 거점 허브를 연결하는 양자간 수출 백본.",
+    "ja": "大容量スーパーサック海上輸送、現地化マイクロパッキング、およびK-SURE貿易保険を活用し、韓国の認定済み押出成形／レトルト工場12拠点と急成長ターゲット市場ハブを直結する二国間輸出バックボーン。",
+    "id": "Tulang punggung ekspor bilateral yang menghubungkan 12 pabrik ekstrusi/retort bersertifikasi di Korea dengan hub tujuan berpertumbuhan tinggi melalui kargo laut super-sack curah, pengemasan mikro terlokalisasi, dan asuransi kredit K-SURE.",
+    "vi": "Trục xương sống xuất khẩu song phương kết nối 12 nhà máy ép đùn/tiệt trùng (retort) được chứng nhận tại Hàn Quốc với các trung tâm đích tăng trưởng cao thông qua vận tải biển super-sack số lượng lớn, đóng gói vi mô bản địa hóa và bảo hiểm tín dụng K-SURE.",
+    "zh-CN": "依托大宗吨袋（super-sack）海运、本土化微包装及K-SURE信用保险，连接韩国12家认证膨化/蒸煮工厂与高增长目标枢纽的双边出口骨干网络。"
   },
   "CHAPTER 02 HUB TOPOLOGY": {
-    "ko": "CHAPTER 02 허브 토폴로지"
+    "ko": "CHAPTER 02 HUB TOPOLOGY",
+    "id": "CHAPTER 02 TOPOLOGI HUB",
+    "vi": "CHAPTER 02 CẤU TRÚC ĐỊA HÌNH HUB",
+    "zh-CN": "CHAPTER 02 枢纽拓扑架构",
+    "ja": "CHAPTER 02 ハブトポロジー"
   },
   "2. SISPet Integrated Industrial & Clinical Pipeline": {
     "ko": "2. SISPet 통합 산업 및 임상 파이프라인",
-    "ja": "2. SISPet 統合産業・臨床パイプライン"
+    "ja": "2. SISPet 統合産業・臨床パイプライン",
+    "id": "2. Pipeline Industri & Klinis Terintegrasi SISPet",
+    "vi": "2. Chuỗi Quy trình Lâm sàng & Công nghiệp Tích hợp SISPet",
+    "zh-CN": "2. SISPet整合工业与临床管线"
   },
   "The diagram below models the operational synchronization between Korean advanced formulation R&D, bulk international shipping, localized micro-packaging, and multi-tier clinical dispensary distribution.": {
-    "ko": "아래 다이어그램은 한국의 첨단 포뮬레이션 R&D, 대규모 국제 해상 운송, 현지 맞춤형 소포장(마이크로 패키징), 다단계 임상 전문 유통 간의 운영 동기화를 모델링합니다.",
-    "ja": "下図は、韓国の先端製剤R&D、国際バルク輸送、現地マイクロパッケージング、および多層型クリニック調剤流通ネットワーク間のオペレーション同期モデルを示す。"
+    "ko": "아래 다이어그램은 한국의 첨단 처방 R&D, 대용량 국제 해상 물류, 현지 맞춤형 마이크로 패키징, 다계층 임상 동물병원 유통망 간의 운영 동기화를 모델링합니다.",
+    "ja": "下記の図表は、韓国の先端処方研究開発（R&D）、バルク国際輸送、現地化マイクロパッキング、および多層臨床調剤流通網の間における運用同期をモデル化したものです。",
+    "id": "Diagram di bawah ini memodelkan sinkronisasi operasional antara Litbang formulasi canggih Korea, pengiriman internasional curah, pengemasan mikro lokal, dan distribusi apotek klinis multi-tingkat.",
+    "vi": "Biểu đồ dưới đây mô hình hóa sự đồng bộ hóa vận hành giữa R&D công thức tiên tiến tại Hàn Quốc, vận tải quốc tế số lượng lớn, vi đóng gói bản địa hóa và mạng lưới phân phối phòng khám thú y đa tầng.",
+    "zh-CN": "下图展示了韩国尖端配方研发、大宗国际海运、本土化微包装与多级临床药房分销之间的运营协同模型。"
   },
   "3. Mathematical Modeling of Micro-Sachet Market Penetration Velocity": {
     "ko": "3. 마이크로 사셰 시장 침투 속도의 수학적 모델링",
-    "ja": "3. マイクロサシェ市場浸透速度の数理モデリング"
+    "ja": "3. マイクロサシェ市場浸透速度の数理モデリング",
+    "id": "3. Pemodelan Matematis Kecepatan Penetrasi Pasar Saset Mikro",
+    "vi": "3. Mô hình hóa Toán học về Tốc độ Thâm nhập Thị trường của Gói Vi lượng (Micro-Sachet)",
+    "zh-CN": "3. 微袋包装（Micro-Sachet）市场渗透速度的数学建模"
   },
   "The consumer adoption rate $A(t)$ for clinical micro-sachets across developing emerging markets is governed by a modified Bass diffusion equation incorporating the price elasticity factor $\\Psi_{\\text{sachet}}$.": {
-    "ko": "신흥 개발도상국 시장 전반에 걸친 임상용 마이크로 사셰의 소비자 수용률 $A(t)$는 가격 탄력성 계수 $\\Psi_{\\text{sachet}}$를 결합한 수정된 배스 확산(Bass diffusion) 방정식에 의해 규정됩니다.",
-    "ja": "新興国市場における臨床用マイクロサシェの消費者普及率 $A(t)$ は、価格弾力性ファクター $\\Psi_{\\text{sachet}}$ を組み込んだ修正バス普及モデルによって規定される。"
+    "ko": "신흥 개발도상국 시장 전반에 걸친 임상용 마이크로 사셰에 대한 소비자 채택률 $A(t)$는 가격 탄력성 계수 $\\Psi_{\\text{sachet}}$를 결합한 수정 배스 확산 모델에 의해 결정됩니다.",
+    "ja": "新興成長市場における臨床用マイクロサシェの消費者受容率 $A(t)$ は、価格弾力性因子 $\\Psi_{\\text{sachet}}$ を組み込んだ修正バス普及方程式によって規定されます。",
+    "id": "Tingkat adopsi konsumen $A(t)$ untuk saset mikro klinis di seluruh pasar berkembang diatur oleh persamaan difusi Bass yang dimodifikasi dengan menggabungkan faktor elastisitas harga $\\Psi_{\\text{sachet}}$.",
+    "vi": "Tỷ lệ chấp nhận của người tiêu dùng $A(t)$ đối với các gói vi lượng lâm sàng tại các thị trường mới nổi được chi phối bởi phương trình khuếch tán Bass sửa đổi, tích hợp hệ số co giãn giá $\\Psi_{\\text{sachet}}$.",
+    "zh-CN": "新兴市场对临床微袋包装的消费者采纳率 $A(t)$ 受结合了价格弹性因子 $\\Psi_{\\text{sachet}}$ 的修正巴斯扩散方程控制。"
   },
   "Where $p \\approx 0.042$ is the veterinary innovation coefficient, $q \\approx 0.38$ is the peer clinic imitation coefficient, $M$ is the total addressable urban companion animal population, and $\\epsilon \\approx 1.65$ is the empirical emerging-market daily affordability elasticity. Because $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ represents <1.5% of daily household discretionary spend, adoption velocity accelerates by $4.2\\times$ over traditional bulk kibble bags.": {
-    "ko": "여기서 $p \\approx 0.042$는 수의학 혁신 계수, $q \\approx 0.38$은 동료 클리닉 모방 계수, $M$은 총 유효 도시 반려동물 개체수(TAM), $\\epsilon \\approx 1.65$는 신흥 시장의 일일 구매력 탄력성 실증치입니다. $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$은 일일 가계 재량 지출의 1.5% 미만에 불과하므로, 도입 속도는 기존 대용량 건식 사료(벌크 키블) 대비 $4.2\\times$ 가속화됩니다.",
-    "ja": "ここで、$p \\approx 0.042$ は獣医イノベーション係数、$q \\approx 0.38$ は同業者クリニック模倣係数、$M$ は都市部におけるコンパニオンアニマルの総獲得可能母集団（TAM）、$\\epsilon \\approx 1.65$ は新興国市場の実証的一日当たり購買力弾力性を表す。$\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ は一日当たりの世帯裁量支出の1.5%未満に相当するため、普及速度は従来のバルクドライフード（大袋）と比較して $4.2\\times$ 加速する。"
+    "ko": "여기서 $p \\approx 0.042$는 수의 혁신 계수, $q \\approx 0.38$은 동료 병원 모방 계수, $M$은 도시 유효 잠재 반려동물 개체 수(TAM), $\\epsilon \\approx 1.65$는 신흥 시장의 일일 구매력 탄력성 실증치입니다. $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$은 일일 가계 가처분 소득의 1.5% 미만을 차지하므로, 도입 속도는 기존 대용량 건식 사료(kibble) 대비 $4.2\\times$ 가속화됩니다.",
+    "ja": "ここで、$p \\approx 0.042$ は獣医学的革新係数、$q \\approx 0.38$ は同業クリニック模倣係数、$M$ は都市部におけるアプローチ可能な総伴侶動物人口（TAM）、$\\epsilon \\approx 1.65$ は新興市場における実証的な日次購買力弾力性を示します。$\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ は1日の世帯裁量支出の1.5%未満に相当するため、採用速度は従来のバルクドライフード（キブル）袋と比較して $4.2\\times$ 加速します。",
+    "id": "Di mana $p \\approx 0.042$ adalah koefisien inovasi veteriner, $q \\approx 0.38$ adalah koefisien imitasi klinik rekanan, $M$ adalah total populasi hewan pendamping perkotaan yang dapat dijangkau (TAM), dan $\\epsilon \\approx 1.65$ adalah elastisitas keterjangkauan harian empiris pasar berkembang. Karena $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ merepresentasikan <1,5% dari pengeluaran diskresioner harian rumah tangga, kecepatan adopsi terakselerasi $4.2\\times$ dibandingkan kantong kibble curah tradisional.",
+    "vi": "Trong đó $p \\approx 0.042$ là hệ số đổi mới thú y, $q \\approx 0.38$ là hệ số mô phỏng phòng khám đồng nghiệp, $M$ là tổng quy mô quần thể thú cưng đô thị mục tiêu khả dụng, và $\\epsilon \\approx 1.65$ là hệ số co giãn khả năng chi trả hàng ngày thực nghiệm tại các thị trường mới nổi. Vì $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ chiếm <1,5% chi tiêu tùy ý hàng ngày của hộ gia đình, tốc độ chấp nhận sản phẩm tăng tốc $4.2\\times$ so với các bao thức ăn hạt khô dạng rời truyền thống.",
+    "zh-CN": "其中 $p \\approx 0.042$ 为兽医创新系数，$q \\approx 0.38$ 为同行诊所仿效系数，$M$ 为城市目标伴侣动物总规模（TAM），$\\epsilon \\approx 1.65$ 为新兴市场日常支付能力经验弹性。鉴于 $\\text{Price}_{\\text{sachet}} = \\text{Rp } 1,320$ 占家庭日常可支配支出的比例低于 1.5%，其市场采纳速度相较于传统大包装膨化粮提升了 $4.2\\times$。"
   },
   "CHAPTER 04 PORTFOLIO MATRIX": {
-    "ko": "제04장 포트폴리오 매트릭스"
+    "ko": "제04장 포트폴리오 매트릭스",
+    "id": "BAB 04 MATRIKS PORTOFOLIO",
+    "vi": "CHƯƠNG 04 MA TRẬN DANH MỤC SẢN PHẨM",
+    "zh-CN": "第04章 产品组合矩阵",
+    "ja": "第04章 ポートフォリオマトリクス"
   },
   "4. Comprehensive SISPet Clinical Portfolio Matrix": {
     "ko": "4. SISPet 종합 임상 포트폴리오 매트릭스",
-    "ja": "4. SISPet包括的臨床ポートフォリオ・マトリクス"
+    "ja": "4. SISPet 包括的臨床ポートフォリオマトリクス",
+    "id": "4. Matriks Portofolio Klinis Komprehensif SISPet",
+    "vi": "4. Ma Trận Danh Mục Sản Phẩm Lâm Sàng Toàn Diện SISPet",
+    "zh-CN": "4. SISPet 综合临床产品组合矩阵"
   },
   "The matrix below summarizes the clinical indications, formulation highlights, and delivery formats of the SISPet brand constellation.": {
-    "ko": "하기 매트릭스는 SISPet 브랜드 콘스텔레이션의 임상 적응증, 핵심 포뮬레이션 유효성분 및 급여 포맷을 요약한 것입니다.",
-    "ja": "下表のマトリクスは、SISPet ブランドポートフォリオの臨床適応症、製剤の優位性、および提供フォーマットを総括したものである。"
+    "ko": "아래 매트릭스는 SISPet 브랜드 콘스텔레이션의 임상 적응증, 포뮬러 핵심 성분 및 공급 제형을 요약합니다.",
+    "ja": "以下のマトリクスは、SISPet ブランド群の臨床適応症、処方の特長、および給与形態を要約したものです。",
+    "id": "Matriks di bawah ini merangkum indikasi klinis, keunggulan formulasi, dan format penghantaran dari konstelasi merek SISPet.",
+    "vi": "Ma trận dưới đây tóm tắt các chỉ định lâm sàng, điểm nổi bật trong công thức và quy cách đóng gói của hệ sinh thái thương hiệu SISPet.",
+    "zh-CN": "下表概述了 SISPet 品牌矩阵的临床适应症、配方核心成分及给药剂型规格。"
   },
   "Brand Vertical": {
     "ko": "브랜드 버티컬",
-    "ja": "ブランドバーティカル"
+    "ja": "ブランドバーティカル",
+    "id": "Vertikal Merek",
+    "vi": "Phân Khúc Thương Hiệu",
+    "zh-CN": "品牌垂直线"
   },
   "Target Species": {
     "ko": "대상 축종",
-    "ja": "対象動物種"
+    "ja": "対象動物種",
+    "id": "Spesies Target",
+    "vi": "Loài Mục Tiêu",
+    "zh-CN": "目标物种"
   },
   "Core Therapeutic Indication": {
     "ko": "핵심 치료 적응증",
-    "ja": "中核治療適応症"
+    "ja": "主要治療適応症",
+    "id": "Indikasi Terapeutik Utama",
+    "vi": "Chỉ Định Điều Trị Cốt Lõi",
+    "zh-CN": "核心治疗适应症"
   },
   "Primary Formulation Active": {
-    "ko": "주요 제형 유효성분",
-    "ja": "主要製剤有効成分"
+    "ko": "주요 처방 유효 성분",
+    "ja": "主要処方有効成分",
+    "id": "Bahan Aktif Formulasi Utama",
+    "vi": "Hoạt Chất Công Thức Chính",
+    "zh-CN": "主要配方活性成分"
   },
   "Feline": {
-    "ko": "고양이(Feline)",
-    "ja": "猫（Feline）"
+    "ko": "고양이 (Feline)",
+    "ja": "猫（Feline）",
+    "id": "Feline (Kucing)",
+    "vi": "Mèo (Feline)",
+    "zh-CN": "猫科动物"
   },
   "FLUTD, Struvite Crystals, Cystitis": {
-    "ko": "FLUTD(고양이 하부요로 질환), 스트루바이트 결석, 방광염",
-    "ja": "FLUTD（猫下部尿路疾患）、ストルバイト結石、膀胱炎"
+    "ko": "FLUTD(고양이 하부요로기 질환), 스트루바이트 결석, 방광염",
+    "ja": "FLUTD（猫下部尿路疾患）、ストラバイト結石、膀胱炎",
+    "id": "FLUTD, Kristal Struvite, Sistitis",
+    "vi": "FLUTD, Tinh Thể Struvite, Viêm Bàng Quang",
+    "zh-CN": "猫下泌尿道疾病（FLUTD）、鸟粪石结晶、膀胱炎"
   },
   "pH 6.2 Target, DL-Methionine, Cranberry PACs": {
-    "ko": "pH 6.2 타깃, DL-메티오닌, 크랜베리 PACs",
-    "ja": "目標pH 6.2設定処方、DL-メチオニン、クランベリーPACs（プロアントシアニジン）"
+    "ko": "목표 pH 6.2, DL-메티오닌, 크랜베리 PACs",
+    "ja": "目標 pH 6.2、DL-メチオニン、クランベリーPACs",
+    "id": "Target pH 6.2, DL-Metionin, PAC Cranberry",
+    "vi": "Mục Tiêu pH 6.2, DL-Methionine, PAC Chiết Xuất Nam Việt Quất",
+    "zh-CN": "目标 pH 6.2、DL-蛋氨酸、蔓越莓原花青素（PACs）"
   },
   "20g Single-Serve Gravy Sachet": {
-    "ko": "20g 1회 제공량 그레이비 사셰",
-    "ja": "20g 単回投与用グレービーサシェ"
+    "ko": "20g 1회 제공량 그레이비 파우치(Sachet)",
+    "ja": "20g シングルサーブ グレービーパウチ（Sachet）",
+    "id": "Sachet Gravy Porsi Tunggal 20g",
+    "vi": "Túi Sốt Gravy Đơn Liều 20g",
+    "zh-CN": "20g 单份肉汁小袋（Sachet）"
   },
   "Canine (Senior)": {
-    "ko": "반려견(노령견)",
-    "ja": "犬（高齢期・シニア）"
+    "ko": "반려견 (노령견)",
+    "ja": "犬（シニア期）",
+    "id": "Anjing (Senior)",
+    "vi": "Chó (Cao tuổi)",
+    "zh-CN": "犬（老龄期）"
   },
   "Osteoarthritis, Sarcopenia, Cognitive Decline": {
     "ko": "골관절염, 근감소증, 인지기능 저하",
-    "ja": "変形性関節症、サルコペニア、認知機能低下"
+    "ja": "変形性関節症、サルコペニア（筋減少症）、認知機能低下",
+    "id": "Osteoartritis, Sarkopenia, Penurunan Kognitif",
+    "vi": "Thoái hóa khớp, Suy giảm khối cơ, Suy giảm nhận thức",
+    "zh-CN": "骨关节炎、肌少症、认知功能下降"
   },
   "UC-II Collagen, C8/C10 MCT Oil, Astaxanthin": {
     "ko": "UC-II 콜라겐, C8/C10 MCT 오일, 아스타잔틴",
-    "ja": "UC-IIコラーゲン、C8/C10 MCTオイル、アスタキサンチン"
+    "ja": "UC-II コラーゲン、C8/C10 MCTオイル、アスタキサンチン",
+    "id": "Kolagen UC-II, Minyak MCT C8/C10, Astaxanthin",
+    "vi": "Collagen UC-II, Dầu MCT C8/C10, Astaxanthin",
+    "zh-CN": "UC-II 胶原蛋白、C8/C10 MCT油、虾青素"
   },
   "30g Functional Longevity Sachet": {
-    "ko": "30g 롱제비티 기능성 사셰",
-    "ja": "30g 機能性ロンジェビティ・サシェ"
+    "ko": "30g 기능성 장수 포뮬러 사셰",
+    "ja": "30g 機能性長寿サポート分包サシェ",
+    "id": "Sachet Fungsional Longevity 30g",
+    "vi": "Gói sachet chức năng kéo dài tuổi thọ 30g",
+    "zh-CN": "30g 功能性抗衰长寿独立条包"
   },
   "Canine & Feline": {
     "ko": "반려견 및 반려묘",
-    "ja": "犬・猫用（Canine & Feline）"
+    "ja": "犬・猫用",
+    "id": "Anjing & Kucing",
+    "vi": "Chó & Mèo",
+    "zh-CN": "犬猫通用"
   },
   "Chronic Enteropathy, IBD, Dysbiosis": {
-    "ko": "만성 장병증, IBD(염증성 장질환), 장내 미생물 불균형(Dysbiosis)",
-    "ja": "慢性腸症、IBD（炎症性腸疾患）、ディスバイオーシス"
+    "ko": "만성 장병증, 염증성 장질환(IBD), 장내 미생물 불균형(Dysbiosis)",
+    "ja": "慢性腸症、炎症性腸疾患（IBD）、腸内細菌叢異常（ディスバイオーシス）",
+    "id": "Enteropati Kronis, Penyakit Radang Usus (IBD), Disbiosis",
+    "vi": "Bệnh ruột mãn tính, Viêm ruột (IBD), Loạn khuẩn đường ruột (Dysbiosis)",
+    "zh-CN": "慢性肠病、炎症性肠病（IBD）、肠道菌群失调"
   },
   "Andrographolides, Fermented Moringa, Postbiotics": {
     "ko": "안드로그라폴라이드, 발효 모링가, 포스트바이오틱스",
-    "ja": "アンドログラフォリド、発酵モリンガ、ポストバイオティクス"
+    "ja": "アンドログラフォリド、発酵モリンガ、ポストバイオティクス",
+    "id": "Andrographolide, Moringa Terfermentasi, Postbiotik",
+    "vi": "Andrographolide, Chùm ngây (Moringa) lên men, Postbiotics",
+    "zh-CN": "穿心莲内酯、发酵辣木、后生元"
   },
   "5ml Liquid Emulsion Sachet": {
-    "ko": "5ml 액상 에멀전 사셰",
-    "ja": "5ml リキッドエマルジョン・サシェ"
+    "ko": "5ml 액상 에멀젼 사셰",
+    "ja": "5ml 液体エマルジョン分包サシェ",
+    "id": "Sachet Emulsi Cair 5ml",
+    "vi": "Gói sachet nhũ tương lỏng 5ml",
+    "zh-CN": "5ml 液体乳剂独立条包"
   },
   "Atopic Pruritus, Dry Coat, Malassezia": {
-    "ko": "아토피성 소양증, 피모 건조, 말라세지아",
-    "ja": "アトピー性掻痒症、被毛乾燥、マラセチア症"
+    "ko": "아토피성 소양증, 피모 건조, 말라세지아 피부염",
+    "ja": "アトピー性掻痒症、被毛の乾燥、マラセチア皮膚炎",
+    "id": "Pruritus Atopik, Bulu Kering, Infeksi Malassezia",
+    "vi": "Ngứa do viêm da cơ địa (Atopic Pruritus), Lông khô xơ, Viêm da do nấm Malassezia",
+    "zh-CN": "特应性瘙痒、被毛干燥、马拉色菌皮炎"
   },
   "Krill Phospholipids, Phytoceramides, Zinc-Met": {
     "ko": "크릴 인지질, 파이토세라마이드, 아연-메티오닌(Zinc-Met)",
-    "ja": "クリル由来リン脂質、フィトセラミド、亜鉛メチオニン（Zinc-Met）"
+    "ja": "クリルリン脂質、フィトセラミド、亜鉛メチオニン（Zinc-Met）",
+    "id": "Fosfolipid Krill, Fitoseramida, Seng-Metionin (Zinc-Met)",
+    "vi": "Phospholipid nhuyễn thể, Phytoceramides, Kẽm-Methionine (Zinc-Met)",
+    "zh-CN": "磷虾磷脂、植物神经酰胺、蛋氨酸锌（Zinc-Met）"
   },
   "15g Bioactive Paste Sachet": {
-    "ko": "15g 생체활성 페이스트 사셰",
-    "ja": "15g バイオアクティブペースト・サシェ"
+    "ko": "15g 생리활성 페이스트 사셰",
+    "ja": "15g 生体活性ペースト分包サシェ",
+    "id": "Sachet Pasta Bioaktif 15g",
+    "vi": "Gói sachet bột nhão hoạt tính sinh học 15g",
+    "zh-CN": "15g 生物活性营养膏独立条包"
   },
   "CA-KR Trade Alliance": {
-    "ko": "CA-KR 무역 동맹",
-    "ja": "カナダ・韓国（CA-KR）貿易アライアンス"
+    "ko": "CA-KR 무역 연합",
+    "ja": "CA-KR 貿易同盟",
+    "id": "Aliansi Perdagangan CA-KR",
+    "vi": "Liên minh Thương mại CA-KR",
+    "zh-CN": "CA-KR 贸易联盟"
   },
   "B2B Infrastructure": {
-    "ko": "B2B 인프라",
-    "ja": "B2Bインフラストラクチャ"
+    "ko": "B2B 인프라스트럭처",
+    "ja": "B2B インフラストラクチャ",
+    "id": "Infrastruktur B2B",
+    "vi": "Cơ sở hạ tầng B2B",
+    "zh-CN": "B2B 基础设施"
   },
   "Cross-Border Supply Chain Optimization": {
-    "ko": "크로스보더 공급망 최적화",
-    "ja": "クロスボーダー・サプライチェーン最適化"
+    "ko": "국경 간 공급망 최적화",
+    "ja": "国境を越えたサプライチェーン最適化",
+    "id": "Optimalisasi Rantai Pasok Lintas Batas",
+    "vi": "Tối ưu hóa chuỗi cung ứng xuyên biên giới",
+    "zh-CN": "跨境供应链优化"
   },
   "Bulk FIBC Super-Sacks + K-SURE Insured Clearing": {
-    "ko": "벌크 FIBC 수퍼색(Super-Sacks) + K-SURE 부보 통관",
-    "ja": "FIBC大型バルクフレコン ＋ K-SURE付保通関"
+    "ko": "벌크 FIBC 슈퍼백 + K-SURE 부보 통관",
+    "ja": "バルク FIBC スーパーサック + K-SURE 付保通関",
+    "id": "Super-Sack FIBC Curah + Kliring Berasuransi K-SURE",
+    "vi": "Bao tải cỡ lớn Bulk FIBC Super-Sacks + Thông quan bảo hiểm K-SURE",
+    "zh-CN": "FIBC 超级大吨包散装 + K-SURE 承保通关"
   },
   "1,000kg Bulk Container Cargo": {
     "ko": "1,000kg 벌크 컨테이너 화물",
-    "ja": "1,000kg バルクコンテナ貨物"
+    "ja": "1,000kg バルクコンテナ貨物",
+    "id": "Kargo Kontainer Curah 1.000 kg",
+    "vi": "Hàng container rời 1.000kg",
+    "zh-CN": "1,000kg 散装集装箱货物"
   },
   "CHAPTER 05 RE-PACKAGING HUBS": {
-    "ko": "제5장 재포장 허브"
+    "ko": "제5장 재포장 허브",
+    "id": "BAB 05 HUB PENGEMASAN ULANG",
+    "vi": "CHƯƠNG 05 CÁC TRUNG TÂM TÁI ĐÓNG GÓI",
+    "zh-CN": "第 05 章 重新包装枢纽",
+    "ja": "第05章 再パッケージング・ハブ"
   },
   "5. Local Micro-Packaging & Employment Co-Creation": {
     "ko": "5. 현지 마이크로 패키징 및 고용 공동 창출",
-    "ja": "5. 現地マイクロパッケージングおよび雇用の共創"
+    "ja": "5. 現地マイクロパッケージングと雇用の共創",
+    "id": "5. Pengemasan Mikro Lokal & Ko-Kreasi Lapangan Kerja",
+    "vi": "5. Đóng gói vi mô tại địa phương & Đồng tạo lập việc làm",
+    "zh-CN": "5. 本地微型包装与就业共创"
   },
   "In alignment with the *SC constitutional ethos (\"One Spark, Infinite Galaxifying\"), SISPet establishes localized packaging cleanrooms in destination markets. These micro-factories utilize high-precision rotary multi-head weighing and Nitrogen-flushed sachet packaging machinery, providing local jobs and training while eliminating import duties on finished packaged goods.": {
-    "ko": "*SC 헌법적 기조(\"One Spark, Infinite Galaxifying\")에 부합하도록, SISPet은 목적국 현지 시장에 특화된 패키징 클린룸을 구축합니다. 본 마이크로 팩토리는 고정밀 로터리 멀티헤드 계량기 및 질소 충전 소포장 사셰(sachet) 패키징 설비를 운용하여, 현지 일자리 창출 및 전문 교육을 제공하는 동시에 완제품 수입 관세를 원천적으로 절감합니다.",
-    "ja": "*SC の根本理念（「One Spark, Infinite Galaxifying」）に準拠し、SISPet は進出先市場に現地パッケージングクリーンルームを構築する。これらのマイクロファクトリーは高精度ロータリー式マルチヘッド計量機および窒素充填サシェ包装機械を導入し、最終包装製品への輸入関税を撤廃すると同時に、現地での雇用創出と技術移転を実現する。"
+    "ko": "*SC의 헌법적 기업 이념(\"One Spark, Infinite Galaxifying\")에 입각하여, SISPet은 진출 대상국 시장 내에 현지화된 패키징 클린룸을 구축합니다. 이러한 마이크로 팩토리는 고정밀 로터리 멀티헤드 계량기 및 질소 충전 소포장 설비를 가동하여 완제품 완포장 상품에 부과되는 수입 관세를 원천 절감하는 동시에, 현지 일자리 창출 및 전문 기술 교육을 제공합니다.",
+    "ja": "*SCの基本理念（「One Spark, Infinite Galaxifying」）に基づき、SISPetは仕向け地市場において現地化された包装クリーンルームを構築します。これらのマイクロファクトリーは、高精度ロータリーマルチヘッド計量機および窒素置換小袋包装機械を導入し、最終包装製品に対する輸入関税を撤廃するとともに、現地での雇用創出と専門トレーニングを提供します。",
+    "id": "Selaras dengan etos konstitusional *SC (\"One Spark, Infinite Galaxifying\"), SISPet mendirikan cleanroom pengemasan terlokalisasi di pasar tujuan. Pabrik mikro ini memanfaatkan mesin penimbang multi-head putar presisi tinggi serta pengemasan saset berbilas nitrogen, menyediakan lapangan kerja dan pelatihan lokal sekaligus meniadakan bea masuk atas barang jadi yang telah dikemas.",
+    "vi": "Nhất quán với tôn chỉ cốt lõi của *SC (\"One Spark, Infinite Galaxifying\"), SISPet thiết lập các phòng sạch đóng gói nội địa hóa tại các thị trường đích. Các nhà máy vi mô này vận hành hệ thống máy cân định lượng nhiều đầu xoay có độ chính xác cao và thiết bị đóng gói túi sachet bơm khí nitơ, mang lại cơ hội việc làm và đào tạo chuyên môn tại địa phương, đồng thời triệt tiêu thuế nhập khẩu đối với thành phẩm đóng gói sẵn.",
+    "zh-CN": "秉承 *SC 的核心理念（“One Spark, Infinite Galaxifying”），SISPet 在目标市场建立本地化包装洁净室。这些微型工厂采用高精度旋转式多头秤与充氮小袋包装设备，在免除包装成品进口关税的同时，为当地提供就业机会与专业培训。"
   },
   "CHAPTER 06 FINANCIAL ARCHITECTURE": {
-    "ko": "제6장 재무 아키텍처"
+    "ko": "제6장 재무 아키텍처",
+    "id": "BAB 06 ARSITEKTUR KEUANGAN",
+    "vi": "CHƯƠNG 06 KIẾN TRÚC TÀI CHÍNH",
+    "zh-CN": "第 06 章 财务架构",
+    "ja": "第06章 財務アーキテクチャ"
   },
   "6. Consolidated Cluster Unit Economics": {
-    "ko": "6. 통합 클러스터 단위 경제학(Unit Economics)",
-    "ja": "6. 連結クラスター・ユニットエコノミクス"
+    "ko": "6. 통합 클러스터 단위 경제학",
+    "ja": "6. 統合クラスターユニットエコノミクス",
+    "id": "6. Unit Ekonomi Klaster Terkonsolidasi",
+    "vi": "6. Kinh tế đơn vị cụm hợp nhất",
+    "zh-CN": "6. 综合集群单位经济效益"
   },
   "Through its unified manufacturing and distribution architecture, SISPet generates strong gross margins while passing structural savings directly to clinic partners and pet owners.": {
-    "ko": "통합 제조·유통 아키텍처를 바탕으로, SISPet은 견고한 매출총이익률을 달성하는 동시에 구조적 원가 절감 효과를 동물병원 파트너와 반려동물 보호자에게 직간접적으로 환원합니다.",
-    "ja": "統合された製造・流通アーキテクチャを通じて、SISPet は強固な売上総利益率（Gross Margin）を創出しつつ、構造的コスト削減の果実をパートナー動物病院およびペットオーナーへ直接還元する。"
+    "ko": "단일화된 통합 제조 및 유통 아키텍처를 바탕으로, SISPet은 견고한 매출총이익률을 창출하는 동시에 구조적 원가 절감 혜택을 동물병원 파트너와 반려동물 보호자에게 직접 환원합니다.",
+    "ja": "統合された製造および流通アーキテクチャを通じて、SISPetは強固な売上総利益率を生み出すとともに、構造的なコスト削減分を動物病院パートナーやペットオーナーに直接還元します。",
+    "id": "Melalui arsitektur manufaktur dan distribusi yang terpadu, SISPet menghasilkan laba kotor yang kuat sembari meneruskan efisiensi struktural secara langsung kepada mitra klinik dan pemilik hewan peliharaan.",
+    "vi": "Thông qua kiến trúc sản xuất và phân phối hợp nhất, SISPet tạo ra biên lợi nhuận gộp vững mạnh, đồng thời chuyển trực tiếp các khoản tiết kiệm mang tính cấu trúc đến các đối tác phòng khám và chủ nuôi thú cưng.",
+    "zh-CN": "通过统一的制造与分销架构，SISPet 在实现稳健毛利率的同时，将结构性成本节省直接让利于合作诊所和宠物主人。"
   },
   "Operational Metric": {
     "ko": "운영 지표",
-    "ja": "オペレーショナル指標"
+    "ja": "運用指標",
+    "id": "Metrik Operasional",
+    "vi": "Chỉ số vận hành",
+    "zh-CN": "运营指标"
   },
   "Traditional Multi-Tier Importer": {
     "ko": "전통적 다단계 수입업체",
-    "ja": "従来の多層構造型輸入業者"
+    "ja": "従来の多段階輸入業者",
+    "id": "Importir Multi-Tingkat Tradisional",
+    "vi": "Nhà nhập khẩu đa tầng truyền thống",
+    "zh-CN": "传统多层级进口商"
   },
   "SISPet Integrated Cluster": {
     "ko": "SISPet 통합 클러스터",
-    "ja": "SISPet 統合クラスター"
+    "ja": "SISPet 統合クラスター",
+    "id": "Klaster Terintegrasi SISPet",
+    "vi": "Cụm tích hợp SISPet",
+    "zh-CN": "SISPet 集成集群"
   },
   "Strategic Benefit": {
     "ko": "전략적 이점",
-    "ja": "戦略的ベネフィット"
+    "ja": "戦略的利点",
+    "id": "Manfaat Strategis",
+    "vi": "Lợi ích chiến lược",
+    "zh-CN": "战略优势"
   },
   "Landed Finished Unit Cost": {
-    "ko": "도착 인도 기준 완제품 단위 원가",
-    "ja": "着値完成品ユニット原価（Landed Finished Unit Cost）"
+    "ko": "단위당 완제품 도착원가 (Landed Unit Cost)",
+    "ja": "仕向地着製品単位原価 (Landed Unit Cost)",
+    "id": "Biaya Satuan Produk Jadi Tiba (Landed Unit Cost)",
+    "vi": "Đơn giá thành phẩm cập cảng/kho (Landed Unit Cost)",
+    "zh-CN": "到岸成品单位成本 (Landed Unit Cost)"
   },
   "$1.85 / 100g equivalent": {
-    "ko": "100g 상당액 기준 $1.85",
-    "ja": "100g換算 $1.85"
+    "ko": "100g 환산 기준 $1.85",
+    "ja": "100g換算相当 $1.85",
+    "id": "Setara $1,85 / 100g",
+    "vi": "Tương đương 1,85 USD / 100g",
+    "zh-CN": "折合 1.85 美元 / 100g"
   },
   "$0.62 / 100g equivalent": {
-    "ko": "100g 상당액 기준 $0.62",
-    "ja": "100g換算 $0.62"
+    "ko": "100g 환산 기준 $0.62",
+    "ja": "100g換算相当 $0.62",
+    "id": "Setara $0,62 / 100g",
+    "vi": "Tương đương 0,62 USD / 100g",
+    "zh-CN": "折合 0.62 美元 / 100g"
   },
   "-66.5% cost reduction": {
     "ko": "-66.5% 원가 절감",
-    "ja": "コスト削減率 -66.5%"
+    "ja": "-66.5% のコスト削減",
+    "id": "-66,5% Pengurangan Biaya",
+    "vi": "Giảm -66,5% chi phí",
+    "zh-CN": "-66.5% 成本缩减"
   },
   "Working Capital Lockup": {
-    "ko": "운전자본 묶임(Lockup) 주기",
-    "ja": "運転資本の固定化（資金拘束期間）"
+    "ko": "운전자본 동결 기간",
+    "ja": "運転資本の固定化期間",
+    "id": "Pengikatan Modal Kerja (Working Capital Lockup)",
+    "vi": "Đọng vốn lưu động (Working Capital Lockup)",
+    "zh-CN": "营运资金占用周期"
   },
   "120 days (Container orders)": {
     "ko": "120일 (컨테이너 발주 기준)",
-    "ja": "120日（コンテナ発注ベース）"
+    "ja": "120日（コンテナ発注時）",
+    "id": "120 hari (Pesanan kontainer)",
+    "vi": "120 ngày (Đơn hàng nguyên container)",
+    "zh-CN": "120 天（集装箱整柜订单）"
   },
   "24 days (Agile 3-mo RPF)": {
     "ko": "24일 (애자일 3개월 RPF 기준)",
-    "ja": "24日（アジャイル型3ヶ月RPF）"
+    "ja": "24日（アジャイル3ヶ月RPF体制）",
+    "id": "24 hari (Agile 3-mo RPF)",
+    "vi": "24 ngày (Agile 3-mo RPF linh hoạt)",
+    "zh-CN": "24 天（敏捷 3 个月 RPF）"
   },
   "5x faster capital recycling": {
-    "ko": "자본 회전율 5배 개선",
-    "ja": "資本回転速度の5倍高速化"
+    "ko": "자본 회전 속도 5배 가속화",
+    "ja": "資本回転速度 5倍向上",
+    "id": "Perputaran modal 5x lebih cepat",
+    "vi": "Chu chuyển vốn nhanh hơn gấp 5 lần",
+    "zh-CN": "资金周转效率提升 5 倍"
   },
   "Partner Clinic Gross Margin": {
     "ko": "파트너 동물병원 매출총이익률",
-    "ja": "提携クリニック粗利益率（Gross Margin）"
+    "ja": "パートナー動物病院の売上総利益率",
+    "id": "Margin Kotor Klinik Mitra",
+    "vi": "Biên lợi nhuận gộp phòng khám đối tác",
+    "zh-CN": "合作诊所毛利率"
   },
   "Substantially higher clinic revenue": {
-    "ko": "병원 순수익의 획기적 증대",
-    "ja": "クリニック収益の大幅な拡大"
+    "ko": "동물병원 수익 대폭 확대",
+    "ja": "動物病院収益の大幅な伸長",
+    "id": "Pendapatan klinik meningkat secara substansial",
+    "vi": "Doanh thu phòng khám tăng trưởng vượt bậc",
+    "zh-CN": "合作诊所营收大幅增长"
   },
   "Pet Owner Daily Outlay": {
-    "ko": "반려동물 보호자 일일 지출액",
-    "ja": "ペットオーナーの1日あたり支出負担"
+    "ko": "반려인 일일 사료 지출 비용",
+    "ja": "ペットオーナーの1日あたり給餌支出",
+    "id": "Biaya Harian Pemilik Hewan",
+    "vi": "Chi phí hàng ngày của chủ nuôi",
+    "zh-CN": "宠主每日喂养支出"
   },
   "$2.40 / day": {
     "ko": "일일 $2.40",
-    "ja": "2.40ドル／日"
+    "ja": "$2.40 / 日",
+    "id": "$2,40 / hari",
+    "vi": "2,40 USD / ngày",
+    "zh-CN": "2.40 美元 / 天"
   },
   "Rp 1,320 (~$0.08) - $0.45 / day": {
-    "ko": "일일 Rp 1,320 (약 $0.08) - $0.45",
-    "ja": "Rp 1,320（約0.08ドル）〜 0.45ドル／日"
+    "ko": "일일 Rp 1,320 (~$0.08) - $0.45",
+    "ja": "Rp 1,320（約 $0.08）- $0.45 / 日",
+    "id": "Rp 1.320 (~$0,08) - $0,45 / hari",
+    "vi": "1.320 IDR (~0,08 USD) - 0,45 USD / ngày",
+    "zh-CN": "1,320 印尼盾（约 0.08 美元）- 0.45 美元 / 天"
   },
   "True mass-market affordability": {
-    "ko": "진정한 매스마켓 가격 접근성 확보",
-    "ja": "真のマス市場向けアフォーダビリティ（価格受容性）"
+    "ko": "진정한 대중적 가격 접근성",
+    "ja": "真の大衆市場アクセシビリティ",
+    "id": "Keterjangkauan pasar massal yang sesungguhnya",
+    "vi": "Khả năng tiếp cận thị trường đại chúng thực sự",
+    "zh-CN": "真正的大众市场价格亲和力"
   },
   "CHAPTER 07 CONSTITUTIONAL MISSION": {
-    "ko": "제7장 헌법적 사명"
+    "ko": "제07장 헌법적 사명",
+    "id": "BAB 07 MISI KONSTITUSIONAL",
+    "vi": "CHƯƠNG 07 SỨ MỆNH HIẾN ĐỊNH",
+    "zh-CN": "第07章 宪章级使命",
+    "ja": "第07章 規約に基づく使命"
   },
   "7. The Sovereign Future of Companion Animal Wellness": {
-    "ko": "7. 반려동물 웰니스의 자주적 미래",
-    "ja": "7. コンパニオンアニマル・ウェルネスの主権的未来"
+    "ko": "7. 반려동물 웰니스의 독보적 미래",
+    "ja": "7. 伴侶動物ウェルネスにおける主権的未来",
+    "id": "7. Masa Depan Berdaulat Kesejahteraan Hewan Pendamping",
+    "vi": "7. Tương lai tự chủ của sức khỏe thú cưng",
+    "zh-CN": "7. 伴侣动物健康生态的独立未来"
   },
   "The SISPet Petfood General cluster demonstrates that superior veterinary bio-technology and compassionate mass accessibility are not mutually exclusive. By aligning Korean manufacturing precision, algorithmic supply chain routing, and localized micro-sachet packaging, we ensure that every companion dog and cat receives the clinical nourishment they need to thrive.": {
-    "ko": "SISPet 펫푸드 제너럴 클러스터는 탁월한 수의학 바이오 테크놀로지와 대중적 가격 접근성이 결코 상호 배타적이지 않음을 입증합니다. 대한민국의 정밀 제조 역량, 알고리즘 기반 공급망 라우팅, 현지화된 마이크로 사셰 패키징을 유기적으로 연계함으로써, 우리는 모든 반려견과 반려묘가 건강하게 번영하는 데 필요한 임상 영양을 안정적으로 공급받을 수 있도록 보장합니다.",
-    "ja": "SISPet Petfood General クラスターは、卓越した獣医バイオテクノロジーと、誰もが享受可能な高いアクセシビリティが両立可能であることを実証している。韓国の精密製造技術、アルゴリズムに基づくサプライチェーンルーティング、そして現地マイクロサシェ包装を統合することで、すべてのコンパニオンアニマル（犬・猫）が生を全うするために不可欠な臨床栄養を確実に享受できる体制を担保する。"
+    "ko": "SISPet 펫푸드 제너럴 클러스터는 최첨단 수의생명공학과 인도주의적 대중 접근성이 상호 배타적이지 않음을 입증합니다. 한국 제조 기술의 정밀성, 알고리즘 기반 공급망 라우팅, 현지화된 마이크로 사셰 패키징을 유기적으로 연계하여, 모든 반려견과 반려묘가 건강하게 번창하는 데 필요한 임상적 영양을 공급받도록 보장합니다.",
+    "ja": "SISPet Petfood General クラスターは、優れた獣医生体工学と人道的な大衆アクセシビリティが決して相互排他的ではないことを実証しています。韓国の精密製造技術、アルゴリズムによるサプライチェーンルーティング、現地特化型のマイクロサシェ（小袋）包装を連携させることで、すべての伴侶犬・伴侶猫が健やかに成長するために必要な臨床栄養を確実に享受できるよう支援します。",
+    "id": "Kluster Umum SISPet Petfood membuktikan bahwa bioteknologi veteriner mutakhir dan aksesibilitas massal yang humanis bukanlah hal yang saling meniadakan. Dengan menyelaraskan presisi manufaktur Korea, perutean rantai pasok algoritmik, dan pengemasan saset mikro terlokalisasi, kami memastikan setiap anjing dan kucing pendamping mendapatkan nutrisi klinis esensial untuk tumbuh sehat secara optimal.",
+    "vi": "Cụm tổng hợp Thức ăn thú cưng SISPet chứng minh rằng công nghệ sinh học thú y vượt trội và khả năng tiếp cận đại chúng nhân văn không hề triệt tiêu lẫn nhau. Bằng cách kết hợp độ chính xác trong sản xuất của Hàn Quốc, điều phối chuỗi cung ứng bằng thuật toán và bao bì gói nhỏ (micro-sachet) nội địa hóa, chúng tôi đảm bảo mọi cá thể chó và mèo đồng hành đều nhận được nguồn dinh dưỡng lâm sàng thiết yếu để phát triển toàn diện.",
+    "zh-CN": "SISPet 宠物食品综合集群证明，前沿兽用生物技术与普惠大众可及性并非相互排斥。通过深度整合韩国精密制造工艺、算法驱动的供应链路由以及本地化微型独立小袋包装，我们确保每一只伴侣犬猫都能获得维持健康活力所需的临床级营养供给。"
   },
   "\"Every pet deserves a healthy, pain-free life by their human's side. SISPet unites world-class veterinary science with radical economic accessibility to protect companion animals across every corner of the Biz Galaxy.\"": {
-    "ko": "\"모든 반려동물은 반려인의 곁에서 고통 없이 건강한 삶을 누릴 권리가 있습니다. SISPet은 세계 정상급 수의과학 기술과 혁신적인 경제적 접근성을 융합하여, 비즈 갤럭Wrapper 모든 거점의 반려동물을 수호합니다.\"",
-    "ja": "「すべてのペットは、飼い主の傍らで健やかかつ苦痛のない生涯を送る権利を有する。SISPet は、世界最高水準の獣医生理学と徹底した経済的アクセシビリティを融合させ、Biz Galaxy の隅々に至るまでコンパニオンアニマルを保護する。」"
+    "ko": "\"모든 반려동물은 반려인의 곁에서 고통 없이 건강한 삶을 누릴 자격이 있습니다. SISPet은 세계적 수준의 수의과학과 파격적인 경제적 접근성을 결합하여 Biz Galaxy 전역의 반려동물을 보호합니다.\"",
+    "ja": "「すべてのペットは、飼い主の傍らで痛みのない健康な生活を送る権利があります。SISPetは、世界水準の獣医科学と徹底的な経済的アクセシビリティを融合させ、Biz Galaxyのあらゆる領域で伴侶動物を守護します。」",
+    "id": "\"Setiap hewan peliharaan berhak menikmati hidup sehat tanpa rasa sakit di sisi pemiliknya. SISPet menyatukan sains veteriner kelas dunia dengan keterjangkauan ekonomi radikal untuk melindungi hewan pendamping di setiap sudut Biz Galaxy.\"",
+    "vi": "\"Mọi thú cưng đều xứng đáng có một cuộc sống khỏe mạnh, không bệnh tật bên cạnh con người. SISPet hợp nhất khoa học thú y đẳng cấp thế giới với khả năng tiếp cận kinh tế đột phá nhằm bảo vệ các loài thú cưng trên mọi ngóc ngách của Biz Galaxy.\"",
+    "zh-CN": "“每一只宠物都应当在人类身边享有健康、免受痛苦的生活。SISPet 将世界级兽医科学与根本性的经济可及性完美结合，竭力守护 Biz Galaxy 每一个角落的伴侣动物。”"
   },
   "L2 COMMAND HUB MONOGRAPH • BG-02": {
-    "ko": "L2 커맨드 허브 모노그래프 • BG-02"
+    "ko": "L2 커맨드 허브 모노그래프 • BG-02",
+    "id": "MONOGRAF PUSAT KOMANDO L2 • BG-02",
+    "vi": "CHUYÊN KHẢO TRUNG TÂM ĐIỀU HÀNH L2 • BG-02",
+    "zh-CN": "L2 指挥中枢专题报告 • BG-02",
+    "ja": "L2 コマンドハブ モノグラフ • BG-02"
   },
   "COMPANION ANIMAL NUTRITION • CLUSTER ARCHITECTURE": {
-    "ko": "반려동물 영양학 • 클러스터 아키텍처",
-    "ja": "伴侶動物栄養科学 • クラスターアーキテクチャ"
+    "ko": "반려동물 영양 • 클러스터 아키텍처",
+    "ja": "伴侶動物栄養 • クラスターアーキテクチャ",
+    "id": "NUTRISI HEWAN PENDAMPING • ARSITEKTUR KLUSTER",
+    "vi": "DINH DƯỠNG THÚ CƯNG • KIẾN TRÚC CỤM",
+    "zh-CN": "伴侣动物营养 • 集群架构"
   },
   "Cluster Command Brief: Industrializing Precision Pet Care": {
     "ko": "클러스터 커맨드 브리프: 정밀 펫케어의 산업화",
-    "ja": "クラスター統括ブリーフ：高精度ペットケアの産業化"
+    "ja": "クラスターコマンドブリーフ：精密ペットケアの産業化",
+    "id": "Taklimat Komando Kluster: Industrialisasi Perawatan Hewan Presisi",
+    "vi": "Tóm lược Chỉ huy Cụm: Công nghiệp hóa Chăm sóc Thú cưng Chuẩn xác",
+    "zh-CN": "集群指挥简报：精密宠物护理的产业化推进"
   },
   "The companion animal health market is polarizing: premium clinical prescription diets are increasingly unaffordable for ordinary pet parents, while low-cost commercial foods cause widespread urinary, renal, and inflammatory chronic disease. SISPet breaks this false dichotomy. By coupling Korean bio-pharmaceutical manufacturing with localized Rp 1,320 micro-sachet packaging, SISPet delivers clinical-grade veterinary prevention to millions of pets worldwide.": {
-    "ko": "반려동물 헬스케어 시장은 양극화되고 있습니다. 프리미엄 임상 처방식은 일반 반려인들이 감당하기 어려운 수준에 이르렀으며, 저가 상업용 사료는 요로계, 신장계 및 염증성 만성 질환을 광범위하게 유발하고 있습니다. SISPet은 이러한 거짓된 이분법을 타파합니다. 한국의 바이오 제약 제조 역량과 현지화된 Rp 1,320 마이크로 파우치 패키징을 결합함으로써, SISPet은 전 세계 수백만 마리의 반려동물에게 임상 등급의 수의학적 예방 솔루션을 제공합니다.",
-    "ja": "コンパニオンアニマルのヘルスケア市場は二極化しています。プレミアム臨床処方食は一般的な飼い主にとって価格的障壁が高まる一方、低価格な市販フードは尿路疾患、腎疾患、慢性炎症性疾患の蔓延を招いています。SISPetはこの誤った二者択一を打破します。韓国のバイオ医薬製造技術と現地化された1,320ルピアのマイクロサシェ包装を連携させることで、SISPetは世界数百万頭のペットに臨床グレードの獣医学的予防ソリューションを提供します。"
+    "ko": "반려동물 헬스케어 시장은 양극화되고 있습니다. 프리미엄 임상 처방식은 일반 반려인이 감당하기 어려울 만큼 가격이 상승한 반면, 저가형 시판 사료는 광범위한 요로계, 신장 및 염증성 만성 질환을 유발합니다. SISPet은 이러한 거짓된 이분법을 타파합니다. SISPet은 한국의 바이오 제약 제조 역량과 현지화된 Rp 1,320 마이크로 사셰 포장을 결합하여, 전 세계 수백만 반려동물에게 임상 등급의 수의학적 예방 솔루션을 공급합니다.",
+    "ja": "伴侶動物ヘルスケア市場は二極化しています。プレミアム臨床処方食は一般の飼い主にとって手の届かない高価格帯となる一方、低コストな市販フードは尿路系、腎臓、炎症性の慢性疾患を広く引き起こしています。SISPetはこの誤った二者択一を打破します。韓国のバイオ医薬品製造水準と現地仕様のRp 1,320マイクロサシェ包装を統合することで、SISPetは世界中の何百万ものペットに臨床グレードの獣医学的予防ソリューションを提供します。",
+    "id": "Pasar kesehatan hewan pendamping mengalami polarisasi: pakan resep klinis premium semakin tidak terjangkau bagi pemilik hewan pada umumnya, sementara pakan komersial berbiaya rendah memicu meluasnya penyakit kronis saluran kemih, ginjal, dan inflamasi. SISPet meruntuhkan dikotomi keliru ini. Melalui perpaduan manufaktur bio-farmasi Korea dengan kemasan saset mikro Rp 1.320 yang terlokalisasi, SISPet menghadirkan pencegahan klinis berstandar veteriner bagi jutaan hewan di seluruh dunia.",
+    "vi": "Thị trường sức khỏe thú cưng đang phân cực sâu sắc: chế độ dinh dưỡng kê đơn lâm sàng cao cấp ngày càng vượt ngoài khả năng chi trả của người nuôi thông thường, trong khi các dòng thức ăn thương mại giá rẻ lại gây ra hàng loạt bệnh mãn tính về đường tiết niệu, thận và viêm nhiễm. SISPet phá vỡ nghịch lý sai lầm này. Bằng cách kết hợp quy trình sản xuất dược sinh học của Hàn Quốc với bao bì gói nhỏ micro-sachet Rp 1,320 tại địa phương, SISPet cung cấp giải pháp phòng ngừa thú y chuẩn lâm sàng tới hàng triệu thú cưng trên toàn cầu.",
+    "zh-CN": "伴侣动物健康市场正呈现严重两极分化：高端临床处方粮日益昂贵令普通养宠家庭望而却步，而低成本商业粮则引发大范围泌尿、肾脏及炎症性慢性疾病。SISPet 坚决打破这种虚假对立。通过将韩国生物制药级生产标准与本地化 Rp 1,320 微型独立小袋包装深度融合，SISPet 为全球数百万宠物提供临床级兽药级预防营养保障。"
   },
   "CLUSTER PORTFOLIO": {
     "ko": "클러스터 포트폴리오",
-    "ja": "クラスターポートフォリオ"
+    "ja": "クラスター・ポートフォリオ",
+    "id": "PORTOFOLIO KLASTER",
+    "vi": "DANH MỤC CỤM LIÊN KẾT",
+    "zh-CN": "集群业务组合"
   },
   "HUB TOPOLOGY": {
     "ko": "허브 토폴로지",
-    "ja": "ハブ・トポロジー"
+    "ja": "ハブ・トポロジー",
+    "id": "TOPOLOGI HUB",
+    "vi": "CẤU TRÚC MẠNG LƯỚI ĐẦU MỐI",
+    "zh-CN": "枢纽拓扑架构"
   },
   "PORTFOLIO MATRIX": {
     "ko": "포트폴리오 매트릭스",
-    "ja": "ポートフォリオ・マトリクス"
+    "ja": "ポートフォリオ・マトリクス",
+    "id": "MATRIKS PORTOFOLIO",
+    "vi": "MA TRẬN DANH MỤC",
+    "zh-CN": "产品组合矩阵"
   },
   "RE-PACKAGING HUBS": {
-    "ko": "리패키징 허브",
-    "ja": "リパッケージング・ハブ"
+    "ko": "소분·재포장 허브",
+    "ja": "リパッケージング・ハブ",
+    "id": "HUB PENGEMASAN ULANG",
+    "vi": "TRUNG TÂM TÁI ĐÓNG GÓI",
+    "zh-CN": "二次分装枢纽"
   },
   "FINANCIAL ARCHITECTURE": {
-    "ko": "파이낸셜 아키텍처",
-    "ja": "財務アーキテクチャ"
+    "ko": "재무 아키텍처",
+    "ja": "ファイナンシャル・アーキテクチャ",
+    "id": "ARSITEKTUR KEUANGAN",
+    "vi": "KIẾN TRÚC TÀI CHÍNH",
+    "zh-CN": "财务架构"
   },
   "CONSTITUTIONAL MISSION": {
-    "ko": "헌장적 핵심 미션",
-    "ja": "憲章的ミッション"
+    "ko": "핵심 설립 사명",
+    "ja": "定款的ミッション",
+    "id": "MISI UTAMA KORPORASI",
+    "vi": "SỨ MỆNH CỐT LÕI",
+    "zh-CN": "核心立基使命"
   },
   "MONOGRAPH BG-0301 • ORTHOPEDIC SPECIALTY CANINE HIP DYSPLASIA • NON-SURGICAL PROTOCOLS": {
     "ko": "모노그래프 BG-0301 • 정형외과 전문: 개 고관절 이형성증 • 비수술적 프로토콜"
@@ -101525,17 +101813,32 @@ window.SC_TRANSLATIONS = {
     "ja": "CA-KRアライアンス指令"
   },
   "Scarlet The Cat": {
-    "ko": "스칼렛 더 캣"
+    "ko": "Scarlet The Cat",
+    "id": "Scarlet The Cat",
+    "vi": "Scarlet The Cat",
+    "zh-CN": "Scarlet The Cat",
+    "ja": "Scarlet The Cat"
   },
   "Forever Young Dog": {
-    "ko": "포에버 영 독"
+    "ko": "포에버 영 독 (Forever Young Dog)",
+    "id": "Forever Young Dog",
+    "vi": "Forever Young Dog",
+    "zh-CN": "Forever Young 焕龄犬",
+    "ja": "フォーエバー・ヤング・ドッグ (Forever Young Dog)"
   },
   "NBS (Botanical)": {
     "ko": "NBS (보태니컬)",
-    "ja": "NBS（ボタニカル）"
+    "ja": "NBS（ボタニカル）",
+    "id": "NBS (Botanikal)",
+    "vi": "NBS (Thảo dược)",
+    "zh-CN": "NBS（草本植萃）"
   },
   "Dazzle": {
-    "ko": "대즐"
+    "ko": "Dazzle",
+    "id": "Dazzle",
+    "vi": "Dazzle",
+    "zh-CN": "Dazzle",
+    "ja": "Dazzle"
   },
   "01 • SCARLET THE CAT": {
     "ko": "01 • 스칼렛 더 캣"
@@ -108776,8 +109079,11 @@ window.SC_TRANSLATIONS = {
     "ja": "専門的な獣医R&D、臨床フォーミュレーション、および院内処方ラインは、当社のスタンドアローン・プラットフォーム上で自律的に運用されます。"
   },
   "LIVE COMMERCIAL PLATFORM": {
-    "ko": "실운영 상용 플랫폼",
-    "ja": "本稼働商用プラットフォーム"
+    "ko": "실시간 상업 플랫폼",
+    "ja": "ライブ商用プラットフォーム",
+    "id": "PLATFORM KOMERSIAL AKTIF",
+    "vi": "NỀN TẢNG THƯƠNG MẠI TRỰC TIẾP",
+    "zh-CN": "实时商用平台"
   },
   "Visit sistar-medix.sistarcompany.com ↗": {
     "ko": "sistar-medix.sistarcompany.com 바로가기 ↗",
@@ -110629,5 +110935,516 @@ window.SC_TRANSLATIONS = {
   },
   "cosmoseed inc.": {
     "ko": "COSMO SEED Inc."
+  },
+  "Visit sispet.sistarcompany.com ↗": {
+    "ko": "sispet.sistarcompany.com 방문하기 ↗",
+    "id": "Kunjungi sispet.sistarcompany.com ↗",
+    "vi": "Truy cập sispet.sistarcompany.com ↗",
+    "zh-CN": "访问 sispet.sistarcompany.com ↗",
+    "ja": "sispet.sistarcompany.com を訪問 ↗"
+  },
+  "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}": {
+    "ko": "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}",
+    "id": "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}",
+    "vi": "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}",
+    "zh-CN": "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}",
+    "ja": "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}"
+  },
+  "Explore SISPet's live companion animal nutrition showcase, imported Korean petfood brands, and partner inquiries on our dedicated portal.": {
+    "ko": "SISPet 전용 포털에서 실시간 반려동물 영양 쇼케이스, 한국 수입 프리미엄 펫푸드 브랜드 확인 및 파트너십 문의를 진행하십시오.",
+    "id": "Jelajahi etalase nutrisi hewan pendamping aktif dari SISPet, merek petfood impor Korea, serta pengajuan kemitraan di portal khusus kami.",
+    "vi": "Khám phá không gian trưng bày dinh dưỡng thú cưng trực tiếp của SISPet, các thương hiệu thức ăn thú cưng nhập khẩu từ Hàn Quốc và gửi yêu cầu hợp tác trên cổng thông tin chuyên dụng của chúng tôi.",
+    "zh-CN": "访问我们的专属门户网站，探索 SISPet 的实时伴侣动物营养成果展、韩国原装进口宠物食品品牌以及合作伙伴业务咨询。",
+    "ja": "専用ポータルにて、SISPetのライブ伴侶動物栄養ショーケース、韓国直輸入ペットフードブランドの確認、およびパートナー提携に関するお問い合わせを承っております。"
+  },
+  "Rp 1,320 Accessible Mass Micro-Sachet Price": {
+    "ko": "Rp 1,320 대중 친화형 마이크로 사셰 공급가",
+    "id": "Rp 1.320 Harga Saset Mikro Massal Terjangkau",
+    "vi": "Rp 1,320 Mức giá gói nhỏ đại chúng dễ tiếp cận",
+    "zh-CN": "Rp 1,320 普惠大众微型小袋单价",
+    "ja": "Rp 1,320 手頃な大衆向けマイクロサシェ価格"
+  },
+  "12 ODM Facilities Certified Korean Production Network": {
+    "ko": "12개 ODM 설비 기반 인증된 한국 생산 네트워크",
+    "id": "12 Fasilitas ODM Jaringan Produksi Korea Bersertifikat",
+    "vi": "Mạng lưới sản xuất được chứng nhận tại Hàn Quốc với 12 cơ sở ODM",
+    "zh-CN": "12处 ODM 设施认证的韩国生产网络",
+    "ja": "12箇所のODM施設による認定韓国生産ネットワーク"
+  },
+  "3-Month RPF Insured Rolling Demand Forecasting": {
+    "ko": "3개월 RPF 보험 기반 롤링 수요 예측",
+    "id": "Prakiraan Permintaan Bergulir 3 Bulan Diasuransikan RPF",
+    "vi": "Dự báo nhu cầu luân phiên 3 tháng được bảo hiểm RPF",
+    "zh-CN": "3个月 RPF 投保滚动需求预测",
+    "ja": "3ヶ月RPF付保ローリング需要予測"
+  },
+  "Official Site: sispet.sistarcompany.com ↗": {
+    "ko": "공식 사이트: sispet.sistarcompany.com ↗",
+    "id": "Situs Resmi: sispet.sistarcompany.com ↗",
+    "vi": "Trang web chính thức: sispet.sistarcompany.com ↗",
+    "zh-CN": "官方网站：sispet.sistarcompany.com ↗",
+    "ja": "公式サイト: sispet.sistarcompany.com ↗"
+  },
+  "5 Specialized Nodes Feline, Canine, Gut, Coat & Trade Rp 1,320 Accessible Mass Micro-Sachet Price 12 ODM Facilities Certified Korean Production Network 3-Month RPF Insured Rolling Demand Forecasting": {
+    "ko": "5대 특화 노드: 반려묘, 반려견, 장 건강, 피모 및 통상 무역 | Rp 1,320 대중 친화적 마이크로 파우치 가격 | 12개 ODM 설비 인증 한국 제조 네트워크 | 3개월 RPF 보험 연계 롤링 수요 예측",
+    "id": "5 Node Khusus Kucing, Anjing, Pencernaan, Bulu & Perdagangan Rp 1.320 Harga Mikro-Saset Massal Terjangkau 12 Fasilitas ODM Jaringan Produksi Korea Tersertifikasi Prakiraan Permintaan Bergulir Tertanggung RPF 3-Bulan",
+    "vi": "5 Phân hệ chuyên biệt Mèo, Chó, Tiêu hóa, Lông da & Thương mại Mức giá gói nhỏ phổ thông Rp 1.320 Mạng lưới sản xuất Hàn Quốc với 12 cơ sở ODM đạt chuẩn Dự báo nhu cầu luân phiên 3 tháng bảo chứng bởi RPF",
+    "zh-CN": "5大专业垂直节点：猫科、犬科、肠道、皮毛与跨国贸易 | Rp 1,320 普惠大众微包装单价 | 12家认证ODM工厂构建的韩国生产网络 | 3个月RPF承保滚动需求预测",
+    "ja": "5大特化ノード：猫用、犬用、腸内環境、被毛ケアおよび貿易取引 | 大衆向けマイクロ小分けパウチ価格 Rp 1,320 | 認証済韓国製造ネットワーク 12のODM施設 | 3ヶ月RPF付保ローリング需要予測"
+  },
+  "MONOGRAPH BG-0204 • KOREAN REAL-MEAT & FUNCTIONAL NUTRITION 100% MADE IN KOREA • HACCP & RCEP EXPORT ALLIANCE": {
+    "ko": "모노그래프 BG-0204 • 한국산 순생육 및 기능성 영양 100% MADE IN KOREA • HACCP 및 RCEP 수출 동맹",
+    "id": "MONOGRAF BG-0204 • NUTRISI DAGING ASLI & FUNGSIONAL KOREA 100% BUATAN KOREA • ALIANSI EKSPOR HACCP & RCEP",
+    "vi": "CHUYÊN KHẢO BG-0204 • DINH DƯỠNG THỊT TƯƠI NGUYÊN CHẤT & CHỨC NĂNG HÀN QUỐC 100% SẢN XUẤT TẠI HÀN QUỐC • LIÊN MINH XUẤT KHẨU HACCP & RCEP",
+    "zh-CN": "专论 BG-0204 • 韩国原肉与功能性临床营养 100% 韩国制造 • HACCP 与 RCEP 出口战略联盟",
+    "ja": "モノグラフ BG-0204 • 韓国産生肉使用＆機能性栄養 100% MADE IN KOREA • HACCP＆RCEP輸出アライアンス"
+  },
+  "*SC — Dazzle Petfood: 100% Korean Human-Grade Soft & High-Digestibility Companion Nutrition": {
+    "ko": "*SC — Dazzle Petfood: 100% 한국산 휴먼그레이드 소프트 & 고소화율 반려동물 영양식",
+    "id": "*SC — Dazzle Petfood: Nutrisi Hewan Pendamping Lunak & Berdaya Cerna Tinggi 100% Human-Grade Asal Korea",
+    "vi": "*SC — Dazzle Petfood: Dinh dưỡng mềm, dễ tiêu hóa chuẩn Human-Grade 100% từ Hàn Quốc dành cho thú cưng",
+    "zh-CN": "*SC — Dazzle Petfood：100% 韩国产食品级（Human-Grade）软质高消化率伴侣动物营养方案",
+    "ja": "*SC — Dazzle Petfood: 100% 韓国産ヒューマングレード・ソフト＆高消化性伴侶動物臨床栄養"
+  },
+  "Through a strategic cross-border partnership between SISPet (sisPet Corp. / PT. SISTAR Indonesia) and South Korea's Dazzle Co., Ltd., *SC imports and distributes 100% Korean-manufactured companion animal diets engineered around real animal protein, 2nd-generation low-temperature soft cooking, and monthly government-verified raw material transparency.": {
+    "ko": "SISPet(sisPet Corp. / PT. SISTAR Indonesia)과 한국 (주)대즐 간의 전략적 크로스보더 파트너십을 통해, *SC는 순수 동물성 단백질, 2세대 저온 소프트 공법, 매월 정부 검증을 거치는 투명한 원료 수급 체계를 기반으로 설계된 100% 한국 제조 반려동물 식단을 직수입하여 유통합니다.",
+    "id": "Melalui kemitraan lintas batas strategis antara SISPet (sisPet Corp. / PT. SISTAR Indonesia) dan Dazzle Co., Ltd. asal Korea Selatan, *SC mengimpor dan mendistribusikan pakan hewan pendamping 100% produksi Korea yang dirancang dengan protein hewani murni, pemasakan lunak suhu rendah generasi kedua, serta transparansi bahan baku bulanan yang diverifikasi pemerintah.",
+    "vi": "Thông qua quan hệ đối tác chiến lược xuyên biên giới giữa SISPet (sisPet Corp. / PT. SISTAR Indonesia) và Dazzle Co., Ltd. (Hàn Quốc), *SC nhập khẩu và phân phối các khẩu phần dinh dưỡng thú cưng 100% sản xuất tại Hàn Quốc, được tối ưu hóa từ đạm động vật tươi nguyên chất, công nghệ nấu mềm nhiệt độ thấp thế hệ thứ 2, cùng tính minh bạch nguồn nguyên liệu được chính phủ xác thực hàng tháng.",
+    "zh-CN": "依托 SISPet（sisPet Corp. / PT. SISTAR Indonesia）与韩国 Dazzle Co., Ltd. 的战略跨境合作，*SC 独家引进并分销 100% 韩国本土制造的伴侣动物膳食配方。该系列严格基于纯鲜肉动物蛋白、第二代低温软制熟化工艺及政府月度认证的原料透明溯源机制研制而成。",
+    "ja": "SISPet（sisPet Corp. / PT. SISTAR Indonesia）と韓国 Dazzle Co., Ltd. との戦略的クロスボーダー・パートナーシップに基づき、*SC は本物の動物性タンパク質、第2世代低温ソフト調理製法、および毎月政府認証を受ける高透明性原材料調達を基軸に設計された100%韓国製造の伴侶動物臨床栄養食を輸入・販売しています。"
+  },
+  "Visit sispet.sistarcompany.com/dazzle ↗": {
+    "ko": "sispet.sistarcompany.com/dazzle 방문하기 ↗",
+    "id": "Kunjungi sispet.sistarcompany.com/dazzle ↗",
+    "vi": "Truy cập sispet.sistarcompany.com/dazzle ↗",
+    "zh-CN": "访问 sispet.sistarcompany.com/dazzle ↗",
+    "ja": "sispet.sistarcompany.com/dazzle を訪問 ↗"
+  },
+  "Nutritional Command Brief: “Beyond Science, Real Meat Digestibility”": {
+    "ko": "영양 커맨드 브리프: “사이언스를 넘어선, 진짜 육류 본연의 소화 흡수율”",
+    "id": "Ringkasan Komando Nutrisi: “Melampaui Sains, Daya Cerna Daging Asli”",
+    "vi": "Báo cáo Chỉ lệnh Dinh dưỡng: “Vượt trên Khoa học, Khả năng Tiêu hóa của Thịt tươi Nguyên chất”",
+    "zh-CN": "营养前瞻指令：“超越常规科学，释放真鲜肉极致消化率”",
+    "ja": "栄養戦略コマンドブリーフ：「サイエンスの先へ、本物の生肉消化率」"
+  },
+  "Conventional commercial pet foods frequently inflate crude protein metrics using plant fillers or indigestible keratin by-products that trigger obesity, organ strain, and chronic allergies. Produced at Sajo Dongone Co., Ltd.'s HACCP-certified Korean facilities and backed by exclusive raw-material partnerships with Charmfre and Daesang, Dazzle Petfood delivers 100% real-meat bio-availability, 3–4x natural umami palatability, and targeted functional care for joints, tear stains, airways, and gut immunity.": {
+    "ko": "기존 상업용 사료는 식물성 충전재나 난소화성 케라틴 부산물을 사용하여 조단백질 수치를 인위적으로 부풀리는 경우가 많아 비만, 장기 부담 및 만성 알레르기를 유발합니다. Sajo Dongone의 HACCP 인증 한국 제조 설비에서 생산되고 Charmfre 및 Daesang과의 독점 원료 파트너십으로 뒷받침되는 Dazzle Petfood는 100% 순생육 기반 생체이용률, 3~4배 높은 천연 감칠맛 기호성, 그리고 관절, 눈물자국, 호흡기, 장내 면역을 위한 정밀 기능성 케어를 제공합니다.",
+    "id": "Pakan hewan komersial konvensional sering kali menggelembungkan metrik protein kasar menggunakan pengisi nabati atau produk sampingan keratin yang sulit dicerna, memicu obesitas, beban organ, dan alergi kronis. Diproduksi di fasilitas bersertifikasi HACCP Korea milik Sajo Dongone Co., Ltd. serta didukung oleh kemitraan bahan baku eksklusif bersama Charmfre dan Daesang, Dazzle Petfood menghadirkan bioavailabilitas 100% daging asli, palatabilitas umami alami 3–4x lipat, serta perawatan fungsional terarah untuk sendi, noda air mata, saluran pernapasan, dan imunitas usus.",
+    "vi": "Thức ăn thương mại thông thường cho thú cưng thường độn chỉ số đạm thô bằng chất độn thực vật hoặc phụ phẩm keratin khó tiêu hóa, gây béo phì, quá tải nội tạng và dị ứng mãn tính. Được sản xuất tại các nhà máy Hàn Quốc đạt chuẩn HACCP của Sajo Dongone Co., Ltd. và củng cố bởi quan hệ hợp tác cung ứng nguyên liệu độc quyền với Charmfre cùng Daesang, Dazzle Petfood mang lại sinh khả dụng 100% từ thịt tươi nguyên chất, vị ngon umami tự nhiên vượt trội gấp 3–4 lần, cùng các giải pháp chăm sóc chức năng chuyên biệt cho khớp, vệt ố nước mắt, đường hô hấp và miễn dịch đường ruột.",
+    "zh-CN": "传统商业宠物粮常利用植物性填充料或难消化的角蛋白副产物虚标粗蛋白指标，极易诱发肥胖、内脏代谢负担及慢性过敏反应。Dazzle Petfood 由 Sajo Dongone Co., Ltd. 旗下韩国 HACCP 认证工厂精工制造，依托与 Charmfre 和 Daesang 的排他性核心原料合作体系，提供 100% 真肉级超高生物利用度、提升 3 至 4 倍的天然鲜味（Umami）适口性，并针对关节健康、泪痕管理、呼吸道防护及肠道免疫提供精准功能性支持。",
+    "ja": "従来の市販ペットフードは、植物性充填材や難消化性ケラチン副産物で粗タンパク質数値を水増しすることが多く、肥満、内臓疲弊、慢性アレルギーの原因となっています。Sajo Dongone Co., Ltd. のHACCP認証韓国施設で生産され、Charmfre および Daesang との独占的原材料パートナーシップに裏打ちされた Dazzle Petfood は、100%本物の肉由来の生体利用効率、3〜4倍の天然ウマミ嗜好性、そして関節、涙やけ、呼吸器、腸内免疫に特化した機能性臨床ケアを実現します。"
+  },
+  "DAZZLE Premix natural glutamate palatability & voluntary hydration": {
+    "ko": "DAZZLE Premix 천연 글루타메이트 기호성 및 자발적 음수량 증진",
+    "id": "Palatabilitas glutamat alami & hidrasi sukarela DAZZLE Premix",
+    "vi": "Độ ngon miệng từ glutamate tự nhiên & kích thích uống nước tự nguyện với DAZZLE Premix",
+    "zh-CN": "DAZZLE Premix 天然谷氨酸适口性与自主补水提升",
+    "ja": "DAZZLE Premix 天然グルタミン酸による嗜好性および自発的飲水促進"
+  },
+  "Charmfre Korean Chicken Meal (>63–67% CP, 0% VBN fake protein)": {
+    "ko": "Charmfre 한국산 치킨밀 (>63–67% 조단백질, 0% VBN 유사 단백질)",
+    "id": "Tepung Ayam Korea Charmfre (>63–67% CP, 0% protein palsu VBN)",
+    "vi": "Bột thịt gà Hàn Quốc Charmfre (>63–67% CP, 0% đạm giả VBN)",
+    "zh-CN": "Charmfre 韩国禽肉粉（>63–67% 粗蛋白，0% VBN 伪劣蛋白）",
+    "ja": "Charmfre 韓国産チキンミール（>63–67% 粗タンパク質、0% VBN 偽タンパク質）"
+  },
+  "2nd-Gen low-temp baked soft kibble with 18-month shelf life & 0% sugar": {
+    "ko": "18개월 유통기한 및 0% 당류의 2세대 저온 베이킹 소프트 사료",
+    "id": "Kibble lembut panggang suhu rendah Gen-2 dengan masa simpan 18 bulan & 0% gula",
+    "vi": "Hạt mềm nướng nhiệt độ thấp thế hệ thứ 2 với hạn sử dụng 18 tháng & 0% đường",
+    "zh-CN": "具备18个月保质期且0%糖分添加的第2代低温烘焙软颗粒粮",
+    "ja": "賞味期限18ヶ月および糖類0%の第2世代低温ベイクドソフトキブル"
+  },
+  "Sajo Dongone Korean manufacturing & authorized RCEP export status": {
+    "ko": "Sajo Dongone 한국 제조 및 공인 RCEP 수출 자격",
+    "id": "Manufaktur Korea Sajo Dongone & status ekspor resmi RCEP",
+    "vi": "Quy trình sản xuất tại Hàn Quốc của Sajo Dongone & chứng nhận xuất khẩu RCEP",
+    "zh-CN": "Sajo Dongone 韩国生产制造与权威 RCEP 出口资质",
+    "ja": "Sajo Dongone 韓国製造拠点および公認 RCEP 輸出適格ステータス"
+  },
+  "CHAPTER 01FORMULATION SCIENCE & RAW MATERIAL SOVEREIGNTY": {
+    "ko": "제1장 포뮬레이션 사이언스 및 원료 주권",
+    "id": "BAB 01 SAINS FORMULASI & KEDAULATAN BAHAN BAKU",
+    "vi": "CHƯƠNG 01 KHOA HỌC CÔNG THỨC & CHỦ QUYỀN NGUYÊN LIỆU",
+    "zh-CN": "第一章 配方科学与原料主权",
+    "ja": "第1章 フォーミュレーションサイエンスと原材料の主権"
+  },
+  "1. Proprietary Korean Ingredient Science & Closed-Loop Quality Governance": {
+    "ko": "1. 독자적인 한국산 원료 과학 및 폐쇄형 품질 거버넌스",
+    "id": "1. Sains Bahan Baku Eksklusif Korea & Tata Kelola Mutu Tertutup (Closed-Loop)",
+    "vi": "1. Khoa học nguyên liệu độc quyền Hàn Quốc & Quản trị chất lượng khép kín",
+    "zh-CN": "1. 专有韩国原料科学与闭环质量管控治理体系",
+    "ja": "1. 独自開発の韓国産原料科学およびクローズドループ型品質ガバナンス"
+  },
+  "Formulated jointly by Korean veterinarians and pet nutritionists, every Dazzle recipe eliminates non-human-grade fillers and artificial sugar while addressing the root physiological drivers of longevity across tropical and urban companion animal environments.": {
+    "ko": "한국 수의사 및 반려동물 영양학 전문가들이 공동 설계한 모든 Dazzle 레시피는 비휴먼그레이드 충전재와 인공 당류를 철저히 배제하는 동시에 열대 및 도시 환경 반려동물의 생리학적 장수 핵심 요인을 근본적으로 해결합니다.",
+    "id": "Diformulasikan secara kolaboratif oleh dokter hewan dan ahli nutrisi hewan peliharaan Korea, setiap resep Dazzle mengeliminasi bahan pengisi non-human-grade dan gula buatan, sekaligus mengatasi pemicu fisiologis mendasar bagi umur panjang di lingkungan hewan pendamping tropis maupun urban.",
+    "vi": "Được đồng phát triển bởi các bác sĩ thú y và chuyên gia dinh dưỡng thú cưng Hàn Quốc, mọi công thức Dazzle đều loại bỏ triệt để chất độn không đạt chuẩn human-grade và đường nhân tạo, đồng thời xử lý tận gốc các yếu tố sinh lý quyết định tuổi thọ của thú cưng trong môi trường nhiệt đới và đô thị.",
+    "zh-CN": "由韩国执业兽医师与宠物营养学家联合研制，Dazzle 全线配方杜绝非人食级填充剂与人造糖分，直击热带及都市伴侣动物长寿生理机制的根本诱因。",
+    "ja": "韓国の獣医師とペット栄養専門家の共同開発によるDazzleの全レシピは、非ヒューマングレードの充填剤や人工糖類を排除し、熱帯および都市環境下の伴侶動物における長寿の根本的生理学的要因にアプローチします。"
+  },
+  "CHAPTER 02IMPORTED PRODUCT PORTFOLIO": {
+    "ko": "제2장 수입 제품 포트폴리오",
+    "id": "BAB 02 PORTOFOLIO PRODUK IMPOR",
+    "vi": "CHƯƠNG 02 DANH MỤC SẢN PHẨM NHẬP KHẨU",
+    "zh-CN": "第二章 进口产品组合",
+    "ja": "第2章 輸入製品ポートフォリオ"
+  },
+  "2. Core Dazzle Petfood Lines Distributed by SISPet": {
+    "ko": "2. SISPet 공식 유통 핵심 Dazzle Petfood 라인업",
+    "id": "2. Lini Utama Dazzle Petfood yang Didistribusikan oleh SISPet",
+    "vi": "2. Các dòng Dazzle Petfood cốt lõi được phân phối bởi SISPet",
+    "zh-CN": "2. SISPet 经销的核心 Dazzle Petfood 产品系列",
+    "ja": "2. SISPet が流通を担う主要 Dazzle Petfood ラインナップ"
+  },
+  "Soft Dog Food DAZZLE — Bronchi (Respiratory Care)": {
+    "ko": "소프트 독 푸드 DAZZLE — 기관지 (호흡기 케어)",
+    "id": "Makanan Anjing Lembut DAZZLE — Bronchi (Perawatan Pernapasan)",
+    "vi": "Thức ăn mềm cho chó DAZZLE — Bronchi (Chăm sóc đường hô hấp)",
+    "zh-CN": "DAZZLE 软颗粒犬粮 — 支气管配方（呼吸道呵护）",
+    "ja": "ソフトドッグフード DAZZLE — 気管支（呼吸器ケア）"
+  },
+  "Replaces high-heat extrusion with slow low-temperature cooking and hand-cut fresh human-grade chicken (18% moisture, 0% added sugar, 800g = 4 × 200g / 40g packs). Enriched with Pear Juice Powder (luteolin), European Dandelion Seeds (taraxasterol), and Cabbage Extract to soothe airway inflammation and support cardiopulmonary health.": {
+    "ko": "고온 압출 성형 대신 저온 서행 조리 공법과 손질된 신선 휴먼그레이드 닭고기를 적용했습니다 (수분 18%, 무첨가 당류 0%, 800g = 4 × 200g / 40g 소포장). 배농축분말(루테올린), 유럽산 민들레씨(타락사스테롤), 양배추추출물을 강화하여 기도 염증 완화 및 심폐 건강을 지원합니다.",
+    "id": "Menggantikan ekstrusi panas tinggi dengan metode slow-cooking suhu rendah dan potongan daging ayam segar human-grade (kadar air 18%, 0% gula tambahan, 800g = 4 × 200g / kemasan 40g). Diperkaya dengan Bubuk Sari Buah Pir (luteolin), Biji Dandelion Eropa (taraxasterol), dan Ekstrak Kubis untuk meredakan inflamasi saluran napas serta mendukung kesehatan kardiopulmoner.",
+    "vi": "Thay thế quy trình đùn ép nhiệt độ cao bằng phương pháp nấu chậm ở nhiệt độ thấp và thịt gà tươi chuẩn human-grade cắt thủ công (độ ẩm 18%, 0% đường bổ sung, 800g = 4 × 200g / gói 40g). Bổ sung bột nước ép lê (luteolin), hạt bồ công anh châu Âu (taraxasterol) và chiết xuất bắp cải nhằm xoa dịu viêm nhiễm đường thở và củng cố chức năng tim phổi.",
+    "zh-CN": "以低温慢熟工艺与手切新鲜人食级鸡肉替代高温膨化挤压（18%水分，0%额外添加糖，800g = 4 × 200g / 40g独立小包装）。富含梨汁粉（木犀草素）、欧洲蒲公英籽（蒲公英甾醇）与卷心菜提取物，有效缓解气道炎症并巩固心肺健康。",
+    "ja": "高温押出成形に代わり低温長時間スロークッキング製法と手切り新鮮ヒューマングレード鶏肉を採用（水分18%、無添加糖類0%、800g = 4 × 200g / 40g分包）。梨果汁粉末（ルテオリン）、ヨーロッパ産タンポポ種子（タラキサステロール）、キャベツエキスを配合し、気道炎症の緩和と心肺機能の健康維持をサポートします。"
+  },
+  "LINE 02 • 2ND-GEN HUMAN-GRADE SOFT FOOD": {
+    "ko": "LINE 02 • 2세대 휴먼그레이드 소프트 푸드",
+    "id": "LINE 02 • MAKANAN LEMBUT HUMAN-GRADE GEN-2",
+    "vi": "LINE 02 • THỨC ĂN MỀM HUMAN-GRADE THẾ HỆ THỨ 2",
+    "zh-CN": "系列 02 • 第2代人食级软粮",
+    "ja": "LINE 02 • 第2世代ヒューマングレードソフトフード"
+  },
+  "Soft Dog Food DAZZLE — Tear Stain (Ocular & Coat Care)": {
+    "ko": "소프트 독 푸드 DAZZLE — 눈물자국 (안구 및 피모 케어)",
+    "id": "Makanan Anjing Lembut DAZZLE — Tear Stain (Perawatan Mata & Mantel Bulu)",
+    "vi": "Thức ăn mềm cho chó DAZZLE — Tear Stain (Chăm sóc mắt & lông)",
+    "zh-CN": "DAZZLE 软颗粒犬粮 — 泪痕配方（眼部与皮毛护理）",
+    "ja": "ソフトドッグフード DAZZLE — 涙やけ（眼科＆被毛ケア）"
+  },
+  "Moist, gentle-chew human-grade fresh meat formula tailored for puppies, small breeds, and senior dogs prone to porphyrin tear staining and food sensitivity. Free of by-products and glycemic sugars to maintain clean periocular fur and balanced tear-duct metabolism.": {
+    "ko": "포르피린 눈물자국 및 식이 과민증이 발생하기 쉬운 자견, 소형견, 노령견을 위해 정밀 설계된 촉촉하고 저작이 편한 휴먼그레이드 생육 포뮬러입니다. 부산물과 혈당 유발 당류를 배제하여 눈가 피모의 청결 유지와 눈물샘 대사 균형을 지원합니다.",
+    "id": "Formula daging segar human-grade yang lembap dan mudah dikunyah, disesuaikan untuk anak anjing, ras kecil, dan anjing senior yang rentan terhadap noda air mata porfirin serta hipersensitivitas pakan. Bebas produk sampingan dan gula glikemik guna menjaga kebersihan bulu periokular serta keseimbangan metabolisme kelenjar air mata.",
+    "vi": "Công thức thịt tươi chuẩn human-grade mềm ẩm, dễ nhai, được thiết kế chuyên biệt cho chó con, chó giống nhỏ và chó lớn tuổi dễ bị ố vệt nước mắt do porphyrin và nhạy cảm với thức ăn. Không chứa phụ phẩm và đường gây tăng đường huyết nhằm duy trì vùng lông quanh mắt sạch khỏe và chuyển hóa tuyến lệ cân bằng.",
+    "zh-CN": "专为幼犬、小型犬及易出现卟啉泪痕与食物敏感的高龄犬量身定制的湿润易咀嚼人食级鲜肉配方。无副产品及高升糖指数糖分，维持眼周被毛洁净与泪腺代谢稳态。",
+    "ja": "ポルフィリン涙やけや食物過敏症を発症しやすい子犬、小型犬、シニア犬向けに調整された、しっとりとした噛みやすいヒューマングレード生肉フォーミュラ。副産物やグリセミック糖質を一切排除し、眼周の清潔な被毛と涙腺代謝のバランスを維持します。"
+  },
+  "LINE 03 • HYPOALLERGENIC KOREAN DRY DIET": {
+    "ko": "라인 03 • 하이포알러제닉 한국산 건식 처방식",
+    "id": "LINI 03 • DIET KERING HIPOALERGENIK KOREA",
+    "vi": "DÒNG SẢN PHẨM 03 • KHẨU PHẦN KHÔ HÀN QUỐC HẠN CHẾ DỊ ỨNG (HYPOALLERGENIC)",
+    "zh-CN": "系列 03 • 韩国产低敏全价干粮",
+    "ja": "ライン 03 • 低アレルゲン韓国産ドライフード"
+  },
+  "Dry Dog Food — Lamb & Rice (All Life Stages & Small Breed)": {
+    "ko": "반려견용 건식 사료 — 램 & 라이스 (전연령 및 소형견용)",
+    "id": "Makanan Anjing Kering — Domba & Beras (Semua Tahap Usia & Ras Kecil)",
+    "vi": "Thức ăn khô cho chó — Thịt cừu & Gạo (Mọi giai đoạn phát triển & Giống chó nhỏ)",
+    "zh-CN": "全价犬用干粮 — 羊肉与大米（全生命阶段及小型犬用）",
+    "ja": "ドライドッグフード — ラム＆ライス（全成長段階・小型犬用）"
+  },
+  "Manufactured at Sajo Dongone Korea (Min 28.0% Crude Protein, Min 15.0% Crude Fat, universal 7mm kibble). Uses highly digestible lamb as an allergy-safe alternative for chicken-sensitive dogs, packaged in moisture-sealed 1.5kg bags (with 70g inner packs) and 15kg bulk bags.": {
+    "ko": "Sajo Dongone Korea에서 제조 (조단백질 최소 28.0%, 조지방 최소 15.0%, 범용 7mm 키블). 닭고기 민감성 반려견을 위한 알레르기 안전 대체 단백질로 소화율이 우수한 양고기를 사용하였으며, 방습 밀봉 1.5kg 파우치(70g 소포장 포함) 및 15kg 벌크 백으로 공급됩니다.",
+    "id": "Diproduksi di Sajo Dongone Korea (Protein Kasar Min 28,0%, Lemak Kasar Min 15,0%, kibble universal 7mm). Menggunakan daging domba yang sangat mudah dicerna sebagai alternatif aman alergi bagi anjing yang sensitif terhadap ayam, dikemas dalam kantong kedap kelembapan 1,5kg (dengan kemasan dalam 70g) dan kantong curah 15kg.",
+    "vi": "Sản xuất tại Sajo Dongone Korea (Đạm thô tối thiểu 28,0%, Chất béo thô tối thiểu 15,0%, hạt kibble phổ thông 7mm). Sử dụng thịt cừu dễ tiêu hóa như giải pháp thay thế an toàn chống dị ứng cho chó nhạy cảm với thịt gà, đóng gói trong túi chống ẩm 1,5kg (kèm gói nhỏ 70g bên trong) và bao lớn 15kg.",
+    "zh-CN": "由韩国 Sajo Dongone 制造（粗蛋白质≥28.0%，粗脂肪≥15.0%，通用型 7mm 颗粒）。采用高消化率羊肉作为对禽肉过敏犬只的安全替代蛋白质源，采用防潮密封 1.5kg 包装（内含 70g 独立分装）及 15kg 大宗商用包装。",
+    "ja": "Sajo Dongone Koreaにて製造（粗タンパク質28.0%以上、粗脂肪15.0%以上、汎用7mmキブル）。チキンに過敏な愛犬向けの低アレルゲン代替タンパク質として消化性に優れたラム肉を採用。防湿密封1.5kg袋（70g小分け分包入り）および15kgバルクバッグにて展開。"
+  },
+  "LINE 04 • FELINE COMPLETE DRY NUTRITION": {
+    "ko": "라인 04 • 반려묘용 완전 건식 영양식",
+    "id": "LINI 04 • NUTRISI KERING LENGKAP KUCING",
+    "vi": "DÒNG SẢN PHẨM 04 • DINH DƯỠNG KHÔ TOÀN DIỆN CHO MÈO",
+    "zh-CN": "系列 04 • 全价猫用干粮营养配方",
+    "ja": "ライン 04 • 猫用完全栄養ドライフード"
+  },
+  "Dry Cat Food — Chicken & Salmon (All Life Stages)": {
+    "ko": "반려묘용 건식 사료 — 치킨 & 연어 (전연령용)",
+    "id": "Makanan Kucing Kering — Ayam & Salmon (Semua Tahap Usia)",
+    "vi": "Thức ăn khô cho mèo — Gà & Cá hồi (Mọi giai đoạn phát triển)",
+    "zh-CN": "全价猫用干粮 — 鸡肉与三文鱼（全生命阶段用）",
+    "ja": "ドライキャットフード — チキン＆サーモン（全成長段階用）"
+  },
+  "High-meat 32% animal protein feline recipe combining real salmon and chicken to maintain stable urinary pH, fortified with essential Taurine, 3rd-generation probiotics, Yucca odor control, and natural vitamins A, B, C, D, and E from beetroot and tomato.": {
+    "ko": "신선한 연어와 닭고기를 배합한 32% 고기 함량 동물성 단백질 레시피로 요로계 pH 안정을 도모하며, 필수 타우린, 3세대 프로바이오틱스, 유카 추출물 소취 성분, 그리고 비트루트와 토마토 유래 천연 비타민 A, B, C, D, E를 강화했습니다.",
+    "id": "Formula kucing tinggi daging dengan 32% protein hewani yang memadukan salmon dan ayam asli untuk menjaga stabilitas pH urin, diperkaya dengan Taurin esensial, probiotik generasi ke-3, pengontrol bau Yucca, serta vitamin alami A, B, C, D, dan E dari bit merah dan tomat.",
+    "vi": "Công thức giàu thịt với 32% đạm động vật kết hợp cá hồi và thịt gà thật nhằm duy trì ổn định độ pH đường tiết niệu, bổ sung Taurine thiết yếu, men vi sinh thế hệ thứ 3, chiết xuất Yucca khử mùi, cùng vitamin A, B, C, D và E tự nhiên từ củ dền và cà chua.",
+    "zh-CN": "含32%优质动物蛋白的高肉含量配方，融合纯正三文鱼与鸡肉以维持尿液pH值稳定，强化必需牛磺酸、第三代益生菌、丝兰除臭精华，以及源自甜菜根与番茄的天然维生素A、B、C、D和E。",
+    "ja": "尿路pHの安定化を企図し、本物のサーモンとチキンを配合した動物性タンパク質32%の高肉含有レシピ。必須タウリン、第3世代プロバイオティクス、ユッカ消臭成分、さらにビーツとトマト由来の天然ビタミンA、B、C、D、Eを強化。"
+  },
+  "CHAPTER 03SISPET REGIONAL IMPORT & DISTRIBUTION EXECUTION": {
+    "ko": "제03장 SISPET 지역 수입 및 유통 실행 전략",
+    "id": "BAB 03 EKSEKUSI IMPOR & DISTRIBUSI REGIONAL SISPET",
+    "vi": "CHƯƠNG 03 THỰC THI NHẬP KHẨU VÀ PHÂN PHỐI KHU VỰC CỦA SISPET",
+    "zh-CN": "第03章 SISPET 区域进出口与全渠道分销执行",
+    "ja": "第03章 SISPET 地域輸入・流通展開オペレーション"
+  },
+  "3. SISPet × PT. SISTAR Indonesia Cross-Border Commercialization": {
+    "ko": "3. SISPet × PT. SISTAR Indonesia 크로스보더 상업화",
+    "id": "3. Komersialisasi Lintas Batas SISPet × PT. SISTAR Indonesia",
+    "vi": "3. Thương mại hóa xuyên biên giới SISPet × PT. SISTAR Indonesia",
+    "zh-CN": "3. SISPet × PT. SISTAR Indonesia 跨境商业化运作",
+    "ja": "3. SISPet × PT. SISTAR Indonesia 国境間商業化展開"
+  },
+  "Official Site: sispet.sistarcompany.com/dazzle ↗": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/dazzle ↗",
+    "id": "Situs Resmi: sispet.sistarcompany.com/dazzle ↗",
+    "vi": "Trang web chính thức: sispet.sistarcompany.com/dazzle ↗",
+    "zh-CN": "官方网站：sispet.sistarcompany.com/dazzle ↗",
+    "ja": "公式サイト: sispet.sistarcompany.com/dazzle ↗"
+  },
+  "MONOGRAPH BG-0204 • KOREAN REAL-MEAT & FUNCTIONAL NUTRITION": {
+    "ko": "모노그래프 BG-0204 • 한국산 리얼미트 및 기능성 영양학",
+    "id": "MONOGRAF BG-0204 • DAGING ASLI & NUTRISI FUNGSIONAL KOREA",
+    "vi": "CHUYÊN KHẢO BG-0204 • THỊT THẬT & DINH DƯỠNG CHỨC NĂNG HÀN QUỐC",
+    "zh-CN": "技术专题 BG-0204 • 韩国原产纯肉与功能性营养学",
+    "ja": "モノグラフ BG-0204 • 韓国産リアルミート＆機能性栄養学"
+  },
+  "100% MADE IN KOREA • HACCP & RCEP EXPORT ALLIANCE": {
+    "ko": "100% 한국 제조 • HACCP 및 RCEP 수출 동맹",
+    "id": "100% DIPRODUKSI DI KOREA • ALIANSI EKSPOR HACCP & RCEP",
+    "vi": "100% SẢN XUẤT TẠI HÀN QUỐC • LIÊN MINH XUẤT KHẨU HACCP & RCEP",
+    "zh-CN": "100% 韩国制造 • HACCP 与 RCEP 出口战略联盟",
+    "ja": "100% 韓国製 • HACCPおよびRCEP輸出アライアンス"
+  },
+  "DEDICATED PRODUCT PORTAL": {
+    "ko": "전용 제품 포털",
+    "id": "PORTAL PRODUK KHUSUS",
+    "vi": "CỔNG THÔNG TIN SẢN PHẨM CHUYÊN BIỆT",
+    "zh-CN": "专属产品门户",
+    "ja": "専用製品ポータル"
+  },
+  "Explore the complete Dazzle Petfood product catalog, 2nd-Gen Soft Food formulas, ingredient specs, and printable EN/ID brochure on our live SISPet portal.": {
+    "ko": "SISPet 공식 포털에서 Dazzle Petfood 전체 제품 카탈로그, 2세대 소프트 푸드 포뮬러, 원료 규격서 및 인쇄 가능한 EN/ID 브로슈어를 확인하십시오.",
+    "id": "Jelajahi katalog produk lengkap Dazzle Petfood, formula Makanan Lunak Generasi ke-2, spesifikasi bahan, dan brosur cetak EN/ID di portal resmi SISPet kami.",
+    "vi": "Khám phá toàn bộ danh mục sản phẩm Dazzle Petfood, công thức Thức ăn mềm thế hệ thứ 2, bảng tiêu chuẩn thành phần và brochure EN/ID có thể in trực tiếp trên cổng thông tin SISPet.",
+    "zh-CN": "访问 SISPet 官方门户，深入查阅 Dazzle Petfood 完整产品目录、第二代半湿粮配方、原料规格书以及可供打印的 EN/ID 双语宣传册。",
+    "ja": "SISPet公式ポータルにて、Dazzle Petfood製品の全カタログ、第2世代ソフトフード処方、原料規格仕様書、印刷可能なEN/ID製品ブローシャーをご覧いただけます。"
+  },
+  "Product Line": {
+    "ko": "제품 라인업",
+    "id": "Lini Produk",
+    "vi": "Dòng sản phẩm",
+    "zh-CN": "产品系列",
+    "ja": "製品ラインアップ"
+  },
+  "Origin & Packaging": {
+    "ko": "원산지 및 포장 규격",
+    "id": "Asal Negara & Spesifikasi Kemasan",
+    "vi": "Xuất xứ & Quy cách Đóng gói",
+    "zh-CN": "原产地与包装规格",
+    "ja": "原産国および包装仕様"
+  },
+  "Key Nutritional Specs": {
+    "ko": "핵심 영양 규격",
+    "id": "Spesifikasi Nutrisi Utama",
+    "vi": "Thông số Dinh dưỡng Trọng yếu",
+    "zh-CN": "核心营养指标",
+    "ja": "主要栄養成分仕様"
+  },
+  "Primary Functional Target": {
+    "ko": "주요 기능성 타깃",
+    "id": "Target Fungsional Utama",
+    "vi": "Mục tiêu Chức năng Chủ đạo",
+    "zh-CN": "主要功效靶向",
+    "ja": "主要機能性ターゲット"
+  },
+  "Soft Dog Food — Bronchi (2nd-Gen)": {
+    "ko": "소프트 반려견 사료 — 기관지 (2세대)",
+    "id": "Pakan Lunak Anjing — Saluran Pernapasan (Gen-2)",
+    "vi": "Thức ăn Hạt Mềm Cho Chó — Phế quản (Thế hệ 2)",
+    "zh-CN": "软颗粒犬粮 — 支气管呵护（第2代）",
+    "ja": "ソフトドライ ドッグフード — 気管支ケア（第2世代）"
+  },
+  "Korea (Sajo Dongone) • 800g (4×200g / 40g)": {
+    "ko": "한국 (Sajo Dongone) • 800g (4×200g / 40g)",
+    "id": "Korea (Sajo Dongone) • 800g (4×200g / 40g)",
+    "vi": "Hàn Quốc (Sajo Dongone) • 800g (4×200g / 40g)",
+    "zh-CN": "韩国 (Sajo Dongone) • 800g (4×200g / 40g)",
+    "ja": "韓国 (Sajo Dongone) • 800g (4×200g / 40g)"
+  },
+  "Human-Grade Fresh Chicken, 18% Moisture, 0% Sugar, Pear Luteolin & Dandelion": {
+    "ko": "휴먼그레이드 신선 생닭고기, 수분 18%, 당류 0%, 배 루테올린 & 민들레",
+    "id": "Daging Ayam Segar Human-Grade, Kadar Air 18%, 0% Gula, Luteolin Pir & Dandelion",
+    "vi": "Thịt gà tươi chuẩn Human-Grade, Độ ẩm 18%, 0% Đường, Luteolin từ Lê & Bồ công anh",
+    "zh-CN": "人用级新鲜鸡肉、18%含水量、0%添加糖、梨木犀草素与蒲公英",
+    "ja": "ヒューマングレード生鶏肉、水分18%、糖類0%、梨ルテオリン＆ダンデライオン"
+  },
+  "Airway mucosal hydration, respiratory inflammation relief & senior/puppy soft chewing": {
+    "ko": "기도 점막 수분 공급, 호흡기 염증 완화 및 노령견/자견을 위한 부드러운 저작성",
+    "id": "Hidrasi mukosa saluran napas, peredaan inflamasi respiratori & tekstur lembut untuk kunyahan anjing senior/puppy",
+    "vi": "Cấp ẩm niêm mạc đường thở, giảm viêm hô hấp & cấu trúc mềm hỗ trợ nhai cho chó con/chó lớn tuổi",
+    "zh-CN": "气道黏膜水合保湿、舒缓呼吸道炎症及幼犬/老年犬易咀嚼软质结构",
+    "ja": "気道粘膜の保湿・水分維持、呼吸器系炎症の緩和、シニア犬・パピー向けの柔らかな咀嚼設計"
+  },
+  "Soft Dog Food — Tear Stain (2nd-Gen)": {
+    "ko": "소프트 반려견 사료 — 눈물자국 (2세대)",
+    "id": "Pakan Lunak Anjing — Noda Air Mata (Gen-2)",
+    "vi": "Thức ăn Hạt Mềm Cho Chó — Vết Ố Nước Mắt (Thế hệ 2)",
+    "zh-CN": "软颗粒犬粮 — 泪痕改善（第2代）",
+    "ja": "ソフトドライ ドッグフード — 涙やけケア（第2世代）"
+  },
+  "Low-Temp Slow Cooked Fresh Meat, Glycerin Moisture Lock (18-Mo Shelf Life)": {
+    "ko": "저온 슬로우 쿠킹 생육, 글리세린 수분 락킹 공법 (유통기한 18개월)",
+    "id": "Daging Segar Olahan Suhu Rendah (Slow Cooked), Pengunci Kelembapan Gliserin (Masa Simpan 18 Bulan)",
+    "vi": "Thịt tươi nấu chậm nhiệt độ thấp, Khóa ẩm Glycerin (Hạn sử dụng 18 tháng)",
+    "zh-CN": "低温慢煮新鲜鲜肉、甘油锁水工艺（保质期18个月）",
+    "ja": "低温スロークック生肉、グリセリン水分保持製法（賞味期限18ヶ月）"
+  },
+  "Periocular tear-stain reduction, hypoallergenic digestion & high-umami appetite recovery": {
+    "ko": "안구 주변 눈물자국 개선, 저자극 소화 흡수 및 고감칠맛을 통한 식욕 회복",
+    "id": "Reduksi noda air mata periokular, pencernaan hipoalergenik & pemulihan nafsu makan dengan umami tinggi",
+    "vi": "Giảm vệt ố nước mắt quanh mắt, hỗ trợ tiêu hóa giảm dị ứng & phục hồi cảm giác thèm ăn giàu umami",
+    "zh-CN": "减少眼周泪痕沉着、低敏消化吸收及高鲜味浓郁适口性恢复",
+    "ja": "眼周涙やけ軽減、低アレルゲン消化サポート、高うま味による食欲回復"
+  },
+  "Dry Dog Food — Lamb & Rice (All / Small)": {
+    "ko": "건식 반려견 사료 — 양고기 & 쌀 (전연령 / 소형견)",
+    "id": "Pakan Kering Anjing — Daging Domba & Beras (All / Small Breed)",
+    "vi": "Thức ăn Hạt Khô Cho Chó — Thịt cừu & Gạo (Mọi lứa tuổi / Giống nhỏ)",
+    "zh-CN": "干性犬粮 — 羊肉配大米（全犬期 / 小型犬）",
+    "ja": "ドライ ドッグフード — ラム＆ライス（全年齢 / 小型犬）"
+  },
+  "Korea (Sajo Dongone) • 1.5kg (70g packs) / 15kg": {
+    "ko": "한국 (Sajo Dongone) • 1.5kg (70g 소포장) / 15kg",
+    "id": "Korea (Sajo Dongone) • 1.5kg (kemasan 70g) / 15kg",
+    "vi": "Hàn Quốc (Sajo Dongone) • 1.5kg (gói chia 70g) / 15kg",
+    "zh-CN": "韩国 (Sajo Dongone) • 1.5kg (70g独立小包装) / 15kg",
+    "ja": "韓国 (Sajo Dongone) • 1.5kg (70g小分けパック) / 15kg"
+  },
+  "Crude Protein ≥ 28.0%, Crude Fat ≥ 15.0%, 7mm Kibble, MSM + Boswellia": {
+    "ko": "조단백질 ≥ 28.0%, 조지방 ≥ 15.0%, 7mm 키블, MSM + 보스웰리아",
+    "id": "Protein Kasar ≥ 28.0%, Lemak Kasar ≥ 15.0%, Kibble 7mm, MSM + Boswellia",
+    "vi": "Protein thô ≥ 28.0%, Chất béo thô ≥ 15.0%, Hạt 7mm, MSM + Boswellia",
+    "zh-CN": "粗蛋白质 ≥ 28.0%、粗脂肪 ≥ 15.0%、7mm颗粒、MSM + Boswellia",
+    "ja": "粗たん白質 ≥ 28.0%、粗脂肪 ≥ 15.0%、7mmキブル、MSM + Boswellia"
+  },
+  "Chicken-allergy alternative, patellar/joint mobility & multi-stage daily vitality": {
+    "ko": "닭고기 알레르기 대체 포뮬러, 슬개골 및 관절 가동성 지원 & 전 생애주기 데일리 활력 증진",
+    "id": "Alternatif alergi daging ayam, mobilitas patela/sendi & vitalitas harian multi-fase usia",
+    "vi": "Giải pháp thay thế dị ứng thịt gà, tăng cường vận động khớp/xương bánh chè & sinh lực hàng ngày cho mọi giai đoạn",
+    "zh-CN": "鸡肉过敏替代配方、髌骨与关节活动力维护及全生命周期日常活力保障",
+    "ja": "鶏肉アレルギー対応代替フォーミュラ、膝蓋骨および関節可動域サポート、全年齢対応デイリーバイタリティ"
+  },
+  "Dry Cat Food — Chicken & Salmon": {
+    "ko": "고양이 건식 사료 — 치킨 & 연어",
+    "id": "Makanan Kering Kucing — Ayam & Salmon",
+    "vi": "Thức ăn hạt cho mèo — Thịt gà & Cá hồi",
+    "zh-CN": "猫用干粮 — 鸡肉与三文鱼配方",
+    "ja": "キャットドライフード — チキン＆サーモン"
+  },
+  "Korea (HACCP Facility) • Retail & Inner Packs": {
+    "ko": "한국 (HACCP 인증 시설) • 리테일 및 소포장 규격",
+    "id": "Korea (Fasilitas HACCP) • Kemasan Ritel & Kemasan Dalam",
+    "vi": "Hàn Quốc (Cơ sở đạt chuẩn HACCP) • Đóng gói bán lẻ & Gói nhỏ bên trong",
+    "zh-CN": "韩国（HACCP 认证设施）• 零售与独立内包装",
+    "ja": "韓国（HACCP認証施設）• 小売用および個別内包装"
+  },
+  "32% Animal Protein, Taurine, Beetroot/Tomato Vitamins A–E, 90% Yucca Extract": {
+    "ko": "동물성 단백질 32%, 타우린, 비트루트/토마토 비타민 A–E, 유카 추출물 90%",
+    "id": "32% Protein Hewani, Taurin, Vitamin A–E dari Bit/Tomat, 90% Ekstrak Yucca",
+    "vi": "32% Đạm động vật, Taurine, Vitamin A–E từ Củ dền/Cà chua, 90% Chiết xuất Yucca",
+    "zh-CN": "32% 动物蛋白、牛磺酸、甜菜根/番茄维生素 A–E、90% 丝兰提取物",
+    "ja": "動物性タンパク質 32%、タウリン、ビートルート/トマト由来ビタミン A–E、ユッカ抽出物 90%"
+  },
+  "Feline urinary pH stability, hairball/enteric microbiome health & litter-box odor control": {
+    "ko": "반려묘 요로계 pH 안정화, 헤어볼/장내 미생물총 건강 증진 및 배변취 제어",
+    "id": "Stabilitas pH urin felin, kesehatan mikrobioma usus/hairball & pengendalian bau litter-box",
+    "vi": "Ổn định pH đường tiết niệu ở mèo, tăng cường vi sinh vật đường ruột/kiểm soát búi lông & triệt tiêu mùi khay vệ sinh",
+    "zh-CN": "维持猫泌尿道 pH 稳定性、呵护毛球及肠道微生态健康、有效控制便盆异味",
+    "ja": "猫の尿路pH安定化、毛玉排出・腸内マイクロバイオームの健全化、トイレの排泄臭抑制"
+  },
+  "> 85% Pepsin Charmfre Korean Chicken Meal (>63–67% CP, 0% VBN fake protein)": {
+    "ko": "> 85% 펩신 소화율 Charmfre 한국산 치킨밀 (>63–67% 조단백질, 0% VBN 유사 단백질)",
+    "id": "> 85% Daya Cerna Pepsin Charmfre Tepung Ayam Korea (>63–67% CP, 0% VBN protein palsu)",
+    "vi": "> 85% Độ tiêu hóa Pepsin Charmfre Bột thịt gà Hàn Quốc (>63–67% CP, 0% VBN đạm giả)",
+    "zh-CN": "> 85% 胃蛋白酶消化率 Charmfre 韩国鸡肉粉（>63–67% 粗蛋白，0% 挥发性盐基氮伪蛋白）",
+    "ja": "ペプシン消化率 85% 超 Charmfre 韓国産チキンミール（粗タンパク質 63–67% 超、VBN 偽タンパク質 0%）"
+  },
+  "18% Moisture 2nd-Gen low-temp baked soft kibble with 18-month shelf life & 0% sugar": {
+    "ko": "18% 수분 함량 2세대 저온 베이킹 소프트 키블 (18개월 유통기한 및 0% 당류)",
+    "id": "Kibble lembut panggang suhu rendah Generasi ke-2 dengan 18% Kadar Air, masa simpan 18 bulan & 0% gula",
+    "vi": "Hạt mềm nướng nhiệt độ thấp thế hệ thứ 2 độ ẩm 18% với hạn sử dụng 18 tháng & 0% đường",
+    "zh-CN": "18% 水分含量第二代低温烘焙软颗粒，18 个月保质期且 0% 添加糖",
+    "ja": "水分値 18% 第2世代低温ベイクド・ソフトキブル（賞味期限 18 か月・糖類 0%）"
+  },
+  "HACCP & RCEP Sajo Dongone Korean manufacturing & authorized RCEP export status": {
+    "ko": "HACCP 및 RCEP 인증 Sajo Dongone 한국 제조 공정 및 공식 RCEP 수출 자격",
+    "id": "Manufaktur Korea Sajo Dongone bersertifikasi HACCP & RCEP serta status ekspor RCEP terotorisasi",
+    "vi": "Quy trình sản xuất tại Hàn Quốc bởi Sajo Dongone đạt chuẩn HACCP & RCEP và tư cách xuất khẩu RCEP được ủy quyền",
+    "zh-CN": "具备 HACCP 与 RCEP 认证的 Sajo Dongone 韩国制造及官方授权 RCEP 出口资质",
+    "ja": "HACCP および RCEP 認証 Sajo Dongone 韓国製造プラントと公認 RCEP 輸出適格性"
+  },
+  "FORMULATION SCIENCE & RAW MATERIAL SOVEREIGNTY": {
+    "ko": "처방 과학 및 원료 주권",
+    "id": "SAINS FORMULASI & KEDAULATAN BAHAN BAKU",
+    "vi": "KHOA HỌC CÔNG THỨC & TỰ CHỦ NGUYÊN LIỆU",
+    "zh-CN": "配方科学与原料主权",
+    "ja": "処方科学と原料主権"
+  },
+  "IMPORTED PRODUCT PORTFOLIO": {
+    "ko": "수입 제품 포트폴리오",
+    "id": "PORTOFOLIO PRODUK IMPOR",
+    "vi": "DANH MỤC SẢN PHẨM NHẬP KHẨU",
+    "zh-CN": "进口产品组合",
+    "ja": "輸入製品ポートフォリオ"
+  },
+  "SISPET REGIONAL IMPORT & DISTRIBUTION EXECUTION": {
+    "ko": "SISPET 권역별 수입 및 유통 실행",
+    "id": "EKSEKUSI IMPOR & DISTRIBUSI REGIONAL SISPET",
+    "vi": "THỰC THI NHẬP KHẨU & PHÂN PHỐI KHU VỰC CỦA SISPET",
+    "zh-CN": "SISPET 区域进口与分销执行",
+    "ja": "SISPET リージョン輸入・流通エグゼキューション"
+  },
+  "3–4x Umami DAZZLE Premix natural glutamate palatability & voluntary hydration > 85% Pepsin Charmfre Korean Chicken Meal (>63–67% CP, 0% VBN fake protein) 18% Moisture 2nd-Gen low-temp baked soft kibble with 18-month shelf life & 0% sugar HACCP & RCEP Sajo Dongone Korean manufacturing & authorized RCEP export status": {
+    "ko": "3–4배 감칠맛 DAZZLE Premix 천연 글루탐산 기호성 및 자발적 음수량 유도 > 85% 펩신 소화율 Charmfre 한국산 치킨밀 (>63–67% 조단백질, 0% VBN 유사 단백질) 18% 수분 함량 2세대 저온 베이킹 소프트 키블 (18개월 유통기한 및 0% 당류) HACCP 및 RCEP 인증 Sajo Dongone 한국 제조 공정 및 공식 RCEP 수출 자격",
+    "id": "Palatabilitas glutamat alami DAZZLE Premix dengan 3–4x Umami & hidrasi sukarela > 85% Daya Cerna Pepsin Charmfre Tepung Ayam Korea (>63–67% CP, 0% VBN protein palsu) Kibble lembut panggang suhu rendah Generasi ke-2 dengan 18% Kadar Air, masa simpan 18 bulan & 0% gula Manufaktur Korea Sajo Dongone bersertifikasi HACCP & RCEP serta status ekspor RCEP terotorisasi",
+    "vi": "Độ ngon miệng từ glutamate tự nhiên DAZZLE Premix vị Umami đậm đà gấp 3–4 lần & kích thích uống nước tự nhiên > 85% Độ tiêu hóa Pepsin Charmfre Bột thịt gà Hàn Quốc (>63–67% CP, 0% VBN đạm giả) Hạt mềm nướng nhiệt độ thấp thế hệ thứ 2 độ ẩm 18% với hạn sử dụng 18 tháng & 0% đường Quy trình sản xuất tại Hàn Quốc bởi Sajo Dongone đạt chuẩn HACCP & RCEP và tư cách xuất khẩu RCEP được ủy quyền",
+    "zh-CN": "3–4 倍鲜味 DAZZLE Premix 天然谷氨酸适口性并促进自主饮水 > 85% 胃蛋白酶消化率 Charmfre 韩国鸡肉粉（>63–67% 粗蛋白，0% 挥发性盐基氮伪蛋白） 18% 水分含量第二代低温烘焙软颗粒，18 个月保质期且 0% 添加糖 具备 HACCP 与 RCEP 认证的 Sajo Dongone 韩国制造及官方授权 RCEP 出口资质",
+    "ja": "3–4倍のうま味 DAZZLE Premix 天然グルタミン酸による嗜好性向上と自発的飲水の促進、ペプシン消化率 85% 超 Charmfre 韓国産チキンミール（粗タンパク質 63–67% 超、VBN 偽タンパク質 0%）、水分値 18% 第2世代低温ベイクド・ソフトキブル（賞味期限 18 か月・糖類 0%）、HACCP および RCEP 認証 Sajo Dongone 韓国製造プラントと公認 RCEP 輸出適格性"
+  },
+  "Naturally elevates glutamic acid to unlock authentic umami flavor 3–4 times richer than standard extruded kibble. This mild savory profile stimulates natural thirst and water intake without excess sodium—supporting renal and urinary tract health in recovering and picky pets.": {
+    "ko": "글루탐산을 자연적으로 증강하여 일반 압출 키블 대비 3–4배 더 풍부한 본연의 감칠맛을 구현합니다. 이 마イルド한 풍미 프로파일은 과도한 나트륨 없이도 자발적인 갈증 반응과 음수량을 촉진하여, 회복기 및 까다로운 식성의 반려동물에서 신장 및 비뇨기 건강을 임상적으로 지원합니다.",
+    "id": "Secara alami meningkatkan asam glutamat untuk membuka cita rasa umami autentik 3–4 kali lebih kaya daripada kibble ekstrusi standar. Profil gurih yang lembut ini menstimulasi rasa haus dan asupan air alami tanpa kelebihan natrium—mendukung kesehatan ginjal dan saluran kemih pada hewan peliharaan yang sedang dalam masa pemulihan maupun pemilih makanan.",
+    "vi": "Nâng cao hàm lượng axit glutamic tự nhiên để giải phóng hương vị umami nguyên bản đậm đà gấp 3–4 lần so với hạt đùn thông thường. Hương vị thanh nhẹ này kích thích cảm giác khát và lượng nước uống tự nhiên mà không gây dư thừa natri—hỗ trợ sức khỏe thận và đường tiết niệu cho thú cưng đang hồi phục và kén ăn.",
+    "zh-CN": "天然提升谷氨酸含量，释放比标准膨化颗粒浓郁 3–4 倍的原生鲜味。此温和咸鲜风味在不增加过量钠负荷的前提下激发自发性饮水需求，为康复期及挑食宠物的肾脏与泌尿系统健康提供坚实营养支持。",
+    "ja": "グルタミン酸を天然由来で高めることにより、一般的な押出成形キブルと比較して3〜4倍豊かな本物のうま味を引き出します。この穏やかな風味設計は、過剰なナトリウム負荷をかけることなく自発的な飲水行動を促し、回復期や偏食傾向にあるペットの腎機能および尿路系の健康維持をサポートします。"
+  },
+  "Dazzle collaborates directly with Korea's Charmfre (Crude Protein >63–67%, Crude Ash <15%, 0% Volatile Basic Nitrogen, Pepsin Digestibility >85%) and Daesang's next-generation amino acid complex PROTAM (Crude Protein >70%, Lysine >12%, Glutamic Acid >7%), backed by monthly COA verification from Korean government-certified laboratories.": {
+    "ko": "Dazzle은 한국의 Charmfre(조단백질 >63–67%, 조회분 <15%, 휘발성 염기태 질소 0%, 펩신 소화율 >85%) 및 대상(Daesang)의 차세대 아미노산 복합체 PROTAM(조단백질 >70%, 라이신 >12%, 글루탐산 >7%)과 직접 협력하며, 한국 정부 공인 시험기관의 월별 COA(성분분석증명서) 검증으로 품질을 보증합니다.",
+    "id": "Dazzle berkolaborasi langsung dengan Charmfre Korea (Protein Kasar >63–67%, Abu Kasar <15%, 0% Volatile Basic Nitrogen, Daya Cerna Pepsin >85%) dan kompleks asam amino generasi berikutnya Daesang PROTAM (Protein Kasar >70%, Lisin >12%, Asam Glutamat >7%), didukung oleh verifikasi COA bulanan dari laboratorium bersertifikasi pemerintah Korea.",
+    "vi": "Dazzle hợp tác trực tiếp với Charmfre Hàn Quốc (Đạm thô >63–67%, Khoáng tổng số <15%, 0% Nitơ bazơ dễ bay hơi, Độ tiêu hóa Pepsin >85%) và phức hợp axit amin thế hệ mới Daesang PROTAM (Đạm thô >70%, Lysine >12%, Axit Glutamic >7%), được bảo chứng bởi quy trình kiểm định COA hàng tháng từ các phòng thí nghiệm được chính phủ Hàn Quốc chứng nhận.",
+    "zh-CN": "Dazzle 与韩国 Charmfre（粗蛋白 >63–67%、粗灰分 <15%、0% 挥发性盐基氮、胃蛋白酶消化率 >85%）及 Daesang 的新一代氨基酸复合物 PROTAM（粗蛋白 >70%、赖氨酸 >12%、谷氨酸 >7%）建立直接供应链合作，并经由韩国政府官方认证实验室出具每月 COA 检测报告严格验证。",
+    "ja": "Dazzle は、韓国 Charmfre（粗タンパク質 63–67% 超、粗灰分 15% 未満、揮発性塩基態窒素 0%、ペプシン消化率 85% 超）および Daesang の次世代アミノ酸コンプレックス PROTAM（粗タンパク質 70% 超、リジン 12% 超、グルタミン酸 7% 超）と直接提携し、韓国政府公認試験機関による毎月の COA（分析証明書）検証に裏付けられています。"
+  },
+  "Every formula integrates optimal ratios of MSM and Boswellia to protect aging joints and patellar stability, 3rd-generation Lactobacillus probiotics to fortify enteric immunity during diet transitions, and 90%-concentrated North American Yucca extract to bind ammonia (NH3) and hydrogen sulfide (H2S) stool odors.": {
+    "ko": "모든 처방에는 노령화 관절과 슬개골 안정성을 보호하기 위한 최적 비율의 MSM 및 보스웰리아, 식이 전환 시 장내 면역을 강화하는 3세대 락토바실러스 유산균, 그리고 암모니아(NH3) 및 황화수소(H2S) 배변취를 흡착 분해하는 90% 고농축 북미산 유카 추출물이 정밀하게 배합되어 있습니다.",
+    "id": "Setiap formula mengintegrasikan rasio optimal MSM dan Boswellia untuk melindungi sendi penuaan dan stabilitas patela, probiotik Lactobacillus generasi ke-3 untuk memperkuat imunitas enterik selama transisi pakan, serta 90% ekstrak Yucca Amerika Utara terkonsentrasi untuk mengikat bau feses amonia (NH3) dan hidrogen sulfida (H2S).",
+    "vi": "Mỗi công thức đều tích hợp tỷ lệ tối ưu giữa MSM và Boswellia nhằm bảo vệ các khớp lão hóa và độ ổn định xương bánh chè, men vi sinh Lactobacillus thế hệ thứ 3 giúp củng cố miễn dịch đường ruột trong giai đoạn chuyển đổi thức ăn, cùng chiết xuất Yucca Bắc Mỹ đậm đặc 90% để liên kết và triệt tiêu mùi phân do amoniac (NH3) và hydro sunfua (H2S).",
+    "zh-CN": "全系配方精确融入黄金配比的 MSM 与乳香提取物以稳固髌骨并养护老化关节，添加第三代乳酸杆菌益生菌以在换粮期强化肠道黏膜免疫，并复配 90% 高浓度北美丝兰提取物以螯合吸附氨气 (NH3) 与硫化氢 (H2S) 粪便异味源。",
+    "ja": "すべてのフォーミュラには、加齢に伴う関節保護と膝蓋骨の安定性を維持する最適比率の MSM およびボスウェリア、フード移行期の腸管免疫を強化する第3世代ラクトバチルス乳酸菌プロバイオティクス、そしてアンモニア（NH3）や硫化水素（H2S）に起因する糞便臭を吸着・低減する高濃度 90% 北米産ユッカ抽出物が統合されています。"
+  },
+  "Leveraging Dazzle's Korean government-certified RCEP Authorized Exporter status and Sajo Dongone's closed-loop HACCP production, SISPet imports directly into PT. SISTAR Indonesia (Bandung) and regional *SC hubs without intermediary broker markups.": {
+    "ko": "Dazzle의 대한민국 정부 인증 RCEP 원산지인증수출자 지위와 Sajo Dongone의 폐쇄형 HACCP 생산 체계를 기반으로, SISPet은 중간 중개 수수료 없이 PT. SISTAR Indonesia(반둥) 및 역내 *SC 허브로 직수입을 진행합니다.",
+    "id": "Memanfaatkan status Eksportir Bersertifikat RCEP Dazzle yang tersertifikasi oleh pemerintah Korea serta produksi HACCP closed-loop Sajo Dongone, SISPet mengimpor langsung ke PT. SISTAR Indonesia (Bandung) dan hub regional *SC tanpa perantara atau markup broker.",
+    "vi": "Tận dụng vị thế Nhà xuất khẩu đủ điều kiện RCEP được chính phủ Hàn Quốc chứng nhận của Dazzle cùng quy trình sản xuất khép kín đạt chuẩn HACCP của Sajo Dongone, SISPet nhập khẩu trực tiếp vào PT. SISTAR Indonesia (Bandung) và các trung tâm khu vực của *SC mà không qua khâu trung gian đội giá.",
+    "zh-CN": "依托 Dazzle 获得韩国政府认证的 RCEP 经核准出口商资质及 Sajo Dongone 的闭环 HACCP 生产体系，SISPet 直接进口至 PT. SISTAR Indonesia（万隆）及 *SC 区域枢纽，彻底免除中间商溢价。",
+    "ja": "韓国政府認定の RCEP 認定輸出者資格を持つ Dazzle と、Sajo Dongone のクローズドループ HACCP 製造体制を活用し、SISPet は中間ブローカーによる手数料を排除して PT. SISTAR Indonesia（バンドン）および *SC の地域ハブへ直接輸入を行います。"
+  },
+  "Dazzle's Nitrogen/moisture-controlled inner sub-packs (40g, 70g, and 200g) prevent lipid oxidation and kibble spoilage in high-humidity Southeast Asian climates while enabling risk-free trial sampling across pet shops, veterinary clinics, pet spas, and training schools.": {
+    "ko": "Dazzle의 질소 충전 및 방습 제어 내부 소포장 팩(40g, 70g, 200g)은 고온다습한 동남아시아 기후 환경에서 지질 산화와 키블의 변질을 방지하는 동시에 펫샵, 동물병원, 펫 스파, 훈련 센터 전반에 걸쳐 리스크 없는 트라이얼 샘플링을 구현합니다.",
+    "id": "Kemasan sub-pack internal dengan kontrol nitrogen dan kelembapan dari Dazzle (40g, 70g, dan 200g) mencegah oksidasi lipid dan kerusakan kibble di iklim Asia Tenggara yang berkelembapan tinggi, sekaligus memfasilitasi uji coba sampel bebas risiko di seluruh pet shop, klinik hewan, spa hewan, dan pusat pelatihan.",
+    "vi": "Các gói phụ bên trong được kiểm soát nitơ/độ ẩm của Dazzle (40g, 70g và 200g) giúp ngăn chặn quá trình oxy hóa lipid và hư hại hạt trong điều kiện khí hậu Đông Nam Á có độ ẩm cao, đồng thời tạo điều kiện thuận lợi cho việc dùng thử mẫu không rủi ro tại các cửa hàng thú cưng, phòng khám thú y, spa thú cưng và trường huấn luyện.",
+    "zh-CN": "Dazzle 充氮控湿独立分装内袋（40g、70g 及 200g）有效阻绝东南亚高湿气候下的脂质氧化与颗粒变质，同时支持宠物店、动物医院、宠物水疗中心及训导学校零风险开展试用采样。",
+    "ja": "Dazzle の窒素充填・防湿制御インナー小分けパック（40g、70g、200g）は、高温多湿な東南アジアの気候下における脂質酸化とキブルの劣化を防ぎ、ペットショップ、動物病院、ペットスパ、訓練学校におけるノーリスクのトライアルサンプリングを可能にします。"
+  },
+  "Integrated directly with sispet.sistarcompany.com and *SC's Scarlet AI commerce engine to power B2B wholesale container supply (Buy4Me volume aggregation) alongside recurring D2C pet-parent refill subscriptions.": {
+    "ko": "sispet.sistarcompany.com 및 *SC의 Scarlet AI 커머스 엔진과 직접 연동되어 B2B 도매 컨테이너 공급(Buy4Me 물량 통합)과 더불어 반려인을 위한 정기 구독형 D2C 리필 서비스를 동시에 구동합니다.",
+    "id": "Terintegrasi langsung dengan sispet.sistarcompany.com dan mesin perdagangan Scarlet AI milik *SC untuk mendukung pasokan kontainer grosir B2B (agregasi volume Buy4Me) bersamaan dengan langganan isi ulang D2C berulang bagi pemilik hewan peliharaan.",
+    "vi": "Tích hợp trực tiếp với sispet.sistarcompany.com và công cụ thương mại Scarlet AI của *SC để vận hành chuỗi cung ứng container bán buôn B2B (tổng hợp khối lượng Buy4Me) song song với dịch vụ đăng ký nạp lại định kỳ D2C dành cho người nuôi thú cưng.",
+    "zh-CN": "直接接入 sispet.sistarcompany.com 及 *SC 旗下的 Scarlet AI 商业引擎，强力支持 B2B 批发集装箱供应（Buy4Me 订单货量聚合），并协同驱动面向宠物主人的周期性 D2C 自动补货订阅服务。",
+    "ja": "sispet.sistarcompany.com および *SC の Scarlet AI コマースエンジンと直接統合され、B2B コンテナ卸売供給（Buy4Me ボリューム集約）とペットオーナー向けの定期購入型 D2C リフィルサブスクリプションを同時に稼働させます。"
   }
 };
