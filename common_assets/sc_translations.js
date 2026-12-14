@@ -111453,5 +111453,26 @@ window.SC_TRANSLATIONS = {
     "vi": "đề xuất hợp tác",
     "zh-CN": "合作伙伴提案",
     "ja": "パートナーシップ提案書"
+  },
+  "*sc family sites": {
+    "ko": "*sc 패밀리 사이트",
+    "id": "situs keluarga *sc",
+    "vi": "các trang thành viên *sc",
+    "zh-CN": "*sc 家族网站",
+    "ja": "*sc ファミリーサイト"
+  },
+  "*sc social networks": {
+    "ko": "*sc 소셜 네트워크",
+    "id": "jejaring sosial *sc",
+    "vi": "mạng xã hội *sc",
+    "zh-CN": "*sc 社交网络",
+    "ja": "*sc ソーシャルネットワーク"
+  },
+  "sistar intelligences/ apps": {
+    "ko": "시스타 인텔리전스/ 앱",
+    "id": "sistar intelligences/ aplikasi",
+    "vi": "sistar intelligences/ ứng dụng",
+    "zh-CN": "sistar 智能/ 应用",
+    "ja": "sistar インテリジェンス/ アプリ"
   }
 };
