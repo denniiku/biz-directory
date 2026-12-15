@@ -18,7 +18,7 @@ $orderedDomains = @(
     @{ repo = "connect";           label = "connect" }
 )
 
-$ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "varients", "reverse_engineering", "legacy_staging", "node_modules", "connect", "family-sites", "sc-korea", "sistar-bh-korea", "pt-sistar-indonesia")
+$ignoreDirs = @(".git", "common_assets", "common_assets_web", "storage", "assets", "varients", "reverse_engineering", "legacy_staging", "node_modules", "connect", "family-sites")
 
 function Format-MenuTitle($folderName, $prefixIcon) {
     $clean = $folderName -replace '^\d+[_-]', ''
@@ -28,6 +28,12 @@ function Format-MenuTitle($folderName, $prefixIcon) {
     $clean = $clean -replace '~', '-'
     $clean = $clean -replace '\s+', ' '
     if ($clean -eq "sc") { $clean = "*sc" }
+    # SC_CORP_LABELS_START
+    elseif ($clean -eq "sistar korea") { $clean = "sistar korea co. ltd." }
+    elseif ($clean -eq "sistar bh korea") { $clean = "sistar bh korea co. ltd." }
+    elseif ($clean -eq "pt sistar indonesia") { $clean = "pt. sistar indonesia" }
+    elseif ($clean -eq "sistar vietnam") { $clean = "sistar vietnam inc." }
+    # SC_CORP_LABELS_END
     elseif ($clean -eq "and i") { $clean = "& I" }
     elseif ($clean -eq "mall sistv") { $clean = "mall.sisTV" }
     return "$prefixIcon $clean"
@@ -54,6 +60,12 @@ foreach ($d in $orderedDomains) {
         if ($ignoreDirs -notcontains $dir2.Name) { $lvl2Folders += $dir2 }
     }
     $lvl2Folders = Sort-Object -InputObject $lvl2Folders -Property Name
+    # SC_CORP_ORDER_START
+    if ($repoName -eq "sc-sistarcompany") {
+        $corpOrder = @{ "sistar-korea" = "90_1"; "sistar-bh-korea" = "90_2"; "pt-sistar-indonesia" = "90_3"; "sistar-vietnam" = "90_4" }
+        $lvl2Folders = @($lvl2Folders | Sort-Object { if ($corpOrder.ContainsKey($_.Name)) { $corpOrder[$_.Name] } else { $_.Name } })
+    }
+    # SC_CORP_ORDER_END
 
     $childrenList = @()
 
@@ -61,6 +73,21 @@ foreach ($d in $orderedDomains) {
         if (-not (Test-Path (Join-Path $l2.FullName "index.html"))) { continue }
 
         $l2Title = Format-MenuTitle $l2.Name "\uD83D\uDD38"
+        # SC_CORP_EXT_START
+        if ($repoName -eq "sc-sistarcompany" -and $l2.Name -in @("sistar-korea", "sistar-bh-korea", "pt-sistar-indonesia", "sistar-vietnam")) {
+            $corpEntry = @{
+                title = $l2Title
+                path  = $l2.Name
+                ext   = $true
+                items = @()
+            }
+            if ($l2.Name -eq "sistar-vietnam") {
+                $corpEntry["url"] = "https://sistar.com.vn/"
+            }
+            $childrenList += $corpEntry
+            continue
+        }
+        # SC_CORP_EXT_END
         $allDirs3 = Get-ChildItem -Path $l2.FullName -Directory
         $lvl3Folders = @()
         foreach ($dir3 in $allDirs3) {
@@ -143,7 +170,7 @@ $navNewJs = @"
 
       let l2Html = '';
       (l1.children || []).forEach(l2 => {
-        const l2Url = l2.url ? l2.url : resolveUrl(l1.repo, l2.path); const l2Target = l2.ext ? ' target="_blank" rel="noopener noreferrer"' : '';
+        const l2Url = l2.url ? l2.url : resolveUrl(l1.repo, l2.path);
         searchIndex.push({ title: l2.title, path: l1.title, url: l2Url });
 
         let l3Html = '';
@@ -158,7 +185,7 @@ $navNewJs = @"
             '</div></div>';
         }
 
-        l2Html += '<div class="sc-l2-item" data-l2="' + l2.path + '"><a class="sc-l2-link" href="' + l2Url + '"' + l2Target + '>' + l2.title + '</a>' + l3Html + '</div>';
+        l2Html += '<div class="sc-l2-item" data-l2="' + l2.path + '"><a class="sc-l2-link" href="' + l2Url + '"' + (l2.ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + l2.title + '</a>' + l3Html + '</div>';
       });
 
       treeHtml += '<div class="sc-l1-item" data-repo="' + l1.repo + '"><a class="sc-l1-link" href="' + l1Url + '">' + l1.title + '</a><div class="sc-l2-wrap"><div class="sc-l2-inner">' + l2Html + '</div></div></div>';
