@@ -111474,5 +111474,26 @@ window.SC_TRANSLATIONS = {
     "vi": "sistar intelligences/ ứng dụng",
     "zh-CN": "sistar 智能/ 应用",
     "ja": "sistar インテリジェンス/ アプリ"
+  },
+  "sistar proposal": {
+    "ko": "시스타 프로포절",
+    "id": "proposal sistar",
+    "vi": "đề xuất hợp tác sistar",
+    "zh-CN": "sistar 合作提案",
+    "ja": "sistar プロポーザル"
+  },
+  "sistar family sites": {
+    "ko": "시스타 패밀리 사이트",
+    "id": "situs keluarga sistar",
+    "vi": "các trang thành viên sistar",
+    "zh-CN": "sistar 家族网站",
+    "ja": "sistar ファミリーサイト"
+  },
+  "sistar social networks": {
+    "ko": "시스타 소셜 네트워크",
+    "id": "jejaring sosial sistar",
+    "vi": "mạng xã hội sistar",
+    "zh-CN": "sistar 社交网络",
+    "ja": "sistar ソーシャルネットワーク"
   }
 };
