@@ -419,3 +419,20 @@ foreach ($d in $orderedDomains) {
         Copy-Item -Path "$masterCommon\nav_new.js" -Destination "$dCommon\nav_new.js" -Force
     }
 }
+
+# === SC_FAVICON_INJECT_START ===
+$favJsTarget = "C:\projects\sc_web\common_assets\nav_new.js"
+if (Test-Path $favJsTarget) {
+    $favLoaderLine = '/* SC_FAVICON_LOAD */(function(){try{if(document.querySelector("link[rel*=''icon'']"))return;var p=location.pathname.replace(/\\/g,"/"),b="/common_assets/";if(location.protocol==="file:"){var i=p.toLowerCase().indexOf("/sc_web/");b=i!==-1?"file://"+p.substring(0,i+8)+"common_assets/":"./common_assets/";}var l1=document.createElement("link");l1.rel="icon";l1.type="image/svg+xml";l1.href=b+"favicon.svg?v=1.0";document.head.appendChild(l1);var l2=document.createElement("link");l2.rel="alternate icon";l2.href=b+"favicon.ico?v=1.0";document.head.appendChild(l2);var l3=document.createElement("link");l3.rel="apple-touch-icon";l3.href=b+"apple-touch-icon.png?v=1.0";document.head.appendChild(l3);}catch(e){}})();'
+    $njFav = [System.IO.File]::ReadAllText($favJsTarget, [System.Text.UTF8Encoding]::new($false))
+    $njFav = [regex]::Replace($njFav, '(?m)^\s*/\* SC_FAVICON_LOAD \*/.*$', '').TrimEnd()
+    $njFav = $njFav + "
+" + $favLoaderLine + "
+"
+    [System.IO.File]::WriteAllText($favJsTarget, $njFav, [System.Text.UTF8Encoding]::new($false))
+    Get-ChildItem -Path "C:\projects\sc_web" -Directory | Where-Object { $_.Name -notin @("common_assets", "mgnt", "mgt") } | ForEach-Object {
+        $dAss = Join-Path $_.FullName "common_assets"
+        if (Test-Path $dAss) { Copy-Item -Path $favJsTarget -Destination "$dAss\nav_new.js" -Force }
+    }
+}
+# === SC_FAVICON_INJECT_END ===
