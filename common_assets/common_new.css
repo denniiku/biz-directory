@@ -795,3 +795,16 @@ main blockquote,
   background-color: #a855f7 !important;
 }
 /* === SC_L1_CUSTOM_BADGES_END === */
+/* === SC_PT_LINK_STYLE_START === */
+a.sc-pt-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(22, 135, 101, 0.55);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+a.sc-pt-link:hover, .sc-pt-sublink:hover {
+  color: #0f766e !important;
+  text-decoration-color: #0f766e !important;
+}
+/* === SC_PT_LINK_STYLE_END === */

@@ -320,3 +320,52 @@
     init();
   }
 })();
+;
+/* === SC_PT_AUTOLINK_START === */
+(function() {
+  var PT_URL = "https://sistarcompany.com/pt-sistar-indonesia/";
+  var PT_RE = /\bPT\.?\s+(?:SISTAR|Sistar)\s+Indonesia\b/g;
+  function ensurePtLinksInMain() {
+    if (location.pathname.toLowerCase().indexOf("pt-sistar-indonesia") !== -1) return;
+    var root = document.querySelector("main");
+    if (!root || !document.createTreeWalker) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    var n;
+    while ((n = walker.nextNode())) {
+      if (!n.nodeValue || n.nodeValue.indexOf("Indonesia") === -1) continue;
+      PT_RE.lastIndex = 0;
+      if (!PT_RE.test(n.nodeValue)) continue;
+      var p = n.parentElement;
+      if (!p) continue;
+      if (p.closest("a, button, script, style, svg, textarea, option, #sc-left-nav, .sc-route, .sc-pt-sublink")) continue;
+      nodes.push(n);
+    }
+    for (var i = 0; i < nodes.length; i++) {
+      var tn = nodes[i];
+      var par = tn.parentElement;
+      if (!par) continue;
+      // Ensure original English HTML cache is preserved before mutating translated text
+      var frag = document.createElement("span");
+      frag.innerHTML = tn.nodeValue.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(
+        PT_RE,
+        '<a href="' + PT_URL + '" target="_blank" rel="noopener noreferrer" class="sc-pt-link notranslate" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">$&</a>'
+      );
+      while (frag.firstChild) par.insertBefore(frag.firstChild, tn);
+      par.removeChild(tn);
+    }
+  }
+  document.addEventListener("click", function(e) {
+    var t = e.target;
+    if (t && t.closest && (t.closest(".sc-lang-bar") || t.closest("[data-sc-lang]"))) {
+      setTimeout(ensurePtLinksInMain, 60);
+      setTimeout(ensurePtLinksInMain, 260);
+    }
+  }, true);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function() { setTimeout(ensurePtLinksInMain, 120); });
+  } else {
+    setTimeout(ensurePtLinksInMain, 120);
+  }
+})();
+/* === SC_PT_AUTOLINK_END === */
