@@ -111495,5 +111495,54 @@ window.SC_TRANSLATIONS = {
     "vi": "mạng xã hội sistar",
     "zh-CN": "sistar 社交网络",
     "ja": "sistar ソーシャルネットワーク"
+  },
+  "ca-korea petfood": {
+    "ko": "ca-korea 펫푸드",
+    "id": "pakan hewan ca-korea",
+    "vi": "thức ăn thú cưng ca-korea",
+    "zh-CN": "ca-korea 宠物食品",
+    "ja": "ca-korea ペットフード"
+  },
+  "Official Site: sispet.sistarcompany.com/ca-korea ↗": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/ca-korea ↗",
+    "id": "Situs Resmi: sispet.sistarcompany.com/ca-korea ↗",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/ca-korea ↗",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/ca-korea ↗",
+    "ja": "公式サイト: sispet.sistarcompany.com/ca-korea ↗"
+  },
+  "Visit sispet.sistarcompany.com/ca-korea ↗": {
+    "ko": "sispet.sistarcompany.com/ca-korea 바로가기 ↗",
+    "id": "Kunjungi sispet.sistarcompany.com/ca-korea ↗",
+    "vi": "Truy cập sispet.sistarcompany.com/ca-korea ↗",
+    "zh-CN": "访问 sispet.sistarcompany.com/ca-korea ↗",
+    "ja": "sispet.sistarcompany.com/ca-korea へ移動 ↗"
+  },
+  "Inspect all 28 Korean petfood SKUs, guaranteed nutritional specs, EN/ID bilingual catalog, and container/wholesale B2B terms on our dedicated commercial portal.": {
+    "ko": "전용 상업 포털에서 28종 한국산 펫푸드 전 라인업, 영양 스펙, 영/인니 다국어 카탈로그 및 컨테이너·도매 B2B 거래 조건을 확인하세요.",
+    "id": "Lihat seluruh 28 SKU pakan hewan Korea, spesifikasi nutrisi, katalog dwibahasa EN/ID, dan program grosir/kontainer B2B di portal komersial resmi kami.",
+    "vi": "Xem trọn bộ 28 SKU thức ăn thú cưng Hàn Quốc, thông số dinh dưỡng, danh mục song ngữ EN/ID và điều khoản B2B trên cổng thương mại chuyên biệt.",
+    "zh-CN": "在专属商业门户查看全部 28 款韩国制造宠物食品 SKU、营养指标、双语目录及集装箱/批发 B2B 合作条款。",
+    "ja": "専用コマーシャルポータルにて韓国製ペットフード全28 SKUの栄養スペック、EN/IDカタログ、コンテナ・卸売B2B取引条件をご確認いただけます。"
+  },
+  "Full-Ladder Market Coverage: Pairing Super-Premium Retail with High-Velocity B2B Volume": {
+    "ko": "전 가격대 시장 커버리지: 슈퍼프리미엄 리테일과 고회전 B2B 볼륨 라인의 결합",
+    "id": "Cakupan Pasar Lengkap: Memadukan Ritel Super-Premium dengan Volume B2B Berkecepatan Tinggi",
+    "vi": "Độ phủ toàn diện mọi phân khúc: Kết hợp bán lẻ Siêu cao cấp với dòng sản lượng B2B tốc độ cao",
+    "zh-CN": "全价格带市场覆盖：超高端零售与高周转 B2B 走量产品线协同",
+    "ja": "全価格帯マーケットカバレッジ：スーパープレミアム小売と高回転B2Bボリュームラインの融合"
+  },
+  "Four Commercial Tiers Spanning Canine (20), Feline (7) & Functional Treats (10-in-1)": {
+    "ko": "반려견(20종), 반려묘(7종), 기능성 스낵(10종)을 아우르는 4단계 상업 포트폴리오",
+    "id": "Empat Tingkatan Komersial Mencakup Anjing (20), Kucing (7) & Camilan Fungsional (10-in-1)",
+    "vi": "Bốn phân khúc thương mại gồm Chó (20), Mèo (7) & Bánh thưởng chức năng (10-in-1)",
+    "zh-CN": "涵盖犬粮(20款)、猫粮(7款)与功能性零食(10合1)的四大商业矩阵",
+    "ja": "ドッグ(20種)・キャット(7種)・機能性おやつ(10-in-1)を網羅する4段階コマーシャルティア"
+  },
+  "Why Importers, Provincial Dealers & Pet Retailers Partner with CA KOREA × sisPet": {
+    "ko": "수입사·지역 총판·펫 리테일러가 CA KOREA × sisPet을 선택하는 이유",
+    "id": "Mengapa Importir, Sub-Distributor Provinsi & Peritel Bermitra dengan CA KOREA × sisPet",
+    "vi": "Lý do nhà nhập khẩu, đại lý tỉnh và cửa hàng thú cưng hợp tác cùng CA KOREA × sisPet",
+    "zh-CN": "进口商、区域总代与宠物零售商选择 CA KOREA × sisPet 的核心原因",
+    "ja": "輸入業者・地域代理店・ペット小売店が CA KOREA × sisPet と提携する理由"
   }
 };
