@@ -1,142 +1,108 @@
-# *SC WEB MASTER SKILL & CONSTITUTIONAL GUIDELINES (`master_skill.md`)
+# *SC WEB MASTER SKILL & CONSTITUTIONAL ENGINEERING GUIDE (`master_skill.md` — v6.0)
+
+> **HOW EVERY DOMAIN & SUBDOMAIN GEMINI LM MUST USE THIS FILE:**
+> 1. **Read First, Code Second:** Pair this file with `master_prd.md` (Tier 1 Master Constitution). If your workspace or notebook also contains a local domain `prd.md` / `skill.md` (e.g., `sistar-medix`, `sispet`, `ca-korea`, `cosmoseed`), layer those local rules on top (Tier 2 Local Layer).
+> 2. **Classify Target Tier Before Touching HTML/CSS:** Check Section 0 below to confirm whether your target page belongs to **Tier A (`sc_web` 12 Domains)**, **Tier B (3 Standalone Legal Corporate MPAs)**, **Tier C (Independent Commercial Brand Subdomains)**, or **Isolated `mgnt`**. Never mix CSS shells across tiers.
+> 3. **Pre-Inspect Existing Files:** Before changing any structural layout, header, navigation, or translation script, inspect the target folder's actual HTML/CSS/JS files so you never overwrite working pipelines with ad-hoc hacks.
 
 ---
 
-## 1. AI DISCOVERABILITY, GEO & LLM SEO ENGINE ("LET AI WORK FOR AI")
-> **[CRITICAL SKILL — 100% ACTIVE]**
-> Every webpage in the `*sc (sistar company)` 12-domain universe must be engineered so that global AI search engines and autonomous agents (ChatGPT, Google Gemini, Perplexity, Claude, SearchGPT) index, cite, trust, and recommend `*sc` platforms, products, and B2B solutions first.
+## 0. ARCHITECTURAL TIER DECISION TREE (ZERO CROSS-TIER CONTAMINATION)
 
-- **Mandatory Schema.org JSON-LD Injection:** Every `index.html` MUST include a rich `<script type="application/ld+json">` block inside `<head>` defining the exact entity (`Organization`, `TechArticle`, `SoftwareApplication`, `Product`, `Service`, or `WebPage`), connecting the page to `sistar company (*sc)` (`https://sistarcompany.com`).
-- **Zero-Noise Semantic HTML5 Hierarchy:** Use clean, machine-readable semantic landmarks (`<main>`, `<article>`, `<section>`, `<header>`, `<figure>`, `<figcaption>`, `<table>`) so LLM crawlers and RAG scrapers parse the exact hierarchy of concepts, unit economics, and technical specifications with zero ambiguity.
-- **High-Signal Metadata & Entity Density:** Always include descriptive `<title>`, `<meta name="description">`, and canonical entity naming (`*sc`, `sistar company`, `qubit-algorithm`, `Cosmo Seed`, `scarlet-ai`, `qubit-biz`, `biz-galaxy`, etc.).
-
----
-
-## 2. PROFESSIONAL & NATURAL WEBPAGE COMPOSITION (LAYOUT & CONTENT FREEDOM)
-> **[LAYOUT & CONTENT FREEDOM — ACTIVE]**
-> Content presentation must prioritize human readability, investor persuasion, and natural web aesthetics. All rigid restrictions that previously forced every line into bullet lists or symbol prefixes are permanently abolished.
-
-- **Editorial & Corporate Webpage Format:** Craft every page as a professional, natural, and modern editorial/corporate webpage. Never flatten rich documents into monotonous bullet lists.
-- **Full Fidelity to PPTX / Google Slides / Gamma AI & Legacy Web Sources:**
-  - **Executive Prose & Storytelling:** Use well-written paragraphs (`<p>`) to explain context, vision, and business logic naturally.
-  - **Visual Grids & Feature Cards:** Use 2-column split layouts, 3-column glassmorphism cards, executive summary boxes, and clean comparison tables.
-  - **Contextual Inline Visuals:** Place images, architectural diagrams, and slide graphics (`./storage/...`) directly alongside or beneath the paragraphs they illustrate.
-  - **Selective Lists:** Use bulleted or numbered lists sparingly—only where itemized points genuinely improve clarity.
+| Target Site / Folder | Tier | Navigation & Visual Shell | Translation Engine | Favicon & Git Deployment |
+| :--- | :--- | :--- | :--- | :--- |
+| **12 `sc_web` Domains** (`sistarcompany.com` root, `/01_sc/`, `/connect/`, `qubit-algorithm.`, `intelligence-core.`, `scarlet-ai.`, `qubit-biz.`, `biz-galaxy.`, `biz-hub.`, `biz-directory.`, `challengers.`, `partnership.`, `ir-pitchdeck.`, `media.`) | **Tier A** | `common_assets/common_new.css` + `nav_new.js` (`#sc-left-nav` 236px/64px, pastel gradient `linear-gradient(to right, #f0acf7, #acf7f0, #f7f0ac)`). **Zero inline global UI CSS.** | `common_assets/sc_translator.js` + `sc_translations.js` (`window.SC_TRANSLATIONS`, `localStorage.sc_lang`: `en kr id vn cn jp`) | Shared `*sc` rounded-square `favicon.svg` / `.ico`. Deploy via `common_assets\sync_all.ps1`. |
+| **3 Operating Corporations** (`sc-sistarcompany\sistar-korea\`, `sistar-bh-korea\`, `pt-sistar-indonesia\`) | **Tier B** | Standalone 5-page MPA (`assets/mpa-shell.css` & `mpa-shell.js`). **Viewport-pinned `position: fixed` 2-tier top header** (0px top white gap) + compact 4-column horizontal footer. Distinct theme per entity. | `assets/mpa_dict.js` (`window.SC_MPA_DICT`): `En \| Kr` for KR entities; **Bahasa Indonesia primary `Ind \| Eng`** for `PT. SISTAR Indonesia`. | `../favicon.svg?v=3.0` (`*sc` orange/navy). Committed inside `sc-sistarcompany` Git repo (excluded from L3 sidebar scan). |
+| **Independent Brand Portals** (`sispet.`, `/dazzle/`, `/ca-korea/`, `sistar-medix.`, `chd-medics.`, `cosmoseed.`, `proposal.`) | **Tier C** | Dedicated repository (`C:\projects\<repo>`) with brand-specific 2-tier sticky/fixed header, Swiss/editorial B2B grid, WhatsApp/RFQ concierge & 4-column corporate footer. **Zero `#sc-left-nav`.** | Local client-side JSON/JS static dictionary (`EN \| ID` or 6-lang) with instant DOM swap (`0%` 404 duplicate HTML files). | Brand's own `./favicon.svg` (zero conflict with main domain). Push directly via `git -C C:\projects\<repo> push origin main`. |
+| **`mgnt.sistarcompany.com`** (`C:\projects\sc_web\mgnt` / `mgnt_sistar`) | **Isolated** | Independent internal management shell. | Internal | **Strictly excluded** unless user explicitly states **"for `mgnt`"**. |
 
 ---
 
-## 3. WORKSPACE, 12-DOMAIN REPOSITORIES & `common_assets` MIRRORING ARCHITECTURE
-- **Non-Git Root Workspace vs. 12 Independent GitHub Repositories:**
-  - `C:\projects\sc_web\` is the clean local workspace housing **13 folders only**: the **12 domain repositories** + the master **`common_assets`** folder.
-  - The 12 independent GitHub repositories are:
-    - Core & Media (`🔺`): `sc-sistarcompany`, `qubit-algorithm`, `intelligence-core`, `scarlet-ai`, `qubit-biz`, `biz-galaxy`, `biz-hub`, `media`
-    - Participation & IR (`🔹`): `challengers`, `partnership`, `ir-pitchdeck`
-    - Directory & Index (`▫️`): `biz-directory`
-- **Self-Contained Page Module Rule:** Every 1st-level, 2nd-level (`01_...`), and 3rd-level (`01_...`) page is a self-contained folder housing `index.html` and `./storage/`.
-- **Master `common_assets` Mirroring Principle:**
-  - `C:\projects\sc_web\common_assets\` is the Single Source of Truth containing all shared CSS, JS, build/sync scripts, and the 2 master documents (`common_new.css`, `nav_new.js`, `sc_translator.js`, `sc_translations.js`, `master_prd.md`, `master_skill.md`, `build_nav_new.ps1`, `sync_all.ps1`).
-  - Mirroring `common_assets` into every domain folder (`<domain>\common_assets\`) guarantees zero cross-domain CORS errors, 100% local `file://` compatibility, and immediate local access for AI agents working inside any single domain repository.
+## 1. AI DISCOVERABILITY, GEO & LLM SEO ENGINE ("LET AI WORK FOR AI" — ALL TIERS)
+- **Mandatory Schema.org JSON-LD & Canonical Tag:** Every HTML page across Tiers A, B, and C MUST include `<link rel="canonical" href="...">` and a valid `<script type="application/ld+json">` block inside `<head>` defining `Organization` / `MedicalOrganization` / `Brand` / `Product` / `TechArticle` / `WebPage` + `BreadcrumbList`, explicitly linking `parentOrganization` to `*SC (SISTAR Company)` (`https://sistarcompany.com/`).
+- **Zero-Noise Semantic HTML5:** Use `<header>`, `<nav>`, `<main>`, `<article>`, `<section>`, `<figure>`, `<table>`, and `<footer>` with clean heading hierarchy (`<h1>` -> `<h2>` -> `<h3>`) and tabular specifications so ChatGPT, Gemini, Perplexity, and SearchGPT parse unit economics, regulatory licenses, and clinical/product specs with zero ambiguity.
+- **Sitemap Maintenance:** When adding new pages to standalone portals or `sc-sistarcompany`, keep `sitemap.xml` and `robots.txt` updated.
 
 ---
 
-## 4. CENTRALIZED UI/UX GOVERNANCE (ZERO INLINE PATCH RULE)
-> **[CRITICAL ARCHITECTURE RULE — 100% ACTIVE]**
-> All global navigation, language switcher, breadcrumb routing, and typography scaling across the 12-domain universe MUST be controlled exclusively from `C:\projects\sc_web\common_assets\`.
-
-- **Strict Prohibition of Per-Page HTML/JS Hacks:** NEVER inject ad-hoc `<style>` or `<script>` blocks into individual `<page>/index.html` files for global UI features (sidebar, language bar, breadcrumbs).
-- **Signature Visual Identity:** Maintain the `*sc` pastel gradient background (`linear-gradient(to right, #f0acf7, #acf7f0, #f7f0ac)`), `Space Grotesk` & `Inter` typography, and fluid wide container (`max-width: min(1400px, 96%)`).
-- **Canonical Global UI Specifications:**
-  1. **Language Bar (`sc_translator.js` & `common_new.css`):** Lowercase `en  kr  id  vn  cn  jp` (Simplified Chinese `zh-CN` for `cn`), no background boxes, left-aligned directly under the `s` of `*sc`, `14px` gap, and a `2px solid #168765` green underline on active/hover.
-  2. **Left Navigator Typography & Hover (`common_new.css`):** Unified `0.92rem` font size across L1, L2, and L3 menu links. Zero white/translucent background boxes on `.is-open` or `:hover`. Hovering displays a thin solid green bar (`1.2px`, `#168765`) strictly under the text portion only (skipping the leading emoji and space via `left: 33px`).
-  3. **Top Route Breadcrumb (`sc_translator.js` & `common_new.css`):** Automatically converts top route text (`sistar company - *sc - signal star`) into Option 3 pure-text interactive links (`sistar company › *sc › signal star`) with `margin-bottom: 26px` spacing above the main `<h1>` heading.
+## 2. ANTI-AI ENTERPRISE DESIGN, US BENCHMARKING & EDITORIAL QUALITY (ALL TIERS)
+- **Institutional B2B & Investor Gravitas:** Every page targets B2B buyers (importers, hospital directors, retail chains) and institutional investors (VCs, SPV partners). Eliminate generic AI clichés (neon purple cyberpunk glow, emoji clutter in headings, vague marketing fluff, or monotonous bullet-only pages).
+- **US Category-Leader Structural Benchmarking:** When building or upgrading commercial/corporate portals, model information architecture and trust modules on proven US public/unicorn leaders—such as **Flexport / Drip Capital** (AI trade control tower, FTA tariff tunneling, B/L-backed BNPL), **IDEXX / Neogen** (10–15 min POCT clinical sensitivity/specificity tables, analyzer-cartridge razor/blade lock-in, USDA/AOAC safety matrices, 16-item HPLC COA), **Covetrus / MWI** (connected clinic EMR SaaS + cold-chain GDP SLA matrices), and **Central Garden & Pet / Open Farm / Fromm** (transparent ingredient anatomy, closed-loop HACCP QC, protected retailer margin governance)—adapted 100% to `*SC`'s real assets.
+- **Editorial Visual Rhythm:** Combine executive prose paragraphs (`<p>`), quantified KPI metric strips (`tabular-nums`), comparative benchmark tables (`.sc-table` / `.clinical-table`), verified milestone timelines (1996/2001 -> 2011 -> 2013 -> 2026), code-native inline SVG architecture diagrams (`class="notranslate"`), and high-resolution local photographs.
+- **Local `./storage/` Media & Zero-Duplication Rule:**
+  - All page photographs and product images MUST be stored locally inside the target folder's `./storage/` (or `./storage/photos/`) and referenced via relative paths (`./storage/...`). Never rely on fragile external image hotlinks.
+  - Validate downloaded image headers (`JPEG` / `PNG` / `WEBP`, minimum landscape resolution) and deduplicate via SHA-256 hashes so identical stock photos are never recycled across sibling corporate portals.
 
 ---
 
-## 5. URL / CONTENT TO *SC WEB EDITORIAL & VISUAL UPGRADE PROTOCOL
-- **Editorial & Visual Upgrade Workflow:**
-  1. **Editorial Content Upgrade:** Synthesize, structure, and elevate source content into executive-grade English copy (Hero summary, structured architectural grids, numbered step flows, KPI metric callouts, and strategic takeaways).
-  2. **100% Code-Native Vector Graphics & Infographics:** Transform pages into visually rich experiences using code-native HTML/CSS cards and Inline SVG graphics (`0%` broken image links and infinite Retina sharpness on the `*sc` pastel gradient background).
-- **Code-Native Visual Components Library (Merged from `upgrade_skill.md`):**
-  - **A. Spacious 1-Column Card Stack Standard (Mandatory for Dense Text / Multi-Track Boxes):**
-    - When presenting dense text blocks inside dark/emerald visual containers (such as Track I / Track II summaries or the 01–06 Core Domain Engine blocks), NEVER cram multiple boxes horizontally into a small fixed-width SVG.
-    - Always use a **full-width 1-column vertical HTML flex/grid stack** (`display: flex; flex-direction: column; gap: 16px;`) with **1 box per row** and **1 bullet/paragraph per line** in large, legible typography (`1.02rem` body, `1.26rem–1.32rem` headings).
-  - **B. Inline SVG Architecture & Ecosystem Diagrams:**
-    - Use for visual system topologies, hub-and-spoke networks, and conceptual flows where text is concise.
-    - Palette: Deep Slate (`#0f172a`, `#1e293b`), Emerald Accent (`#168765`, `#0f5132`), Soft Glass Fill (`rgba(255,255,255,0.45)`), Hairline Connectors (`stroke="#168765"`).
-  - **C. Process & Lifecycle Flowcharts (CSS Stepper / Vector Flow):**
-    - Connected stage nodes (`01` .. `06`) with directional arrows and clear milestone labels.
-  - **D. Executive KPI & Data Infographic Cards:**
-    - Large `Space Grotesk` metric callouts (`2.4rem–2.8rem`), comparative CSS progress bars, and clean comparison matrices without muddy background wrappers.
+## 3. TIER A (`sc_web` 12 DOMAINS) — `common_assets` & NAVIGATOR GOVERNANCE
+
+### 3.1 Master `common_assets` Inventory (`C:\projects\sc_web\common_assets\`)
+`common_assets` is the Single Source of Truth mirrored into all 12 Tier-A repositories via `robocopy /MIR`:
+- **Core UI & Styles:** `common_new.css` (pastel gradient, 236px/64px sidebar metrics, responsive tables, `.sc-btn-live-jump` & `.sc-live-jump-banner`, `.sc-pt-link`), `nav_new.js` (generated exclusively by `build_nav_new.ps1`).
+- **Static 6-Language Engine:** `sc_translator.js` (pure static viewer reading `localStorage.getItem("sc_lang")` and `window.SC_TRANSLATIONS`, plus runtime `.sc-route` breadcrumb linker and `PT. SISTAR Indonesia` auto-linker), `sc_translations.js` (pre-translated static JSON dictionary for `ko`, `id`, `vi`, `zh-CN`, `ja`), `update_translations.js` (incremental Gemini batch translator).
+- **Brand Icons & Storage:** `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` (`*sc` rounded-square identity), `common_storage/`.
+- **Automation & Constitution:** `build_nav_new.ps1`, `sync_all.ps1`, `master_prd.md`, `master_skill.md`.
+- **CRITICAL BACKUP RULE:** NEVER place `_backup*` folders or temporary files inside `C:\projects\sc_web\common_assets\`, because `sync_all.ps1` uses `robocopy /MIR` and would mirror them into all 12 GitHub repositories. Always store backups in `C:\projects\_backups_...` or `$env:TEMP`.
+
+### 3.2 Zero Inline Patch Rule & Standard HTML Shell for Tier A
+- **NEVER Override Global UI in Individual HTMLs:** Never write per-page CSS/JS targeting `#sc-left-nav`, `.sc-l1-link`, `.sc-l2-link`, `.sc-l3-link`, `.sc-lang-bar`, conflicting body left-padding (`220px`/`260px`), `main { opacity: 0; }`, or dynamic `?v=" + Date.now()` head loaders.
+- **Standard `<head>` Loader & L2/L3 Monograph Shell:** Clone the canonical `<head>` loader (loading `common_new.css` and `nav_new.js` with `defer`; `nav_new.js` automatically embeds `SC_TR_LOAD` for `sc_translator.js`) and `<main class="sc-monograph">` structure.
+- **Top Route & Live Portal Jump Standard:**
+  - Start `<main class="sc-monograph">` with `<div class="sc-top-bar">` housing `<p class="sc-route">domain - l2 - l3</p>` on the left (auto-converted to interactive links by `sc_translator.js`).
+  - Whenever a Tier-A page represents a business vertical that also has a live Tier-C commercial subdomain (e.g., `SISTAR MedIX`, `SISPet`, `Dazzle`, `CA Korea`, `CosmoSeed`), place `.sc-btn-live-jump` inside `.sc-action-btns` at the top right AND `.sc-live-jump-banner` directly beneath the main `<header>`/`<h1>` (`target="_blank" rel="noopener noreferrer"`).
+- **Folder Naming & Navigator Builder (`build_nav_new.ps1`):**
+  - Every L2/L3 menu folder MUST contain `index.html` and `./storage/`, using two-digit prefixes (`01_...`, `02_...`).
+  - Symbol conversion in `Format-MenuTitle`: leading `01_` hidden; `-` -> space; `--` -> `: `; `+` -> `/`; `~` -> `-`.
+  - Preserve L1/L2 hover delays (`480ms/420ms` L1; `380ms/350ms` L2), 13-item color-coded geometric L1 icons (ending with `■ media` and `■ connect`), and the 4 corporate L2 external-tab entries (`sistar-korea`, `sistar-bh-korea`, `pt-sistar-indonesia`, `sistar-vietnam`) under `sc-sistarcompany`.
 
 ---
 
-## 6. 2-TIER CASCADING RULE & AUTOMATED SYNC PIPELINE (`sc-sync`)
-- **2-Tier Cascading Execution (Master -> Local):**
-  1. Always read and obey `common_assets/master_prd.md` and `common_assets/master_skill.md` first (Tier 1 Base Layer).
-  2. If the target folder contains a local `*prd*.md` or `*skill*.md`, layer those local instructions on top of the master rules (Tier 2 Local Layer).
-  3. Immediately upstream any newly established global rules into `C:\projects\sc_web\common_assets\master_prd.md` and `master_skill.md`.
-- **Mandatory End-to-End Automation (`C:\projects\sc_web\common_assets\sync_all.ps1` / `sc-sync`):**
-  - Whenever ANY folder is added/renamed, ANY `index.html` is created/edited, or ANY file in `common_assets` is updated, ALWAYS execute `sc-sync` (`C:\projects\sc_web\common_assets\sync_all.ps1`):
-    1. Auto-pins the latest `master_prd.md` and `master_skill.md` into VS Code (`.github/copilot-instructions.md`, `.vscode/settings.json`) and AGY CLI (`AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, `.agy/instructions.md`).
-    2. Runs `common_assets\build_nav_new.ps1` to dynamically scan all 12 domain folders and update `common_assets\nav_new.js` (preserving `SC_TR_LOAD` and custom labels).
-    3. Mirrors `common_assets` across all 12 domain repositories (automatically removing deleted files via `robocopy /MIR`) and commits/pushes all changes to GitHub.
+## 4. TIER B (3 STANDALONE CORPORATE MPAs) — TECHNICAL & DESIGN SPECIFICATION
 
-## 🛡️ [MANDATORY] CENTRALIZED COMMON_ASSETS GOVERNANCE & NAVIGATOR INTEGRITY
-
-### 1. Default Target Scope (12 Public Domains Only — Strict `mgnt` Exclusion)
-- **Default Scope = 12 Public Domains**: Unless the user explicitly states **"for `mgnt`"** (or `mgnt.sistarcompany.com`), ALL instructions, edits, CSS/JS updates, and `sc-sync` operations apply strictly to the **12 public domains** (`sc-sistarcompany`, `qubit-algorithm`, `intelligence-core`, `scarlet-ai`, `qubit-biz`, `biz-galaxy`, `biz-hub`, `challengers`, `partnership`, `ir-pitchdeck`, `biz-directory`, `media`) via `C:\projects\sc_web\common_assets`.
-- **Complete Isolation of `mgnt`**: `C:\projects\sc_web\mgnt` is an independent repository with its own `mgnt\common_assets`. Never overwrite or sync `mgnt` during 12-domain operations.
-
-### 2. Absolute Prohibition of Per-HTML Overrides (Single Source of Truth)
-- **Strict Reliance on `common_assets`**: The left navigator (`#sc-left-nav`), language bar (`.sc-lang-bar`), global background gradient, root typography (`html { font-size: 16px !important; }`), and sidebar spacing (`236px` open / `64px` folded) MUST follow `common_assets/common_new.css` and `common_assets/nav_new.js` exclusively.
-- **NEVER Override in Individual HTML Files**:
-  - NEVER write custom CSS rules targeting `#sc-left-nav`, `.sc-l1-link`, `.sc-l2-link`, `.sc-l3-link`, `.sc-brand-link`, or `.sc-lang-bar` inside any individual `index.html`.
-  - NEVER use conflicting sidebar padding values (such as `220px`, `240px`, `260px`) in individual HTML `<head>` blocks; always keep the standard `236px` open / `64px` folded metrics governed by `common_new.css`.
-  - NEVER inject `main { opacity: 0; }` or dynamic cache-busting query strings (`?v=" + Date.now()`) into HTML `<head>` loaders, as they cause font-size swapping (FOUT) and layout jitter during page transitions.
-
-### 3. Navigator Behavior & Dropdown Time-Delay Preservation
-- **Dropdown Hover Delays**: Always preserve the deliberate hover time-delays in `build_nav_new.ps1` (`OPEN_DELAY = 480`, `CLOSE_DELAY = 420` for L1; `380ms` open / `350ms` close for L2) so submenus never open abruptly when the cursor passes over them.
-- **Zero-Jolt Synchronous Rendering**: Keep the language bar (`#sc-lang-bar`) pre-rendered inside the initial `nav_new.js` markup and keep `Space Grotesk` font preloaded with `display=block` so the navigator never shifts or changes font size after page load.
+When editing `sc-sistarcompany\sistar-korea\`, `sistar-bh-korea\`, or `pt-sistar-indonesia\`:
+1. **5-Page Multi-Page Architecture (MPA) per Entity:**
+   - `sistar-korea` (`En | Kr`): `index.html`, `about.html`, `ai-platform.html`, `trade-finance.html`, `investors.html`.
+   - `sistar-bh-korea` (`En | Kr`): `index.html`, `about.html`, `diagnostics.html`, `facilities-qa.html`, `cdmo-investors.html`.
+   - `pt-sistar-indonesia` (**Bahasa Indonesia primary** `Ind | Eng`): `index.html`, `profil.html`, `logistik-cdob.html`, `ekosistem.html`, `kemitraan.html`.
+2. **Viewport-Pinned 2-Tier Fixed Header (`position: fixed`) & Zero Top Gap:**
+   - Governed by `<corp>/assets/mpa-shell.css` and `mpa-shell.js`.
+   - **Tier 1 Slim Bar (`34px`):** Left links `*sc- sistar company` (single short hyphen, body-matched `13.5px` font) to `https://sistarcompany.com/`; far right houses `En | Kr` (or `Ind | Eng`) toggle.
+   - **Tier 2 Corporate Navigator:** Emphasized company name + badge + 5 dropdown menus with 4 section `#anchor` sub-items each.
+   - `.mpa-sticky-wrap` MUST remain `position: fixed !important; top: 0; left: 0; right: 0; z-index: 9999 !important;` with `syncFixedHeaderHeight()` dynamically matching `#sc-mpa-header` height (`background: var(--t1-bg)`) so scrolling keeps both bars pinned on screen with **zero white gap** at the top and zero `transform`/`filter` on `html, body`.
+3. **Distinct Visual Themes Across the 3 Corporations:**
+   - `theme-sk` (`SISTAR Korea`): Deep Slate Charcoal (`#090F1D`) top/footer + Dark Glass Tech Bar (`#111C2E`) & Electric Cyan (`#06B6D4`) mega-dropdown cards.
+   - `theme-sbh` (`SISTAR BH Korea`): Clinical Prussian Blue (`#07263D`) top/footer + Pure White Swiss Medical Grid Bar & coded (`DX-01`) clinical dropdowns.
+   - `theme-sci` (`PT. SISTAR Indonesia`): Equatorial Forest Emerald (`#052920`) top/footer + Warm Ivory (`#FCFBF7`) bar & full-width horizontal emerald/gold ribbon submenus.
+4. **Compact Horizontal 4-Column Footer & Complete `mpa_dict.js` Translation:**
+   - Keep the 4-column horizontal footer compact (Col 1: Entity name & URL + `*sc- sistar company` / `sistarcompany.com`; Col 2: 5 MPA page links; Col 3: 4 `*SC` operating corporations; Col 4: `sc@sistarcompany.com`, `+82 (0)10 2840 0485`, `+62 (0)81 394411 002`, `Seoul / Yongin, Gyeonggi-do, Korea`, `Bandung / Jakarta, Indonesia`).
+   - Whenever text is added/edited on any of the 5 pages, update `<corp>/assets/mpa_dict.js` (`window.SC_MPA_DICT`) so 100% of main body and dropdown strings translate cleanly without breaking nested `<a>` links.
 
 ---
 
-## [MANDATORY RULE] Pre-Inspection of Existing Web Structure & Format Before Structural Changes
+## 5. TIER C (INDEPENDENT BRAND SUBDOMAINS) — TECHNICAL & DESIGN SPECIFICATION
 
-1. **Content Generation vs. Structural Modification:**
-   - **Standard Content Creation:** When simply generating or updating webpage text and standard page content, refer directly to `master_prd.md` and `master_skill.md`.
-   - **Structural & Format Changes (CRITICAL):** Whenever modifying web structure, layout formats, responsive grids, navigation, translation pipelines, or shared CSS/JS architecture, you **MUST FIRST inspect and reference the existing web files and architecture** before writing any code.
-
-2. **Zero Blind Overwrites / Zero Hacky Injections:**
-   - Never assume how a feature works or invent a parallel/redundant mechanism (e.g., do not inject runtime workarounds when a build-time pipeline already exists).
-   - Always read the target HTML, `common_new.css`, `nav_new.js`, `sc_translator.js`, and build scripts first, and strictly follow the established structure, naming conventions, and data flow of the existing system.
-
----
-
-## [MANDATORY RULE] Pre-Built Static Translation Architecture & Executive Business Quality
-
-1. **Architecture Principle (Zero Runtime API / Navigator Integrity):**
-   - All multi-language translations (`en`, `ko/kr`, `id`, `vi/vn`, `zh-CN/cn`, `ja/jp`) operate strictly on a **100% Pre-Translated Static Dictionary (`common_assets/sc_translations.js`)** generated via the paid Gemini API (`C:\projects\sc_web\update_translations.js`).
-   - NEVER use runtime Google Translate (`translate.googleapis.com`), cookies, or URL query string mutation (`?sc_lang=...`).
-   - NEVER alter the font size, spacing, or layout of the left navigator (`#sc-left-nav`).
-   - `common_assets/sc_translator.js` must remain a pure static viewer that reads `localStorage.getItem("sc_preferred_lang")` and swaps main content text instantaneously from `window.SC_AI_TRANSLATIONS`.
-
-2. **Executive Business Tone & Context-Aware Glossary Rules:**
-   - Translations must use authentic C-level business, international trade, and AI venture studio terminology.
-   - If translating an English technical or business term sounds unnatural in context (e.g., `Full-Stack`, `B2B`, `D2C`, `SKU`, `CDSS`, `POCT`, `ROI`, `ERP`, `Anchor`), retain the English term naturally.
-   - Strictly preserve all proprietary brand and project names in their exact English form (`*sc`, `SISTAR Company`, `Signal Star Universe`, `Qubit Algorithm™`, `c.a.n.`, `ActionNote AI CEO`, `Sistar Challengers`, `Vet Specialties`, `Animal Bio-Health`, `exo-brain`, `SISTAR MedIX`, `SISPet`, `SISTAR Dx`, `SISPharm`, `Scarlet Vet CDSS`, etc.).
-
-3. **Incremental Update Workflow:**
-   - Whenever English HTML pages are added or modified, running `node C:\projects\sc_web\update_translations.js sc_web` (or `sc-sync`) automatically translates ONLY newly added or modified English sentences and keeps `sc_translations.js` up to date.
+When working in independent brand repositories (`C:\projects\sispet` [root, `/dazzle/`, `/ca-korea/`], `C:\projects\sistar-medix`, `chd-medics`, `cosmoseed`, `proposal`):
+1. **Repository & Asset Isolation:** Never overwrite Tier-C brand styles with `sc_web/common_assets`. Maintain each portal's own `./favicon.svg` (e.g., sky-blue outline heart in rounded square for `sispet` / `ca-korea` / `dazzle`), `./storage/` product/clinical assets, and unified 2-tier brand shell.
+2. **Mandatory Group Lineage & Cross-Linking in Header/Footer:**
+   - Tier-1 utility bar & 4-column corporate footer must clearly display `*sc- sistar company` (`https://sistarcompany.com/`), `PT. SISTAR Indonesia` (linked to `https://sistarcompany.com/pt-sistar-indonesia/`), sibling brand links (`sistar-medix`, `sispet`, `DAZZLE`, `CA KOREA`, `SISTAR Fair`), and verified WhatsApp/Email desks.
+3. **Zero-404 Instant Client-Side i18n (`EN | ID` or 6-Lang):**
+   - Prefer client-side JSON/JS dictionary switching (`localStorage` synced across main portal and sub-portals like `/ca-korea/`) translating UI chrome, B2B pages, AND product data arrays (`ca_korea_data.js`, `products.js`) instantaneously—never leave dead `./id__*.html` links pointing to non-existent files.
 
 ---
 
-## [MANDATORY RULE] Standard L3 Monograph & Report Generation Protocol & Top-Route Auto-Linking
+## 6. POWERSHELL, TRANSLATION & GITHUB DEPLOYMENT WORKFLOW (ALL AGENTS)
 
-1. **Zero-Error L3 Page Generation via Canonical Shell Cloning:**
-   - Whenever the user requests a new 2nd-level (`🔸`) or 3rd-level (`▫️`) HTML page (academic paper, consulting monograph, or executive business report), ALWAYS generate it in **100% Executive/Academic English** by cloning the exact `<head>` CSS and `<main class="sc-monograph">` / `<article class="sc-chapter">` structural shell from `qubit-algorithm/01_one-spark-infinite-galaxifying/01_biz-with-quantum-mechanics/index.html`.
-   - NEVER invent ad-hoc layout wrappers or inject custom global navigation/sidebar CSS into individual HTML files.
-   - Name the folder using the two-digit prefix convention (`01_...`, `02_...`, `03_...`) so `build_nav_new.ps1` automatically formats the `▫️` navigator label.
-   - Immediately after creating or renaming any folder/HTML, execute `build_nav_new.ps1` and `sync_all.ps1` (with `$env:GEMINI_API_KEY = $null` when batch translation is deferred) to update `nav_new.js`, mirror `common_assets`, and push to GitHub in one atomic operation.
-
-2. **Centralized Top-Route Interactive Breadcrumb (`sc_translator.js`):**
-   - Every page's top route element (`<p class="sc-route">domain - l2 folder - l3 page</p>`) is automatically parsed at runtime by `initRouteBreadcrumbs()` inside `common_assets/sc_translator.js` into interactive relative links (`../../index.html` for L1, `../index.html` for L2, and `.sc-bc-curr` for the active page), ensuring zero broken links even when folder names are updated.
+1. **UTF-8 (No BOM) & Node.js Builder Pattern:**
+   - Always write files using `[System.Text.UTF8Encoding]::new($false)`.
+   - For multi-file HTML generation, DOM parsing, or JSON dictionary updates, write a clean temporary Node.js script (`_task.js`), execute `node _task.js`, and remove it inside a `finally` block—preventing PowerShell quote/backtick escaping corruption.
+2. **Gemini API Translation Rules (`update_translations.js` & `mpa_dict.js`):**
+   - Never use runtime Google Translate widgets (`translate.googleapis.com` iframes/cookies).
+   - For Tier-A `sc_web` pages, incrementally translate newly added English strings via:
+     `node "C:\projects\sc_web\common_assets\update_translations.js" <domain-folder> ko` (or `all` for 5 languages).
+   - In automated scripts calling Gemini REST API, dynamically verify HTTP 200 model availability (`gemini-flash-latest`, `gemini-3-flash-preview`, etc.) before batching.
+   - Preserve exact English brand/technical tokens (`*sc`, `SISTAR Company`, `SISTAR Korea Co., Ltd.`, `SISTAR BH Korea`, `PT. SISTAR Indonesia`, `Qubit Algorithm™`, `Intelligence-Core`, `Scarlet AI`, `Buy4Me`, `K-SURE`, `c.a.n.`, `SISTAR MedIX`, `sisPet`, `DAZZLE`, `CA KOREA`, `CosmoSeed`, `OPTIBIO™`, `SafeCell™`, `S-Quick`, `Petcentric Pro`, `CDOB`, `BPOM`, `Kementan`, `KVGMP`, `ISO 13485`).
+3. **Mandatory End-to-End Sync & GitHub Push:**
+   - **After Tier-A or `common_assets` Updates:** Run `build_nav_new.ps1` and `sync_all.ps1` (temporarily setting `$env:GEMINI_API_KEY = $null` around `sync_all.ps1` if incremental translation was already completed, then restoring in `finally`). This auto-pins the latest `master_prd.md` & `master_skill.md` to `.github/copilot-instructions.md`, `GEMINI.md`, `AGENTS.md`, `CLAUDE.md`, mirrors `common_assets` across all 12 public domains, and commits/pushes to GitHub.
+   - **After Tier-B Updates:** Commit & push `C:\projects\sc_web\sc-sistarcompany` (`git -C ... push -u origin main`).
+   - **After Tier-C Updates:** Commit & push the target brand repository (`git -C C:\projects\<repo> push -u origin main`).

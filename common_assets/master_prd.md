@@ -1,111 +1,103 @@
-# *SC (SISTAR COMPANY — SIGNAL STAR UNIVERSE) MASTER PRD & SUPREME CONSTITUTIONAL DOCTRINE (v5.0)
+# *SC (SISTAR COMPANY — SIGNAL STAR UNIVERSE) MASTER PRD & SUPREME CONSTITUTIONAL DOCTRINE (v6.0)
 
-> **SUPREME NARRATIVE & ARCHITECTURAL DOCTRINE (EXECUTIVE SUMMARY CANON — MUST BE APPLIED UNWAVERINGLY ACROSS ALL 12 DOMAINS):**
->
-> ### 1. The Core Question & Definitive Answer ("How Can You Manage All of This Simultaneously?")
-> - **Not Reckless Over-Diversification, But One Engine Manifesting Across Coordinates:** We are NOT operating 15 separate linear businesses under classical Newtonian rules ($A \rightarrow B \rightarrow C$), which would require 15x staffing, CapEx, and sequential friction. Instead, we engineered **one unified mathematical and technological engine (`Qubit Algorithm™` + `AI Intelligence-Core`)** that manifests simultaneously across multiple industrial coordinates (**"One Spark, Infinite Galaxifying"** & **"One Task, Multi Outcomes"**). Because the underlying governing law is singular, the effort required to run 1 project simultaneously powers 15—and ultimately 100—synergistic projects with zero wasted data or redundant labor.
->
-> ### 2. Academic & Practical Grounding (Field Solutions First -> Quantum Mathematical Formalization Second)
-> - **Never Present Quantum Mechanics as a Contrived Marketing Buzzword:** *SC did NOT artificially force everyday business activities into quantum physics terminology. Rather, through **20+ years of frontline overseas residency, international trading, and global business development (BD)** across 8 strategic hubs (`SCK`, `SCI`, `SCV`, `SG`, `SCC`, `SCJ`, `SCU`, `IN`), we first identified the real-world structural pain points of market players and derived practical commercial solutions for the AI era. We then discovered that the core mechanics of these solutions align with the fundamental laws of **Quantum Mechanics** (Fluctuation, $t=0$ Superposition, Entanglement, WKB Tunneling, Wave-Particle Duality) and integrated them to mathematically quantify and academically codify our business engine.
->
-> ### 3. Constructive Global Solidarity (Achieving Big-Tech Performance Together, Not Exhausting Warfare)
-> - **An Open Window of Opportunity via Alliance:** We have no reason to wage a destructive war against giant global platforms. Instead, the convergence of autonomous AI and the `Qubit Algorithm™` has opened a historic window of opportunity: when independent manufacturers, clinics, distributors, and creators unite in solidarity (**Global Alliance — `IATA` & `IADA`**) on our shared AI infrastructure, they can achieve global commercial performance on par with—or surpassing—Big-Tech giants without needing massive capital.
->
-> ### 4. Vibe Working & The 15 Founder Projects as a Foundational Capability Multiplier
-> - **Vibe Working ("Humans Focus on Ideas & Insights; Let Your AI Work 24/7"):** Triggered by a single executive directive (`c.a.n. CEO ActionNote`), our `Company RAG`, `Qubit ERP`, `Overnight Data Factory (10 PM - 8 AM)`, and `SISTAR Studio` autonomously execute PRDs, settlements, and 10 daily multilingual marketing assets per project.
-> - **Why 15 Founder Projects:** They are a precision-engineered **Foundational Capability Multiplier** designed to: (1) internalize our AI/ERP OS (100% admin cost savings), (2) generate immediate high-margin cashflow and proprietary clinical data in our 20-year specialty domain (Veterinary & Bio-Health), and (3) scale into global AI trade platforms and a Daily Launching Factory.
->
-> ### 5. Canonical 6-Layer, 12-Domain Topology & Official Host URLs
-> - **Layer 1 (Root Identity & Core Law):**
->   - `01 sc-sistarcompany` (`sistarcompany.com`) — Supreme Corporate Flagship, Executive Summary, Identity & Signatures, 8 Global Bases & Federated Alliances.
->   - `02 qubit-algorithm` (`qubit-algorithm.sistarcompany.com`) — Mathematical & Theoretical Propulsion Engine (5 Quantum Laws & Wavefunction Proof).
-> - **Layer 2 (Core AI Asset Vault):**
->   - `03 intelligence-core` (`intelligence-core.sistarcompany.com`) — Proprietary AI Asset Vault & Engine Room powering `scarlet-ai` and `qubit-biz` (*SC AI Centers Int'l, Company RAG, Qubit ERP, Overnight Data Factory, Agent Builder & Ms. Scarlet, Exo-Brain, SISTAR Studio).
-> - **Layer 3 (Dual Commercialization Platforms):**
->   - `04 scarlet-ai` (`scarlet-ai.sistarcompany.com`) — Function- & Industry-Specific AI Commerce & International Trade Marketplace (Volume-Wise Deals, Collective Group Buying `Buy4Me`, K-SURE BNPL, 70/30 PG Cashback, $t=0$ settlement).
->   - `05 qubit-biz` (`qubit-biz.sistarcompany.com`) — Open Showcase & Cross-Project Platform for `Cosmo Seed™` Business Models (`Qubit Factory™`, `Commerce™`, `Star™`, `Link™`, `Flow™`, `c.a.n.`, `4-Way Offsetting`).
-> - **Layer 4 (Ecosystem Arenas):**
->   - `06 biz-galaxy` (`biz-galaxy.sistarcompany.com`) — Shining Constellation of Autonomous Industry Verticals & Market Players (`MedIX`, `SISPet`, `SISPharm`, `Aquasis`, `SisAyurvedic`, `Mind Company`, `FlexKids AI`, `SISMii`).
->   - `07 biz-hub` (`biz-hub.sistarcompany.com`) — *"Together Gets Stronger"* Co-Creation Hub solving shared bottlenecks via pooled infrastructure (`Auto-Formulator for Vet`, `Rp 1,320` Micro-Sachet ODM, `Space Sharing & Deliver Together`, `PetFood Bank Re:D`, `Mint`).
-> - **Layer 5 (3-Pillar Participants):**
->   - `08 challengers` (`challenger.sistarcompany.com`) — International SISTAR Family (`SISTAR Challengers`) practicing Vibe Working, building careers, and sharing profits (`S1-S6 Franchise-ship`).
->   - `09 partnership` (`partnership.sistarcompany.com`) — Global Business Partners Motivation Gateway for manufacturers, distributors, veterinary clinics, and brands.
->   - `10 ir-pitchdeck` (`ir-pitchdeck.sistarcompany.com`) — VC & Institutional Investment Conviction Hub (Holding Equity, Project SPVs, Regional JVs; 75~85% SaaS GM + 45~65% Trade GM).
-> - **Layer 6 (Open Directory & Media Forge):**
->   - `11 biz-directory` (`biz-directory.sistarcompany.com`) — Category-by-Category Open B2B Proposal & Corporate Directory (Protected layout).
->   - `12 media` (`media.sistarcompany.com`) — Autonomous Content Forge (`SISTAR Studio` 10 daily assets/project) & Global Journalism (`The SIGNAL STAR Post`).
+> **CANONICAL GOVERNANCE NOTICE FOR ALL DOMAIN & SUBDOMAIN GEMINI LMs, AGY CLI & VS CODE COPILOT:**
+> This document (`common_assets/master_prd.md`), paired with `common_assets/master_skill.md`, is the supreme constitutional bible for the entire `*SC (SISTAR Company)` web ecosystem. Whenever you operate inside a domain-specific or subdomain-specific Gemini LM, read Section 0 first to identify your exact Architectural Tier (Tier A, Tier B, or Tier C), uphold the unified `*SC` narrative and verified business facts, and layer any local folder `prd.md` on top (2-Tier Cascading Rule).
 
 ---
 
-# *SC - SISTAR COMPANY: MASTER PRD & CONSTITUTIONAL BIBLE (`master_prd.md`)
+## SECTION 0. MULTI-TIER ECOSYSTEM ROUTING MATRIX (FOR DOMAIN & SUBDOMAIN GEMINI LMs)
 
-> **Canonical Governance Notice:**
-> This document is the supreme constitutional bible for all 12 domains of `*SC (SISTAR Company / Signal Star Universe)`. Every AI agent (AGY CLI, VS Code Copilot, MCP servers) MUST read and internalize this document before generating or upgrading any webpage.
+The `*SC` digital universe comprises **three distinct public architectural tiers** plus one isolated internal management portal. Every Gemini LM or coding agent MUST classify its target domain/path into the exact tier below before writing copy or code:
 
----
+### Tier A — The 12 `sc_web` Master Blueprint & Ecosystem Domains (`C:\projects\sc_web\<repo>`)
+- **Role:** Institutional holding blueprint, mathematical proof, AI engine specifications, ecosystem vertical monographs, talent/partner/VC conviction hubs, and open B2B directory.
+- **UI & Assets:** Governed 100% centrally by `C:\projects\sc_web\common_assets\` (`common_new.css`, `nav_new.js`, `sc_translator.js`, `sc_translations.js`, `*sc` rounded-square favicon). Features the signature pastel gradient, `#sc-left-nav` (13 top-level items including `connect`), and 6-language static switcher (`en  kr  id  vn  cn  jp`).
+- **Official 12 Repositories & Live Host URLs:**
+  1. `sc-sistarcompany` (`https://sistarcompany.com`) — Supreme Corporate Flagship, Identity & Signatures, 8 Global Bases, Federated Alliances (`IATA` & `IADA`), plus `/connect/` gateway (`https://sistarcompany.com/connect/`).
+  2. `qubit-algorithm` (`https://qubit-algorithm.sistarcompany.com`) — Mathematical & Theoretical Propulsion Engine (5 Quantum Laws & Wavefunction Proof).
+  3. `intelligence-core` (`https://intelligence-core.sistarcompany.com`) — 24/7 Unmanned Enterprise Brain (`*SC AI Centers Int'l`, `Company RAG`, `Qubit ERP`, `Overnight Data Factory`, `Agent Builder & Ms. Scarlet`, `Exo-Brain`, `SISTAR Studio`).
+  4. `scarlet-ai` (`https://scarlet-ai.sistarcompany.com`) — Function- & Industry-Specific AI Commerce & International Trade Platform (Volume-Wise Deals, `Buy4Me` 50% deposit pooling, K-SURE BNPL, 70/30 PG Cashback, $t=0$ clearing).
+  5. `qubit-biz` (`https://qubit-biz.sistarcompany.com`) — Open Showcase & Cross-Project Platform for `Cosmo Seed™` Business Models (`Qubit Factory™`, `Commerce™`, `Star™`, `Link™`, `Flow™`, `c.a.n.`, `4-Way Offsetting`).
+  6. `biz-galaxy` (`https://biz-galaxy.sistarcompany.com`) — Shining Constellation of Active Industry Verticals (`SISTAR MedIX`, `SISPet` [`Dazzle`, `CA Korea`], `SISPharm`, `SISTAR Dx`, `Aquasis`, `SisAyurvedic`, `Mind Company`, `SISTAR Edu / FlexKids AI`, `SISMii`, `SISLoa`).
+  7. `biz-hub` (`https://biz-hub.sistarcompany.com`) — *"Together Gets Stronger"* Co-Creation & Shared Infrastructure Hub (`Auto-Formulator`, `Rp 1,320` Micro-Sachet ODM, `Space Sharing`, `Zero Wastage`, `Mint` Franchises, `Studio Butter Int'l`).
+  8. `biz-directory` (`https://biz-directory.sistarcompany.com`) — Category-by-Category Open B2B Proposal & Corporate Directory *(Protected layout)*.
+  9. `challengers` (`https://challengers.sistarcompany.com`) — International SISTAR Family (`SISTAR Challengers`) Vibe Working & 30% Net-Profit-Sharing Portal (`S1–S6 Franchise-ship`).
+  10. `partnership` (`https://partnership.sistarcompany.com`) — Global B2B Partner Motivation & Onboarding Gateway.
+  11. `ir-pitchdeck` (`https://ir-pitchdeck.sistarcompany.com`) — Institutional & VC Investment Conviction Hub (Holding Equity, Project SPVs, Country JVs).
+  12. `media` (`https://media.sistarcompany.com`) — Autonomous Content Forge (`SISTAR Studio` 10 daily assets/project) & Global Journalism (`The SISTAR Post`).
 
-## PART I. CORPORATE IDENTITY, SIGNATURES & THE QUANTUM PARADIGM (`sc-sistarcompany`)
+### Tier B — Standalone Direct Operating Legal Corporation Portals (`sistarcompany.com/<corp-slug>/` & `sistar.com.vn`)
+- **Role:** Institutional B2B deal-making and investor due-diligence websites for `*SC`'s real-world legal operating corporations. Listed in A-plan order under `▲ sistar company` L2 navigator (opening in a new tab `target="_blank"`).
+- **UI & Governance:** Do NOT load `#sc-left-nav` or pastel gradients. Each operates as a **5-page enterprise MPA** inside `sc-sistarcompany\<slug>\` with a viewport-pinned 2-tier fixed header (Tier 1: slim `*sc- sistar company` link + bilingual toggle; Tier 2: distinct themed corporate GNB with dropdowns) and a compact horizontal 4-column footer:
+  1. **`SISTAR Korea Co., Ltd.`** (`https://sistarcompany.com/sistar-korea/`) — **Korea Flagship AI Global Trading & Origination HQ (`[SC.KR]`).** Strictly asset-light (0% factory ownership; cleanly separated from `SISTAR BH Korea`). Executes Scarlet AI global trade, third-party Korean brand origination (`CHD Medics`, `Dazzle`, `CA KOREA`, `CosmoSeed`, K-Beauty), Multi-Brand FCL Buyer's Consolidation, and K-SURE Export BNPL. *(English primary `En | Kr`, Dark Slate `#090F1D`)*.
+  2. **`SISTAR BH Korea Co., Ltd.`** (`https://sistarcompany.com/sistar-bh-korea/`) — **25+ Yr Bio-Diagnostic, Medical Device & KVGMP Manufacturing Entity (`SISTAR Bio Health Korea`).** Operates Korea Mother Plant & 4 Central R&D Labs + Vietnam Saigon Hi-Tech Park 1,300 m² Class 10,000 Cleanroom (`DIAGNOSIS F Co., Ltd / DFU`). Manufactures 19 Vet/Swine Rapid POCT kits, `OPTIBIO™` FIA readers, ELISA/qPCR, `SafeCell™` zero-leak biopsy containers, USDA/FGIS & AOAC (#082502) food-safety kits, and 38 KVGMP veterinary therapeutics under TÜV Rheinland ISO 13485, ISO 9001, and ISO/IEC 17025. *(English primary `En | Kr`, Clinical Prussian Blue `#07263D`)*.
+  3. **`PT. SISTAR Indonesia`** (`https://sistarcompany.com/pt-sistar-indonesia/`) — **13+ Yr Licensed Indonesian Onshore Importer (MAH) & Nationwide Cold-Chain Distributor (`[SC.ID]`).** Holds active Kementan RI (Ditjen PKH), BPOM CDOB, Halal, and KBLI 46444–46446 / API-U import licenses. Operates 5 archipelago CDOB hubs (Jakarta, Bandung, Surabaya, Medan, Bali/Makassar; 98% in-stock SLA), GPS-tracked `S-Quick` cold-chain fleet, 9 business divisions (`Sistar Biopharm`, `Sispharm.id`, `SisCart`, `BiOnDi`, `Petcentric Pro` SaaS, `S-Quick`, `Studio Butter / mall.sisTV`, `Iruka & IPSA Grooming Academy`, `Sistar Pet World`), and 6 QRIS digital marketplaces across 38 provinces. *(Bahasa Indonesia primary `Ind | Eng`, Forest Emerald `#052920`)*.
+  4. **`SISTAR Vietnam Inc.`** (`https://sistar.com.vn/`, local redirect folder `sc-sistarcompany\sistar-vietnam\`) — **15+ Yr Indochina Distribution Anchor (`[SC.VN]`).** Dual offices in Ho Chi Minh City and Hanoi covering 63 Vietnamese provinces across medical devices, veterinary biologics, diagnostics, and food safety.
 
-### 1.1 Corporate Identity & Master Slogans
-- **Corporate Name:** `*SC - SISTAR COMPANY` (`*Signal Star Universe` — Success In Shared Talent, AI-driven Relationships)
-- **Master Slogans:**
-  - *"One Spark, Infinite Galaxifying — One Task, Multi Outcomes."*
-  - *"Beyond Linear Trade, Quantum Value Entanglement."*
-  - *"Human to Focus on Ideas & Insights; Let Your AI Work for AI Commerce & International Trading."*
-  - *"Together, Against Global AI Giants — Do International Trading Directly."*
-- **Core Positioning:**
-  Forged from **20+ years of lived overseas residency, on-the-ground international business development, and cross-border trading execution**, `*SC` fuses deep real-world trade domain mastery with autonomous multi-agent AI (`*SC AI Centers International`) and our proprietary `Qubit Algorithm™`.
+### Tier C — Independent Commercial Brand & B2B Subdomain Portals (`C:\projects\<brand-repo>`)
+- **Role:** Dedicated product, clinical, and B2B wholesale portals running in independent GitHub repositories with their own brand favicons, product catalogs, and B2B RFQ/WhatsApp workflows. Connected from `sistarcompany.com/connect/` and from `biz-galaxy` monographs via `.sc-btn-live-jump` & `.sc-live-jump-banner`:
+  - **`proposal.sistarcompany.com`** — Official `*SC` B2B Partnership Proposals Hub (including `SISTAR Fair` I/II/III 3-Card Win-Win commercial programs: >50% partner value, 5%–10% RPF cashback, territorial authorization).
+  - **`sistar-medix.sistarcompany.com`** (`C:\projects\sistar-medix`) — 100% Veterinary Clinic Exclusive Healthcare & Global Korean ODM Platform (38 SKUs across *Clinical Edition;*, *Botanical Edition;*, *Ayurvedic Therapy;*, and *VetRx & Otic;* + `UroScan` USPTO diagnostic cat litter; 45%–65% protected clinic gross margin, zero discount e-commerce leakage; EN/KR/IND/VN/CHN/JPN).
+  - **`chd-medics.sistarcompany.com`** — Hospital-exclusive veterinary clinical dermatology (`Prunus`) and prescription nutrition (`Dr. Healmedix`, `ACAN`, `Anoredix`).
+  - **`sispet.sistarcompany.com`** (`C:\projects\sispet`) — 20+ Yr Companion Pet Healthcare, Brand Portfolio & AI/Pet-Tech B2B Hub (`sisPet Inc., *sc- sistar company` | `PT. SISTAR Indonesia`; `EN | ID`), housing specialized import/distribution sub-portals:
+    - **`sispet.sistarcompany.com/dazzle/`** — `DAZZLE × sisPet` Super-Premium & 2nd-Gen Soft Functional Korean Petfood (Manufactured at Sajo Dongaone 70-yr HACCP plant; 100% Pork-Free, DAZZLE Premix 3–4x umami palatability, No Air-Hole tropical barrier bags, 1.5kg / 15kg / 70g×150 trial box).
+    - **`sispet.sistarcompany.com/ca-korea/`** — `CA KOREA × sisPet` 28-SKU 100% Korean Pet Nutrition B2B Import & Distribution Portal (`Newell` Hydrolyzed Grain-Free, `New Blue Cat` 7/15/20kg, Canine Breed Core, Pro Kennel Bulk & 10-in-1 Functional Treats; strict Zero Public Price Dumping policy).
+  - **`cosmoseed.sistarcompany.com`** — Agentic Smart-Farm OS, `sisFarm Verify` cryptographic origin QR, and 5-Tier 3D Spatial RaaS *(Two-track isolation: CosmoSeed provides pure Agentic Tech/OS while physical crop & hardware B2B off-take clears via `scarlet-ai` / `SISTAR Korea`)*.
 
-### 1.2 The 4 Core Pillars of `*SC` (`04_sc-4-pillars`)
-1. **Pillar I — The Quantum Paradigm Shift:** Moving from Newtonian Linearity ($A -> B -> C$) to Quantum Business Mechanics (`Qubit Algorithm™`).
-2. **Pillar II — 20+ Years of International Mastery Meets Autonomous AI:** Two decades of solving real customs, regulatory, and B2B distribution pain points encoded into `*SC AI Centers Int'l`.
-3. **Pillar III — The Federated Alliance ("Ants United Against Global AI Giants"):** Uniting regional manufacturers, clinics, merchants, and `International Sistar Challengers` (`IATA` & `IADA`) to defeat tech monopolies via shared AI firepower.
-4. **Pillar IV — The 15 Entangled Founder Projects:** 15 foundational Phase-I nodes across 4 Tiers that build permanent internal AI/ERP/RAG capabilities while generating immediate B2B/SaaS cashflow.
-
----
-
-## PART II. GENESIS & MATHEMATICAL FORMALISM OF THE QUBIT ALGORITHM™ (`qubit-algorithm`)
-
-### 2.1 Empirical Genesis: Solving the Real-World Pain of Market Players
-- Across 20+ years of pioneering global markets, our founder witnessed capable manufacturers, creators, veterinary clinics, and distributors repeatedly fail to reach their potential because they were trapped in **Classical Newtonian Business Rules** (sequential friction $A -> B -> C$, working-capital crunches, inventory traps, and middlemen tollgates).
-- The **world's first `Qubit Algorithm™`** and **`Cosmo Seed™` Business Models** were invented to liberate market players and upgrade them into AI-driven, simultaneous value realization.
-- **Why Quantum Mechanics + AI Is the Ideal Practical Match:** In the AI era, autonomous agents process data, match counterparties, and execute code concurrently across borders. Replacing linear business rules with **Quantum Fluctuation, Superposition ($t=0$), Entanglement, Quantization, and Tunneling** is the most realistic, mathematically proven architecture for AI commerce and international trading.
-
-### 2.2 The 5 Quantum Laws Engineered into `Cosmo Seed™` Business Models
-1. **Quantum Fluctuation (`One Spark, Infinite Galaxifying`):** $\hat{H}_{\text{fluctuation}} |0\rangle = E_0 |\Psi_{\text{spark}}\rangle$ ($E_0 > 0$ at $V_{\text{capital}} = 0$). A single human insight (`One Spark`) in a zero-capital vacuum spawns dozens of autonomous derivative projects.
-2. **Quantum Superposition (`t = 0 Multi-Player Profit`):** $|\Phi_{\text{Market}}\rangle = \sum c_i |B_i M_i L_i F_i\rangle$. Buyer, Manufacturer, Logistics, and Bank settle and realize profit simultaneously at $t = 0$.
-3. **Quantum Entanglement (`One Task, Multi Outcomes`):** $|\Phi^+\rangle_{AB} = \frac{1}{\sqrt{2}}(|0\rangle_A|0\rangle_B + |1\rangle_A|1\rangle_B)$. Data or action in Project A instantaneously determines execution in Projects B, C, and D across borders.
-4. **Quantum Tunneling & Quantization (`Zero-Capital Entry`):** $T \approx \exp(-\frac{2}{\hbar}\int_0^a \sqrt{2m(V_0 - E_{\text{intent}})}\,dx) -> 1$ and $E_n = n^2 E_1$. Pre-aggregated demand (50% advance deposit) tunnels through capital/inventory walls; pricing and credit lock into discrete quantum levels.
-5. **Wave-Particle Duality & Destructive Interference:** Demand waves collapse into concrete contract particles upon AI measurement, while middlemen markups and PG fee noise are canceled out.
-
----
-
-## PART III. THE 12-DOMAIN ECOSYSTEM ARCHITECTURE (6 STRATEGIC LAYERS)
-
-1. **`01 sc-sistarcompany` (Corporate Flagship & Global Alliances):** Introduces `*SC`'s Identity & Signatures, 8 Global Bases (`SCK, SCI, SCV, SG, SCC, SCJ, SCU, IN`), and Federated Alliances (`IATA` & `IADA`) to convince Business Partners and VCs.
-2. **`02 qubit-algorithm` (Mathematical & Theoretical Propulsion Engine):** Proves the theoretical, mathematical, and empirical validity of the `Qubit Algorithm™` and `Cosmo Seed™` models (`Optimization of Business Process Wavefunctions` academic paper).
-3. **`03 intelligence-core` (The Core AI Asset Vault & Engine Room):** Houses `*SC`'s proprietary AI technologies and capabilities (`*SC AI Centers Int'l`, `Company RAG`, `Qubit ERP`, `Overnight Data Factory`, `Agent Builder`, `Exo-Brain`, `SISTAR Studio`) that power `scarlet-ai` and `qubit-biz`.
-4. **`04 scarlet-ai` (AI Commerce & AI Trade Int'l Marketplace Platform):** Industry-specific and function-specific AI commerce platforms solving legacy bottlenecks via **Volume-Wise Deals, Group Buying (`Buy4Me`), K-SURE BNPL, 70/30 PG Cashback, and `Ms. Scarlet` 24/7 AI closing**.
-5. **`05 qubit-biz` (`Cosmo Seed™` Business Model Showcase & Cross-Project Platform):** The open showcase and execution platform where `One Spark` ideas grow into `Cosmo Seed™` business models and cross-project entanglement (`Qubit Factory`, `Qubit Commerce`, `Qubit Star`, `Qubit Link`, `Qubit Flow`, `4-Way Qubit Offsetting`) so global players can freely adopt and co-create synergy.
-6. **`06 biz-galaxy` (The Shining Constellation of Industry Verticals & Players):** Showcases active commercial verticals (`SISTAR MedIX`, `SISPet`, `SISPharm`, `Mind Company`, `Aquasis`, `SisAyurvedic`, etc.) and participating players by industry—inspiring partners to turn ideas into shining stars within a massive interconnected business galaxy.
-7. **`07 biz-hub` ("Together Gets Stronger" — Co-Creation & Shared Value Hub):** Where players unite around shared goals and values to solve problems together (`Auto-Formulator`, Joint ODM Manufacturing, `Rp 1,320` Micro-Sachet Repacking, `PetFood Bank Re:D`, `Space Sharing`, `Mint` Franchises).
-8. **`08 challengers` (International SISTAR Family & Vibe Working Portal):** Motivates global talent to onboard not as mere employees or freelancers, but as **International SISTAR Family (`SISTAR Challengers`)**—enjoying **Vibe Working**, career growth, profit sharing, and the joy of building together (`S1-S6 Franchise-ship`).
-9. **`09 partnership` (Global Business Partners Motivation Gateway):** Inspires manufacturers, distributors, clinics, and brands across industries to partner with `*SC` and unlock exponential cross-border growth.
-10. **`10 ir-pitchdeck` (Institutional & VC Investment Conviction Hub):** Presents flexible investment structures (Holding Equity, Project SPVs, Joint Ventures) and answers every critical VC due-diligence question with crystal clarity to secure investment conviction.
-11. **`11 biz-directory` (Open B2B Proposal & Corporate Directory):** Category-by-category business proposals and open corporate listings connecting global enterprises with `scarlet-ai` and `qubit-biz` *(Protected Structure: preserve existing completed directory pages)*.
-12. **`12 media` (Content Forge & Media Activity Archive):** Chronicles `*SC`'s AI content production (`SISTAR Studio`, 10 daily media assets) and global media/journalism activities (`The SIGNAL STAR Post`).
+### Isolated Internal Management Portal (Strict Public Exclusion)
+- **`mgnt.sistarcompany.com`** (`C:\projects\sc_web\mgnt` / `C:\projects\mgnt_sistar`) — Internal management workspace. NEVER modify, sync, or expose `mgnt` unless the user explicitly instructs **"for `mgnt`"**.
 
 ---
 
-## PART IV. THE 15 FOUNDER PROJECTS (4-TIER CAPABILITY MULTIPLIER)
-- **Tier I (Enterprise AI Core & Cognitive OS):** `01 Qubit ERP` | `02 Company RAG Solution` | `03 Agent Builder & AI Secretary` | `04 c.a.n. CEO ActionNote` | `05 Exo-Brain & Wearable Physical AI` | `06 Mind Company`.
-- **Tier II (Vet Specialties & Bio-Health Anchors):** `07 Auto Formulator for Vet` | `08 Vet Special AI Prescription Services` | `09 R&D & Manufacturing for Vet Clinics`.
-- **Tier III (Direct AI Commerce & Int'l Trade Platforms):** `10 International Sistar Challenger Networks` | `11 Import & Distribute: AI Trade Int'l` | `12 AI Commerce International Platform` | `13 AI Trade International Platform`.
-- **Tier IV (Hyper-Growth GTM Multipliers):** `14 Daily 1 VIP Launching Factory` | `15 Marketing Tool Package by Project`.
+## SUPREME NARRATIVE & ARCHITECTURAL DOCTRINE (APPLIES ACROSS ALL TIERS)
+
+### 1. The Core Question & Definitive Answer ("How Can You Manage All of This Simultaneously?")
+- **Not Reckless Over-Diversification, But One Engine Manifesting Across Coordinates:** We do NOT operate 15 separate linear businesses under classical Newtonian rules ($A -> B -> C$). Instead, we engineered **one unified mathematical and technological engine (`Qubit Algorithm™` + `AI Intelligence-Core`)** that manifests simultaneously across multiple industrial coordinates (**"One Spark, Infinite Galaxifying"** & **"One Task, Multi Outcomes"**). Because the underlying governing law is singular, one operational action simultaneously powers 15—and ultimately 100—synergistic projects with zero wasted data or redundant administrative headcount.
+
+### 2. Academic & Practical Grounding (Field Solutions First -> Quantum Mathematical Formalization Second)
+- **Never Present Quantum Mechanics as a Contrived Marketing Buzzword:** Through **20+ years of frontline overseas residency, international trading, and B2B distribution** across 8 strategic hubs (`SCK`, `SCI`, `SCV`, `SG`, `SCC`, `SCJ`, `SCU`, `IN`), leadership first solved real commercial pain points—currency volatility, customs/MAH barriers, distributor credit default, and dead inventory. We then discovered that these AI-era commercial mechanics map directly onto the laws of **Quantum Mechanics** (Fluctuation, $t=0$ Superposition, Bell-State Entanglement, WKB Tunneling, Wave-Particle Duality) and codified them mathematically.
+
+### 3. Constructive Global Solidarity (`IATA` & `IADA` Federated Alliances)
+- Rather than waging an exhausting capital war against Big-Tech monopolies, independent manufacturers, veterinary hospitals, regional distributors, and `SISTAR Challengers` unite on `*SC`'s shared AI, ERP, and trade-finance rails to achieve Big-Tech-grade cross-border performance together.
+
+### 4. Vibe Working & The 15 Founder Projects as a Foundational Capability Multiplier
+- **Vibe Working ("Humans Focus on Ideas & Insights; Let Your AI Work 24/7"):** A single executive directive in `c.a.n. (CEO ActionNote)` dispatches `Overnight Data Factory (22:00–08:00 KST)`, `Exo-Brain Company RAG`, `Qubit ERP`, and `SISTAR Studio` (10 daily multilingual media assets/project).
+- **The 15 Entangled Founder Projects (4 Tiers):**
+  - **Tier I (Enterprise AI Core & Cognitive OS — Target 75%–85% SaaS GM):** `01 Qubit ERP` | `02 Company RAG Solution` | `03 Agent Builder & AI Secretary (Ms. Scarlet)` | `04 c.a.n. CEO ActionNote` | `05 Exo-Brain & Wearable Physical AI (& I)` | `06 Mind Company`.
+  - **Tier II (Vet Specialties & Bio-Health Anchors — Target 45%–65% Clinical/Mfg GM):** `07 Auto Formulator for Vet` | `08 Vet Special AI Prescription Services (Scarlet Vet CDSS)` | `09 R&D & Manufacturing for Vet Clinics`.
+  - **Tier III (Direct AI Commerce & Int'l Trade — Target 45%–70%+ Trade/FinTech GM):** `10 Int'l Sistar Challenger Networks (30% Net-Profit Share)` | `11 Import & Distribute: AI Trade Int'l` | `12 AI Commerce Int'l Platform` | `13 AI Trade Int'l Platform (K-SURE BNPL & 4-Way Offsetting)`.
+  - **Tier IV (Hyper-Growth GTM Multipliers — Target 75%–85% GM):** `14 Daily 1 VIP Launching Factory (24h 6-Lang Venture Cloning)` | `15 Marketing Tool Package by Project`.
 
 ---
 
-## PART V. VISUAL, FORMATTING & ROLE-SPLIT GOVERNANCE
-- **All Arrows:** Always use `->` for directional arrows in prose, equations, and diagrams.
-- **Visual Standard:** Inherit `.sc-monograph`, `.sc-chapter`, `.sc-exec-hero`, `.sc-kpi-strip`, `.sc-panel`, `.sc-math-box`, `.sc-table`, and custom Inline `<svg viewBox="0 0 960 340" class="notranslate" translate="no">` blueprints.
-- **Role Split (Token Optimization):** AGY CLI focuses 100% on HTML/SVG generation within the target domain and DOES NOT run `sync_all.ps1`. Post-generation navigator rebuild, 5-language Gemini translation, and GitHub push are executed separately via PowerShell.
+## PART II. MATHEMATICAL FORMALISM OF THE QUBIT ALGORITHM™ (`qubit-algorithm`)
+
+1. **Quantum Fluctuation (`One Spark, Infinite Galaxifying`):** $\hat{H}_{\text{fluctuation}} |0\rangle = E_0 |\Psi_{\text{spark}}\rangle$ ($E_0 > 0$ at $V_{\text{capital}} = 0$). A focused executive insight spawns derivative `Cosmo Seed™` ventures at zero fixed CapEx.
+2. **Quantum Superposition (`t = 0 Multi-Player Profit`):** $|\Phi_{\text{Market}}\rangle = \sum c_i |B_i M_i L_i F_i\rangle$. Buyer, Manufacturer, Logistics, and FinTech clear value simultaneously at $t = 0$.
+3. **Quantum Entanglement (`One Task, Multi Outcomes`):** $|\Phi^+\rangle_{AB} = \frac{1}{\sqrt{2}}(|0\rangle_A|0\rangle_B + |1\rangle_A|1\rangle_B)$. Clinic prescriptions or QRIS checkouts in Indonesia instantaneously trigger Korean batch scheduling and PG split settlements.
+4. **Quantum Tunneling & Quantization (`Zero-Inventory Entry`):** $T \approx \exp(-\frac{2}{\hbar}\int_0^a \sqrt{2m(V_0 - E_{\text{intent}})}\,dx) -> 1$ and $E_n = n^2 E_1$. Pre-aggregated buyer intent (`Buy4Me` 50% deposit + K-SURE BNPL) and localized `Rp 1,320` micro-sachets tunnel through MOQ and affordability walls.
+5. **Wave-Particle Duality & Destructive Interference:** Market demand waves collapse into binding orders while middleman markups and paid-ad waste are canceled out via 70/30 PG cashback mechanics.
+
+---
+
+## PART III. CROSS-PORTAL COMMERCIAL GOVERNANCE, BRAND HYGIENE & TRUST CANON
+
+1. **Strict Channel Segmentation & Zero Public Price Dumping:**
+   - **Hospital Sovereignty:** `SISTAR MedIX` (38 SKUs) and `CHD Medics` clinical lines are 100% exclusive to licensed veterinary clinics/hospitals (45%–65% protected clinic margin; zero leakage to discount e-commerce).
+   - **Retail & Wholesale Price Integrity:** Retail/wholesale petfood lines (`SISPet`, `DAZZLE`, `CA KOREA`, `Iruka`) strictly protect reseller SRP margins. Never expose confidential B2B wholesale unit prices, factory FOB costs, or internal discount schedules on public webpages.
+   - **Strict Brand Hygiene:** Never display unauthorized third-party OEM factory logos on `*SC` branded product visuals; present verified institutional authority (`*SC - SISTAR COMPANY`, `SISTAR Korea Co., Ltd.`, `SISTAR BH Korea Co., Ltd.`, `PT. SISTAR Indonesia`, `SISTAR MedIX`, `sisPet Inc.`).
+2. **Canonical Cross-Linking & `connect` Hub Structure:**
+   - **`sistarcompany.com/connect/` 5-Section Standard:**
+     1. `▫ sistar proposal` -> `proposal.sistarcompany.com`
+     2. `▫ sistar family sites` -> `sistar medix` · `chd medics` / `sispet inc.` · `dazzle petfood` · `ca-korea petfood` / `cosmoseed inc.`
+     3. `▫ sistar social networks`
+     4. `▫ sistar intelligences/ apps`
+     5. `▫ download` -> `sc master brochure` · `sc founder projects`
+   - **Mandatory Entity Link Rule:** Whenever `PT. SISTAR Indonesia` (or `PT SISTAR Indonesia`) appears on external/sibling portals (`sc_web` monographs, `SISTAR Korea`, `SISTAR BH Korea`, `sispet`, `ca-korea`, `dazzle`, `sistar-medix`), link it to **`https://sistarcompany.com/pt-sistar-indonesia/`** (`target="_blank"`). Link `*sc- sistar company` to **`https://sistarcompany.com/`**.
+3. **Verified Corporate Milestones, Locations & Official Contact Canon:**
+   - **Verified Group Lineage:** 1996/2001 Korean IVD, Medical Device & Bio-Health R&D/Mfg Roots (25+ yrs) -> 2011 Vietnam HCMC/Hanoi & Saigon Hi-Tech Park `DFU` Cleanroom (15+ yrs) -> 2013 `PT. SISTAR Indonesia` Incorporation, Kementan/BPOM MAH & 5 CDOB Hubs (13+ yrs) -> 2025–2026 `*SC` Unified AI Holding, `Qubit Algorithm™`, `Scarlet AI` & `SISTAR Korea Co., Ltd.` AI Trade HQ Launch.
+   - **Verified Execution Proofs:** 10-container zero-inventory Korean petfood volume deals; `Rp 3.5 Billion` slow-moving stock converted to cash within 90 days via NBS micro-sachet (`Rp 1,320`) repacking; Korean APQA CFS (`No. M2016915 & M2016190`); TÜV Rheinland ISO 13485 / ISO 9001 / ISO 17025; USDA/FGIS & AOAC PTM (`#082502`).
+   - **Official Group Contacts:**
+     - Email: `sc@sistarcompany.com` (Brand desks: `sispet@sistarcompany.com`, `sistar-medix@sistarcompany.com`)
+     - Korea HQ / Trade & R&D Desk: `+82 (0)10 2840 0485` (`Seoul / Yongin, Gyeonggi-do, Korea`)
+     - Indonesia / ASEAN Command Desk: `+62 (0)81 394411 002` (`Bandung / Jakarta, Indonesia`)
