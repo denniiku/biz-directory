@@ -42,6 +42,8 @@ The `*SC` digital universe comprises **three distinct public architectural tiers
   - **`sispet.sistarcompany.com`** (`C:\projects\sispet`) — 20+ Yr Companion Pet Healthcare, Brand Portfolio & AI/Pet-Tech B2B Hub (`sisPet Inc., *sc- sistar company` | `PT. SISTAR Indonesia`; `EN | ID`), housing specialized import/distribution sub-portals:
     - **`sispet.sistarcompany.com/dazzle/`** — `DAZZLE × sisPet` Super-Premium & 2nd-Gen Soft Functional Korean Petfood (Manufactured at Sajo Dongaone 70-yr HACCP plant; 100% Pork-Free, DAZZLE Premix 3–4x umami palatability, No Air-Hole tropical barrier bags, 1.5kg / 15kg / 70g×150 trial box).
     - **`sispet.sistarcompany.com/ca-korea/`** — `CA KOREA × sisPet` 28-SKU 100% Korean Pet Nutrition B2B Import & Distribution Portal (`Newell` Hydrolyzed Grain-Free, `New Blue Cat` 7/15/20kg, Canine Breed Core, Pro Kennel Bulk & 10-in-1 Functional Treats; strict Zero Public Price Dumping policy).
+    - **`sispet.sistarcompany.com/scarlettthecat/`** — `Scarlett the Cat` 6-SKU N.B.S. Korean Feline Functional Dry Nutrition & Turnkey Private-Label ODM Portal (`STC-01`–`STC-06`; `EN | ID`).
+    - **`sispet.sistarcompany.com/foreveryoungdog/`** — `FOREVER-YOUNG Dog` 12-SKU N.B.S. Korean Canine Longevity Functional Dry Nutrition (`~8mm` & `~13mm` Large Bite, `FYD-01`–`FYD-12`) & Turnkey Private-Label ODM Portal (`EN | ID`).
   - **`cosmoseed.sistarcompany.com`** — Agentic Smart-Farm OS, `sisFarm Verify` cryptographic origin QR, and 5-Tier 3D Spatial RaaS *(Two-track isolation: CosmoSeed provides pure Agentic Tech/OS while physical crop & hardware B2B off-take clears via `scarlet-ai` / `SISTAR Korea`)*.
 
 ### Isolated Internal Management Portal (Strict Public Exclusion)
@@ -89,7 +91,7 @@ The `*SC` digital universe comprises **three distinct public architectural tiers
 2. **Canonical Cross-Linking & `connect` Hub Structure:**
    - **`sistarcompany.com/connect/` 5-Section Standard:**
      1. `▫ sistar proposal` -> `proposal.sistarcompany.com`
-     2. `▫ sistar family sites` -> `sistar medix` · `chd medics` / `sispet inc.` · `dazzle petfood` · `ca-korea petfood` / `cosmoseed inc.`
+     2. `▫ sistar family sites` -> `sistar medix` · `chd medics` / `sispet inc.` · `dazzle petfood` · `ca-korea petfood` / `scarlett the cat` · `forever-young dog` / `cosmoseed inc.`
      3. `▫ sistar social networks`
      4. `▫ sistar intelligences/ apps`
      5. `▫ download` -> `sc master brochure` · `sc founder projects`

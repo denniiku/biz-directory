@@ -5278,11 +5278,11 @@ window.SC_TRANSLATIONS = {
     "ja": "*SC intelligence-core の一翼を担う Mind Test は、Signal Star Universe の自律型中枢神経系として機能します。人間の経営陣が休息を取る夜間も24時間365日稼働し、グローバル市場データを収集、検証済みのファクトに基づき戦略的意思決定を確立し、全8部門の業務をほぼ固定費水準で自動化します。"
   },
   "As part of the *SC intelligence-core , Scarlet The Cat functions as the autonomous central nervous system of the Signal Star Universe. Operating around the clock while human executives sleep, it harvests global market data, grounds strategic decisions in verified facts, and automates all 8 corporate departments at near- fixed cost.": {
-    "ko": "*SC intelligence-core의 핵심 축으로서, Scarlet The Cat은 Signal Star Universe의 자율 중앙 신경계 역할을 수행합니다. 인간 경영진이 휴식을 취하는 시간에도 24시간 연중무휴로 가동되며, 글로벌 시장 데이터를 수집하고, 검증된 팩트에 기반하여 전략적 의사결정을 지원하며, 전사 8개 부서를 준(準)고정 비용 수준에서 자동화합니다.",
-    "id": "Sebagai bagian dari *SC intelligence-core, Scarlet The Cat berfungsi sebagai sistem saraf pusat otonom bagi Signal Star Universe. Beroperasi 24/7 tanpa henti saat para eksekutif beristirahat, sistem ini mengumpulkan data pasar global, melandasi keputusan strategis pada fakta terverifikasi, dan mengotomatisasi seluruh 8 departemen perusahaan pada tingkat biaya yang mendekati biaya tetap.",
-    "vi": "Là một phần của *SC intelligence-core, Scarlet The Cat đóng vai trò như hệ thần kinh trung ương tự vận hành của Signal Star Universe. Hoạt động liên tục 24/7 ngay cả khi các nhà điều hành nghỉ ngơi, hệ thống thu thập dữ liệu thị trường toàn cầu, định hướng các quyết định chiến lược dựa trên các dữ kiện đã được xác minh và tự động hóa toàn bộ 8 phòng ban doanh nghiệp với chi phí gần như cố định.",
-    "zh-CN": "作为 *SC intelligence-core 的重要组成部分，Scarlet The Cat 扮演着 Signal Star Universe 自主中央神经系统的核心角色。在人类管理层休息时保持全天候 24/7 运转，持续采集全球市场数据，以经核实的客观事实赋能战略决策，并以接近固定成本的效率实现全公司 8 大业务部门的全面自动化。",
-    "ja": "*SC intelligence-core の一翼を担う Scarlet The Cat は、Signal Star Universe の自律型中枢神経系として機能します。人間の経営陣が休息を取る夜間も24時間365日稼働し、グローバル市場データを収集、検証済みのファクトに基づき戦略的意思決定を確立し、全8部門の業務をほぼ固定費水準で自動化します。"
+    "ko": "*SC intelligence-core의 핵심 축으로서, Scarlett The Cat은 Signal Star Universe의 자율 중앙 신경계 역할을 수행합니다. 인간 경영진이 휴식을 취하는 시간에도 24시간 연중무휴로 가동되며, 글로벌 시장 데이터를 수집하고, 검증된 팩트에 기반하여 전략적 의사결정을 지원하며, 전사 8개 부서를 준(準)고정 비용 수준에서 자동화합니다.",
+    "id": "Sebagai bagian dari *SC intelligence-core, Scarlett The Cat berfungsi sebagai sistem saraf pusat otonom bagi Signal Star Universe. Beroperasi 24/7 tanpa henti saat para eksekutif beristirahat, sistem ini mengumpulkan data pasar global, melandasi keputusan strategis pada fakta terverifikasi, dan mengotomatisasi seluruh 8 departemen perusahaan pada tingkat biaya yang mendekati biaya tetap.",
+    "vi": "Là một phần của *SC intelligence-core, Scarlett The Cat đóng vai trò như hệ thần kinh trung ương tự vận hành của Signal Star Universe. Hoạt động liên tục 24/7 ngay cả khi các nhà điều hành nghỉ ngơi, hệ thống thu thập dữ liệu thị trường toàn cầu, định hướng các quyết định chiến lược dựa trên các dữ kiện đã được xác minh và tự động hóa toàn bộ 8 phòng ban doanh nghiệp với chi phí gần như cố định.",
+    "zh-CN": "作为 *SC intelligence-core 的重要组成部分，Scarlett The Cat 扮演着 Signal Star Universe 自主中央神经系统的核心角色。在人类管理层休息时保持全天候 24/7 运转，持续采集全球市场数据，以经核实的客观事实赋能战略决策，并以接近固定成本的效率实现全公司 8 大业务部门的全面自动化。",
+    "ja": "*SC intelligence-core の一翼を担う Scarlett The Cat は、Signal Star Universe の自律型中枢神経系として機能します。人間の経営陣が休息を取る夜間も24時間365日稼働し、グローバル市場データを収集、検証済みのファクトに基づき戦略的意思決定を確立し、全8部門の業務をほぼ固定費水準で自動化します。"
   },
   "As part of the *SC intelligence-core , Forever Young Dog functions as the autonomous central nervous system of the Signal Star Universe. Operating around the clock while human executives sleep, it harvests global market data, grounds strategic decisions in verified facts, and automates all 8 corporate departments at near- fixed cost.": {
     "ko": "*SC intelligence-core의 핵심 축으로서, Forever Young Dog은 Signal Star Universe의 자율 중앙 신경계 역할을 수행합니다. 인간 경영진이 휴식을 취하는 시간에도 24시간 연중무휴로 가동되며, 글로벌 시장 데이터를 수집하고, 검증된 팩트에 기반하여 전략적 의사결정을 지원하며, 전사 8개 부서를 준(準)고정 비용 수준에서 자동화합니다.",
@@ -21190,8 +21190,8 @@ window.SC_TRANSLATIONS = {
   },
   "*SC - Scarlet The Cat": {
     "ko": "*SC - 스칼렛 더 캣",
-    "id": "*SC - Scarlet The Cat",
-    "vi": "*SC - Scarlet The Cat",
+    "id": "*SC - Scarlett The Cat",
+    "vi": "*SC - Scarlett The Cat",
     "zh-CN": "*SC - 斯嘉丽猫咪",
     "ja": "*SC - スカーレット・ザ・キャット"
   },
@@ -89225,12 +89225,12 @@ window.SC_TRANSLATIONS = {
     "ko": "모노그래프 BG-0201 • 고양이 임상 영양학 전문 연구 • FLUTD 및 마이크로 사셰 제형"
   },
   "*SC — Scarlet The Cat: Clinical Feline Nutrition & Micro-Sachet Formulations": {
-    "ko": "*SC — Scarlet The Cat: 고양이 임상 영양 및 마이크로 사셰 제형",
-    "ja": "*SC — Scarlet The Cat：臨床猫栄養学およびマイクロサシェ製剤"
+    "ko": "*SC — Scarlett The Cat: 고양이 임상 영양 및 마이크로 사셰 제형",
+    "ja": "*SC — Scarlett The Cat：臨床猫栄養学およびマイクロサシェ製剤"
   },
   "Scarlet The Cat represents the clinical feline nutrition vertical within the SISPet galaxy. Engineered to combat chronic feline idiopathic cystitis, urolithiasis (FLUTD), and early-stage renal insufficiency, the brand democratizes specialized veterinary nutrition through precision botanical formulation and disruptive single-serve micro-sachet packaging.": {
-    "ko": "Scarlet The Cat은 SISPet 생태계 내 고양이 임상 영양 버티컬을 대변합니다. 만성 고양이 특발성 방광염, 요로결석증(FLUTD) 및 초기 신부전에 대응하도록 설계된 본 브랜드는 정밀 식물성 제형 기술과 혁신적인 1회 제공량 마이크로 사셰 패키징을 통해 전문 수의학적 영양 공급의 대중화를 실현합니다.",
-    "ja": "Scarlet The Catは、SISPetエコシステムにおける臨床猫栄養学バーティカルを象徴するブランドです。慢性的な猫特発性膀胱炎、尿路結石症（FLUTD）、および初期腎不全の克服を目的に設計されており、精密な植物由来バイオフォーミュレーションと破壊的な1回使い切りマイクロサシェ包装を通じて、専門的な獣医臨床栄養の民主化を推進します。"
+    "ko": "Scarlett The Cat은 SISPet 생태계 내 고양이 임상 영양 버티컬을 대변합니다. 만성 고양이 특발성 방광염, 요로결석증(FLUTD) 및 초기 신부전에 대응하도록 설계된 본 브랜드는 정밀 식물성 제형 기술과 혁신적인 1회 제공량 마이크로 사셰 패키징을 통해 전문 수의학적 영양 공급의 대중화를 실현합니다.",
+    "ja": "Scarlett The Catは、SISPetエコシステムにおける臨床猫栄養学バーティカルを象徴するブランドです。慢性的な猫特発性膀胱炎、尿路結石症（FLUTD）、および初期腎不全の克服を目的に設計されており、精密な植物由来バイオフォーミュレーションと破壊的な1回使い切りマイクロサシェ包装を通じて、専門的な獣医臨床栄養の民主化を推進します。"
   },
   "Precision Urinary Target Range": {
     "ko": "정밀 타깃 요로 건강 범위",
@@ -89260,8 +89260,8 @@ window.SC_TRANSLATIONS = {
     "ja": "完全肉食動物である猫は、炭水化物代謝を前提としない進化的背景、低い口渇反射、糸球体濾過量を維持するための食事中水分依存性など、独自の代謝経路を有します。東南アジアや中南米の新興市場では、市販のキャットフードに過剰な穀物デンプンや安価で高灰分な骨粉が使用されるケースが多く、これがストラバイトおよびシュウ酸カルシウムの結晶沈殿を誘発しています。"
   },
   "Feline Lower Urinary Tract Disease (FLUTD) constitutes the leading cause of emergency veterinary euthanasia across companion felines. Scarlet The Cat was formulated by the *SC Bio-Veterinary R&D group in Busan and Jakarta to eliminate dietary crystal nucleation while delivering essential amino acids in highly palatable micro-emulsions.": {
-    "ko": "고양이 하부 요로계 질환(FLUTD)은 반려묘 응급 안락사의 주요 원인입니다. 부산과 자카르타의 *SC 바이오 수의학 R&D 그룹이 개발한 Scarlet The Cat은 식이로 인한 결정 핵 생성을 억제하는 동시에 기호성이 극대화된 마이크로 에멀전을 통해 필수 아미노산을 공급하도록 설계되었습니다.",
-    "ja": "猫下部尿路疾患（FLUTD）は、伴侶猫における緊急安楽死の最大の要因となっています。Scarlet The Catは、釜山およびジャカルタの*SCバイオ獣医R&Dグループにより、食事起因の結晶核生成を排除しつつ、嗜好性の高い微小エマルションを介して必須アミノ酸を供給するよう処方設計されました。"
+    "ko": "고양이 하부 요로계 질환(FLUTD)은 반려묘 응급 안락사의 주요 원인입니다. 부산과 자카르타의 *SC 바이오 수의학 R&D 그룹이 개발한 Scarlett The Cat은 식이로 인한 결정 핵 생성을 억제하는 동시에 기호성이 극대화된 마이크로 에멀전을 통해 필수 아미노산을 공급하도록 설계되었습니다.",
+    "ja": "猫下部尿路疾患（FLUTD）は、伴侶猫における緊急安楽死の最大の要因となっています。Scarlett The Catは、釜山およびジャカルタの*SCバイオ獣医R&Dグループにより、食事起因の結晶核生成を排除しつつ、嗜好性の高い微小エマルションを介して必須アミノ酸を供給するよう処方設計されました。"
   },
   "Chronic Dehydration & High Ash": {
     "ko": "만성 탈수 및 고회분",
@@ -89287,8 +89287,8 @@ window.SC_TRANSLATIONS = {
     "ja": "2. Scarlet製剤の生化学的アーキテクチャ"
   },
   "Scarlet The Cat deploys a multi-stage nutritional defense mechanism designed to optimize urinary solute concentrations and strengthen the protective glycosaminoglycan (GAG) layer lining the bladder endothelium.": {
-    "ko": "Scarlet The Cat은 요중 용질 농도를 최적화하고 방광 내피를 감싸는 보호용 글리코사미노글리칸(GAG) 층을 강화하도록 설계된 다단계 영양 방어 메커니즘을 전개합니다.",
-    "ja": "Scarlet The Catは、尿中溶質濃度の最適化と膀胱内皮を覆う保護的グリコサミノグリカン（GAG）層の強化を目的に設計された、多層的栄養防衛メカニズムを展開します。"
+    "ko": "Scarlett The Cat은 요중 용질 농도를 최적화하고 방광 내피를 감싸는 보호용 글리코사미노글리칸(GAG) 층을 강화하도록 설계된 다단계 영양 방어 메커니즘을 전개합니다.",
+    "ja": "Scarlett The Catは、尿中溶質濃度の最適化と膀胱内皮を覆う保護的グリコサミノグリカン（GAG）層の強化を目的に設計された、多層的栄養防衛メカニズムを展開します。"
   },
   "CHAPTER 03 PHYSIOLOGICAL FORMULATION": {
     "ko": "제03장 생리학적 제형 설계"
@@ -89298,12 +89298,12 @@ window.SC_TRANSLATIONS = {
     "ja": "3. 相対的過飽和度（RSS）の数理モデリング"
   },
   "The clinical efficacy of Scarlet The Cat formulations is measured by the urinary Relative Super-Saturation (RSS) index. An RSS value below 1.0 represents a meta-stable state where existing crystals dissolve and spontaneous crystal nucleation is thermodynamically impossible.": {
-    "ko": "Scarlet The Cat 제형의 임상적 유효성은 요중 상대적 과포화도(RSS) 지표를 통해 측정됩니다. 1.0 미만의 RSS 수치는 기존 결정이 용해되고 자발적 결정 핵 형성이 열역학적으로 불가능한 준안정 상태를 의미합니다.",
-    "ja": "Scarlet The Cat製剤の臨床的有効性は、尿中相対的過飽和度（RSS）インデックスによって評価されます。1.0未満のRSS値は、既存の結晶が溶解し、自発的な結晶核生成が熱力学的に不可能な準安定状態を示します。"
+    "ko": "Scarlett The Cat 제형의 임상적 유효성은 요중 상대적 과포화도(RSS) 지표를 통해 측정됩니다. 1.0 미만의 RSS 수치는 기존 결정이 용해되고 자발적 결정 핵 형성이 열역학적으로 불가능한 준안정 상태를 의미합니다.",
+    "ja": "Scarlett The Cat製剤の臨床的有効性は、尿中相対的過飽和度（RSS）インデックスによって評価されます。1.0未満のRSS値は、既存の結晶が溶解し、自発的な結晶核生成が熱力学的に不可能な準安定状態を示します。"
   },
   "Where $K_{\\text{sp}}$ is the thermodynamic solubility product dependent on urinary ionic strength $I$, temperature $T$, and hydrogen ion concentration. By maintaining $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ and modulating dietary cations through sulfur-bearing amino acids, Scarlet The Cat keeps $\\text{RSS}_{\\text{struvite}} \\approx 0.62$, guaranteeing clinical stone prevention.": {
-    "ko": "여기서 $K_{\\text{sp}}$는 요의 이온 강도 $I$, 온도 $T$, 수소 이온 농도에 따라 결정되는 열역학적 용해도곱입니다. $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ 수준을 유지하고 황 함유 아미노산을 통해 식이 양이온을 조절함으로써, Scarlet The Cat은 $\\text{RSS}_{\\text{struvite}} \\approx 0.62$를 확립하여 임상적 결석 형성을 원천 차단합니다.",
-    "ja": "ここで、$K_{\\text{sp}}$は尿中イオン強度$I$、温度$T$、および水素イオン濃度に依存する熱力学的溶解度積を示す。Scarlet The Catは、$[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$を維持し、含硫アミノ酸による食餌性陽イオンの調節を行うことで、$\\text{RSS}_{\\text{struvite}} \\approx 0.62$を担保し、臨床的結石予防を確実に実現する。"
+    "ko": "여기서 $K_{\\text{sp}}$는 요의 이온 강도 $I$, 온도 $T$, 수소 이온 농도에 따라 결정되는 열역학적 용해도곱입니다. $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ 수준을 유지하고 황 함유 아미노산을 통해 식이 양이온을 조절함으로써, Scarlett The Cat은 $\\text{RSS}_{\\text{struvite}} \\approx 0.62$를 확립하여 임상적 결석 형성을 원천 차단합니다.",
+    "ja": "ここで、$K_{\\text{sp}}$は尿中イオン強度$I$、温度$T$、および水素イオン濃度に依存する熱力学的溶解度積を示す。Scarlett The Catは、$[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$を維持し、含硫アミノ酸による食餌性陽イオンの調節を行うことで、$\\text{RSS}_{\\text{struvite}} \\approx 0.62$を担保し、臨床的結石予防を確実に実現する。"
   },
   "CHAPTER 04 NUTRITIONAL COMPOSITION MATRIX": {
     "ko": "제04장 영양 성분 매트릭스"
@@ -89313,8 +89313,8 @@ window.SC_TRANSLATIONS = {
     "ja": "4. 栄養プロファイルの分析および保証分析値"
   },
   "Scarlet The Cat formulations are manufactured under strict ISO 22000 and HACCP certified facilities, meeting and exceeding AAFCO and FEDIAF feline nutritional guidelines across all life stages.": {
-    "ko": "Scarlet The Cat 포뮬레이션은 엄격한 ISO 22000 및 HACCP 인증 시설에서 제조되어, 전 생애주기에 걸친 AAFCO 및 FEDIAF 반려묘 영양 가이드라인 기준을 완벽히 충족 및 상회합니다.",
-    "ja": "Scarlet The Catの処方は、厳格なISO 22000およびHACCP認証施設にて製造され、全ライフステージにおいてAAFCOおよびFEDIAFの猫科栄養ガイドラインを完全に充足し、凌駕しています。"
+    "ko": "Scarlett The Cat 포뮬레이션은 엄격한 ISO 22000 및 HACCP 인증 시설에서 제조되어, 전 생애주기에 걸친 AAFCO 및 FEDIAF 반려묘 영양 가이드라인 기준을 완벽히 충족 및 상회합니다.",
+    "ja": "Scarlett The Catの処方は、厳格なISO 22000およびHACCP認証施設にて製造され、全ライフステージにおいてAAFCOおよびFEDIAFの猫科栄養ガイドラインを完全に充足し、凌駕しています。"
   },
   "Nutrient Parameter": {
     "ko": "영양 지표 파라미터",
@@ -89384,8 +89384,8 @@ window.SC_TRANSLATIONS = {
     "ja": "インドネシアやベトナムなどの新興市場では、ペットオーナーの70%以上が40〜70ドルの初期費用を要する2kgまたは5kgの獣医処方ドライフードを購入できません。大容量パッケージの購入が困難な場合、ペットは致命的な尿道閉塞に至るまで無治療のまま放置される事態を招きます。"
   },
   "Scarlet The Cat dismantles this economic barrier through localized high-speed automated packaging, offering 20g daily micro-sachets priced at Rp 1,320 (~$0.08 USD). Pet parents purchase daily doses at neighborhood pet shops and veterinary clinics, mirroring the micro-sachet consumer goods model that dominates FMCG across Southeast Asia.": {
-    "ko": "Scarlet The Cat은 현지화된 초고속 자동화 패키징 공정을 구축하여 Rp 1,320(약 $0.08 USD) 가격대의 20g 1일 단위 마이크로 사셰를 제공함으로써 이러한 경제적 장벽을 해체합니다. 동남아 전역의 FMCG 시장을 지배하는 소용량 파우치 소비재 모델을 도입하여, 보호자가 인근 펫숍 및 동물병원에서 일일 처방 단위를 부담 없이 구매할 수 있도록 설계했습니다.",
-    "ja": "Scarlet The Catは、現地化された高速自動包装技術によりこの経済的障壁を打破し、1包あたり1,320ルピア（約0.08米ドル）の20gデイリーマイクロサシェを提供します。ペットオーナーは近隣のペットショップや動物病院で1日分単位で購入可能であり、これは東南アジアのFMCG市場を席巻するマイクロサシェ型消費財モデルに軌を一にするものです。"
+    "ko": "Scarlett The Cat은 현지화된 초고속 자동화 패키징 공정을 구축하여 Rp 1,320(약 $0.08 USD) 가격대의 20g 1일 단위 마이크로 사셰를 제공함으로써 이러한 경제적 장벽을 해체합니다. 동남아 전역의 FMCG 시장을 지배하는 소용량 파우치 소비재 모델을 도입하여, 보호자가 인근 펫숍 및 동물병원에서 일일 처방 단위를 부담 없이 구매할 수 있도록 설계했습니다.",
+    "ja": "Scarlett The Catは、現地化された高速自動包装技術によりこの経済的障壁を打破し、1包あたり1,320ルピア（約0.08米ドル）の20gデイリーマイクロサシェを提供します。ペットオーナーは近隣のペットショップや動物病院で1日分単位で購入可能であり、これは東南アジアのFMCG市場を席巻するマイクロサシェ型消費財モデルに軌を一にするものです。"
   },
   "CHAPTER 06 CLINICAL PARTNERSHIP & MARGINS": {
     "ko": "CHAPTER 06 임상 파트너십 및 마진 구조"
@@ -89395,8 +89395,8 @@ window.SC_TRANSLATIONS = {
     "ja": "6. 動物病院調剤におけるユニットエコノミクス"
   },
   "Scarlet The Cat partners directly with independent veterinary practices and companion animal clinics. By eliminating multi-tier international distributors, partner clinics realize higher retail dispensory margins while lowering the cost of therapy for cat owners.": {
-    "ko": "Scarlet The Cat은 독립 로컬 동물병원 및 임상 클리닉과 직통 파트너십을 체결합니다. 다단계 글로벌 유통 벤더를 배제함으로써 파트너 병원의 처방 조제 마진을 극대화하는 동시에, 반려묘 보호자의 월 치료 비용 부담을 혁신적으로 절감합니다.",
-    "ja": "Scarlet The Catは、独立系動物病院および伴侶動物クリニックと直接提携しています。多層的な国際中間流通業者を排除することで、提携クリニックは調剤・販売マージンの向上を実現し、同時に飼い主の治療負担コストを低減します。"
+    "ko": "Scarlett The Cat은 독립 로컬 동물병원 및 임상 클리닉과 직통 파트너십을 체결합니다. 다단계 글로벌 유통 벤더를 배제함으로써 파트너 병원의 처방 조제 마진을 극대화하는 동시에, 반려묘 보호자의 월 치료 비용 부담을 혁신적으로 절감합니다.",
+    "ja": "Scarlett The Catは、独立系動物病院および伴侶動物クリニックと直接提携しています。多層的な国際中間流通業者を排除することで、提携クリニックは調剤・販売マージンの向上を実現し、同時に飼い主の治療負担コストを低減します。"
   },
   "Distribution Channel": {
     "ko": "유통 채널",
@@ -89431,8 +89431,8 @@ window.SC_TRANSLATIONS = {
     "ja": "$54.00 / 頭"
   },
   "Scarlet The Cat Clinical Sachet": {
-    "ko": "Scarlet The Cat 클리니컬 샤셰",
-    "ja": "Scarlet The Cat クリニカルサシェ"
+    "ko": "Scarlett The Cat 클리니컬 샤셰",
+    "ja": "Scarlett The Cat クリニカルサシェ"
   },
   "$12.50 (60 sachets)": {
     "ko": "$12.50 (60포)",
@@ -89466,8 +89466,8 @@ window.SC_TRANSLATIONS = {
     "ja": "7. すべてのコンパニオンアニマルのための共感型臨床栄養学"
   },
   "Scarlet The Cat proves that life-saving veterinary nutrition does not need to be an exclusive luxury reserved for wealthy pet owners in developed nations. Through biochemical precision, local packaging innovation, and direct clinical partnership, we protect millions of feline lives across the globe.": {
-    "ko": "Scarlet The Cat은 생명을 구하는 수의학적 임상 영양이 선진국 부유층 반려인만의 독점적 전유물이 될 필요가 없음을 입증합니다. 정밀 생화학 설계, 현지 패키징 혁신, 직통 클리니컬 파트너십을 통해 전 세계 수백만 반려묘의 생명을 보전합니다.",
-    "ja": "Scarlet The Catは、救命的獣医栄養学が決して先進国の富裕層に限定された特権である必要はないことを実証します。生化学的精密性、現地パッケージングの革新、そしてクリニックとの直接提携を通じ、世界中の無数の猫の命を守り続けます。"
+    "ko": "Scarlett The Cat은 생명을 구하는 수의학적 임상 영양이 선진국 부유층 반려인만의 독점적 전유물이 될 필요가 없음을 입증합니다. 정밀 생화학 설계, 현지 패키징 혁신, 직통 클리니컬 파트너십을 통해 전 세계 수백만 반려묘의 생명을 보전합니다.",
+    "ja": "Scarlett The Catは、救命的獣医栄養学が決して先進国の富裕層に限定された特権である必要はないことを実証します。生化学的精密性、現地パッケージングの革新、そしてクリニックとの直接提携を通じ、世界中の無数の猫の命を守り続けます。"
   },
   "\"No companion cat should suffer from preventable urinary obstruction because their family cannot afford an expensive imported bag of pet food. We make clinical excellence an everyday reality at Rp 1,320 a sachet.\"": {
     "ko": "\"경제적 부담으로 고가의 수입 사료를 구매하지 못해 예방 가능한 요로 폐색으로 고통받는 반려묘는 단 한 마리도 없어야 합니다. 당사는 1포당 1,320루피아(Rp)라는 파괴적 가격으로 최고 수준의 임상 솔루션을 일상적 현실로 구현합니다.\"",
@@ -89486,8 +89486,8 @@ window.SC_TRANSLATIONS = {
     "ja": "臨床製品概要：標的尿pH制御と圧倒的なアクセシビリティ"
   },
   "Domestic cats face widespread urinary and renal morbidity due to chronic sub-clinical dehydration, improper dietary mineral ash content, and stress-induced idiopathic cystitis. Scarlet The Cat solves these physiological vulnerabilities by coupling bio-active marine taurine and cranberry proanthocyanidins with strict urinary pH modulation (6.2 - 6.5). Packaged in revolutionary single-meal micro-sachets at Rp 1,320 (~$0.08), Scarlet The Cat makes clinical veterinary preventative care accessible across emerging mass markets.": {
-    "ko": "가정 내 반려묘는 만성 무증상 탈수, 부적절한 식이 미네랄 조회분 함량, 스트레스성 특발성 방광염으로 인해 요로 및 신장 질환 이환율이 광범위하게 발생합니다. Scarlet The Cat은 해양 생리활성 타우린 및 크랜베리 프로안토시아니딘과 정밀 요 pH 조절 기술(6.2 - 6.5)을 결합하여 이러한 생리학적 취약성을 해소합니다. 단일 급여용 혁신 마이크로 사셰 형태로 포당 1,320루피아(약 $0.08)에 공급되는 Scarlet The Cat은 신흥 매스 마켓 전반에 수의 임상 예방 치료의 보편적 접근성을 실현합니다.",
-    "ja": "飼育猫は、潜在的慢性脱水、不適切な飼料中ミネラル灰分、およびストレス性特発性膀胱炎に起因する広範な泌尿器・腎疾患のリスクに直面しています。Scarlet The Catは、生理活性海洋性タウリンとクランベリープロアントシアニジンを厳格な尿pH調整（6.2〜6.5）と統合することで、これら生理的脆弱性を解消します。1食あたり1,320ルピア（約0.08米ドル）という革新的なマイクロサシェで提供される本製品は、新興マス市場において臨床獣医学的予防ケアへのアクセスを大幅に拡大します。"
+    "ko": "가정 내 반려묘는 만성 무증상 탈수, 부적절한 식이 미네랄 조회분 함량, 스트레스성 특발성 방광염으로 인해 요로 및 신장 질환 이환율이 광범위하게 발생합니다. Scarlett The Cat은 해양 생리활성 타우린 및 크랜베리 프로안토시아니딘과 정밀 요 pH 조절 기술(6.2 - 6.5)을 결합하여 이러한 생리학적 취약성을 해소합니다. 단일 급여용 혁신 마이크로 사셰 형태로 포당 1,320루피아(약 $0.08)에 공급되는 Scarlett The Cat은 신흥 매스 마켓 전반에 수의 임상 예방 치료의 보편적 접근성을 실현합니다.",
+    "ja": "飼育猫は、潜在的慢性脱水、不適切な飼料中ミネラル灰分、およびストレス性特発性膀胱炎に起因する広範な泌尿器・腎疾患のリスクに直面しています。Scarlett The Catは、生理活性海洋性タウリンとクランベリープロアントシアニジンを厳格な尿pH調整（6.2〜6.5）と統合することで、これら生理的脆弱性を解消します。1食あたり1,320ルピア（約0.08米ドル）という革新的なマイクロサシェで提供される本製品は、新興マス市場において臨床獣医学的予防ケアへのアクセスを大幅に拡大します。"
   },
   "CLINICAL PATHOPHYSIOLOGY": {
     "ko": "임상 병태생리학",
@@ -90849,11 +90849,11 @@ window.SC_TRANSLATIONS = {
     "zh-CN": "*SC — SISPet Petfood General：伴侣动物营养枢纽"
   },
   "SISPet Petfood General functions as the specialized companion animal nutrition command hub within Layer 4 (Ecosystem Arenas) of the Signal Star Universe. Integrating five complementary vertical nodes—Scarlet The Cat, Forever Young Dog, NBS, Dazzle, and CA-KR—SISPet democratizes clinical veterinary dietetics and orchestrates cross-border pet trade across 8 international bases.": {
-    "ko": "SISPet Petfood General은 Signal Star Universe의 Layer 4(생태계 아레나) 내에서 특화된 반려동물 영양 커맨드 허브 역할을 수행합니다. 상호 보완적인 5개 버티컬 노드(Scarlet The Cat, Forever Young Dog, NBS, Dazzle, CA-KR)를 통합하여, SISPet은 임상 수의 영양학을 대중화하고 전 세계 8개 해외 거점에 걸친 크로스보더 펫 무역을 총괄 지휘합니다.",
-    "ja": "SISPet Petfood General は、Signal Star Universe のレイヤー 4（エコシステム・アリーナ）における特化型伴侶動物栄養コマンドハブとして機能します。5つの補完的な垂直ノード（Scarlet The Cat、Forever Young Dog、NBS、Dazzle、CA-KR）を統合し、SISPet は臨床獣医栄養学を大衆化するとともに、8つの国際拠点にまたがる国境を越えたペット貿易を統括します。",
-    "id": "SISPet Petfood General berfungsi sebagai hub komando nutrisi hewan pendamping terspesialisasi dalam Layer 4 (Ecosystem Arenas) dari Signal Star Universe. Mengintegrasikan lima nodus vertikal komplementer—Scarlet The Cat, Forever Young Dog, NBS, Dazzle, dan CA-KR—SISPet mendemokratisasi dietetika veteriner klinis dan mengorkestrasi perdagangan hewan peliharaan lintas batas di 8 pangkalan internasional.",
-    "vi": "SISPet Petfood General vận hành với vai trò là trung tâm chỉ huy dinh dưỡng động vật đồng hành chuyên biệt thuộc Layer 4 (Đấu trường Hệ sinh thái) của Signal Star Universe. Tích hợp năm nút ngành dọc bổ trợ—Scarlet The Cat, Forever Young Dog, NBS, Dazzle và CA-KR—SISPet phổ cập hóa dinh dưỡng thú y lâm sàng và điều phối thương mại thú cưng xuyên biên giới trên 8 căn cứ quốc tế.",
-    "zh-CN": "SISPet Petfood General 作为 Signal Star Universe 第 4 层（生态竞技场）内的专业伴侣动物营养指挥枢纽运作。通过整合五个互补的垂直节点——Scarlet The Cat、Forever Young Dog、NBS、Dazzle 和 CA-KR——SISPet 推动临床兽医营养学的普及，并统筹跨越 8 个国际基地的跨境宠物贸易。"
+    "ko": "SISPet Petfood General은 Signal Star Universe의 Layer 4(생태계 아레나) 내에서 특화된 반려동물 영양 커맨드 허브 역할을 수행합니다. 상호 보완적인 5개 버티컬 노드(Scarlett The Cat, Forever Young Dog, NBS, Dazzle, CA-KR)를 통합하여, SISPet은 임상 수의 영양학을 대중화하고 전 세계 8개 해외 거점에 걸친 크로스보더 펫 무역을 총괄 지휘합니다.",
+    "ja": "SISPet Petfood General は、Signal Star Universe のレイヤー 4（エコシステム・アリーナ）における特化型伴侶動物栄養コマンドハブとして機能します。5つの補完的な垂直ノード（Scarlett The Cat、Forever Young Dog、NBS、Dazzle、CA-KR）を統合し、SISPet は臨床獣医栄養学を大衆化するとともに、8つの国際拠点にまたがる国境を越えたペット貿易を統括します。",
+    "id": "SISPet Petfood General berfungsi sebagai hub komando nutrisi hewan pendamping terspesialisasi dalam Layer 4 (Ecosystem Arenas) dari Signal Star Universe. Mengintegrasikan lima nodus vertikal komplementer—Scarlett The Cat, Forever Young Dog, NBS, Dazzle, dan CA-KR—SISPet mendemokratisasi dietetika veteriner klinis dan mengorkestrasi perdagangan hewan peliharaan lintas batas di 8 pangkalan internasional.",
+    "vi": "SISPet Petfood General vận hành với vai trò là trung tâm chỉ huy dinh dưỡng động vật đồng hành chuyên biệt thuộc Layer 4 (Đấu trường Hệ sinh thái) của Signal Star Universe. Tích hợp năm nút ngành dọc bổ trợ—Scarlett The Cat, Forever Young Dog, NBS, Dazzle và CA-KR—SISPet phổ cập hóa dinh dưỡng thú y lâm sàng và điều phối thương mại thú cưng xuyên biên giới trên 8 căn cứ quốc tế.",
+    "zh-CN": "SISPet Petfood General 作为 Signal Star Universe 第 4 层（生态竞技场）内的专业伴侣动物营养指挥枢纽运作。通过整合五个互补的垂直节点——Scarlett The Cat、Forever Young Dog、NBS、Dazzle 和 CA-KR——SISPet 推动临床兽医营养学的普及，并统筹跨越 8 个国际基地的跨境宠物贸易。"
   },
   "Feline, Canine, Gut, Coat & Trade": {
     "ko": "반려묘, 반려견, 장 건강, 피모 및 무역",
@@ -101729,16 +101729,16 @@ window.SC_TRANSLATIONS = {
     "ja": "市販ドライキブルの構造的脆弱性"
   },
   "SCARLET THE CAT CLINICAL PROFILE": {
-    "ko": "SCARLET THE CAT 임상 프로파일",
-    "ja": "SCARLET THE CAT 臨床プロファイル"
+    "ko": "SCARLETT THE CAT 임상 프로파일",
+    "ja": "SCARLETT THE CAT 臨床プロファイル"
   },
   "Relative Super-Saturation (RSS) Formalism": {
     "ko": "상대적 과포화도(RSS) 정식화 체계",
     "ja": "相対過飽和度（RSS）フォーマリズム"
   },
   "Scarlet The Cat Brand Promise": {
-    "ko": "Scarlet The Cat 브랜드 공약",
-    "ja": "Scarlet The Cat ブランドプロミス"
+    "ko": "Scarlett The Cat 브랜드 공약",
+    "ja": "Scarlett The Cat ブランドプロミス"
   },
   "CONVENTIONAL SENIOR PET FOOD": {
     "ko": "기존 시니어 펫푸드",
@@ -101813,11 +101813,11 @@ window.SC_TRANSLATIONS = {
     "ja": "CA-KRアライアンス指令"
   },
   "Scarlet The Cat": {
-    "ko": "Scarlet The Cat",
-    "id": "Scarlet The Cat",
-    "vi": "Scarlet The Cat",
-    "zh-CN": "Scarlet The Cat",
-    "ja": "Scarlet The Cat"
+    "ko": "Scarlett The Cat",
+    "id": "Scarlett The Cat",
+    "vi": "Scarlett The Cat",
+    "zh-CN": "Scarlett The Cat",
+    "ja": "Scarlett The Cat"
   },
   "Forever Young Dog": {
     "ko": "포에버 영 독 (Forever Young Dog)",
@@ -104406,8 +104406,8 @@ window.SC_TRANSLATIONS = {
     "ja": "認知アーキテクチャ、心理的ウェルネス評価、メンタルナビゲーション・アルゴリズム（Mind Navi、NFQ、Mind Test）により、加速するデジタル時代において人間の精神的均衡（イクイリブリアム）を実現。"
   },
   "Feline-specific super-premium nutrition (Scarlet The Cat), canine longevity formulations (Forever Young Dog), natural holistic supplements (NBS), functional wet patés (Dazzle), and certified clean Asian-Pacific distribution (CA-KR).": {
-    "ko": "고양이 전용 슈퍼 프리미엄 영양식(Scarlet The Cat), 반려견 장수 포뮬러(Forever Young Dog), 천연 홀리스틱 보충제(NBS), 기능성 습식 파테(Dazzle), 공인된 클린 아시아-태평양 유통망(CA-KR).",
-    "ja": "猫専用スーパープレミアム栄養食（Scarlet The Cat）、犬用長寿フォーミュレーション（Forever Young Dog）、天然ホリスティックサプリメント（NBS）、機能性ウェットパテ（Dazzle）、および認証クリーンなアジア太平洋流通網（CA-KR）。"
+    "ko": "고양이 전용 슈퍼 프리미엄 영양식(Scarlett The Cat), 반려견 장수 포뮬러(Forever Young Dog), 천연 홀리스틱 보충제(NBS), 기능성 습식 파테(Dazzle), 공인된 클린 아시아-태평양 유통망(CA-KR).",
+    "ja": "猫専用スーパープレミアム栄養食（Scarlett The Cat）、犬用長寿フォーミュレーション（Forever Young Dog）、天然ホリスティックサプリメント（NBS）、機能性ウェットパテ（Dazzle）、および認証クリーンなアジア太平洋流通網（CA-KR）。"
   },
   "Comprehensive veterinary clinical ecosystem uniting advanced canine/feline heart failure therapy (CHD), evidence-based pharmaceuticals (Clinical Edition), and botanical phytotherapies (Botanical Edition).": {
     "ko": "첨단 반려견/반려묘 심부전 치료제(CHD), 근거 중심 의약품(Clinical Edition), 식물성 파이토테라피(Botanical Edition)를 통합한 포괄적 수의 임상 생태계.",
@@ -111259,7 +111259,7 @@ window.SC_TRANSLATIONS = {
     "ja": "ソフトドライ ドッグフード — 気管支ケア（第2世代）"
   },
   "Korea (Sajo Dongone) • 800g (4×200g / 40g)": {
-    "ko": "한국 (Sajo Dongone) • 800g (4×200g / 40g)",
+    "ko": "한국 (사조동아원) • 800g (4×200g / 40g)",
     "id": "Korea (Sajo Dongone) • 800g (4×200g / 40g)",
     "vi": "Hàn Quốc (Sajo Dongone) • 800g (4×200g / 40g)",
     "zh-CN": "韩国 (Sajo Dongone) • 800g (4×200g / 40g)",
@@ -111544,5 +111544,924 @@ window.SC_TRANSLATIONS = {
     "vi": "Lý do nhà nhập khẩu, đại lý tỉnh và cửa hàng thú cưng hợp tác cùng CA KOREA × sisPet",
     "zh-CN": "进口商、区域总代与宠物零售商选择 CA KOREA × sisPet 的核心原因",
     "ja": "輸入業者・地域代理店・ペット小売店が CA KOREA × sisPet と提携する理由"
+  },
+  "As part of the *SC intelligence-core , Scarlett The Cat functions as the autonomous central nervous system of the Signal Star Universe. Operating around the clock while human executives sleep, it harvests global market data, grounds strategic decisions in verified facts, and automates all 8 corporate departments at near- fixed cost.": {
+    "ko": "*SC intelligence-core의 핵심 축으로서, Scarlett The Cat은 Signal Star Universe의 자율 중앙 신경계 역할을 수행합니다. 인간 경영진이 휴식을 취하는 시간에도 24시간 연중무휴로 가동되며, 글로벌 시장 데이터를 수집하고, 검증된 팩트에 기반하여 전략적 의사결정을 지원하며, 전사 8개 부서를 준(準)고정 비용 수준에서 자동화합니다.",
+    "id": "Sebagai bagian dari *SC intelligence-core, Scarlett The Cat berfungsi sebagai sistem saraf pusat otonom bagi Signal Star Universe. Beroperasi 24/7 tanpa henti saat para eksekutif beristirahat, sistem ini mengumpulkan data pasar global, melandasi keputusan strategis pada fakta terverifikasi, dan mengotomatisasi seluruh 8 departemen perusahaan pada tingkat biaya yang mendekati biaya tetap.",
+    "vi": "Là một phần của *SC intelligence-core, Scarlett The Cat đóng vai trò như hệ thần kinh trung ương tự vận hành của Signal Star Universe. Hoạt động liên tục 24/7 ngay cả khi các nhà điều hành nghỉ ngơi, hệ thống thu thập dữ liệu thị trường toàn cầu, định hướng các quyết định chiến lược dựa trên các dữ kiện đã được xác minh và tự động hóa toàn bộ 8 phòng ban doanh nghiệp với chi phí gần như cố định.",
+    "zh-CN": "作为 *SC intelligence-core 的重要组成部分，Scarlett The Cat 扮演着 Signal Star Universe 自主中央神经系统的核心角色。在人类管理层休息时保持全天候 24/7 运转，持续采集全球市场数据，以经核实的客观事实赋能战略决策，并以接近固定成本的效率实现全公司 8 大业务部门的全面自动化。",
+    "ja": "*SC intelligence-core の一翼を担う Scarlett The Cat は、Signal Star Universe の自律型中枢神経系として機能します。人間の経営陣が休息を取る夜間も24時間365日稼働し、グローバル市場データを収集、検証済みのファクトに基づき戦略的意思決定を確立し、全8部門の業務をほぼ固定費水準で自動化します。"
+  },
+  "*SC - Scarlett The Cat": {
+    "ko": "*SC - 스칼렛 더 캣",
+    "id": "*SC - Scarlett The Cat",
+    "vi": "*SC - Scarlett The Cat",
+    "zh-CN": "*SC - 斯嘉丽猫咪",
+    "ja": "*SC - スカーレット・ザ・キャット"
+  },
+  "*SC — Scarlett The Cat: Clinical Feline Nutrition & Micro-Sachet Formulations": {
+    "ko": "*SC — Scarlett The Cat: 고양이 임상 영양 및 마이크로 사셰 제형",
+    "ja": "*SC — Scarlett The Cat：臨床猫栄養学およびマイクロサシェ製剤"
+  },
+  "Scarlett The Cat represents the clinical feline nutrition vertical within the SISPet galaxy. Engineered to combat chronic feline idiopathic cystitis, urolithiasis (FLUTD), and early-stage renal insufficiency, the brand democratizes specialized veterinary nutrition through precision botanical formulation and disruptive single-serve micro-sachet packaging.": {
+    "ko": "Scarlett The Cat은 SISPet 생태계 내 고양이 임상 영양 버티컬을 대변합니다. 만성 고양이 특발성 방광염, 요로결석증(FLUTD) 및 초기 신부전에 대응하도록 설계된 본 브랜드는 정밀 식물성 제형 기술과 혁신적인 1회 제공량 마이크로 사셰 패키징을 통해 전문 수의학적 영양 공급의 대중화를 실현합니다.",
+    "ja": "Scarlett The Catは、SISPetエコシステムにおける臨床猫栄養学バーティカルを象徴するブランドです。慢性的な猫特発性膀胱炎、尿路結石症（FLUTD）、および初期腎不全の克服を目的に設計されており、精密な植物由来バイオフォーミュレーションと破壊的な1回使い切りマイクロサシェ包装を通じて、専門的な獣医臨床栄養の民主化を推進します。"
+  },
+  "Feline Lower Urinary Tract Disease (FLUTD) constitutes the leading cause of emergency veterinary euthanasia across companion felines. Scarlett The Cat was formulated by the *SC Bio-Veterinary R&D group in Busan and Jakarta to eliminate dietary crystal nucleation while delivering essential amino acids in highly palatable micro-emulsions.": {
+    "ko": "고양이 하부 요로계 질환(FLUTD)은 반려묘 응급 안락사의 주요 원인입니다. 부산과 자카르타의 *SC 바이오 수의학 R&D 그룹이 개발한 Scarlett The Cat은 식이로 인한 결정 핵 생성을 억제하는 동시에 기호성이 극대화된 마이크로 에멀전을 통해 필수 아미노산을 공급하도록 설계되었습니다.",
+    "ja": "猫下部尿路疾患（FLUTD）は、伴侶猫における緊急安楽死の最大の要因となっています。Scarlett The Catは、釜山およびジャカルタの*SCバイオ獣医R&Dグループにより、食事起因の結晶核生成を排除しつつ、嗜好性の高い微小エマルションを介して必須アミノ酸を供給するよう処方設計されました。"
+  },
+  "Scarlett The Cat deploys a multi-stage nutritional defense mechanism designed to optimize urinary solute concentrations and strengthen the protective glycosaminoglycan (GAG) layer lining the bladder endothelium.": {
+    "ko": "Scarlett The Cat은 요중 용질 농도를 최적화하고 방광 내피를 감싸는 보호용 글리코사미노글리칸(GAG) 층을 강화하도록 설계된 다단계 영양 방어 메커니즘을 전개합니다.",
+    "ja": "Scarlett The Catは、尿中溶質濃度の最適化と膀胱内皮を覆う保護的グリコサミノグリカン（GAG）層の強化を目的に設計された、多層的栄養防衛メカニズムを展開します。"
+  },
+  "The clinical efficacy of Scarlett The Cat formulations is measured by the urinary Relative Super-Saturation (RSS) index. An RSS value below 1.0 represents a meta-stable state where existing crystals dissolve and spontaneous crystal nucleation is thermodynamically impossible.": {
+    "ko": "Scarlett The Cat 제형의 임상적 유효성은 요중 상대적 과포화도(RSS) 지표를 통해 측정됩니다. 1.0 미만의 RSS 수치는 기존 결정이 용해되고 자발적 결정 핵 형성이 열역학적으로 불가능한 준안정 상태를 의미합니다.",
+    "ja": "Scarlett The Cat製剤の臨床的有効性は、尿中相対的過飽和度（RSS）インデックスによって評価されます。1.0未満のRSS値は、既存の結晶が溶解し、自発的な結晶核生成が熱力学的に不可能な準安定状態を示します。"
+  },
+  "Where $K_{\\text{sp}}$ is the thermodynamic solubility product dependent on urinary ionic strength $I$, temperature $T$, and hydrogen ion concentration. By maintaining $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ and modulating dietary cations through sulfur-bearing amino acids, Scarlett The Cat keeps $\\text{RSS}_{\\text{struvite}} \\approx 0.62$, guaranteeing clinical stone prevention.": {
+    "ko": "여기서 $K_{\\text{sp}}$는 요의 이온 강도 $I$, 온도 $T$, 수소 이온 농도에 따라 결정되는 열역학적 용해도곱입니다. $[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$ 수준을 유지하고 황 함유 아미노산을 통해 식이 양이온을 조절함으로써, Scarlett The Cat은 $\\text{RSS}_{\\text{struvite}} \\approx 0.62$를 확립하여 임상적 결석 형성을 원천 차단합니다.",
+    "ja": "ここで、$K_{\\text{sp}}$は尿中イオン強度$I$、温度$T$、および水素イオン濃度に依存する熱力学的溶解度積を示す。Scarlett The Catは、$[\\text{Mg}^{2+}] \\le 18\\,\\text{mmol/L}$を維持し、含硫アミノ酸による食餌性陽イオンの調節を行うことで、$\\text{RSS}_{\\text{struvite}} \\approx 0.62$を担保し、臨床的結石予防を確実に実現する。"
+  },
+  "Scarlett The Cat formulations are manufactured under strict ISO 22000 and HACCP certified facilities, meeting and exceeding AAFCO and FEDIAF feline nutritional guidelines across all life stages.": {
+    "ko": "Scarlett The Cat 포뮬레이션은 엄격한 ISO 22000 및 HACCP 인증 시설에서 제조되어, 전 생애주기에 걸친 AAFCO 및 FEDIAF 반려묘 영양 가이드라인 기준을 완벽히 충족 및 상회합니다.",
+    "ja": "Scarlett The Catの処方は、厳格なISO 22000およびHACCP認証施設にて製造され、全ライフステージにおいてAAFCOおよびFEDIAFの猫科栄養ガイドラインを完全に充足し、凌駕しています。"
+  },
+  "Scarlett The Cat dismantles this economic barrier through localized high-speed automated packaging, offering 20g daily micro-sachets priced at Rp 1,320 (~$0.08 USD). Pet parents purchase daily doses at neighborhood pet shops and veterinary clinics, mirroring the micro-sachet consumer goods model that dominates FMCG across Southeast Asia.": {
+    "ko": "Scarlett The Cat은 현지화된 초고속 자동화 패키징 공정을 구축하여 Rp 1,320(약 $0.08 USD) 가격대의 20g 1일 단위 마이크로 사셰를 제공함으로써 이러한 경제적 장벽을 해체합니다. 동남아 전역의 FMCG 시장을 지배하는 소용량 파우치 소비재 모델을 도입하여, 보호자가 인근 펫숍 및 동물병원에서 일일 처방 단위를 부담 없이 구매할 수 있도록 설계했습니다.",
+    "ja": "Scarlett The Catは、現地化された高速自動包装技術によりこの経済的障壁を打破し、1包あたり1,320ルピア（約0.08米ドル）の20gデイリーマイクロサシェを提供します。ペットオーナーは近隣のペットショップや動物病院で1日分単位で購入可能であり、これは東南アジアのFMCG市場を席巻するマイクロサシェ型消費財モデルに軌を一にするものです。"
+  },
+  "Scarlett The Cat partners directly with independent veterinary practices and companion animal clinics. By eliminating multi-tier international distributors, partner clinics realize higher retail dispensory margins while lowering the cost of therapy for cat owners.": {
+    "ko": "Scarlett The Cat은 독립 로컬 동물병원 및 임상 클리닉과 직통 파트너십을 체결합니다. 다단계 글로벌 유통 벤더를 배제함으로써 파트너 병원의 처방 조제 마진을 극대화하는 동시에, 반려묘 보호자의 월 치료 비용 부담을 혁신적으로 절감합니다.",
+    "ja": "Scarlett The Catは、独立系動物病院および伴侶動物クリニックと直接提携しています。多層的な国際中間流通業者を排除することで、提携クリニックは調剤・販売マージンの向上を実現し、同時に飼い主の治療負担コストを低減します。"
+  },
+  "Scarlett The Cat Clinical Sachet": {
+    "ko": "Scarlett The Cat 클리니컬 샤셰",
+    "ja": "Scarlett The Cat クリニカルサシェ"
+  },
+  "Scarlett The Cat proves that life-saving veterinary nutrition does not need to be an exclusive luxury reserved for wealthy pet owners in developed nations. Through biochemical precision, local packaging innovation, and direct clinical partnership, we protect millions of feline lives across the globe.": {
+    "ko": "Scarlett The Cat은 생명을 구하는 수의학적 임상 영양이 선진국 부유층 반려인만의 독점적 전유물이 될 필요가 없음을 입증합니다. 정밀 생화학 설계, 현지 패키징 혁신, 직통 클리니컬 파트너십을 통해 전 세계 수백만 반려묘의 생명을 보전합니다.",
+    "ja": "Scarlett The Catは、救命的獣医栄養学が決して先進国の富裕層に限定された特権である必要はないことを実証します。生化学的精密性、現地パッケージングの革新、そしてクリニックとの直接提携を通じ、世界中の無数の猫の命を守り続けます。"
+  },
+  "Domestic cats face widespread urinary and renal morbidity due to chronic sub-clinical dehydration, improper dietary mineral ash content, and stress-induced idiopathic cystitis. Scarlett The Cat solves these physiological vulnerabilities by coupling bio-active marine taurine and cranberry proanthocyanidins with strict urinary pH modulation (6.2 - 6.5). Packaged in revolutionary single-meal micro-sachets at Rp 1,320 (~$0.08), Scarlett The Cat makes clinical veterinary preventative care accessible across emerging mass markets.": {
+    "ko": "가정 내 반려묘는 만성 무증상 탈수, 부적절한 식이 미네랄 조회분 함량, 스트레스성 특발성 방광염으로 인해 요로 및 신장 질환 이환율이 광범위하게 발생합니다. Scarlett The Cat은 해양 생리활성 타우린 및 크랜베리 프로안토시아니딘과 정밀 요 pH 조절 기술(6.2 - 6.5)을 결합하여 이러한 생리학적 취약성을 해소합니다. 단일 급여용 혁신 마이크로 사셰 형태로 포당 1,320루피아(약 $0.08)에 공급되는 Scarlett The Cat은 신흥 매스 마켓 전반에 수의 임상 예방 치료의 보편적 접근성을 실현합니다.",
+    "ja": "飼育猫は、潜在的慢性脱水、不適切な飼料中ミネラル灰分、およびストレス性特発性膀胱炎に起因する広範な泌尿器・腎疾患のリスクに直面しています。Scarlett The Catは、生理活性海洋性タウリンとクランベリープロアントシアニジンを厳格な尿pH調整（6.2〜6.5）と統合することで、これら生理的脆弱性を解消します。1食あたり1,320ルピア（約0.08米ドル）という革新的なマイクロサシェで提供される本製品は、新興マス市場において臨床獣医学的予防ケアへのアクセスを大幅に拡大します。"
+  },
+  "SISPet Petfood General functions as the specialized companion animal nutrition command hub within Layer 4 (Ecosystem Arenas) of the Signal Star Universe. Integrating five complementary vertical nodes—Scarlett The Cat, Forever Young Dog, NBS, Dazzle, and CA-KR—SISPet democratizes clinical veterinary dietetics and orchestrates cross-border pet trade across 8 international bases.": {
+    "ko": "SISPet Petfood General은 Signal Star Universe의 Layer 4(생태계 아레나) 내에서 특화된 반려동물 영양 커맨드 허브 역할을 수행합니다. 상호 보완적인 5개 버티컬 노드(Scarlett The Cat, Forever Young Dog, NBS, Dazzle, CA-KR)를 통합하여, SISPet은 임상 수의 영양학을 대중화하고 전 세계 8개 해외 거점에 걸친 크로스보더 펫 무역을 총괄 지휘합니다.",
+    "ja": "SISPet Petfood General は、Signal Star Universe のレイヤー 4（エコシステム・アリーナ）における特化型伴侶動物栄養コマンドハブとして機能します。5つの補完的な垂直ノード（Scarlett The Cat、Forever Young Dog、NBS、Dazzle、CA-KR）を統合し、SISPet は臨床獣医栄養学を大衆化するとともに、8つの国際拠点にまたがる国境を越えたペット貿易を統括します。",
+    "id": "SISPet Petfood General berfungsi sebagai hub komando nutrisi hewan pendamping terspesialisasi dalam Layer 4 (Ecosystem Arenas) dari Signal Star Universe. Mengintegrasikan lima nodus vertikal komplementer—Scarlett The Cat, Forever Young Dog, NBS, Dazzle, dan CA-KR—SISPet mendemokratisasi dietetika veteriner klinis dan mengorkestrasi perdagangan hewan peliharaan lintas batas di 8 pangkalan internasional.",
+    "vi": "SISPet Petfood General vận hành với vai trò là trung tâm chỉ huy dinh dưỡng động vật đồng hành chuyên biệt thuộc Layer 4 (Đấu trường Hệ sinh thái) của Signal Star Universe. Tích hợp năm nút ngành dọc bổ trợ—Scarlett The Cat, Forever Young Dog, NBS, Dazzle và CA-KR—SISPet phổ cập hóa dinh dưỡng thú y lâm sàng và điều phối thương mại thú cưng xuyên biên giới trên 8 căn cứ quốc tế.",
+    "zh-CN": "SISPet Petfood General 作为 Signal Star Universe 第 4 层（生态竞技场）内的专业伴侣动物营养指挥枢纽运作。通过整合五个互补的垂直节点——Scarlett The Cat、Forever Young Dog、NBS、Dazzle 和 CA-KR——SISPet 推动临床兽医营养学的普及，并统筹跨越 8 个国际基地的跨境宠物贸易。"
+  },
+  "SCARLETT THE CAT CLINICAL PROFILE": {
+    "ko": "SCARLETT THE CAT 임상 프로파일",
+    "ja": "SCARLETT THE CAT 臨床プロファイル"
+  },
+  "Scarlett The Cat Brand Promise": {
+    "ko": "Scarlett The Cat 브랜드 공약",
+    "ja": "Scarlett The Cat ブランドプロミス"
+  },
+  "Scarlett The Cat": {
+    "ko": "Scarlett The Cat",
+    "id": "Scarlett The Cat",
+    "vi": "Scarlett The Cat",
+    "zh-CN": "Scarlett The Cat",
+    "ja": "Scarlett The Cat"
+  },
+  "01 • SCARLETT THE CAT": {
+    "ko": "01 • 스칼렛 더 캣"
+  },
+  "Feline-specific super-premium nutrition (Scarlett The Cat), canine longevity formulations (Forever Young Dog), natural holistic supplements (NBS), functional wet patés (Dazzle), and certified clean Asian-Pacific distribution (CA-KR).": {
+    "ko": "고양이 전용 슈퍼 프리미엄 영양식(Scarlett The Cat), 반려견 장수 포뮬러(Forever Young Dog), 천연 홀리스틱 보충제(NBS), 기능성 습식 파테(Dazzle), 공인된 클린 아시아-태평양 유통망(CA-KR).",
+    "ja": "猫専用スーパープレミアム栄養食（Scarlett The Cat）、犬用長寿フォーミュレーション（Forever Young Dog）、天然ホリスティックサプリメント（NBS）、機能性ウェットパテ（Dazzle）、および認証クリーンなアジア太平洋流通網（CA-KR）。"
+  },
+  "Official Site: sispet.sistarcompany.com/scarlettthecat ↗": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/scarlettthecat ↗",
+    "id": "Situs Resmi: sispet.sistarcompany.com/scarlettthecat ↗",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/scarlettthecat ↗",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/scarlettthecat ↗",
+    "ja": "公式サイト: sispet.sistarcompany.com/scarlettthecat ↗"
+  },
+  "Visit sispet.sistarcompany.com/scarlettthecat ↗": {
+    "ko": "sispet.sistarcompany.com/scarlettthecat 바로가기 ↗",
+    "id": "Kunjungi sispet.sistarcompany.com/scarlettthecat ↗",
+    "vi": "Truy cập sispet.sistarcompany.com/scarlettthecat ↗",
+    "zh-CN": "访问 sispet.sistarcompany.com/scarlettthecat ↗",
+    "ja": "sispet.sistarcompany.com/scarlettthecat へ移動 ↗"
+  },
+  "Official Site: sispet.sistarcompany.com/foreveryoungdog ↗": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/foreveryoungdog ↗",
+    "id": "Situs Resmi: sispet.sistarcompany.com/foreveryoungdog ↗",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/foreveryoungdog ↗",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/foreveryoungdog ↗",
+    "ja": "公式サイト: sispet.sistarcompany.com/foreveryoungdog ↗"
+  },
+  "Visit sispet.sistarcompany.com/foreveryoungdog ↗": {
+    "ko": "sispet.sistarcompany.com/foreveryoungdog 바로가기 ↗",
+    "id": "Kunjungi sispet.sistarcompany.com/foreveryoungdog ↗",
+    "vi": "Truy cập sispet.sistarcompany.com/foreveryoungdog ↗",
+    "zh-CN": "访问 sispet.sistarcompany.com/foreveryoungdog ↗",
+    "ja": "sispet.sistarcompany.com/foreveryoungdog へ移動 ↗"
+  },
+  "Explore all 6 feline functional formulas, package design concepts, feeding calculators, EN/ID bilingual specs, and custom Korean ODM / B2B wholesale terms on our standalone portal.": {
+    "ko": "독립 상업 포털에서 고양이 기능성 건식 6종 레시피, 패키지 디자인 컨셉, 급여량 계산기, 영/인니 스펙 및 한국 턴키 ODM·B2B 도매 조건을 확인하세요.",
+    "id": "Jelajahi seluruh 6 formula fungsional kucing, konsep kemasan, kalkulator pakan, spesifikasi EN/ID, serta program ODM Korea & grosir B2B di portal mandiri kami.",
+    "vi": "Khám phá trọn bộ 6 công thức dinh dưỡng mèo, thiết kế bao bì, bảng tính khẩu phần, thông số EN/ID và chương trình ODM Hàn Quốc / B2B trên cổng độc lập.",
+    "zh-CN": "在独立商业门户查看全部 6 款猫咪功能性配方、包装概念、喂食计算器、双语规格及韩国定制 ODM / B2B 批发条款。",
+    "ja": "専用ポータルにて猫用機能性ドライ全6レシピ、パッケージコンセプト、給与量計算機、EN/ID仕様、韓国ODM・B2B卸売条件をご確認いただけます。"
+  },
+  "Inspect all 12 functional canine formulas (~8mm & ~13mm Large Bite), EN/ID bilingual nutritional specs, multi-SKU RFQ tray, and sisPet Inc. turnkey Korean ODM options on our standalone portal.": {
+    "ko": "독립 상업 포털에서 반려견 기능성 12종 포뮬러(~8mm 일반 & ~13mm 라지바이트), 영/인니 영양 스펙, 복수 SKU 견적 트레이 및 sisPet Inc. 한국 턴키 ODM 옵션을 확인하세요.",
+    "id": "Lihat seluruh 12 formula fungsional anjing (~8mm & ~13mm Large Bite), spesifikasi nutrisi EN/ID, baki RFQ multi-SKU, dan opsi ODM Korea sisPet Inc. di portal resmi kami.",
+    "vi": "Xem toàn bộ 12 công thức dinh dưỡng chó (~8mm & ~13mm Large Bite), thông số EN/ID, khay báo giá đa SKU và giải pháp ODM Hàn Quốc của sisPet Inc.",
+    "zh-CN": "在独立门户查看全部 12 款犬用功能性长寿配方（~8mm 与 ~13mm 大颗粒）、双语营养指标、多 SKU 询价盘及 sisPet Inc. 韩国一站式 ODM 方案。",
+    "ja": "専用ポータルにて犬用機能性全12フォーミュラ（~8mm標準粒＆~13mm大粒）、EN/ID栄養スペック、複数SKU見積トレイ、韓国ターンキーODM仕様をご確認いただけます。"
+  },
+  "Scarlett the Cat — A Noble Choice, A Touch of Magic: 6 Functional Korean Feline Formulas & Turnkey ODM": {
+    "ko": "Scarlett the Cat — 고결한 선택, 마법 같은 터치: 6종의 기능성 한국 반려묘 포뮬러 및 턴키 ODM"
+  },
+  "Sovereign Feline Grace Backed by N.B.S. Clinical Nutrition & Korean Cleanroom Engineering": {
+    "ko": "N.B.S. 임상 영양학 및 한국 클린룸 엔지니어링 기반의 독보적 반려묘 품격"
+  },
+  "Six Precision Feline Recipes Engineered for Indoor Health, Palatability & Longevity": {
+    "ko": "실내 건강, 기호성 및 수명 연장을 위해 정밀 엔지니어링된 6종의 반려묘 레시피"
+  },
+  "Two Commercial Pathways: Authorized Regional Distribution & Custom Korean Private-Label ODM": {
+    "ko": "두 가지 상업적 경로: 공식 리전 유통 및 맞춤형 한국 프라이빗 라벨(PB) ODM"
+  },
+  "Radiant Skin & Coat — Salmon & Blueberry": {
+    "ko": "래디언트 피모 케어 — 연어 & 블루베리"
+  },
+  "Hairball & Digestive Harmony": {
+    "ko": "헤어볼 배출 및 소화기 밸런스"
+  },
+  "Indoor Calm & Urinary Balance": {
+    "ko": "인도어 안정 & 요로 밸런스"
+  },
+  "Trim & Neutered Metabolic Fit": {
+    "ko": "체중 조절 및 중성화 맞춤 메타볼릭 핏"
+  },
+  "Kitten Growth & Immune Spark": {
+    "ko": "자묘 성장 & 면역 스파크"
+  },
+  "Sovereign Grace Total Vitality": {
+    "ko": "소버린 그레이스 토털 바이탈리티"
+  },
+  "01. 6-Gate Korean Cleanroom Hygiene (3-Zone Positive-Pressure HVAC & Enclosed Chain-Vey)": {
+    "ko": "01. 6단계 한국형 클린룸 위생 시스템 (3구역 양압 HVAC 및 밀폐형 체인베이)"
+  },
+  "02. Track A — Authorized Brand Wholesale, Cattery/Kennel Supply & Protected Reseller Margins": {
+    "ko": "02. 트랙 A — 공식 브랜드 도매, 캐터리/켄넬 공급 및 리셀러 마진 보호"
+  },
+  "03. Track B — Turnkey Private-Label ODM by sisPet Inc. (50g Trial Sachets to 8.5kg Bags)": {
+    "ko": "03. 트랙 B — sisPet Inc. 기반 턴키 프라이빗 라벨 ODM (50g 트라이얼 사셰부터 8.5kg 백까지)"
+  },
+  "Developed by sisPet Inc. (*sc - sistar company) on the N.B.S. (Nutri Balance System) scientific platform and distributed across ASEAN via PT. SISTAR Indonesia, Scarlett the Cat elevates everyday feline feeding into targeted preventive care—spanning 6 precision-engineered dry recipes (STC-01 to STC-06) produced at our partnered Korean human-grade certified food facility (HACCP / ISO 9001).": {
+    "ko": "N.B.S.(Nutri Balance System) 과학적 플랫폼을 기반으로 sisPet Inc.(*SC - SISTAR Company)가 개발하고 PT. SISTAR Indonesia를 통해 아세안(ASEAN) 전역에 공급되는 Scarlett the Cat은 일상적인 반려묘 급여 체계를 정밀 타깃형 예방 케어로 격상시킵니다. 본 포트폴리오는 파트너십을 체결한 국내 휴먼그레이드 인증 제조 시설(HACCP / ISO 9001)에서 생산되는 6종의 정밀 엔지니어링 건식 레시피(STC-01~STC-06)로 구성됩니다."
+  },
+  "Cats preside over the home with discerning palates and delicate urinary, digestive, and metabolic physiology—particularly in Indonesia and ASEAN where 75% of pet-owning households care for cats. Scarlett the Cat unites artisanal umami palatability (fresh salmon, savory poultry, antioxidant blueberries, L-Theanine, and hairball fibers) with low-ash urinary mineral balance, serving both as a flagship retail/cattery brand and as a white-label Korean ODM springboard for regional B2B partners.": {
+    "ko": "반려묘는 까다로운 기호성과 민감한 비뇨기, 소화기 및 대사 생리적 특성을 지니며 가정 내 중심적 위치를 점유하고 있습니다. 특히 인도네시아 및 아세안 지역의 경우 반려동물 양육 가구의 75%가 고양이를 양육하고 있습니다. Scarlett the Cat은 장인적 감각의 감칠맛 기호성(신선한 연어, 풍미 있는 가금류, 항산화 블루베리, L-테아닌 및 헤어볼 제어 식이섬유)과 저회분 비뇨기 미네랄 밸런스를 결합하여, 플래그십 리테일/캐터리 브랜드이자 역내 B2B 파트너를 위한 한국형 화이트라벨 ODM 교두보 역할을 동시에 수행합니다."
+  },
+  "Each Scarlett the Cat recipe is formulated to AAFCO feline nutritional benchmarks with essential taurine, balanced Omega-3/6 ratios, and tropical high-barrier packaging:": {
+    "ko": "Scarlett the Cat의 전 레시피는 필수 타우린, 균형 잡힌 오메가-3/6 비율, 열대 기후 대응 고차단성 패키징을 적용하여 AAFCO 반려묘 영양 기준치에 부합하도록 정밀 설계되었습니다."
+  },
+  "Fresh salmon, antioxidant blueberries, and balanced Omega-3/6 fatty acids supporting lustrous coat sheen and gentle skin barrier vitality.": {
+    "ko": "신선한 연어, 항산화 블루베리, 균형 잡힌 오메가-3/6 지방산이 윤택한 피모와 부드러운 피부 장벽의 생체 활력을 정밀하게 지원합니다."
+  },
+  "Natural insoluble dietary fibers, prebiotics, and highly digestible hydrolyzed protein promoting smooth hairball passage and stool odor control.": {
+    "ko": "천연 불용성 식이섬유, 프리바이오틱스, 고소화성 가수분해 단백질이 헤어볼의 원활한 배출과 분변 악취 제어를 촉진합니다."
+  },
+  "Formulated for indoor felines with L-Theanine botanical calming support, essential taurine, and controlled Mg/P urinary pH balance.": {
+    "ko": "실내묘를 위해 정밀 포뮬러화된 제품으로, L-테아닌 식물성 진정 메커니즘, 필수 타우린, 제어된 Mg/P 설계를 통한 비뇨기 pH 밸런스를 제공합니다."
+  },
+  "High-protein, moderate-fat L-Carnitine recipe designed to maintain lean muscle mass and healthy weight in spayed or neutered indoor cats.": {
+    "ko": "중성화 수술을 마친 실내묘의 제지방 근육량 유지와 건강한 체중 관리를 위해 설계된 고단백·중지방 L-카르니틴 포뮬러입니다."
+  },
+  "Nutrient-dense DHA/EPA, taurine, and bioavailable calcium-phosphorus supporting early neurological, visual, and immune development.": {
+    "ko": "고밀도 영양의 DHA/EPA, 타우린, 생체이용률이 높은 칼슘-인 복합체가 초기 신경계, 시각 및 면역 체계 발달을 지원합니다."
+  },
+  "Complete N.B.S. multi-system feline formula uniting savory palatability, urinary tract defense, and cellular antioxidant protection.": {
+    "ko": "뛰어난 풍미의 기호성, 요로계 방어 기전, 세포 항산화 보호를 결합한 N.B.S. 다중 시스템 완전 반려묘 포뮬러입니다."
+  },
+  "Produced at our partnered Korean human-grade certified food facility under HACCP and ISO 9001 standards, every batch undergoes incoming mycotoxin and NIR nutrient verification, potable-water twin-screw extrusion, enclosed tubular Chain-Vey conveying that minimizes airborne oxidation, and positive-pressure cleanroom packaging.": {
+    "ko": "HACCP 및 ISO 9001 표준을 준수하는 국내 파트너 휴먼그레이드 인증 식품 시설에서 생산되는 전 배치는 입고 마이코톡신 및 NIR 영양 성분 검증, 음용수 트윈 스크루 압출 성형, 공기 산화를 최소화하는 밀폐형 관형 Chain-Vey 이송 시스템, 양압 클린룸 패키징 공정을 거칩니다."
+  },
+  "Coordinated across Indonesia and ASEAN via PT. SISTAR Indonesia's 5 regional hubs and O2O platforms (sisPet.id, sisMarket.id, mall.sisTV), authorized pet shops, clinics, and regional distributors benefit from strict SRP price protection (no public wholesale price dumping) and SISTAR Fair 3-Card rolling-forecast incentives.": {
+    "ko": "PT. SISTAR Indonesia의 5개 권역별 허브와 O2O 플랫폼(sisPet.id, sisMarket.id, mall.sisTV)을 통해 인도네시아 및 아세안 전역에 통합 공급되며, 공인 펫숍, 동물병원 및 지역 총판은 엄격한 SRP(권장소비자가격) 가격 보호(공개 도매가 덤핑 배제) 및 SISTAR Fair 3-Card 롤링 포캐스트 인센티브 혜택을 제공받습니다."
+  },
+  "International retail chains, veterinary groups, and emerging pet brands can customize any of the 6 validated N.B.S. base formulas into their own private-label brand—tailoring kibble mold geometry, flat-bottom or quad-seal barrier pouches (50g – 8.5kg), and export quarantine/registration dossiers supported by our Regulatory Affairs (Team RA) desk.": {
+    "ko": "글로벌 유통 체인, 수의 임상 그룹 및 신흥 펫 브랜드는 검증된 6종의 N.B.S. 베이스 포뮬러를 자체 PB(Private Label) 브랜드로 커스터마이징할 수 있으며, 키블 몰드 지오메트리, 플랫바텀 또는 쿼드실 차단 파우치 규격(50g~8.5kg), 본사 인허가 전담 데스크(Team RA)가 지원하는 수출 검역 및 품목 등록 서류를 맞춤형으로 제공받을 수 있습니다."
+  },
+  "SKIN & COAT": {
+    "ko": "SKIN & COAT (피부 및 피모)"
+  },
+  "HAIRBALL & GUT": {
+    "ko": "HAIRBALL & GUT (헤어볼 및 장 건강)"
+  },
+  "CALM & URINARY": {
+    "ko": "CALM & URINARY (진정 및 비뇨기)"
+  },
+  "WEIGHT & NEUTERED": {
+    "ko": "WEIGHT & NEUTERED (체중 및 중성화 관리)"
+  },
+  "KITTEN & IMMUNE": {
+    "ko": "KITTEN & IMMUNE (자묘 및 면역)"
+  },
+  "ALL-STAGE VITALITY": {
+    "ko": "ALL-STAGE VITALITY (전연령 활력)"
+  },
+  "SKU Code": {
+    "ko": "SKU 코드"
+  },
+  "Formula Name": {
+    "ko": "포뮬러 명칭"
+  },
+  "Functional Focus": {
+    "ko": "기능적 핵심 영역"
+  },
+  "Protein / Fat Target": {
+    "ko": "단백질 / 지방 목표 배합비"
+  },
+  "Kibble Geometry": {
+    "ko": "키블 기하구조(Kibble Geometry)"
+  },
+  "Nutritional & Ingredient Rationale": {
+    "ko": "영양학적 및 원료적 설계 근거"
+  },
+  "SISPET PROPRIETARY FELINE BRAND & KOREAN ODM • N.B.S. (NUTRI BALANCE SYSTEM)": {
+    "ko": "SISPet 독점 반려묘 브랜드 및 한국형 ODM • N.B.S. (NUTRI BALANCE SYSTEM)"
+  },
+  "LIVE FELINE PORTAL • 6 SKUs + ODM": {
+    "ko": "라이브 반려묘 포털 • 6종 SKU + ODM"
+  },
+  "Targeted Feline Functional Dry Lineup (STC-01 – STC-06)": {
+    "ko": "맞춤형 타깃 기능성 건식 사료 라인업 (STC-01 – STC-06)"
+  },
+  "Precision Feline Kibble Geometry for Palatability & Digestion": {
+    "ko": "기호성 및 소화율 극대화를 위한 정밀 반려묘 키블 기하학적 설계"
+  },
+  "Korean Human-Grade Certified Facility (HACCP / ISO 9001 & Chain-Vey)": {
+    "ko": "한국 휴먼그레이드 인증 제조 시설 (HACCP / ISO 9001 및 Chain-Vey)"
+  },
+  "Dual-Track Authorized B2B Wholesale & Turnkey Private-Label ODM": {
+    "ko": "듀얼 트랙 공인 B2B 도매 및 턴키 프라이빗 라벨(PB) ODM"
+  },
+  "01 • N.B.S. NUTRITIONAL ARCHITECTURE & DUAL-TRACK KOREAN ODM": {
+    "ko": "01 • N.B.S. 영양 아키텍처 및 듀얼 트랙 한국형 ODM"
+  },
+  "02 • COMPLETE 6-SKU FELINE FUNCTIONAL PORTFOLIO (STC-01 – STC-06)": {
+    "ko": "02 • 완전한 6종 SKU 반려묘 기능성 포트폴리오 (STC-01 – STC-06)"
+  },
+  "Open Formula Sheet ↗": {
+    "ko": "포뮬러 시트 열람 ↗"
+  },
+  "03 • KOREAN HUMAN-GRADE FACILITY QC & TURNKEY ODM PARTNERSHIP": {
+    "ko": "03 • 한국 휴먼그레이드 시설 QC 및 턴키 ODM 파트너십"
+  },
+  "OFFICIAL STANDALONE B2B & ODM PORTAL": {
+    "ko": "공식 독립형 B2B 및 ODM 포털"
+  },
+  "Explore All 6 Formulas, Feeding Calculators & Custom ODM Builder": {
+    "ko": "전체 6종 포뮬러, 급여량 계산기 및 맞춤형 ODM 빌더 검토"
+  },
+  "Inspect EN/ID bilingual technical datasheets, multi-SKU RFQ trays, and custom Korean ODM specifications directly on sispet.sistarcompany.com/scarlettthecat.": {
+    "ko": "sispet.sistarcompany.com/scarlettthecat 에서 영문/인도네시아어(EN/ID) 대조 기술 데이터시트, 멀티 SKU 견적 요청(RFQ) 트레이 및 맞춤형 한국형 ODM 상세 규격을 직접 확인하십시오."
+  },
+  "Open Scarlett the Cat Portal ↗": {
+    "ko": "Scarlett the Cat 포털 열람 ↗"
+  },
+  "B2B & Turnkey ODM Hub ↗": {
+    "ko": "B2B 및 턴키 ODM 허브 ↗"
+  },
+  "Build RFQ / ODM Brief ↗": {
+    "ko": "견적 요청서(RFQ) / ODM 브리프 생성 ↗"
+  },
+  "FOREVER-YOUNG Dog — Honoring a Lifetime of Loyalty: 12 Functional Canine Longevity Formulas & Turnkey ODM": {
+    "ko": "FOREVER-YOUNG Dog — 평생의 충성에 헌정하는 혁신: 12가지 기능성 반려견 장수(Longevity) 포뮬러 및 턴키(Turnkey) ODM"
+  },
+  "Targeted Canine Longevity Science Paired with Dual-Bite (~8mm / ~13mm) Kibble Engineering": {
+    "ko": "타깃형 반려견 장수 과학과 듀얼 바이트(~8mm / ~13mm) 키블 엔지니어링의 결합"
+  },
+  "Twelve Functional Canine Formulas Covering Puppy, Adult, Senior 7+ & Large-Bite Breeds": {
+    "ko": "퍼피, 어덜트, 시니어 7+ 및 대형견 전용 라인업을 포괄하는 12가지 기능성 반려견 포뮬러"
+  },
+  "Strong Joint & Mobility (~8mm Bite)": {
+    "ko": "관절 강화 & 기동성 케어 (~8mm 바이트)"
+  },
+  "Strong Joint & Mobility — Large Bite (~13mm)": {
+    "ko": "관절 강화 & 기동성 케어 — 라지 바이트 (~13mm)"
+  },
+  "Radiant Skin & Hypoallergenic Coat": {
+    "ko": "래디언트 스킨 & 저자극 피모 케어"
+  },
+  "Sensitive Gut & Microbiome Care": {
+    "ko": "민감성 장 & 마이크로바이옴 케어"
+  },
+  "Slim & Metabolic Weight Fit": {
+    "ko": "슬림 & 대사 체중 관리 핏"
+  },
+  "Active Aging Senior 7+ Vitality": {
+    "ko": "액티브 에이징 시니어 7+ 바이탈리티"
+  },
+  "Korean Red Ginseng Immune Care": {
+    "ko": "고려홍삼 면역 강화 케어"
+  },
+  "Growing Puppy & Brain Development": {
+    "ko": "성장기 퍼피 & 두뇌 발달 케어"
+  },
+  "Small Breed Eye & Tear-Stain Care": {
+    "ko": "소형견 안구 & 눈물 자국(Tear-Stain) 케어"
+  },
+  "Total Daily Wellbeing (~8mm Bite)": {
+    "ko": "토탈 데일리 웰빙 (~8mm 바이트)"
+  },
+  "Total Daily Wellbeing — Large Bite (~13mm)": {
+    "ko": "토탈 데일리 웰빙 — 라지 바이트 (~13mm)"
+  },
+  "Active Endurance & Muscle Vitality": {
+    "ko": "액티브 지구력 & 근육 바이탈리티"
+  },
+  "Engineered by sisPet Inc. (*sc - sistar company) as the canine sibling flagship to Scarlett the Cat and distributed across ASEAN via PT. SISTAR Indonesia, FOREVER-YOUNG Dog delivers 12 targeted functional dry formulas (FYD-01 to FYD-12)—combining joint mobility, Korean Red Ginseng immunity, small-breed eye/tear care, metabolic weight control, and Senior 7+ longevity across precision ~8mm regular and ~13mm Large Bite kibble architectures.": {
+    "ko": "sisPet Inc.(*sc - sistar company)가 설계하고 Scarlett the Cat의 반려견 플래그십 라인업으로서 PT. SISTAR Indonesia를 통해 아세안(ASEAN) 전역에 유통되는 FOREVER-YOUNG Dog는 정밀 ~8mm 레귤러 및 ~13mm 라지 바이트 키블 아키텍처를 기반으로 관절 기동성, 고려홍삼 면역력, 소형견 안구/눈물 케어, 대사 체중 조절, 시니어 7+ 장수 솔루션을 결합한 12종의 타깃형 기능성 건식 포뮬러(FYD-01 ~ FYD-12)를 제공합니다."
+  },
+  "Companion dogs face distinct physiological stressors across breed sizes and life stages—from patellar luxation and tear-stain oxidation in small indoor breeds to heavy hip loading and gulping in large breeds. Built on the N.B.S. (Nutri Balance System) matrix, FOREVER-YOUNG Dog integrates functional bio-actives (New Zealand Green-Lipped Mussel, Glucosamine/Chondroitin, 6-Year Korean Red Ginseng, Marigold Lutein, L-Carnitine, and hydrolyzed proteins) with turnkey private-label ODM scalability.": {
+    "ko": "반려견은 실내 소형견의 슬개골 탈구 및 눈물 자국 산화부터 대형견의 고관절 하중 부하 및 급체 현상에 이르기까지 견종 크기와 생애주기별로 상이한 생리학적 스트레스 요인에 직면합니다. N.B.S.(Nutri Balance System) 매트릭스를 기반으로 구축된 FOREVER-YOUNG Dog는 기능성 생체 활성 물질(뉴질랜드 초록입홍합, 글루코사민/콘드로이틴, 6년근 고려홍삼, 마리골드 루테인, L-카르니틴 및 가수분해 단백질)과 턴키 프라이빗 라벨(ODM) 확장성을 유기적으로 결합합니다."
+  },
+  "Every FOREVER-YOUNG Dog formula is crafted in South Korea with strict mycotoxin/NIR raw-material screening and high-barrier tropical packaging:": {
+    "ko": "모든 FOREVER-YOUNG Dog 포뮬러는 엄격한 곰팡이독소(Mycotoxin)/근적외선(NIR) 원료 스크리닝 및 고차단성 열대 기후형 패키징 공정을 거쳐 대한민국에서 정밀 제조됩니다:"
+  },
+  "Enriched with Glucosamine, Chondroitin, and New Zealand Green-Lipped Mussel to cushion patellar and hip joints in small-to-medium dogs.": {
+    "ko": "글루코사민, 콘드로이틴, 뉴질랜드 초록입홍합을 고농축 함유하여 중소형견의 슬개골 및 고관절을 완충하고 보호합니다."
+  },
+  "Dedicated 13mm crunchy kibble geometry encouraging thorough mastication while supporting heavy load-bearing joints in medium and large breeds.": {
+    "ko": "충분한 저작 작용을 유도하는 13mm 전용 크런치 키블 기하학(geometry)을 적용하여 중대형견의 고하중 지지 관절을 집중 지원합니다."
+  },
+  "Hydrolyzed salmon peptides, flaxseed Omega-3/6, and biotin engineered to soothe sensitive skin and restore coat brilliance.": {
+    "ko": "가수분해 연어 펩타이드, 아마씨 오메가-3/6 및 비오틴을 정밀 공학적으로 배합하여 민감성 피부를 진정시키고 피모 본연의 광채를 복원합니다."
+  },
+  "Low-allergen hydrolyzed protein paired with synbiotics and Yucca schidigera extract for firm stool quality and reduced odor.": {
+    "ko": "저알레르기성 가수분해 단백질에 신바이오틱스 및 유카 시디게라(Yucca schidigera) 추출물을 결합하여 균일한 분변 경도 확보 및 배설물 취기를 혁신적으로 저감합니다."
+  },
+  "Calorie-controlled, high-satiety fiber and L-Carnitine formulation helping neutered or less-active dogs maintain ideal body condition.": {
+    "ko": "칼로리 제어형 고포만감 식이섬유와 L-카르니틴 포뮬레이션을 통해 중성화견 또는 저활동성 반려견의 최적 신체 충실 지수(BCS) 유지를 견인합니다."
+  },
+  "Signature senior longevity formula supporting cognitive alertness, cardiac/joint resilience, and gentle kidney-conscious mineral balance.": {
+    "ko": "인지적 기민성, 심혈관 및 관절 탄력성, 신장 부담을 최소화한 정밀 미네랄 밸런스를 입체적으로 뒷받침하는 시그니처 시니어 항노화·장수(Longevity) 포뮬러입니다."
+  },
+  "Infused with standardized Korean Red Ginseng saponins and antioxidant botanicals to fortify natural immune defense and daily stamina.": {
+    "ko": "표준화된 고려홍삼 사포닌과 고효능 항산화 식물성 복합체를 농축 배합하여 선천적 면역 방어 체계와 일상적 활력(Stamina)을 극대화합니다."
+  },
+  "High-density animal protein, marine DHA/EPA, and balanced Ca:P supporting skeletal growth and immune transition up to 12 months.": {
+    "ko": "고밀도 동물성 단백질, 해양성 DHA/EPA 및 최적화된 Ca:P 비율을 바탕으로 생후 12개월까지의 골격 성장과 면역 전이(Immune transition)를 안정적으로 지원합니다."
+  },
+  "Marigold Lutein, Zeaxanthin, and hydrolyzed low-sensitivity proteins tailored for Maltese, Bichon, Poodle, and toy companion breeds.": {
+    "ko": "마리골드 추출 루테인, 지아잔틴 및 가수분해 저민감성 단백질을 정밀 배합하여 말티즈, 비숑, 푸들 등 토이 소형 견종에 최적화된 솔루션을 제공합니다."
+  },
+  "Comprehensive N.B.S. daily longevity formula balancing muscle tone, digestive comfort, coat health, and natural umami palatability.": {
+    "ko": "근 긴장도, 소화 편의성, 피모 무결성 및 천연 감칠맛 기반의 기호성을 총체적으로 조율한 N.B.S. 데일리 롱제비티 종합 포뮬러입니다."
+  },
+  "13mm dental-friction kibble structure preventing gulping and promoting tartar abrasion for adult medium and large breed dogs.": {
+    "ko": "성견 중·대형견의 급격한 섭취(Gulping)를 억제하고 저작 시 치석 마모 작용을 유도하도록 정밀 설계된 13mm 덴탈 프릭션(Dental-friction) 키블 구조를 적용했습니다."
+  },
+  "Elevated amino-acid and sustained energy density engineered for outdoor, agile, and high-activity companion dogs.": {
+    "ko": "야외 활동견, 기동성(Agile) 및 고활동성 반려견을 위해 고도화된 아미노산 프로파일과 지속형 에너지 밀도를 구현하도록 엔지니어링되었습니다."
+  },
+  "International retail chains, veterinary groups, and emerging pet brands can customize any of the 12 validated N.B.S. base formulas into their own private-label brand—tailoring kibble mold geometry, flat-bottom or quad-seal barrier pouches (50g – 8.5kg), and export quarantine/registration dossiers supported by our Regulatory Affairs (Team RA) desk.": {
+    "ko": "글로벌 리테일 체인, 수의학 그룹 및 신흥 펫 브랜드는 검증된 12종의 N.B.S. 베이스 포뮬러를 자사 전용 PB(Private-Label) 브랜드로 커스터마이징할 수 있습니다. 키블 몰드 기하구조, 플랫바텀 또는 쿼드씰 고차단성 파우치(50g~8.5kg) 규격 설계는 물론, 당사 규제업무 전담 데스크(Team RA)의 전략적 지원을 통해 수출 검역 및 인허가 등록 도큐먼트(Dossier) 완비를 보장합니다."
+  },
+  "JOINT & MOBILITY": {
+    "ko": "관절 & 모빌리티"
+  },
+  "LARGE BITE ~13MM": {
+    "ko": "라지 바이트 (~13mm)"
+  },
+  "GUT & DIGESTION": {
+    "ko": "장 건강 & 소화기계"
+  },
+  "WEIGHT FIT": {
+    "ko": "웨이트 핏 (체중 최적화)"
+  },
+  "SENIOR 7+ LONGEVITY": {
+    "ko": "시니어 7+ 롱제비티"
+  },
+  "RED GINSENG IMMUNE": {
+    "ko": "고려홍삼 면역 케어"
+  },
+  "PUPPY GROWTH": {
+    "ko": "퍼피 성장 발달"
+  },
+  "EYE & TEAR CARE": {
+    "ko": "안구 & 눈물자국 케어"
+  },
+  "TOTAL WELLBEING": {
+    "ko": "토탈 웰빙"
+  },
+  "ACTIVE MOBILITY": {
+    "ko": "액티브 모빌리티(ACTIVE MOBILITY)"
+  },
+  "SISPET PROPRIETARY CANINE LONGEVITY BRAND & KOREAN ODM • N.B.S. (NUTRI BALANCE SYSTEM)": {
+    "ko": "SISPet 독점 반려견 장수(Longevity) 브랜드 및 한국형 ODM • N.B.S. (NUTRI BALANCE SYSTEM)"
+  },
+  "LIVE CANINE PORTAL • 12 SKUs + ODM": {
+    "ko": "라이브 반려견 포털 • 12종 SKU + ODM"
+  },
+  "Targeted Canine Functional & Life-Stage Lineup (FYD-01 – FYD-12)": {
+    "ko": "반려견 생애주기별 맞춤형 기능성 라인업 (FYD-01 – FYD-12)"
+  },
+  "Dual Kibble Geometry (Toy/Small/Medium Bite & Dedicated Large Bite)": {
+    "ko": "듀얼 키블 지오메트리 (토이·소형·중형견용 바이트 & 대형견 전용 바이트)"
+  },
+  "Authorized Regional B2B Wholesale & Turnkey Private-Label ODM": {
+    "ko": "공인 리전 B2B 도매 및 턴키(Turnkey) 자체 라벨(PB) ODM"
+  },
+  "02 • COMPLETE 12-SKU CANINE FUNCTIONAL PORTFOLIO (FYD-01 – FYD-12)": {
+    "ko": "02 • 12종 전 SKU 반려견 기능성 포트폴리오 완성 (FYD-01 – FYD-12)"
+  },
+  "Explore All 12 Formulas, Feeding Calculators & Custom ODM Builder": {
+    "ko": "12개 전 포뮬러, 급여량 계산기 및 커스텀 ODM 빌더 탐색"
+  },
+  "Inspect EN/ID bilingual technical datasheets, multi-SKU RFQ trays, and custom Korean ODM specifications directly on sispet.sistarcompany.com/foreveryoungdog.": {
+    "ko": "sispet.sistarcompany.com/foreveryoungdog 에서 영문/인도네시아어(EN/ID) 2개 국어 기술 데이터시트, 다중 SKU RFQ 트레이 및 한국형 맞춤 ODM 사양을 직접 확인하십시오."
+  },
+  "Open FOREVER-YOUNG Dog Portal ↗": {
+    "ko": "FOREVER-YOUNG 반려견 포털 열기 ↗"
+  },
+  "01. Upgraded DAZZLE Premix — 3–4x Savory Palatability & Low-Sodium Hydration": {
+    "ko": "01. 업그레이드된 DAZZLE 프리믹스 — 3~4배 강화된 풍미 기호성 및 저나트륨 수분 공급"
+  },
+  "02. Exclusive Korean Protein Alliance: Charmfre Chicken Meal & Daesang PROTAM": {
+    "ko": "02. 한국 프리미엄 단백질 독점 얼라이언스: 참프레 치킨밀 & 대상 PROTAM"
+  },
+  "03. Functional Longevity Co-Factors: MSM + Boswellia, 3rd-Gen Probiotics & 90% Yucca": {
+    "ko": "03. 기능성 장수(Longevity) 코팩터: MSM + 보스웰리아, 3세대 프로바이오틱스 및 90% 유카 추출물"
+  },
+  "LINE 01 • 2ND-GEN HUMAN-GRADE SOFT FOOD": {
+    "ko": "LINE 01 • 2세대 휴먼그레이드 소프트 푸드"
+  },
+  "01. RCEP & AKFTA Direct Factory Importation": {
+    "ko": "01. RCEP 및 AKFTA 기반 제조공장 직수입 체계"
+  },
+  "02. Tropical Freshness Architecture (70g / 200g Inner Packs & Micro-Trial Onboarding)": {
+    "ko": "02. 열대 신선도 유지 아키텍처 (70g / 200g 개별 소포장 및 마이크로 트라이얼 온보딩)"
+  },
+  "03. Scarlet AI Subscription & B2B Partner Network": {
+    "ko": "03. Scarlet AI 구독 및 B2B 파트너 네트워크"
+  },
+  "CA KOREA × sisPet — Complete Korean Pet Nutrition from Grain-Free Super-Premium to Pro Kennel Scale": {
+    "ko": "CA KOREA × SISPet — 그레인프리 슈퍼 프리미엄부터 프로 켄넬 스케일까지 완비된 한국형 펫 뉴트리션"
+  },
+  "Newell Grain-Free Dog All Life Stages": {
+    "ko": "뉴웰 그레인프리 전연령견용"
+  },
+  "Newell Grain-Free Cat All Life Stages": {
+    "ko": "뉴웰 그레인프리 전연령묘용"
+  },
+  "New Blue Cat (7kg / 15kg / 20kg)": {
+    "ko": "뉴 블루캣 (7kg / 15kg / 20kg)"
+  },
+  "New Small Breed & Growing Puppy": {
+    "ko": "뉴 소형견 & 성장기 자견용"
+  },
+  "Friend For Cat & Tom Cat (10kg)": {
+    "ko": "프렌드 포 캣 & 톰 캣 (10kg)"
+  },
+  "Special Dog Pro, Royal & Giant Series": {
+    "ko": "스페셜 독 프로, 로얄 & 자이언트 시리즈"
+  },
+  "New Jindo, Tom Jindo & Friend For Dog": {
+    "ko": "뉴 진도, 톰 진도 & 프렌드 포 독"
+  },
+  "Newell Pet Snack (10-in-1 Series)": {
+    "ko": "뉴웰 펫 스낵 (10-in-1 시리즈)"
+  },
+  "01. Strict Zero-Public-Price Governance & Protected Reseller Margins": {
+    "ko": "01. 엄격한 대외 비공개 가격(Zero-Public-Price) 거버넌스 및 리셀러 마진 보호 체계"
+  },
+  "02. Direct Korean FCL Consolidation & RCEP / IK-CEPA Tariff Efficiency": {
+    "ko": "02. 한국 직수출 FCL 통합 선적 및 RCEP / IK-CEPA 기반 관세 최적화"
+  },
+  "03. SISTAR Fair 3-Card Win-Win Commercial Support": {
+    "ko": "03. SISTAR 공정 3-카드 상생 커머셜 지원 체계"
+  },
+  "Operated jointly by sisPet Inc. and PT. SISTAR Indonesia under *sc - sistar company, the CA KOREA import & distribution corridor delivers a complete 28-SKU, 100% Korean-manufactured petfood architecture—spanning Newell hydrolyzed grain-free formulas, New Blue Cat multi-cat retail & cattery flagships, breed-specific companion diets, functional treats, and high-volume professional kennel packs.": {
+    "ko": "*SC - SISTAR Company 산하 sisPet Inc.와 PT. SISTAR Indonesia가 공동 운영하는 CA KOREA 수입·유통 코리더(Corridor)는 뉴웰 가수분해 그레인프리 포뮬러, 뉴 블루캣 다묘 리테일 및 캐터리 플래그십, 품종별 맞춤형 반려 식단, 기능성 간식, 대용량 전문 켄넬 팩을 망라하는 28개 전 SKU 100% 한국 제조 펫푸드 아키텍처를 공급합니다."
+  },
+  "In emerging ASEAN pet markets, regional distributors and pet shop chains require both high-margin specialty flagships and dependable everyday volume movers to fill full containers (FCL) efficiently. Within the sisPet ecosystem, CA KOREA provides the complete 4-tier dry nutrition and kennel backbone alongside DAZZLE's 2nd-generation soft functional diets—enabling B2B buyers to consolidate every price point under one Korean import partner.": {
+    "ko": "신흥 아세안(ASEAN) 펫 시장에서 권역별 총판 및 펫샵 체인은 풀 컨테이너(FCL) 적재 효율을 극대화하기 위해 고마진 특화 플래그십 라인과 신뢰도 높은 상시 대량 판매(Volume Mover) 품목을 동시에 요구합니다. sisPet 에코시스템 내에서 CA KOREA는 DAZZLE의 2세대 소프트 기능성 사료 라인업과 함께 완전한 4단계 건식 영양 및 켄넬 백본을 구축하여, B2B 바이어가 단일 한국 수입 파트너를 통해 전 가격대의 포트폴리오를 전략적으로 통합 조달할 수 있도록 지원합니다."
+  },
+  "Every SKU in the CA KOREA × sisPet catalog is formulated and extruded in South Korea under strict raw-material hygiene, mycotoxin control, and high-barrier packaging standards tailored for tropical storage stability:": {
+    "ko": "CA KOREA × sisPet 카탈로그의 전 SKU는 엄격한 원자재 위생, 곰팡이독소(Mycotoxin) 제어 프로토콜 및 열대 기후 보관 안정성에 최적화된 고차단성(High-Barrier) 패키징 규격 하에 대한민국에서 정밀 배합 및 익스트루전 가공됩니다:"
+  },
+  "Hydrolyzed Animal Protein • 0% Corn/Wheat/Soy • 2kg & Multi-Pack": {
+    "ko": "가수분해 동물성 단백질 • 0% 옥수수/소맥/대두 • 2kg 및 멀티팩"
+  },
+  "Hypoallergenic Feline Formula • Taurine, Hairball & Urinary Balance": {
+    "ko": "저자극 하이포알러제닉 묘용 포뮬러 • 타우린, 헤어볼 및 요로계 밸런스"
+  },
+  "High-Velocity Retail, Cattery & Multi-Cat Household Anchor Line": {
+    "ko": "고회전율 리테일, 캐터리 및 다묘 가구용 앵커(Anchor) 라인"
+  },
+  "Tailored Kibble Geometry & High-Digestibility Companion Nutrition": {
+    "ko": "맞춤형 키블 지오메트리 & 고소화율 반려 영양 솔루션"
+  },
+  "Balanced Daily Feline Nutrition for Pet Shops & Regional Dealers": {
+    "ko": "펫샵 및 지역 대리점을 위한 균형 잡힌 데일리 묘용 영양 식단"
+  },
+  "High-Energy Professional Breeder, Working Dog & Kennel Bulk Bags": {
+    "ko": "전문 브리더, 사역견 및 대형 켄넬용 고에너지 벌크 백"
+  },
+  "Optimal Protein-to-Energy Ratio for Medium/Large Active Breeds": {
+    "ko": "중·대형 활동견을 위한 최적의 단백질 대 에너지 비율(Protein-to-Energy Ratio) 설계"
+  },
+  "10 Functional & High-Palatability Retail Counter Impulse Treats": {
+    "ko": "10종의 기능성 및 고기호성을 갖춘 리테일 카운터 충동구매 유도형(Impulse) 전략 트릿"
+  },
+  "To prevent destructive online price dumping, the public portal never exposes wholesale unit costs. Authorized pet shops, clinics, and regional sub-distributors operate under protected Suggested Retail Price (SRP) discipline and tiered wholesale discounts.": {
+    "ko": "시장 교란적 온라인 가격 덤핑을 원천 차단하기 위해 공개 포털에서는 도매 단가를 일절 노출하지 않습니다. 공식 인증 펫숍, 동물병원 및 지역 거점 서브 총판은 철저히 보호되는 권장소비자가격(SRP) 규율과 계층화된 도매 할인 체계 하에 운영됩니다."
+  },
+  "Coordinated between SISTAR Korea Co., Ltd. and PT. SISTAR Indonesia, partners can order dedicated 20ft/40ft containers directly from Korea or pool mixed pallets combining CA KOREA volume bags with DAZZLE soft/boutique lines under preferential 0%–5% FTA customs frameworks.": {
+    "ko": "SISTAR Korea Co., Ltd.와 PT. SISTAR Indonesia 간의 유기적 공조를 통해, 파트너사는 0%~5% 한-아세안/RCEP FTA 특혜 관세 프레임워크를 적용받아 한국 직발주 20ft/40ft 전용 컨테이너를 운용하거나 CA KOREA 벌크 백과 DAZZLE 소프트/부티크 라인을 결합한 믹스드 팔레트(Mixed Pallet) 풀링 주문을 실행할 수 있습니다."
+  },
+  "Eligible B2B partners gain access to Rolling Purchase Forecast (RPF) cashback rebates (5%–10%), territorial dealership priority, fresh-batch production scheduling, and integrated O2O promotion across sisPet.id, sisMarket.id, and mall.sisTV.": {
+    "ko": "적격 B2B 파트너사에는 롤링 구매 예측(RPF) 기반 캐시백 리베이트(5%~10%), 독점 지역 딜러십 우선권, 신선 배치(Fresh-Batch) 생산 스케줄링 배정, 그리고 sisPet.id, sisMarket.id, mall.sisTV 전반을 아우르는 옴니채널 O2O 통합 프로모션 권한이 부여됩니다."
+  },
+  "Tier 1. Super-Premium Grain-Free (3 SKUs)": {
+    "ko": "티어 1. 최고급 그레인프리(Super-Premium Grain-Free) 라인업 (3개 SKU)"
+  },
+  "Newell Grain-Free Dog (2kg / Multi-Pack) • Newell Grain-Free Cat": {
+    "ko": "Newell Grain-Free Dog (2kg / 멀티팩) • Newell Grain-Free Cat"
+  },
+  "0% corn, wheat, or soy; hydrolyzed animal protein minimizing food allergies, boosting skin/coat sheen, and reducing stool odor.": {
+    "ko": "옥수수, 소맥, 대두 성분 0% 배제; 식이성 알레르기를 극소화하고 피모 윤기를 증진하며 분변취를 획기적으로 개선하는 가수분해 동물성 단백질 적용."
+  },
+  "Specialty Pet Boutiques, Veterinary Clinics & Grooming Salons (2 kg & Pro Multi-Packs).": {
+    "ko": "프리미엄 펫 부티크, 동물병원 및 전문 그루밍 살롱 타깃 (2kg 및 전문가용 프로 멀티팩)."
+  },
+  "Tier 2. Feline Retail & Multi-Cat Volume (6 SKUs)": {
+    "ko": "티어 2. 묘구 리테일 및 다묘 가정용 볼륨 라인업 (6개 SKU)"
+  },
+  "Essential taurine, balanced urinary mineral profile, hairball fiber control, and high-savory palatability for Indonesia's 75% feline household base.": {
+    "ko": "인도네시아 전체 반려동물 양육 가구의 75%를 차지하는 반려묘 시장을 타깃으로 필수 타우린, 균형 잡힌 요로계 미네랄 밸런스, 헤어볼 제어 식이섬유 및 고감칠맛 기호성 프로파일 구현."
+  },
+  "Regional Pet Wholesalers, Catteries, Multi-Cat Households & Repack/Retail Chains (7 kg – 20 kg).": {
+    "ko": "지역 펫 도매 유통사, 전문 캐터리, 다묘 가정 및 소분·리테일 체인망 타깃 (7kg – 20kg)."
+  },
+  "Tier 3. Canine Life-Stage & Breed Core (8 SKUs)": {
+    "ko": "티어 3. 견종별·생애주기 핵심 코어 라인업 (8개 SKU)"
+  },
+  "Precision kibble bite sizing from toy/small breeds to active medium breeds with balanced calcium-phosphorus and high peptic digestibility.": {
+    "ko": "초소형/소형견부터 고활동성 중형견까지 아우르는 정밀 키블 바이트(Kibble Bite) 사이징, 최적의 칼슘-인(Ca:P) 균형 및 고효율 소화 흡수율(Peptic Digestibility) 보장."
+  },
+  "Full-Line Pet Supermarkets, Provincial Sub-Distributors & Online Authorized Resellers.": {
+    "ko": "대형 풀라인 펫 슈퍼마켓, 주 단위 거점 서브 총판 및 온라인 공식 공인 리셀러 채널 타깃."
+  },
+  "Tier 4. Pro Kennel Bulk & Functional Treats (11 SKUs)": {
+    "ko": "티어 4. 전문 켄넬 대용량 벌크 및 기능성 트릿 라인업 (11개 SKU)"
+  },
+  "High-calorie endurance nutrition for breeders, working/guard kennels, and shelters, paired with 10-variety functional checkout treats.": {
+    "ko": "전문 브리더, 사역견·경비견 켄넬 및 보호소를 위한 고칼로리 지속형 영양 공급 체계와 매대 계산대용 10종 기능성 트릿의 전략적 결합 포트폴리오."
+  },
+  "Commercial Breeders, Security/Working Dog Kennels & Container-Scale B2B Volume Deals.": {
+    "ko": "상업용 브리더, 특수목적견·경비견 켄넬 및 컨테이너 스케일 B2B 대량 공급 계약"
+  },
+  "Portfolio Tier": {
+    "ko": "포트폴리오 티어"
+  },
+  "Brand Lines & Complete 28-SKU Breakdown": {
+    "ko": "브랜드 라인업 및 28종 SKU 전수 상세 분류"
+  },
+  "Nutritional & Kibble Engineering": {
+    "ko": "영양학 및 키블 엔지니어링"
+  },
+  "Target B2B Channels & Pack Sizes": {
+    "ko": "타깃 B2B 유통 채널 및 포장 규격"
+  },
+  "KOREAN PET NUTRITION IMPORT & B2B DISTRIBUTION • 100% MADE IN KOREA (28 SKUs)": {
+    "ko": "한국산 펫 뉴트리션 수입 및 B2B 유통 • 100% 한국 제조 (28종 SKU)"
+  },
+  "LIVE B2B PORTAL • 28 SKUs": {
+    "ko": "실시간 B2B 포털 • 28종 SKU"
+  },
+  "Full-Spectrum Korean Lineup (20 Dog • 7 Cat • 10-in-1 Treats)": {
+    "ko": "풀스펙트럼 한국산 라인업 (반려견 20종 • 반려묘 7종 • 10-in-1 기능성 트릿)"
+  },
+  "Newell Super-Premium Tier (0% Corn, Wheat & Soy; Hydrolyzed Protein)": {
+    "ko": "Newell 슈퍼 프리미엄 티어 (옥수수·밀·대두 0% 배제, 가수분해 단백질)"
+  },
+  "Complete Pack Ladder from Pet Shop Retail to Cattery & Pro Kennel Bulk": {
+    "ko": "펫샵 리테일부터 캐터리 및 프로 켄넬 벌크에 이르는 풀 패키지 래더"
+  },
+  "01 • STRATEGIC PORTFOLIO ARCHITECTURE WITHIN SISPET": {
+    "ko": "01 • SISPet 산하 전략적 포트폴리오 아키텍처"
+  },
+  "02 • COMPLETE 28-SKU KOREAN NUTRITION CATALOG": {
+    "ko": "02 • 28종 SKU 한국산 뉴트리션 종합 카탈로그"
+  },
+  "GRAIN-FREE CANINE": {
+    "ko": "그레인프리 캐닌"
+  },
+  "View SKU Specs on Portal ↗": {
+    "ko": "포털에서 SKU 세부 사양 확인 ↗"
+  },
+  "GRAIN-FREE FELINE": {
+    "ko": "그레인프리 펠라인"
+  },
+  "MULTI-CAT VOLUME": {
+    "ko": "멀티캣 볼륨(다묘용 대용량)"
+  },
+  "BREED & LIFE-STAGE": {
+    "ko": "품종 및 생애주기(Life-Stage)별 라인"
+  },
+  "FELINE DAILY CORE": {
+    "ko": "펠라인 데일리 코어"
+  },
+  "PRO KENNEL BULK": {
+    "ko": "프로 켄넬 벌크"
+  },
+  "ACTIVE BREED LINE": {
+    "ko": "액티브 브리드 라인"
+  },
+  "FUNCTIONAL TREATS": {
+    "ko": "기능성 트리츠"
+  },
+  "03 • B2B IMPORT & DISTRIBUTION ADVANTAGES": {
+    "ko": "03 • B2B 수입 및 유통 경쟁 우위"
+  },
+  "OFFICIAL STANDALONE COMMERCIAL PORTAL": {
+    "ko": "공식 독립 커머셜 포털"
+  },
+  "Explore All 28 SKUs & Request B2B Wholesale Terms": {
+    "ko": "전 28종 SKU 확인 및 B2B 도매 거래 조건 요청"
+  },
+  "Access individual SKU monographs, EN/ID bilingual specifications, and direct WhatsApp/Email B2B RFQ dispatch on sispet.sistarcompany.com/ca-korea.": {
+    "ko": "sispet.sistarcompany.com/ca-korea를 통해 개별 SKU 모노그래프, 영문/인도네시아어(EN/ID) 2개 국어 기술 규격서 열람 및 WhatsApp/이메일 B2B RFQ(견적 요청서) 직접 발송 지원"
+  },
+  "Open CA KOREA Portal ↗": {
+    "ko": "CA KOREA 포털 바로가기 ↗"
+  },
+  "B2B Partnership Program ↗": {
+    "ko": "B2B 파트너십 프로그램 ↗"
+  },
+  "Direct Korea FCL Import & 38-Province Distribution via": {
+    "ko": "한국 직수입 FCL 및 38개 주 전역 유통망 연계 via"
+  },
+  "*SC — CosmoSeed Inc.: AI Agentic Farming Intelligence & Bio-Orchestration": {
+    "ko": "*SC — CosmoSeed Inc.: AI 에이전틱 파밍 인텔리전스 & 바이오 오케스트레이션"
+  },
+  "Executive Thesis: From Passive Sensor Dashboards to Profit-Generating Agentic Action Plans": {
+    "ko": "경영진 핵심 테제: 수동적 센서 대시보드에서 수익 창출형 에이전틱 실행 계획(Action Plans)으로의 패러다임 전환"
+  },
+  "1. How sisFarm the Agentic Converts Living Data into Physical & Commercial Execution": {
+    "ko": "1. sisFarm the Agentic이 생체 데이터를 물리적·상업적 실행으로 전환하는 메커니즘"
+  },
+  "2. Four Living Industry Domains Powered by CosmoSeed Inc.": {
+    "ko": "2. CosmoSeed Inc.가 구동하는 4대 생명 산업 도메인"
+  },
+  "3. Four-Stakeholder Value Matrix & 5-Tier Spatial Display Brokerage": {
+    "ko": "3. 4대 이해관계자 가치 매트릭스 및 5-Tier 공간 디스플레이 브로커리지"
+  },
+  "4. Direct Access to CosmoSeed Inc. Corporate & IR Sections": {
+    "ko": "4. CosmoSeed Inc. 기업 정보 및 IR 섹션 다이렉트 액세스"
+  },
+  "Smart Farming & Idle Farmland Orchestration": {
+    "ko": "스마트 파밍 & 유휴 농지 오케스트레이션"
+  },
+  "Ornamental Aqua, Aquatic Plants & Traceable Pet Ingredients": {
+    "ko": "관상 어류·수생 식물 및 이력 추적형 반려동물 원료"
+  },
+  "sisFarm Verify — Yield-Lock AI Origin Verification": {
+    "ko": "sisFarm Verify — 수확량 확정(Yield-Lock) AI 원산지 검증"
+  },
+  "Microalgae & Spirulina ESG Cultivation Nodes": {
+    "ko": "미세조류 및 스피루리나 ESG 배양 노드"
+  },
+  "CosmoSeed Inc. is the dedicated physical-world bio-intelligence corporation of *SC (SISTAR Company), landing the Qubit Algorithm™, 24/7 Intelligence-Core, and 20 years of 8-country cross-border trade heritage into living ecosystems. Operating sisFarm the Agentic, CosmoSeed unifies idle farmlands, Robotics-as-a-Service (RaaS) ventures, hardware-agnostic 3D spatial displays, and global B2B buyers via scarlet.ai into one asset-light orchestration network.": {
+    "ko": "CosmoSeed Inc.는 *SC (SISTAR Company) 산하의 피지컬 월드 바이오 인텔리전스 전담 법인으로서, Qubit Algorithm™, 24/7 Intelligence-Core, 그리고 20년간 축적된 8개국 크로스보더 무역 헤리티지를 살아 숨 쉬는 생태계 전반에 실질적으로 안착시킵니다. sisFarm the Agentic을 운영하는 CosmoSeed는 유휴 농지, 서비스형 로보틱스(RaaS) 벤처, 하드웨어 비종속적 3D 공간 디스플레이, 그리고 scarlet.ai 기반의 글로벌 B2B 바이어를 단일 에셋 라이트(Asset-Light) 오케스트레이션 네트워크로 통합합니다."
+  },
+  "Explore the full sisFarm the Agentic platform architecture, 5-Tier 3D spatial display specs, Phase 1–5 investor roadmap, and B2B partnership programs on our standalone domain.": {
+    "ko": "독립 도메인에서 sisFarm the Agentic의 풀 플랫폼 아키텍처, 5-Tier 3D 공간 디스플레이 사양, Phase 1~5 투자자 로드맵, B2B 파트너십 프로그램을 확인하십시오."
+  },
+  "Conventional smart-farm startups burn massive capital building proprietary hardware and complex telemetry charts that leave growers asking what to do next—and struggling to find export distribution. CosmoSeed Inc. flips the equation: we run an asset-light Agentic Operating System (sisFarm) that translates universal field sensors into cost- and yield-quantified Action Plans, while cleanly separating downstream B2B commodity trade, RaaS brokerage, and cross-border fulfillment onto scarlet.ai.": {
+    "ko": "기존 스마트팜 스타트업들은 자체 하드웨어 구축과 복잡한 텔레메트리 차트 개발에 막대한 자본을 소진하면서도, 농가에는 후속 실행 방안의 부재를, 시장에는 수출 유통망 확보의 난제를 남겼습니다. CosmoSeed Inc.는 이 방정식을 완전히 전복합니다. 범용 필드 센서 데이터를 비용 및 수확량이 정량화된 실행 계획(Action Plans)으로 변환하는 에셋 라이트 에이전틱 운영체제(sisFarm)를 가동하는 동시에, 다운스트림 B2B 원자재 무역, RaaS 브로커리지, 크로스보더 풀필먼트를 scarlet.ai로 완벽히 분리·연계합니다."
+  },
+  "Rather than trapping farm data inside isolated silos, CosmoSeed Inc. couples *SC's backend AI engines (Exo-Brain RAG, Overnight Data Factory, and Qubit ERP) with standardized hardware APIs so humans, third-party agricultural robots, and interactive spatial displays act on a single source of truth.": {
+    "ko": "농가 데이터를 고립된 사일로에 가두는 대신, CosmoSeed Inc.는 *SC의 백엔드 AI 엔진(Exo-Brain RAG, Overnight Data Factory, Qubit ERP)을 표준화된 하드웨어 API와 결합하여 사람, 서드파티 농업용 로봇, 인터랙티브 공간 디스플레이가 단일한 진실 공급원(Single Source of Truth)에 기반해 작동하도록 구현합니다."
+  },
+  "Ingests soil moisture, EC/pH, dissolved oxygen, micro-climate, and low-cost CCTV vision streams across greenhouses and aquaculture tanks using standardized plug-and-play nodes with automated Data QA drift correction.": {
+    "ko": "온실 및 양식 수조 전반의 토양 수분, EC/pH, 용존산소(DO), 미기후 데이터, 저비용 CCTV 비전 스트림을 표준화된 플러그 앤 플레이 노드와 자동화된 Data QA 드리프트 보정 기술을 통해 수집·인제스트합니다."
+  },
+  "Replaces raw charts with actionable prescriptions—calculating exact irrigation/dosing volume, marginal input cost, and projected yield impact before prompting 1-click human approval or autonomous execution.": {
+    "ko": "원시 차트를 실행 가능한 처방으로 대체하여, 원클릭 인적 승인 또는 자율 실행을 트리거하기 전에 정밀 관수/투입량, 한계 투입 비용, 예상 수확량 영향을 선제적으로 산출합니다."
+  },
+  "Dispatches unified Task JSON payloads simultaneously to external robotics startups (RaaS), local O2O farm managers, and remote subscribers interacting via non-contact IR touch and voice on 3D holographic docks.": {
+    "ko": "외부 로보틱스 스타트업(RaaS), 로컬 O2O 팜 매니저, 그리고 3D 홀로그래픽 도크에서 비접촉 IR 터치 및 음성 인터랙션을 수행하는 원격 구독자에게 단일화된 Task JSON 페이로드를 실시간 동시 디스패치합니다."
+  },
+  "Couples cultivation telemetry and physical yield-lock verification directly to scarlet.ai, connecting harvested crops, pet/cosmetic bio-materials, and ornamental aqua species to B2B buyers across *SC's 8 international bases.": {
+    "ko": "재배 텔레메트리 데이터와 실물 수확량 락(Physical Yield-Lock) 검증을 scarlet.ai와 직접 연동하여, 수확 농작물, 펫·코스메틱 바이오 소재 및 관상용 아쿠아 종을 *SC의 8대 글로벌 거점 B2B 바이어 네트워크로 직결합니다."
+  },
+  "Transforms underutilized rural farmland and urban spaces into remotely managed smart cultivation slots, anchored by the Cheongdo 4-Season Test Lab and university-linked R&D operations in Gyeongsan.": {
+    "ko": "청도 4계절 테스트랩(Cheongdo 4-Season Test Lab)과 경산 대학 연계 R&D 인프라를 핵심 거점으로 삼아, 유휴 농지 및 도심 유휴 공간을 원격 제어 스마트 재배 슬롯으로 구조적 전환합니다."
+  },
+  "Directly entangled with *SC's Aquasis and SISPet verticals—enabling subscription-based remote cultivation of high-value aquatic plants/fry and zero-contaminant specialty herbs for functional pet nutrition.": {
+    "ko": "*SC의 Aquasis 및 SISPet 버티컬과 직접 얽힘(entangled) 구조로 연계되어, 고부가가치 수생식물·치어 및 기능성 반려동물 영양용 무오염 특수 허브의 구독 기반 원격 재배를 실현합니다."
+  },
+  "Eliminates agricultural origin-laundering using affordable continuous CCTV vision, raw intake weighing, and Physical Yield-Lock QR issuance (piloted on high-value Korean regional produce such as Yeongyang red pepper).": {
+    "ko": "비용 효율적인 상시 CCTV 비전 인식, 원물 입고 계량, 실물 수확량 락(Physical Yield-Lock) QR 발급 체계를 결합하여 농산물 원산지 세탁을 원천 차단합니다(영양 고추 등 고부가가치 국내 지역 특산물 대상 파일럿 검증 완료)."
+  },
+  "Deploys AI-monitored photobioreactor modules for high-purity Spirulina and microalgae biomass, generating dual value from premium bioactive raw materials and measurable B2B/B2G carbon-reduction initiatives.": {
+    "ko": "AI 모니터링 기반 광생물반응기(PBR) 모듈을 전개하여 고순도 스피룰리나 및 미세조류 바이오매스를 배양함으로써, 프리미엄 바이오 소재 공급과 정량 검증 가능한 B2B/B2G 탄소 감축 이니셔티브라는 이중 가치를 창출합니다."
+  },
+  "Applying *SC's One Task, Multi Outcomes principle, CosmoSeed aligns landowners, hardware innovators, remote subscribers, and global buyers without heavy balance-sheet CapEx—supercharged by our One Source, Multi-Display `/hologram` web rendering engine.": {
+    "ko": "*SC의 One Task, Multi Outcomes 원칙을 적용하여, CosmoSeed는 One Source, Multi-Display `/hologram` 웹 렌더링 엔진을 통해 대규모 재무제표 CapEx 부담 없이 토지 소유주, 하드웨어 혁신기업, 원격 구독자 및 글로벌 바이어의 이해관계를 완벽히 정렬시킵니다."
+  },
+  "Select any module below to jump directly into the corresponding technical specification, industry solution, or investor relations dossier on cosmoseed.sistarcompany.com.": {
+    "ko": "아래 모듈을 선택하시면 cosmoseed.sistarcompany.com의 해당 기술 명세서, 산업 솔루션 또는 IR 공시 도시에(Dossier)로 즉시 연결됩니다."
+  },
+  "1. Farms & Idle Landowners (Space Bank Partners)": {
+    "ko": "1. 농가 및 유휴 부지 소유주 (Space Bank 파트너)"
+  },
+  "Slot Lease Contract + Low-Cost Universal Sensor / Yield-Lock Kit": {
+    "ko": "슬롯 임대차 계약 + 초저비용 범용 센서 / Yield-Lock 키트"
+  },
+  "Monetizes idle land with recurring rent & automated AI crop care without selling property": {
+    "ko": "자산 매각 없이 정기적 임대료 수익 및 AI 작물 케어 자동화를 통한 유휴 부지 자산화(Monetization)"
+  },
+  "Monthly sisFarm OS SaaS fee & standardized sensor/kit supply margin": {
+    "ko": "월간 sisFarm OS SaaS 구독료 및 표준 센서/키트 공급 마진"
+  },
+  "2. Robotics, Sensor & Display Ventures": {
+    "ko": "2. 로보틱스, 센서 및 디스플레이 벤처"
+  },
+  "Standard Task JSON API & Works with sisFarm Display Presets": {
+    "ko": "표준 Task JSON API 및 Works with sisFarm 디스플레이 프리셋"
+  },
+  "Instant multi-farm testbed & global distribution without building standalone sales funnels": {
+    "ko": "독립적 영업 파이프라인 구축 없는 즉각적인 다각화 농가 테스트베드 확보 및 글로벌 유통망 직결"
+  },
+  "20–30% API / RaaS marketplace commission & Tier 1–5 hardware brokerage": {
+    "ko": "20–30% API / RaaS 마켓플레이스 수수료 및 Tier 1–5 하드웨어 브로커리지 수익"
+  },
+  "3. Remote Users, Schools & B2G Venues": {
+    "ko": "3. 원격 유저, 교육기관 및 B2G 공공·문화 시설"
+  },
+  "Data & You Raise Up Slot Subscription + 5-Tier 3D Spatial Display": {
+    "ko": "데이터 및 You Raise Up 슬롯 구독 + 5단계(Tier 1–5) 3D 공간 디스플레이"
+  },
+  "Touch & voice-controlled 3D living desk hologram (Tier 1–3) or B2G immersive room (Tier 4–5)": {
+    "ko": "터치 및 음성 제어 지원 3D 리빙 데스크 홀로그램(Tier 1–3) 또는 B2G 몰입형 실감 룸(Tier 4–5)"
+  },
+  "Recurring VIP slot subscription, STEM ed-tech packages & turnkey exhibition deals": {
+    "ko": "정기적 VIP 슬롯 구독료, STEM 에듀테크 패키지 및 턴키 전시·공간 구축 딜"
+  },
+  "4. Global B2B Buyers & Brands": {
+    "ko": "4. 글로벌 B2B 바이어 및 브랜드"
+  },
+  "scarlet.ai Origin-Verified Procurement & Forward Supply Contracts": {
+    "ko": "scarlet.ai 원산지 검증 조달 및 선도 공급 계약(Forward Supply Contracts)"
+  },
+  "Guaranteed provenance (sisFarm Verify QR) for premium food, cosmetic & pet bio-inputs": {
+    "ko": "프리미엄 식품, 코스메틱 및 펫 바이오 원료를 위한 입증된 원산지 보증(sisFarm Verify QR)"
+  },
+  "B2B off-take commission & cross-border trade settlement spread via scarlet.ai": {
+    "ko": "scarlet.ai 기반 B2B 오프테이크(Off-take) 수수료 및 크로스보더 무역 결제 스프레드"
+  },
+  "Ecosystem Participant": {
+    "ko": "생태계 참여자"
+  },
+  "Contract & Technical Interface": {
+    "ko": "계약 및 기술 인터페이스"
+  },
+  "Core Stakeholder Benefit": {
+    "ko": "핵심 이해관계자 효익"
+  },
+  "CosmoSeed / *SC Revenue Capture": {
+    "ko": "CosmoSeed / *SC 수익 실현(Revenue Capture)"
+  },
+  "Official Site: cosmoseed.sistarcompany.com ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com ↗"
+  },
+  "L2 CORPORATE & IR MONOGRAPH • BG-11": {
+    "ko": "L2 기업 및 IR 모노그래프 • BG-11"
+  },
+  "LIVE CORPORATE & IR PORTAL": {
+    "ko": "라이브 기업 및 IR 포털"
+  },
+  "Sense → Intelligence → Execute → Trade closed-loop automation": {
+    "ko": "Sense → Intelligence → Execute → Trade 폐루프(Closed-loop) 자동화"
+  },
+  "Idle Lands, RaaS/Display Ventures, Remote Users & B2B Buyers at t = 0": {
+    "ko": "t = 0 시점의 유휴 부지, RaaS/디스플레이 벤처, 원격 사용자 및 B2B 바이어"
+  },
+  "IR-touch desk Holo-Dock up to P3.9 Transparent AR LED walls": {
+    "ko": "IR-터치 데스크 Holo-Dock부터 최대 P3.9 투명 AR LED 월까지"
+  },
+  "*SC 20-year cross-border trade & scarlet.ai B2B export bridge": {
+    "ko": "*SC의 20년 크로스보더 무역 역량 및 scarlet.ai B2B 수출 브릿지"
+  },
+  "SISFARM THE AGENTIC • 4-LAYER OPERATING LOOP": {
+    "ko": "SISFARM THE AGENTIC • 4단계 운영 루프"
+  },
+  "01. SENSE — Universal Sensor Hub & Automated Drift Calibration (sisFarm Sense)": {
+    "ko": "01. SENSE — 범용 센서 허브 및 자동 드리프트 캘리브레이션 (sisFarm Sense)"
+  },
+  "02. INTELLIGENCE — Cost- & Yield-Quantified Action Plans (Qubit Algorithm™ × Intelligence-Core)": {
+    "ko": "02. INTELLIGENCE — 비용 및 수확량 정량화 실행 계획 (Qubit Algorithm™ × Intelligence-Core)"
+  },
+  "03. EXECUTE — Standardized Task JSON API for RaaS Robotics, Field Managers & 3D Twins": {
+    "ko": "03. EXECUTE — RaaS 로보틱스, 현장 관리자 및 3D 트윈을 위한 표준화된 Task JSON API"
+  },
+  "04. TRADE — Origin-Locked Global B2B Commercialization via scarlet.ai": {
+    "ko": "04. 무역 — scarlet.ai 기반 원산지 잠금(Origin-Locked) 글로벌 B2B 상용화"
+  },
+  "LIVING INDUSTRY VERTICALS & FIELD TESTBEDS": {
+    "ko": "실증 산업 버티컬 및 현장 테스트베드"
+  },
+  "DOMAIN 01 • PRECISION AGRICULTURE & SPACE BANK": {
+    "ko": "도메인 01 • 정밀 농업 및 Space Bank"
+  },
+  "DOMAIN 02 • AQUACULTURE & PET BIO SYNERGY": {
+    "ko": "도메인 02 • 수산양식 및 펫 바이오 시너지"
+  },
+  "DOMAIN 03 • PHASE 1 CASHFLOW & PATENT ENGINE": {
+    "ko": "도메인 03 • 1단계 현금흐름 및 특허 엔진"
+  },
+  "DOMAIN 04 • GREEN BIO & CARBON REDUCTION": {
+    "ko": "도메인 04 • 그린 바이오 및 탄소 감축"
+  },
+  "MULTI-PARTY CONTRACT & SPATIAL DISPLAY ARCHITECTURE": {
+    "ko": "다자간 계약 및 공간 디스플레이 아키텍처"
+  },
+  "DIRECT PORTAL NAVIGATION": {
+    "ko": "다이렉트 포털 내비게이션"
+  },
+  "01 • FLAGSHIP HOME": {
+    "ko": "01 • 플래그십 홈"
+  },
+  "CosmoSeed Inc. Overview": {
+    "ko": "CosmoSeed Inc. 개요"
+  },
+  "Parent *SC heritage, 4-Step Agentic Loop, and multi-party bio-orchestration summary.": {
+    "ko": "모기업 *SC 헤리티지, 4단계 에이전틱 루프 및 다자간 바이오 오케스트레이션 총괄."
+  },
+  "Open Home ↗": {
+    "ko": "홈 바로가기 ↗"
+  },
+  "02 • PLATFORM OS": {
+    "ko": "02 • 플랫폼 OS"
+  },
+  "Action-Plan OS scenarios, Space Bank land contracts, and RaaS venture orchestration.": {
+    "ko": "액션 플랜 OS 시나리오, Space Bank 토지 계약 및 RaaS 벤처 오케스트레이션."
+  },
+  "Open Platform ↗": {
+    "ko": "플랫폼 바로가기 ↗"
+  },
+  "03 • DEEP-TECH SPECS": {
+    "ko": "03 • 딥테크 기술 사양"
+  },
+  "Verify & 5-Tier 3D Display": {
+    "ko": "검증 및 5계층 3D 디스플레이"
+  },
+  "Universal sensor Data QA, Yield-Lock QR origin engine, and Holo-Dock to P3.9 AR LED matrix.": {
+    "ko": "범용 센서 데이터 QA, 수율 잠금(Yield-Lock) QR 원산지 엔진 및 Holo-Dock 연계 P3.9 AR LED 매트릭스."
+  },
+  "Open Technology ↗": {
+    "ko": "기술 사양 바로가기 ↗"
+  },
+  "04 • VERTICALS & TRADE": {
+    "ko": "04 • 버티컬 사업 및 글로벌 트레이드"
+  },
+  "4 Living Domains & scarlet.ai": {
+    "ko": "4대 라이프 도메인 및 scarlet.ai"
+  },
+  "Smart crops, Aquasis/SISPet bio-inputs, Yeongyang origin pilot, Spirulina ESG & B2B export.": {
+    "ko": "스마트 작물, Aquasis/SISPet 바이오 투입재, 영양 산지 파일럿, 스피루리나 ESG 및 B2B 수출."
+  },
+  "Open Solutions ↗": {
+    "ko": "솔루션 바로가기 ↗"
+  },
+  "05 • INVESTOR RELATIONS": {
+    "ko": "05 • 투자자 관계(IR)"
+  },
+  "5-Stream Model & Phase 1–5 IR": {
+    "ko": "5대 수익 스트림 모델 및 Phase 1–5 IR"
+  },
+  "Asset-light unit economics, 2026–2029+ master roadmap, and institutional IR deck inquiry.": {
+    "ko": "에셋라이트(Asset-light) 유닛 이코노믹스, 2026–2029+ 마스터 로드맵 및 기관 투자자용 IR 덱 문의."
+  },
+  "Open Investors (IR) ↗": {
+    "ko": "투자 정보(IR) 바로가기 ↗"
+  },
+  "06 • CORPORATE & LABS": {
+    "ko": "06 • 기업 거버넌스 및 랩스"
+  },
+  "Leadership & Global Hubs": {
+    "ko": "리더십 및 글로벌 거점 허브"
+  },
+  "Founder & CEO Dennii Ku, 8 international *SC hubs, Cheongdo 4-Season Lab & B2B desk.": {
+    "ko": "설립자 겸 CEO Dennii Ku, 8개 글로벌 *SC 허브, 청도 사계절 랩 및 B2B 데스크."
+  },
+  "Open Company ↗": {
+    "ko": "기업 정보 바로가기 ↗"
   }
 };
