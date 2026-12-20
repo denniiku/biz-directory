@@ -101834,7 +101834,7 @@ window.SC_TRANSLATIONS = {
     "zh-CN": "NBS（草本植萃）"
   },
   "Dazzle": {
-    "ko": "Dazzle",
+    "ko": "대즐 (Dazzle)",
     "id": "Dazzle",
     "vi": "Dazzle",
     "zh-CN": "Dazzle",
@@ -109064,7 +109064,8 @@ window.SC_TRANSLATIONS = {
     "ja": "コア実行エンジン："
   },
   "*SC EXECUTIVE COCKPIT": {
-    "ja": "*SC エグゼクティブコックピット"
+    "ja": "*SC エグゼクティブコックピット",
+    "ko": "*SC 최고경영진 총괄 코크핏"
   },
   "Workspace CRM + Telegram AI": {
     "ko": "워크스페이스 CRM + 텔레그램 인공지능(AI)",
@@ -111623,7 +111624,7 @@ window.SC_TRANSLATIONS = {
     "ja": "Scarlett The Cat ブランドプロミス"
   },
   "Scarlett The Cat": {
-    "ko": "Scarlett The Cat",
+    "ko": "스칼렛 더 캣 (Scarlett The Cat)",
     "id": "Scarlett The Cat",
     "vi": "Scarlett The Cat",
     "zh-CN": "Scarlett The Cat",
@@ -112463,5 +112464,1812 @@ window.SC_TRANSLATIONS = {
   },
   "Open Company ↗": {
     "ko": "기업 정보 바로가기 ↗"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/platform.html ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/platform.html ↗",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/platform.html ↗",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/platform.html ↗",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/platform.html ↗",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/platform.html ↗"
+  },
+  "Visit cosmoseed.sistarcompany.com/platform.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기 ↗",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/platform.html ↗",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/platform.html ↗",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/platform.html ↗",
+    "ja": "cosmoseed.sistarcompany.com/platform.html へ移動 ↗"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/solutions.html#verify ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#verify ↗"
+  },
+  "Visit cosmoseed.sistarcompany.com/solutions.html#verify ↗": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기 ↗",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#verify ↗",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#verify ↗",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#verify ↗",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html#verify へ移動 ↗"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/solutions.html#esg ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#esg ↗"
+  },
+  "Visit cosmoseed.sistarcompany.com/solutions.html#esg ↗": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기 ↗",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#esg ↗",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#esg ↗",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#esg ↗",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html#esg へ移動 ↗"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/technology.html ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/technology.html ↗",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/technology.html ↗",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/technology.html ↗",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/technology.html ↗",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/technology.html ↗"
+  },
+  "Visit cosmoseed.sistarcompany.com/technology.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기 ↗",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/technology.html ↗",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/technology.html ↗",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/technology.html ↗",
+    "ja": "cosmoseed.sistarcompany.com/technology.html へ移動 ↗"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/solutions.html ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html ↗",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html ↗",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html ↗",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html ↗",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html ↗"
+  },
+  "Visit cosmoseed.sistarcompany.com/solutions.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기 ↗",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html ↗",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html ↗",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html ↗",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html へ移動 ↗"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/investors.html ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/investors.html ↗",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/investors.html ↗",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/investors.html ↗",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/investors.html ↗",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/investors.html ↗"
+  },
+  "Visit cosmoseed.sistarcompany.com/investors.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기 ↗",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/investors.html ↗",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/investors.html ↗",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/investors.html ↗",
+    "ja": "cosmoseed.sistarcompany.com/investors.html へ移動 ↗"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/company.html ↗": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/company.html ↗",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/company.html ↗",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/company.html ↗",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/company.html ↗",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/company.html ↗"
+  },
+  "Visit cosmoseed.sistarcompany.com/company.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기 ↗",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/company.html ↗",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/company.html ↗",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/company.html ↗",
+    "ja": "cosmoseed.sistarcompany.com/company.html へ移動 ↗"
+  },
+  "CosmoSeed Inc. Home ↗": {
+    "ko": "CosmoSeed Inc. 홈 ↗",
+    "id": "Beranda CosmoSeed Inc. ↗",
+    "vi": "Trang chủ CosmoSeed Inc. ↗",
+    "zh-CN": "CosmoSeed Inc. 首页 ↗",
+    "ja": "CosmoSeed Inc. ホーム ↗"
+  },
+  "Open Monograph →": {
+    "ko": "모노그래프 열기 →",
+    "id": "Buka Monograf →",
+    "vi": "Mở chuyên khảo →",
+    "zh-CN": "打开专题报告 →",
+    "ja": "モノグラフを開く →"
+  },
+  "New Blue Cat (7kg / 15kg / 20kg) • Friend For Cat • Tom Cat (10kg) • Tom Cat Classic": {
+    "ko": "뉴 블루 캣 (7kg / 15kg / 20kg) • 프렌드 포 캣 • 톰 캣 (10kg) • 톰 캣 클래식"
+  },
+  "New Growing Puppy • New Small Breed • New Jindo Dog • Tom Jindo • Friend For Dog • My Dog • New Sky • Tom Dog": {
+    "ko": "뉴 그로잉 퍼피 • 뉴 스몰 브리드 • 뉴 진도 도그 • 톰 진도 • 프렌드 포 도그 • 마이 도그 • 뉴 스카이 • 톰 도그"
+  },
+  "New Special Dog Gold • Royal Special • Super Special • Performance Special • Special Dog Pro • Special Classic • Giant Large/Small Bite • Ace Dog • Economy Dog + Newell Pet Snack (10-in-1)": {
+    "ko": "뉴 스페셜 도그 골드 • 로열 스페셜 • 슈퍼 스페셜 • 퍼포먼스 스페셜 • 스페셜 도그 프로 • 스페셜 클래식 • 자이언트 라지/스몰 바이트 • 에이스 도그 • 이코노미 도그 + 뉴웰 펫 스낵 (10-in-1)"
+  },
+  "UPSTREAM GREEN-BIO ENTANGLEMENT • COSMOSEED INC.": {
+    "ko": "업스트림 그린바이오 얽힘(Entanglement) • COSMOSEED INC."
+  },
+  "CosmoSeed Bio-Inputs ↗": {
+    "ko": "CosmoSeed 바이오 투입재(Bio-Inputs) ↗"
+  },
+  "Upstream functional botanicals and phycocyanin-rich Spirulina cultivated under CosmoSeed Inc.'s Yield-Lock QR system supply traceable bio-actives into SISPet nutrition and dermatology lines.": {
+    "ko": "CosmoSeed Inc.의 Yield-Lock QR 시스템 하에서 재배된 업스트림 기능성 식물성 원료 및 피코시아닌 고함유 스피루리나는 SISPet의 영양 및 피부과 라인에 이력 추적이 가능한 바이오 활성 물질을 공급합니다."
+  },
+  "Origin-Verified Functional Herbs & Clean Spirulina Pet Bio-Inputs": {
+    "ko": "원산지 검증 기능성 허브 및 청정 스피루리나 기반 반려동물 바이오 투입재"
+  },
+  "Since 2003": {
+    "ko": "2003년 이래"
+  },
+  "End-to-end local regulatory licensing, cold/ambient quality control, and direct import by , SISTAR Vietnam Inc., and *SC regional hubs.": {
+    "ko": "현지 규제 인허가 취득, 콜드체인 및 상온 품질 관리(QC), 그리고 SISTAR Vietnam Inc. 및 *SC 지역 거점을 통한 엔드투엔드(End-to-End) 직수입 파이프라인."
+  },
+  "ECOSYSTEM BIO-ENTANGLEMENT • COSMOSEED INC.": {
+    "ko": "생태계 바이오 엔탱글먼트(ECOSYSTEM BIO-ENTANGLEMENT) • COSMOSEED INC."
+  },
+  "CosmoSeed Aqua Solutions ↗": {
+    "ko": "CosmoSeed 아쿠아 솔루션 ↗"
+  },
+  "Aquasis pairs directly with CosmoSeed Inc. ( ) for automated water-quality protection, 5-Tier 3D spatial aquarium subscriptions, and clean alkaline Spirulina conditioning feed.": {
+    "ko": "Aquasis는 자동화된 수질 보호 모니터링 체계, 5-Tier 3D 공간 아쿠아리움 구독 솔루션, 고순도 알칼리성 스피룰리나 컨디셔닝 피드 공급을 위해 CosmoSeed Inc. ( )와 직접 연동됩니다."
+  },
+  "AI Water Telemetry, 3D Living Desktop Aquariums & Spirulina Live Feed": {
+    "ko": "AI 기반 수질 텔레메트리, 3D 리빙 데스크톱 아쿠아리움 및 스피룰리나 생체 피드"
+  },
+  "sisFarm the Agentic — Action-Plan Farming OS & 4-Party Orchestration": {
+    "ko": "sisFarm the Agentic — 실행 계획 기반 파밍 OS 및 4자 오케스트레이션"
+  },
+  "One Field Signal Synchronized Across Five Farming Agents & Four Economic Participants": {
+    "ko": "5개 영농 에이전트 및 4대 경제 참여자 간 동기화되는 단일 필드 시그널"
+  },
+  "How Every Ecosystem Participant Captures Verified Value": {
+    "ko": "생태계 전 참여자의 검증된 가치 포착 메커니즘"
+  },
+  "Practical Field Adoption Without Surrendering Grower Control": {
+    "ko": "재배자 통제권을 유지하는 실무 현장 도입 전략"
+  },
+  "01. 4-Stage Autonomy Ladder (Observe -> Advise -> Copilot -> Guardrailed Autopilot)": {
+    "ko": "01. 4단계 자율화 사다리 (관측 -> 조언 -> 코파일럿 -> 가드레일 기반 오토파일럿)"
+  },
+  "02. Strict Two-Track Corporate Separation (CosmoSeed Inc. OS vs. scarlet.ai Commerce)": {
+    "ko": "02. 엄격한 투트랙 법인 분리 체계 (CosmoSeed Inc. OS vs. scarlet.ai 커머스)"
+  },
+  "Operated by CosmoSeed Inc. (cosmoseed.sistarcompany.com), sisFarm the Agentic replaces passive sensor dashboards with profit-calculated Action Plans—orchestrating rural farms (Space Bank), robotics & display startups (RaaS), remote living-twin subscribers, and global B2B buyers (scarlet.ai) on one asset-light platform.": {
+    "ko": "CosmoSeed Inc. (cosmoseed.sistarcompany.com)가 운영하는 sisFarm the Agentic은 수동적인 센서 대시보드를 수익 기반 최적화 실행 계획(Action Plans)으로 대체하여, 지방 농가(Space Bank), 로보틱스 및 디스플레이 스타트업(RaaS), 원격 리빙트윈 구독자, 글로벌 B2B 바이어(scarlet.ai)를 단일 경량 자산(Asset-light) 플랫폼 상에서 유기적으로 오케스트레이션합니다."
+  },
+  "Explore interactive 4-stakeholder contract matrices, 5 specialized farming AI agents, and RaaS API integration on the official CosmoSeed Inc. platform portal.": {
+    "ko": "CosmoSeed Inc. 공식 플랫폼 포털에서 인터랙티브 4자 이해관계자 계약 매트릭스, 5대 농업 전문 AI 에이전트, RaaS API 연동 아키텍처를 확인하십시오."
+  },
+  "Growers and B2B off-takers rarely benefit from raw sensor charts alone. Powered by *SC's Intelligence-Core, sisFarm the Agentic translates low-cost field telemetry into cost-weighed operational tasks dispatched to human growers, RaaS robots, and remote 3D displays.": {
+    "ko": "단순 센서 차트 데이터만으로는 재배 농가와 B2B 오프테이커(off-taker) 모두 실질적 효용을 얻기 어렵습니다. *SC의 Intelligence-Core를 기반으로 구동되는 sisFarm the Agentic은 저비용 현장 텔레메트리 데이터를 비용 가중치가 적용된 운영 과업(operational tasks)으로 변환하여 전문 농업인, RaaS 로봇 및 원격 3D 디스플레이로 즉각 디스패치합니다."
+  },
+  "CosmoSeed Inc. aligns incentives across landowners, hardware engineers, urban subscribers, and overseas buyers through transparent role separation:": {
+    "ko": "CosmoSeed Inc.는 투명한 역할 분리를 통해 토지 소유주, 하드웨어 엔지니어, 도시 거주 구독자 및 해외 바이어 간의 인센티브를 정밀하게 일치(alignment)시킵니다."
+  },
+  "Partner farms adopt automation at their own pace—starting from passive sensor drift cleansing and morning mobile action briefs, advancing to one-tap Copilot approval, and activating bounded Autopilot within strict biological safety guardrails.": {
+    "ko": "파트너 농가는 수동적 센서 드리프트 정제 및 모바일 모닝 액션 브리핑을 시작으로, 원탭 코파일럿(Copilot) 승인을 거쳐, 엄격한 생물학적 안전 가드레일(guardrails) 내에서 제약적 오토파일럿(Autopilot)을 활성화하는 등 각자의 페이스에 맞춰 자동화를 단계적으로 도입합니다."
+  },
+  "CosmoSeed Inc. maintains high-margin software, AI agent, and origin-verification IP integrity, while physical crop export, RaaS hardware brokerage, and trade financing clear cleanly through scarlet.ai and SISTAR Korea Co., Ltd.": {
+    "ko": "CosmoSeed Inc.는 고마진 소프트웨어, AI 에이전트 및 원산지 검증 IP의 무결성을 유지하며, 실물 농산물 수출, RaaS 하드웨어 브로커리지 및 무역 금융 결제는 scarlet.ai 및 SISTAR Korea Co., Ltd.를 통해 투명하고 명확하게 정산·처리됩니다."
+  },
+  "1. Farms & Idle Landowners (Space Bank)": {
+    "ko": "1. 농가 및 유휴 부지 소유주 (Space Bank)"
+  },
+  "Greenhouse, orchard, aquaculture tank, or rural mill slots": {
+    "ko": "온실, 과수원, 양식 수조 또는 시골 정미소 슬롯"
+  },
+  "Guardrailed AI prescriptions, RaaS dispatch & origin QR certification": {
+    "ko": "가드레일 기반 AI 처방, RaaS 디스패치 및 원산지 QR 인증"
+  },
+  "Base slot lease stability + yield improvement & premium B2B off-take": {
+    "ko": "기본 슬롯 임대 안정성 + 수확량 증대 및 프리미엄 B2B 오프테이크(Off-take)"
+  },
+  "2. Sensor, Robot & Display Ventures": {
+    "ko": "2. 센서, 로봇 및 디스플레이 벤처"
+  },
+  "Field actuators, universal sensors, optical 3D display hardware": {
+    "ko": "현장 액추에이터, 범용 센서, 광학 3D 디스플레이 하드웨어"
+  },
+  "Standard Task JSON API, Cheongdo 4-season testbed & Works-with-sisFarm preset": {
+    "ko": "표준 태스크 JSON API, 청도 4계절 테스트베드 및 Works-with-sisFarm 프리셋"
+  },
+  "Zero-CAC B2B/D2C equipment rental (RaaS) & dropship hardware sales": {
+    "ko": "CAC(고객획득비용) 제로 기반 B2B/D2C 장비 렌탈(RaaS) 및 드롭쉽 하드웨어 세일즈"
+  },
+  "3. Remote Users & B2G / Schools": {
+    "ko": "3. 원격 사용자 및 B2G / 교육 기관"
+  },
+  "Slot subscription or STEM smart-farm pavilion adoption": {
+    "ko": "슬롯 구독 또는 STEM 스마트팜 파빌리온 도입"
+  },
+  "Real-time 3D Living Twin interaction (IR touch / voice / orb / LED)": {
+    "ko": "실시간 3D 리빙트윈(Living Twin) 인터랙션 (적외선 IR 터치 / 음성 / 오브 / LED)"
+  },
+  "Hands-on remote cultivation experience + harvested produce delivery": {
+    "ko": "원격 실감 재배 체험 + 수확 농산물 실물 배송"
+  },
+  "4. Global B2B Buyers (via scarlet.ai)": {
+    "ko": "4. 글로벌 B2B 바이어 (scarlet.ai 연계)"
+  },
+  "Forward volume orders for specialty crops & bio-inputs": {
+    "ko": "특수 작물 및 바이오 원료 대상 선도 대량 발주(Forward Volume Orders)"
+  },
+  "Continuous CCTV & Yield-Lock QR origin proof + 8-hub export clearing": {
+    "ko": "상시 CCTV 및 수율 확정(Yield-Lock) QR 원산지 증명 + 8대 거점 수출 통관"
+  },
+  "Counterfeit-resistant supply of Korean crops, Spirulina & pet-bio inputs": {
+    "ko": "위·변조 방지 기반 한국산 농작물, 스피룰리나 및 펫 바이오 원료 공급망"
+  },
+  "Participant Group": {
+    "ko": "생태계 참여 주체군"
+  },
+  "Contribution to Ecosystem": {
+    "ko": "생태계 기여 가치"
+  },
+  "sisFarm the Agentic Enablement": {
+    "ko": "sisFarm: 에이전틱 구현 체계(Agentic Enablement)"
+  },
+  "Primary Value & Revenue Model": {
+    "ko": "핵심 가치 제안 및 수익 모델"
+  },
+  "sisFarm the Agentic Multi-Party Field Orchestration": {
+    "ko": "sisFarm: 에이전틱 다자간 현장 오케스트레이션"
+  },
+  "5-Agent Synchronous State Bus & Action Plans": {
+    "ko": "5대 에이전트 동기식 상태 버스(State Bus) 및 실행 계획(Action Plans)"
+  },
+  "Cheongdo & Rural Space Bank Farm Integration": {
+    "ko": "청도 및 농촌공간은행 농가 통합 연계"
+  },
+  "COSMOSEED INC. PILLAR 01 • MULTI-PARTY AGENTIC FARMING OS": {
+    "ko": "COSMOSEED INC. PILLAR 01 • 다자간 에이전틱 파밍 OS"
+  },
+  "LIVE PLATFORM OS • COSMOSEED INC.": {
+    "ko": "라이브 플랫폼 OS • COSMOSEED INC."
+  },
+  "Climate, Aqua, Vision/Memory, Origin Verify & Harvest/Trade": {
+    "ko": "기후, 수자원, 비전/메모리, 원산지 검증 및 수확/무역"
+  },
+  "Farms, Hardware Ventures, Remote Subscribers & Global B2B Buyers": {
+    "ko": "농가, 하드웨어 벤처, 원격 구독자 및 글로벌 B2B 바이어"
+  },
+  "Observe -> Advise -> Copilot -> Guardrailed Autopilot": {
+    "ko": "관측(Observe) -> 제언(Advise) -> 코파일럿(Copilot) -> 가드레일 기반 자율주행(Guardrailed Autopilot)"
+  },
+  "Contract-Based Slot Scaling Without Heavy Farmland Purchase CapEx": {
+    "ko": "과중한 농지 매입 CapEx 배제 기반 계약형 슬롯 스케일링"
+  },
+  "01 • BEYOND PASSIVE MONITORING TO EXECUTABLE ACTION PLANS": {
+    "ko": "01 • 수동적 모니터링을 넘어 실행 가능한 액션 플랜으로"
+  },
+  "INTELLIGENCE -> EXECUTE -> TRADE)\">": {
+    "ko": "인텔리전스 -> 실행 -> 무역)\">"
+  },
+  "02 • FOUR-STAKEHOLDER CONTRACT & VALUE MATRIX": {
+    "ko": "02 • 4대 이해관계자 계약 및 가치 매트릭스"
+  },
+  "03 • PHASED AUTONOMY & RISK GOVERNANCE": {
+    "ko": "03 • 단계별 자율성 및 리스크 거버넌스"
+  },
+  "OFFICIAL STANDALONE PORTAL • COSMOSEED INC.": {
+    "ko": "공식 독립 포털 • COSMOSEED INC."
+  },
+  "Inspect the Live 4-Party Platform & Multi-Agent Console": {
+    "ko": "실시간 4자 플랫폼 및 멀티 에이전트 콘솔 검토"
+  },
+  "Explore full EN/KR technical architecture, live multi-agent workflows, and B2B/IR partnership tracks on cosmoseed.sistarcompany.com.": {
+    "ko": "cosmoseed.sistarcompany.com에서 영/한 기술 아키텍처 전문, 실시간 멀티 에이전트 워크플로우, B2B/IR 파트너십 트랙을 확인하십시오."
+  },
+  "Entity Distinction Note: is a dedicated smart-farming agent & AI farming intelligence corporation under , distinct from the universal business-model generation framework of the .": {
+    "ko": "법인 식별 고지: 는 산하의 전용 스마트 파밍 에이전트 및 AI 농업 인텔리전스 법인이며, 의 범용 비즈니스 모델 생성 프레임워크와 명확히 구분됩니다."
+  },
+  "sisFarm Verify — Physical Yield-Lock QR & Continuous CCTV Origin Verification": {
+    "ko": "sisFarm Verify — 물리적 수확량 락(Yield-Lock) QR 및 연속 CCTV 원산지 검증"
+  },
+  "Why Paper Origin Certificates Fail—and How Physical Yield-Lock Stops Bag-Swapping": {
+    "ko": "지류 원산지 증명서의 구조적 결함과 물리적 수확량 락(Yield-Lock)을 통한 포대갈이 원천 차단 메커니즘"
+  },
+  "End-to-End Chain-of-Custody Specifications": {
+    "ko": "엔드투엔드 관리 연속성(Chain-of-Custody) 기술 규격"
+  },
+  "From Korean Specialty Crops to Cross-Border Pet & Bio Raw Materials": {
+    "ko": "국내 특산 농산물부터 크로스보더 펫·바이오 원자재까지"
+  },
+  "01. High-Trust Regional Pilots (Yeongyang Red Pepper & Cheongdo Produce)": {
+    "ko": "01. 고신뢰 지역 파일럿(영양 고추 및 청도 특산물)"
+  },
+  "02. Upstream Bio-Input Verification for SISPet & Aquasis": {
+    "ko": "02. SISPet 및 Aquasis를 위한 업스트림 바이오 원자재 검증"
+  },
+  "Engineered by CosmoSeed Inc. as an immediately deployable Phase-1 SaaS and B2B trust solution, sisFarm Verify combats agricultural bag-swapping and origin laundering by coupling an accessible field CCTV + weigh-scale kit with Physical Yield-Lock QR issuance—capping printable origin certificates strictly to verified harvest and intake mass.": {
+    "ko": "CosmoSeed Inc.가 즉각 상용 배포 가능한 Phase-1 SaaS 및 B2B 신뢰 솔루션으로 설계한 sisFarm Verify는, 도입이 용이한 현장 CCTV 및 계량 스케일 키트를 물리적 수확량 락(Physical Yield-Lock) QR 발급 체계와 결합하여 인쇄 가능한 원산지 증명서 수량을 검증된 수확 및 입고 질량으로 엄격히 제한함으로써 농산물 포대갈이와 원산지 세탁을 원천 차단합니다."
+  },
+  "Review the Yeongyang red-pepper and Cheongdo specialty produce verification architecture and buyer QR audit trail on cosmoseed.sistarcompany.com.": {
+    "ko": "cosmoseed.sistarcompany.com에서 영양 고추 및 청도 특산물 검증 아키텍처와 바이어 QR 감사 추적(Audit Trail)을 확인하십시오."
+  },
+  "Conventional agricultural traceability relies on self-reported paper logs, allowing unscrupulous middlemen to mix imported bulk produce under domestic premium labels. sisFarm Verify binds digital QR tokens directly to physical mass conservation and uninterrupted computer-vision chain-of-custody.": {
+    "ko": "기존 농산물 이력추적제는 자가 보고형 지류 대장에 의존하여 부정 유통업자가 수입산 벌크 농산물을 프리미엄 국내산 라벨로 둔갑시키는 취약점을 안고 있습니다. sisFarm Verify는 디지털 QR 토큰을 물리적 질량 보존 법칙 및 무중단 컴퓨터 비전 관리 연속성(Chain-of-Custody)에 직접 바인딩합니다."
+  },
+  "Designed for rural cooperatives, local mills, and high-value bio-input producers without requiring costly industrial ERP hardware:": {
+    "ko": "고비용의 산업용 ERP 하드웨어 없이도 지역 농협, 가공 시설 및 고부가가치 바이오 원자재 생산자가 즉각 도입할 수 있도록 설계:"
+  },
+  "Targets high-price-gap Korean agricultural categories where authentic domestic origin commands substantial retail and B2B premiums when backed by visual chain-of-custody.": {
+    "ko": "시각적 관리 연속성(Chain-of-Custody)이 뒷받침될 때 진정성 있는 국내산 원산지가 막대한 소매 및 B2B 프리미엄을 확보하는 고가격차 국내 농산물 품목군을 타깃팅합니다."
+  },
+  "Extends identical Yield-Lock batch traceability to clean Korean functional herbs and indoor Spirulina biomass supplied into *SC's companion pet nutrition and ornamental aquaculture lines.": {
+    "ko": "*SC의 반려동물 뉴트리션 및 관상어 양식 라인에 공급되는 청정 국산 기능성 약초 및 실내 재배 스피루리나 바이오매스에 동일한 수확량 락(Yield-Lock) 배치 이력추적성을 확장 적용합니다."
+  },
+  "1. Cultivation Log": {
+    "ko": "1. 재배 일지 (Cultivation Log)"
+  },
+  "Periodic field imagery & micro-climate summary": {
+    "ko": "주기적 현장 영상 및 미기후(Micro-climate) 요약 데이터"
+  },
+  "Confirms active crop growth timeline at registered GPS parcel": {
+    "ko": "등록된 GPS 필지 내 실질적 작물 생육 타임라인 검증"
+  },
+  "Establishes authentic farm provenance prior to harvest": {
+    "ko": "수확 전 단계의 진본 농가 기원(Provenance) 확립"
+  },
+  "2. Raw Weigh-In": {
+    "ko": "2. 원물 반입 계량 (Raw Weigh-In)"
+  },
+  "Digital scale telemetry at drying/milling intake": {
+    "ko": "건조 및 도정 투입 단계의 디지털 계량 텔레메트리"
+  },
+  "Records gross raw weight and applies crop-specific dry-yield conversion": {
+    "ko": "원물 총중량(Gross Weight) 기록 및 작물별 건조 수율 환산식 적용"
+  },
+  "Calculates maximum permissible finished package count": {
+    "ko": "최대 허용 완제품 패키지 생산 수량 정밀 산출"
+  },
+  "3. Processing Continuity": {
+    "ko": "3. 가공 공정 연속성 (Processing Continuity)"
+  },
+  "Low-cost CCTV batch-zone tracking": {
+    "ko": "비용 효율적 CCTV 기반 배치(Batch) 구역 추적"
+  },
+  "Flags unscheduled off-hours stock entry or bag-substitution anomalies": {
+    "ko": "비인가 시간대 재고 유입 및 포대 바꿔치기(Bag-Substitution) 이상 징후 감지"
+  },
+  "Protects honest domestic cooperatives from illicit dilution": {
+    "ko": "불법 희석·혼입(Illicit Dilution) 차단을 통한 정직한 국내 영농조합 보호"
+  },
+  "4. Yield-Lock QR Minting": {
+    "ko": "4. 수율 록(Yield-Lock) QR 민팅"
+  },
+  "Serialized cryptographic QR per pouch/box": {
+    "ko": "파우치 및 박스별 직렬화된 암호학적 QR 발급"
+  },
+  "Blocks extra QR generation once converted net mass is exhausted": {
+    "ko": "환산 순중량(Net Mass) 소진 시 초과 QR 생성 원천 차단"
+  },
+  "Unlocks trusted B2B export premiums on scarlet.ai": {
+    "ko": "scarlet.ai 플랫폼 기반 고신뢰 B2B 수출 프리미엄 실현"
+  },
+  "Verification Stage": {
+    "ko": "검증 단계 (Verification Stage)"
+  },
+  "Captured Physical Signal": {
+    "ko": "포착된 물리적 시그널 (Captured Physical Signal)"
+  },
+  "AI Audit Logic": {
+    "ko": "AI 감사 로직 (AI Audit Logic)"
+  },
+  "Commercial Impact for Buyers & Farms": {
+    "ko": "바이어 및 농가를 위한 상업적 파급효과 (Commercial Impact)"
+  },
+  "Continuous CCTV & Intake Weigh-In Matching": {
+    "ko": "상시 CCTV 영상 분석 및 반입 계량 데이터 매칭"
+  },
+  "Physical Yield-Lock QR Issuance Control": {
+    "ko": "물리적 수율 연계 Yield-Lock QR 발행 통제"
+  },
+  "Origin-Verified Specialty Produce Export Bridge": {
+    "ko": "원산지 검증 프리미엄 특산물 수출 브릿지"
+  },
+  "COSMOSEED INC. PILLAR 02 • PHASE-1 CASHFLOW & ORIGIN INTEGRITY ENGINE": {
+    "ko": "COSMOSEED INC. PILLAR 02 • PHASE-1 현금흐름 및 원산지 무결성 엔진"
+  },
+  "PHASE-1 COMMERCIAL SOLUTION • YIELD-LOCK QR": {
+    "ko": "PHASE-1 상용화 솔루션 • YIELD-LOCK QR"
+  },
+  "Accessible Farm/Mill Starter Kit (IP CCTV + Weigh Bridge Interface)": {
+    "ko": "접근성이 뛰어난 농장/도정 시설 스타터 키트 (IP CCTV + 계근대 인터페이스)"
+  },
+  "QR Minting Strictly Capped by Verified Harvest & Milling Mass": {
+    "ko": "검증된 수확량 및 도정 질량에 엄격히 연동·제한되는 QR 민팅"
+  },
+  "Automated Visual Continuity Tracking Across Drying, Milling & Packing": {
+    "ko": "건조, 도정 및 포장 전 공정에 걸친 시각적 연속성 자동 추적"
+  },
+  "Recurring Verification Subscription + Per-Unit QR Issuance Revenue": {
+    "ko": "반복 검증 구독 모델 + 단위당 QR 발행 기반 매출 구조"
+  },
+  "01 • CLOSING THE PAPER-CERTIFICATE LOOPHOLE": {
+    "ko": "01 • 종이 인증서 취약점 및 허점의 원천 차단"
+  },
+  "02 • VERIFICATION PIPELINE & PILOT DEPLOYMENTS": {
+    "ko": "02 • 검증 파이프라인 및 파일럿 실증 배포"
+  },
+  "03 • COMMERCIAL SCALABILITY ACROSS *SC": {
+    "ko": "03 • *SC 전반에 걸친 상업적 확장성(Scalability)"
+  },
+  "See sisFarm Verify Case Studies & Pilot Specifications": {
+    "ko": "sisFarm Verify 사례 연구 및 파일럿 기술 규격 확인"
+  },
+  "Open cosmoseed.sistarcompany.com/solutions.html#verify ↗": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기 ↗"
+  },
+  "5-Tier 3D Living Twins & Spirulina Circular Bio-ESG": {
+    "ko": "5계층(5-Tier) 3D 리빙 트윈 및 스피루리나 순환형 바이오-ESG"
+  },
+  "Real Living Plants & Aquariums on Your Desk—Not Synthetic CGI Animations": {
+    "ko": "합성 CGI 애니메이션이 아닌 데스크 위에 구현되는 실제 생체 식물 및 아쿠아리움"
+  },
+  "Scalable Spatial Visualization from Home Desks to B2G Smart-Farm Pavilions": {
+    "ko": "홈 데스크부터 B2G 스마트팜 파빌리온까지 확장 가능한 공간 시각화(Spatial Visualization)"
+  },
+  "Zero-Waste Microalgae ESG Fueling *SC's Companion & Marine Verticals": {
+    "ko": "*SC의 반려동물 및 해양 버티컬을 구동하는 제로 웨이스트 미세조류 ESG"
+  },
+  "01. Aquasis Marine & Ornamental Aquarium Entanglement": {
+    "ko": "01. Aquasis 해양 및 관상용 아쿠아리움 얽힘(Entanglement)"
+  },
+  "02. Alkaline Spirulina Carbon Capture & Pet Bio-Inputs": {
+    "ko": "02. 알칼리성 스피루리나 탄소 포집 및 반려동물 바이오 투입재"
+  },
+  "CosmoSeed Inc. bridges physical cultivation and urban spaces through One Source, Multi-Display spatial relay—projecting live R&D center crops and ornamental aquariums onto 5 tiers of user-selectable 3D displays—while operating alkaline Spirulina microalgae carbon-capture loops that feed Aquasis and SISPet.": {
+    "ko": "CosmoSeed Inc.는 'One Source, Multi-Display' 공간 릴레이를 통해 물리적 재배 환경과 도시 공간을 연결합니다. R&D 센터의 생체 작물 및 관상용 아쿠아리움을 사용자가 선택 가능한 5단계 3D 디스플레이로 실시간 프로젝션하는 동시에, Aquasis 및 SISPet에 공급되는 알칼리성 스피루리나 미세조류 탄소 포집 루프를 운영합니다."
+  },
+  "Inspect the 5-Tier 3D display matrix (Tier 1 Pyramid to Tier 5 Transparent/Immersive LED) and Spirulina circular bio-economy on cosmoseed.sistarcompany.com.": {
+    "ko": "cosmoseed.sistarcompany.com에서 5-Tier 3D 디스플레이 매트릭스(Tier 1 피라미드부터 Tier 5 투명/몰입형 LED까지) 및 스피루리나 순환 바이오 경제를 확인하십시오."
+  },
+  "Optical black-backdrop studio tanks and cultivation slots at our R&D center stream live isolated video, parametric sensor HUDs, and daily 3D reconstructions to certified third-party display hardware—allowing urban subscribers, offices, and schools to nurture real living organisms remotely.": {
+    "ko": "당사 R&D 센터의 광학 블랙 백드롭 스튜디오 수조 및 재배 슬롯은 라이브 격리 영상, 파라메트릭 센서 HUD, 일일 3D 재구성 데이터를 인증된 서드파티 디스플레이 하드웨어로 스트리밍하여 도시 구독자, 기업 오피스, 교육 기관이 원격으로 실제 생명체를 양육할 수 있도록 지원합니다."
+  },
+  "Rather than manufacturing capital-heavy display hardware in-house, CosmoSeed Inc. certifies partner display devices via Works-with-sisFarm presets and brokers them through scarlet.ai:": {
+    "ko": "CosmoSeed Inc.는 자본 집약적인 디스플레이 하드웨어를 사내에서 직접 제조하는 대신, 'Works-with-sisFarm' 사전 설정을 통해 파트너 디스플레이 디바이스를 공인 인증하고 scarlet.ai를 통해 중개 및 유통합니다:"
+  },
+  "Pairs water-quality AI and disease-early-warning vision with subscription desktop living aquariums, lowering maintenance barriers for urban aquarium hobbyists.": {
+    "ko": "수질 분석 AI 및 질병 조기 경보 비전 솔루션을 구독형 데스크톱 바이오 아쿠아리움과 연계하여, 도심형 아쿠아리움 애호가를 위한 유지보수 진입 장벽을 대폭 완화합니다."
+  },
+  "High-pH indoor photobioreactors suppress competing contaminants without antibiotics while converting CO2 into phycocyanin-rich Spirulina harvested for Aquasis conditioning feed and SISPet coat/immune supplements.": {
+    "ko": "고(高)pH 실내 광생물반응기를 통해 항생제 없이 경쟁 오염원을 원천 억제하는 동시에, CO2를 피코시아닌이 풍부한 스피루리나로 전환하여 Aquasis 컨디셔닝 사료 및 SISPet 피모·면역 영양 보충제 원료로 수확합니다."
+  },
+  "Tier 1 • Entry Maker": {
+    "ko": "Tier 1 • 엔트리 메이커 (Entry Maker)"
+  },
+  "Smartphone / Tablet 4-Sided Optical Pyramid": {
+    "ko": "스마트폰 / 태블릿 4면 광학 피라미드"
+  },
+  "Mobile App Tap & Voice": {
+    "ko": "모바일 앱 탭 및 음성 인터랙션"
+  },
+  "K-12 STEM Kits & Trial Subscribers": {
+    "ko": "K-12 STEM 키트 및 트라이얼 구독자"
+  },
+  "Tier 2 • Ambient Home": {
+    "ko": "Tier 2 • 앰비언트 홈 (Ambient Home)"
+  },
+  "Spherical Acrylic Palantir Orb + Mini Base Projector": {
+    "ko": "구형 아크릴 팔란티어 오브(Palantir Orb) + 미니 베이스 프로젝터"
+  },
+  "Ambient Status Glow & Mobile Control": {
+    "ko": "앰비언트 상태 표시 글로우 및 모바일 제어"
+  },
+  "Home Study Desks, Pet/Aqua Enthusiasts": {
+    "ko": "홈 스터디 데스크, 펫/아쿠아 엔스지애스트"
+  },
+  "Tier 3 • Pro Desk Dock": {
+    "ko": "Tier 3 • 프로 데스크 독 (Pro Desk Dock)"
+  },
+  "45° Optical Beamsplitter Chamber + USB IR Touch Bar": {
+    "ko": "45° 광학 빔스플리터 챔버 + USB IR 터치 바"
+  },
+  "Direct Finger IR Touch & Voice Approval": {
+    "ko": "다이렉트 핑거 IR 터치 및 음성 승인"
+  },
+  "Executive Offices, Cafes & Clinics": {
+    "ko": "임원 집무실, 프리미엄 카페 및 전문 클리닉"
+  },
+  "Tier 4 • Architectural Glass": {
+    "ko": "Tier 4 • 아키텍처럴 글래스 (Architectural Glass)"
+  },
+  "P3.9 Adhesive Transparent LED Film (80%+ Transparency, ~4,000 nits)": {
+    "ko": "P3.9 점착형 투명 LED 필름 (투과율 80% 이상, ~4,000 nits)"
+  },
+  "Storefront / Lobby Interactive Kiosk": {
+    "ko": "스토어프론트 / 로비 인터랙티브 키오스크"
+  },
+  "Retail Flagships, Corporate ESG Lobbies": {
+    "ko": "리테일 플래그십 스토어, 엔터프라이즈 ESG 로비"
+  },
+  "Tier 5 • Immersive Venue": {
+    "ko": "Tier 5 • 이머시브 베뉴 (Immersive Venue)"
+  },
+  "Multi-Wall LED / Projection Mapping Smart-Farm Room": {
+    "ko": "멀티월(Multi-Wall) LED / 프로젝션 매핑 스마트팜 룸"
+  },
+  "Multi-User Group Classroom Control": {
+    "ko": "다중 사용자 그룹 클래스룸 통합 제어"
+  },
+  "Municipal B2G Experience Halls & Schools": {
+    "ko": "지자체 B2G 체험관 및 교육 기관"
+  },
+  "Display Tier": {
+    "ko": "디스플레이 티어(Tier)"
+  },
+  "Form Factor & Optical Spec": {
+    "ko": "폼팩터 및 광학 사양(Optical Spec)"
+  },
+  "Interaction Mode": {
+    "ko": "인터랙션 모드(Interaction Mode)"
+  },
+  "Primary Customer Segment": {
+    "ko": "핵심 타깃 고객군(Segment)"
+  },
+  "Ambient Acrylic Orb & 45-Deg IR Touch Holo-Dock": {
+    "ko": "앰비언트 아크릴 오브 및 45도 IR 터치 홀로독"
+  },
+  "Live Ornamental Aqua & Crop 3D Spatial Relay": {
+    "ko": "실시간 관상용 수중 생태 및 작물 3D 공간 릴레이"
+  },
+  "Alkaline Spirulina Carbon-Capture & Bio-Circularity": {
+    "ko": "알칼리성 스피룰리나 탄소 포집 및 바이오 순환성"
+  },
+  "COSMOSEED INC. PILLAR 03 • SPATIAL LIVING TWINS & CIRCULAR BIO-ESG": {
+    "ko": "COSMOSEED INC. PILLAR 03 • 공간 리빙 트윈 & 순환형 바이오 ESG"
+  },
+  "SPATIAL TWINS & SPIRULINA ESG • COSMOSEED INC.": {
+    "ko": "공간 트윈 & 스피룰리나 ESG • COSMOSEED INC."
+  },
+  "Smartphone Pyramid, Acrylic Orb, 45° IR Holo-Dock to P3.9 Transparent LED": {
+    "ko": "스마트폰 피라미드, 아크릴 오브, 45° IR 홀로독부터 P3.9 투명 LED까지"
+  },
+  "IR Touch & Voice Commands Trigger Real Remote Watering, Feeding & LEDs": {
+    "ko": "IR 터치 및 음성 명령 기반 실시간 원격 관수, 피딩 및 LED 제어 구동"
+  },
+  "High-Alkalinity Low-Contamination Indoor Spirulina CO2 Bio-Fixation": {
+    "ko": "고알칼리·저오염 실내 스피룰리나 기반 CO2 생물학적 고정화(Bio-Fixation)"
+  },
+  "Biomass Upcycled into Aquasis Live Feed & SISPet Functional Inputs": {
+    "ko": "Aquasis 생먹이 및 SISPet 기능성 투입 원료로 업사이클링되는 바이오매스"
+  },
+  "01 • ONE SOURCE, MULTI-DISPLAY SPATIAL TELEPRESENCE": {
+    "ko": "01 • 원소스-멀티디스플레이 공간 텔레프레즌스(Spatial Telepresence)"
+  },
+  "02 • 5-TIER HARDWARE-AGNOSTIC DISPLAY MATRIX": {
+    "ko": "02 • 5-티어 하드웨어 비종속형(Hardware-Agnostic) 디스플레이 매트릭스"
+  },
+  "03 • SYNERGY WITH AQUASIS & SISPET": {
+    "ko": "03 • AQUASIS 및 SISPet 연계 시너지"
+  },
+  "Explore 3D Spatial Living Twins & Spirulina ESG Solutions": {
+    "ko": "3D 공간 리빙 트윈 및 스피룰리나 ESG 솔루션 탐색"
+  },
+  "SISTAR FARMING INTELLIGENCE, THE AGENTIC (SISFARM)": {
+    "ko": "SISTAR 농업 인텔리전스, THE AGENTIC (SISFARM)"
+  },
+  "COSMOSEED INC. SPECIALIZED L3 MONOGRAPHS & LIVE PORTAL BRIDGES": {
+    "ko": "COSMOSEED INC. 특화 L3 모노그래프 및 라이브 포털 브릿지"
+  },
+  "COSMOSEED INC. PILLAR 01": {
+    "ko": "COSMOSEED INC. 핵심 전략 축 01"
+  },
+  "sisFarm the Agentic by CosmoSeed Inc. (cosmoseed.sistarcompany.com/platform.html) — Multi-agent smart farming orchestration OS connecting idle farms, robotics ventures, remote users, and global B2B buyers.": {
+    "ko": "CosmoSeed Inc.의 sisFarm the Agentic (cosmoseed.sistarcompany.com/platform.html) — 유휴 농지, 로보틱스 벤처, 원격 유저 및 글로벌 B2B 바이어를 유기적으로 연결하는 멀티 에이전트 스마트 파밍 오케스트레이션 OS."
+  },
+  "COSMOSEED INC. PILLAR 02": {
+    "ko": "COSMOSEED INC. 핵심 전략 축 02"
+  },
+  "sisFarm Verify by CosmoSeed Inc. (cosmoseed.sistarcompany.com/solutions.html#verify) — Low-cost CCTV continuity and weigh-in Yield-Lock QR origin verification preventing agricultural origin laundering.": {
+    "ko": "CosmoSeed Inc.의 sisFarm Verify (cosmoseed.sistarcompany.com/solutions.html#verify) — 농산물 원산지 세탁을 원천 차단하는 저비용 CCTV 연속성 및 계량 연동 Yield-Lock QR 기반 원산지 검증 솔루션."
+  },
+  "COSMOSEED INC. PILLAR 03": {
+    "ko": "COSMOSEED INC. 핵심 전략 축 03"
+  },
+  "Hardware-agnostic 5-Tier 3D spatial display living twins (Acrylic Orb, IR Holo-Dock, Transparent LED) and Spirulina carbon-capture circular bio-economy by CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.의 하드웨어 비종속형(Hardware-agnostic) 5계층 3D 공간 디스플레이 리빙 트윈(Acrylic Orb, IR Holo-Dock, Transparent LED) 및 스피룰리나 탄소 포집 순환 바이오 경제 체계."
+  },
+  "22:00–06:30 FIELD TELEMETRY QA • COSMOSEED INC.": {
+    "ko": "22:00–06:30 필드 텔레메트리 QA • COSMOSEED INC."
+  },
+  "Every night, Data Intelligence cleanses raw environmental and dissolved-oxygen probe noise from CosmoSeed Inc. partner farms, delivering cost-calculated 06:30 grower Copilot briefs.": {
+    "ko": "매일 밤 Data Intelligence는 CosmoSeed Inc. 파트너 농가로부터 수집된 원시 환경 및 용존산소 센서 노이즈를 정제하여, 원가 산출이 완료된 06:30 영농인 Copilot 브리프를 제공합니다."
+  },
+  "Inspect Field Data QA ↗": {
+    "ko": "필드 데이터 QA 점검 ↗"
+  },
+  "Nocturnal Sensor Drift Cross-Calibration & Multi-Year Field Memory Indexing": {
+    "ko": "야간 센서 드리프트 상호 보정 및 다년치 필드 메모리 인덱싱"
+  },
+  "Bio-Field Telemetry QA, Yield-Lock Vision & RaaS Dispatch Engine": {
+    "ko": "바이오 필드 텔레메트리 QA, 수확량 락(Yield-Lock) 비전 및 RaaS 디스패치 엔진"
+  },
+  "Turning Affordable Commodity Sensors & Cameras into Precision Physical AI": {
+    "ko": "범용 커모디티 센서 및 카메라를 고정밀 피지컬 AI(Physical AI)로 전환"
+  },
+  "Technical Specifications Deployed in CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.에 구축·배포된 기술 사양"
+  },
+  "Synchronized Nocturnal Compute (22:00 – 06:30 KST)": {
+    "ko": "야간 동기화 컴퓨팅(Synchronized Nocturnal Compute) (22:00 – 06:30 KST)"
+  },
+  "01. Nocturnal Telemetry Cleansing & Yield Simulation": {
+    "ko": "01. 야간 텔레메트리 정제 및 수확량 시뮬레이션"
+  },
+  "02. 06:30 Grower & Buyer Action Brief Delivery": {
+    "ko": "02. 06:30 재배자 및 바이어 실행 브리프(Action Brief) 전달"
+  },
+  "Extending *SC Intelligence-Core from digital trade ledgers into living biological environments, this module powers CosmoSeed Inc. (cosmoseed.sistarcompany.com) through software-defined sensor drift correction, multi-season Field Memory, sisFarm Verify mass-locked computer vision, and hardware-agnostic Task JSON robotics control.": {
+    "ko": "*SC Intelligence-Core를 디지털 무역 원장에서 살아있는 생체 환경으로 확장하는 본 모듈은 소프트웨어 정의 센서 드리프트 보정, 멀티 시즌 Field Memory, sisFarm Verify 질량 고정(mass-locked) 컴퓨터 비전 및 하드웨어 비종속적 Task JSON 로보틱스 제어를 통해 CosmoSeed Inc.(cosmoseed.sistarcompany.com)를 구동합니다."
+  },
+  "Inspect the live 5-agent state bus, sensor Data QA pipeline, and Overnight Data Factory (22:00–06:30) schedule on cosmoseed.sistarcompany.com/technology.html.": {
+    "ko": "cosmoseed.sistarcompany.com/technology.html에서 실시간 5-에이전트 상태 버스, 센서 Data QA 파이프라인 및 야간 데이터 팩토리(Overnight Data Factory, 22:00–06:30) 스케줄을 확인하십시오."
+  },
+  "Traditional smart farms fail economically when they require $50,000+ proprietary sensor suites. Intelligence-Core ingests affordable off-the-shelf environmental, dissolved-oxygen, and IP-camera streams, applying statistical neighbor cross-checking and historical Field Memory RAG to isolate sensor drift before dispatching physical actuators.": {
+    "ko": "기존 스마트팜은 5만 달러 이상의 고가 독자 규격 센서 스위트를 요구함으로써 경제적 타당성 확보에 실패합니다. Intelligence-Core는 보급형 상용 환경 센서, 용존산소(DO) 센서 및 IP 카메라 스트림을 수집하고, 물리적 액추에이터를 가동하기 전 통계적 인접 교차 검증 및 이력 기반 Field Memory RAG를 적용하여 센서 드리프트를 격리·보정합니다."
+  },
+  "Four production modules connect *SC's central AI vault directly to greenhouses, aquaculture tanks, and rural processing mills:": {
+    "ko": "4개의 프로덕션 모듈이 *SC의 중앙 AI 볼트(AI vault)를 온실, 양식 수조 및 농어촌 가공 공장에 직접 연결합니다:"
+  },
+  "Between 22:00 and 04:00, Intelligence-Core cleanses 24-hour sensor noise, recalculates growth degree-days and dissolved-oxygen trends, and simulates harvest timing against scarlet.ai wholesale demand.": {
+    "ko": "22:00부터 04:00 사이, Intelligence-Core는 24시간 센서 노이즈를 정제하고, 생육도일(GDD) 및 용존산소 추세를 재산출하며, scarlet.ai 도매 수요에 맞추어 최적의 수확 시점을 시뮬레이션합니다."
+  },
+  "Before sunrise field work begins, growers receive concise Copilot action cards (with estimated input cost and expected yield impact) while B2B buyers receive updated harvest readiness forecasts.": {
+    "ko": "일출 전 현장 작업이 시작되기 전, 재배자는 간결한 코파일럿(Copilot) 액션 카드(예상 투입 비용 및 기대 수확량 영향 포함)를 수신하고, B2B 바이어는 업데이트된 수확 출하 준비도 예측 보고를 제공받습니다."
+  },
+  "RS-485 / LoRa / Wi-Fi soil, DO, pH, EC, temp & RH nodes": {
+    "ko": "RS-485 / LoRa / Wi-Fi 기반 토양, DO, pH, EC, 온도 및 상대습도(RH) 노드"
+  },
+  "Rolling median + neighbor correlation flags fouled or drifting probes": {
+    "ko": "롤링 미디언(Rolling Median) 및 인접 상관관계 분석을 통해 오염되거나 드리프트가 발생하는 프로브 식별·플래깅"
+  },
+  "Prevents erroneous dosing and alerts maintenance via mobile brief": {
+    "ko": "오류 투입(Erroneous dosing)을 차단하고 모바일 브리프를 통해 유지보수 경보 전송"
+  },
+  "2. Multi-Season Field Memory": {
+    "ko": "2. 멀티 시즌 필드 메모리 (Multi-Season Field Memory)"
+  },
+  "Time-series climate logs, interventions & harvest grades": {
+    "ko": "시계열 기후 로그, 제어 개입 이력 및 수확 등급 데이터"
+  },
+  "Vector/structured RAG indexes micro-parcel response curves year-over-year": {
+    "ko": "벡터/구조화 RAG 기반 마이크로 구획(Micro-Parcel) 반응 곡선 연간(YoY) 인덱싱"
+  },
+  "Compounds prescription accuracy each growing season": {
+    "ko": "생육 주기 반복에 따른 처방 정밀도의 복리적(Compound) 고도화"
+  },
+  "3. sisFarm Verify Vision": {
+    "ko": "3. sisFarm 검증 비전 (sisFarm Verify Vision)"
+  },
+  "RTSP IP-camera streams + digital scale serial output": {
+    "ko": "RTSP IP 카메라 스트림 + 디지털 저울 시리얼 데이터 출력"
+  },
+  "Matches continuous batch occupancy with raw-to-finished mass bounds": {
+    "ko": "연속 배치(Batch) 점유 상태와 원자재-완제품 간 질량 바운드(Mass Bounds) 정합"
+  },
+  "Locks maximum QR label count to physical harvest yield": {
+    "ko": "물리적 실제 수확량 한도 내 최대 QR 라벨 발행 수량 강제 동기화(Yield-Lock)"
+  },
+  "4. Universal RaaS Dispatcher": {
+    "ko": "4. 범용 RaaS 디스패처 (Universal RaaS Dispatcher)"
+  },
+  "Approved Action Plan JSON from multi-agent state bus": {
+    "ko": "멀티 에이전트 상태 버스로부터 인가된 실행 계획(Action Plan) JSON"
+  },
+  "Translates agronomic targets into bounded actuator/robot task payloads": {
+    "ko": "농경학적 목표 지표를 경계 제약 기반 액추에이터/로봇 태스크 페이로드로 변환"
+  },
+  "Drives partner irrigation, feeding, dosing & harvesting robots": {
+    "ko": "파트너 관수, 급이·시비, 약제 투약 및 수확 로봇 구동"
+  },
+  "Engine Module": {
+    "ko": "엔진 모듈"
+  },
+  "Input Telemetry": {
+    "ko": "입력 텔레메트리"
+  },
+  "Processing & Guardrail Logic": {
+    "ko": "프로세싱 및 가드레일 로직"
+  },
+  "Downstream Execution Target": {
+    "ko": "다운스트림 실행 타깃"
+  },
+  "Low-Cost Universal Sensor Cross-Calibration QA": {
+    "ko": "저비용 범용 센서 교차 캘리브레이션(Cross-Calibration) QA"
+  },
+  "Computer-Vision Continuity & Yield-Lock Engine": {
+    "ko": "컴퓨터 비전 연속성 및 수확량 락(Yield-Lock) 엔진"
+  },
+  "Standardized RaaS Task JSON Dispatch": {
+    "ko": "표준화된 RaaS 태스크 JSON 디스패치"
+  },
+  "INTELLIGENCE-CORE PHYSICAL AI • FIELD TELEMETRY, VISION & ROBOTICS": {
+    "ko": "인텔리전스 코어 피지컬 AI • 필드 텔레메트리, 비전 및 로보틱스"
+  },
+  "LIVE TECH WHITE PAPER • COSMOSEED INC.": {
+    "ko": "실시간 기술 백서(LIVE TECH WHITE PAPER) • COSMOSEED INC."
+  },
+  "Overnight Data Factory Sensor Denoising & Morning Action Briefs": {
+    "ko": "야간 데이터 팩토리 센서 디노이징(Denoising) 및 모닝 액션 브리프"
+  },
+  "Software Cross-Calibration Upgrading Low-Cost Commodity Sensors": {
+    "ko": "저비용 범용 센서 고도화를 위한 소프트웨어 상호 교정(Cross-Calibration)"
+  },
+  "Vision + Weigh-Scale Cryptographic Cap on Origin QR Issuance": {
+    "ko": "비전 및 중량 계측 기반 원산지 QR 발급 암호학적 상한(Cryptographic Cap) 제어"
+  },
+  "Vendor-Neutral REST/MQTT Dispatch for Third-Party Farm Robots": {
+    "ko": "서드파티 농업 로봇 연동을 위한 벤더 중립적 REST/MQTT 디스패치"
+  },
+  "01 • SOFTWARE MOAT OVER EXPENSIVE PROPRIETARY HARDWARE": {
+    "ko": "01 • 고비용 독점 하드웨어를 압도하는 소프트웨어 해자(Software Moat)"
+  },
+  "EXO-BRAIN FIELD MEMORY -> YIELD-LOCK & RAAS JSON\">": {
+    "ko": "Exo-Brain 필드 메모리 -> Yield-Lock & RaaS JSON\">"
+  },
+  "02 • CORE ALGORITHMIC SUB-SYSTEMS": {
+    "ko": "02 • 핵심 알고리즘 서브시스템"
+  },
+  "03 • OVERNIGHT DATA FACTORY INTEGRATION": {
+    "ko": "03 • 야간 데이터 팩토리(Overnight Data Factory) 통합 프레임워크"
+  },
+  "Read Full Engineering Specs on CosmoSeed Technology Portal": {
+    "ko": "CosmoSeed 테크놀로지 포털에서 엔지니어링 세부 사양서 전문 확인"
+  },
+  "Open cosmoseed.sistarcompany.com/technology.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기 ↗"
+  },
+  "INTELLIGENCE-CORE PHYSICAL AI": {
+    "ko": "인텔리전스-코어 피지컬 AI(INTELLIGENCE-CORE PHYSICAL AI)"
+  },
+  "How *SC Intelligence-Core powers CosmoSeed Inc. with low-cost sensor drift calibration, multi-year Field Memory, sisFarm Verify Yield-Lock computer vision, and RaaS robotics dispatch.": {
+    "ko": "*SC Intelligence-Core 기반 저비용 센서 드리프트 보정, 다년 주기 Field Memory, sisFarm Verify Yield-Lock 컴퓨터 비전 및 RaaS 로보틱스 디스패치를 통한 CosmoSeed Inc. 구동 아키텍처"
+  },
+  "5-Agent Synchronous Farming State Bus & 3D Living-Twin Engine": {
+    "ko": "5-에이전트 동기식 파밍 상태 버스(State Bus) 및 3D 리빙-트윈(Living-Twin) 엔진"
+  },
+  "Why Five Specialized Agents Outperform a Single Monolithic Chatbot": {
+    "ko": "단일 모놀리식 챗봇 대비 5대 전문 에이전트 분산 아키텍처의 절대적 우위성"
+  },
+  "Agent-by-Agent Input, Reasoning & Safety Specification": {
+    "ko": "에이전트별 입력·추론(Reasoning) 및 안전성 규격 사양"
+  },
+  "Interactive 3D Spatial Tele-Cultivation Pipeline": {
+    "ko": "인터랙티브 3D 공간 원격 재배(Tele-Cultivation) 파이프라인"
+  },
+  "01. Three-Layer Real-Time 3D Pipeline (Optical Live + Parametric HUD + Daily 3DGS)": {
+    "ko": "01. 3계층 실시간 3D 파이프라인 (광학 라이브 스트림 + 파라메트릭 HUD + 일일 3DGS)"
+  },
+  "02. Bi-Directional Human-Organism Feedback Loop": {
+    "ko": "02. 양방향 인간-유기체 피드백 루프(Bi-Directional Human-Organism Feedback Loop)"
+  },
+  "Built inside *SC's Agent & Creation Forge and deployed commercially at CosmoSeed Inc. (cosmoseed.sistarcompany.com), this architecture coordinates five domain-specialized AI agents over a shared state bus while rendering real cultivation slots onto 5 tiers of interactive 3D spatial displays.": {
+    "ko": "*SC의 Agent & Creation Forge 내에서 구축되어 CosmoSeed Inc.(cosmoseed.sistarcompany.com)에 상용 배포된 본 아키텍처는 공유 상태 버스(State Bus)를 기반으로 5개의 도메인 특화 AI 에이전트를 상호 조율하는 동시에, 실제 재배 슬롯을 5개 티어의 대화형 3D 공간 디스플레이에 렌더링합니다."
+  },
+  "Test the interactive 5-Agent specification tabs (Inputs -> Reasoning -> Guardrailed Outputs) live on cosmoseed.sistarcompany.com/technology.html.": {
+    "ko": "cosmoseed.sistarcompany.com/technology.html에서 대화형 5-에이전트 사양 탭(입력 -> 추론 -> 가드레일 제어 출력)을 실시간으로 검증하십시오."
+  },
+  "In living bio-systems, a temperature spike affects transpiration, dissolved oxygen, disease risk, and optimal harvest window simultaneously. Our Multi-Agent State Bus decouples domain reasoning into five bounded agents with hard biological safety clamps.": {
+    "ko": "살아있는 생체 시스템에서 급격한 온도 상승은 증산 작용, 용존산소량, 질병 리스크 및 최적 수확 시기에 동시다발적인 영향을 미칩니다. 당사의 멀티 에이전트 상태 버스(Multi-Agent State Bus)는 엄격한 생물학적 안전 클램프(Safety Clamps)를 통해 도메인 추론을 5개의 경계화된 에이전트로 디커플링합니다."
+  },
+  "Each agent operates within explicit routing scopes and physical safety thresholds:": {
+    "ko": "각 에이전트는 명시적 라우팅 스코프 및 물리적 안전 임계값 내에서 구동됩니다:"
+  },
+  "Combines zero-latency optical black-screen video isolation with live sensor overlays and daily 3D spatial reconstruction—delivering lifelike depth on acrylic orbs and 45-degree beamsplitter holo-docks without heavy GPU client hardware.": {
+    "ko": "초저지연 광학 블랙스크린 비디오 격리 기술을 실시간 센서 오버레이 및 일일 3D 공간 재구성(Spatial Reconstruction)과 결합하여, 고사양 클라이언트 GPU 하드웨어 없이도 아크릴 오브(Acrylic Orbs) 및 45도 빔스플리터 홀로독(Holo-docks) 상에 실물과 같은 심도를 구현합니다."
+  },
+  "When a remote user taps an IR touch bar on their desk holo-dock to approve watering or feeding, the state bus validates biological safety limits before actuating the real R&D center valve or feeder.": {
+    "ko": "원격 사용자가 데스크 홀로독의 IR 터치 바를 탭하여 관수 또는 급이를 승인하면, 상태 버스는 실제 R&D 센터 밸브 또는 급이기를 구동하기 전 생물학적 안전 한계치를 사전 검증합니다."
+  },
+  "01. Climate & Crop Agent": {
+    "ko": "01. 기후 & 작물 에이전트 (Climate & Crop Agent)"
+  },
+  "Temp, RH, VPD, PAR light, substrate moisture/EC": {
+    "ko": "온도, 상대습도(RH), 증기압차(VPD), 광합성유효복사(PAR), 배지 수분/전기전도도(EC)"
+  },
+  "Evapotranspiration & stage-specific crop growth model": {
+    "ko": "증발산 및 생육 단계별 작물 성장 모델"
+  },
+  "Valve/vent/LED Task JSON; hard EC & thermal lockout bounds": {
+    "ko": "밸브/환기/LED 태스크 JSON; 엄격한 EC 및 열적 록아웃(Lockout) 임계 경계"
+  },
+  "02. Aqua & Bio Agent": {
+    "ko": "02. 수생 & 바이오 에이전트 (Aqua & Bio Agent)"
+  },
+  "Water temp, pH, DO, ORP & optical density (Spirulina)": {
+    "ko": "수온, pH, 용존산소량(DO), 산화환원전위(ORP) 및 광학 밀도(스피룰리나)"
+  },
+  "Metabolic oxygen demand & alkaline culture stability model": {
+    "ko": "대사적 산소 요구량 및 알칼리 배양 안정성 모델"
+  },
+  "Aeration/feed/harvest triggers; ammonia & hypoxia emergency fallback": {
+    "ko": "폭기/급이/수확 트리거; 암모니아 및 저산소증 비상 폴백(Fallback)"
+  },
+  "03. Vision & Field Memory": {
+    "ko": "03. 비전 & 필드 메모리 (Vision & Field Memory)"
+  },
+  "Time-lapse RGB frames & historical parcel logs": {
+    "ko": "타임랩스 RGB 프레임 및 과거 구획(Parcel) 로그"
+  },
+  "Canopy/fish activity tracking + seasonal RAG comparison": {
+    "ko": "캐노피/어류 활동 추적 + 계절별 RAG 비교 분석"
+  },
+  "Early stress alerts & daily 3D Gaussian/parametric twin refresh": {
+    "ko": "초기 스트레스 경보 및 일일 3D 가우시안/파라메트릭 트윈 갱신"
+  },
+  "04. Origin Verify Agent": {
+    "ko": "04. 원산지 검증 에이전트 (Origin Verify Agent)"
+  },
+  "Processing-zone CCTV + calibrated weigh-bridge data": {
+    "ko": "가공 구역 CCTV + 캘리브레이션 완료된 계근대(Weigh-bridge) 데이터"
+  },
+  "Mass-conservation & visual chain-of-custody audit": {
+    "ko": "질량 보존 법칙 및 시각적 관리 연속성(Chain-of-Custody) 감사"
+  },
+  "Serialized Yield-Lock QR batch authorization": {
+    "ko": "직렬화된 수확량 락(Yield-Lock) QR 배치 인가"
+  },
+  "05. Harvest & Trade Agent": {
+    "ko": "05. 수확 및 무역(Harvest & Trade) 에이전트"
+  },
+  "Predicted yield curve + scarlet.ai B2B demand book": {
+    "ko": "예측 수확량 곡선 + scarlet.ai B2B 디맨드 북(Demand Book)"
+  },
+  "Grade/margin optimization & forward container matching": {
+    "ko": "등급 및 마진 최적화와 선도형 컨테이너 매칭"
+  },
+  "Pre-harvest B2B listing on scarlet.ai & logistics slot booking": {
+    "ko": "scarlet.ai 기반 수확 전 B2B 리스팅 및 물류 슬롯 부킹"
+  },
+  "Agent Node": {
+    "ko": "에이전트 노드"
+  },
+  "Primary Inputs": {
+    "ko": "핵심 투입 데이터(Primary Inputs)"
+  },
+  "Core Reasoning Model": {
+    "ko": "코어 추론 모델"
+  },
+  "Outputs & Safety Guardrails": {
+    "ko": "산출물 및 안전 가드레일(Safety Guardrails)"
+  },
+  "5-Agent Synchronous Farming State Bus": {
+    "ko": "5-에이전트 동기식 영농 상태 버스(Farming State Bus)"
+  },
+  "4-Stage Guardrailed Autonomy Ladder": {
+    "ko": "4단계 가드레일 기반 자율성 래더(Autonomy Ladder)"
+  },
+  "One Source, Multi-Display 3D Spatial Twin": {
+    "ko": "원소스 멀티디스플레이 3D 공간 트윈(Spatial Twin)"
+  },
+  "INTELLIGENCE-CORE AGENT FORGE • MULTI-AGENT BUS & SPATIAL DELIGHTS": {
+    "ko": "인텔리전스 코어 에이전트 포지(Agent Forge) • 멀티 에이전트 버스 및 공간적 딜라이트"
+  },
+  "MULTI-AGENT ARCHITECTURE • COSMOSEED INC.": {
+    "ko": "멀티 에이전트 아키텍처 • COSMOSEED INC."
+  },
+  "Climate/Crop, Aqua/Bio, Vision/Memory, Origin Verify & Harvest/Trade": {
+    "ko": "기후/작물, 수자원/바이오, 비전/메모리, 원산지 검증 및 수확/무역"
+  },
+  "Single Field Anomaly Propagates Across All 5 Agents Concurrently": {
+    "ko": "단일 현장 이상 징후의 5대 에이전트 전역 동시 전파"
+  },
+  "Observe -> Advise -> One-Tap Copilot -> Bounded Autopilot": {
+    "ko": "관측(Observe) -> 제언(Advise) -> 원탭 코파일럿(One-Tap Copilot) -> 한계 설정형 자율운항(Bounded Autopilot)"
+  },
+  "Black-Backdrop Live Stream + Parametric HUD + Daily 3DGS Twin": {
+    "ko": "블랙 백드롭 라이브 스트림 + 파라메트릭 HUD + 일일 3DGS 트윈"
+  },
+  "01 • MULTI-AGENT STATE SYNCHRONIZATION": {
+    "ko": "01 • 멀티 에이전트 상태 동기화"
+  },
+  "02 • THE FIVE SPECIALIZED AGENTS & GUARDRAILS": {
+    "ko": "02 • 5대 특화 에이전트 및 가드레일"
+  },
+  "03 • BRAND NEW AI DELIGHTS IN PHYSICAL FARMING": {
+    "ko": "03 • 피지컬 파밍(Physical Farming)을 혁신하는 차세대 AI"
+  },
+  "Explore the 5-Agent Console on CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.의 5-에이전트 콘솔 탐색"
+  },
+  "INTELLIGENCE-CORE AGENT FORGE": {
+    "ko": "인텔리전스 코어 에이전트 포지 (INTELLIGENCE-CORE AGENT FORGE)"
+  },
+  "Multi-agent state synchronization bus, 4-stage guardrailed autonomy ladder, and One Source Multi-Display 3D spatial living-twin architecture powering CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.를 구동하는 멀티 에이전트 상태 동기화 버스, 4단계 가드레일 기반 자율성 래더 및 원소스 멀티디스플레이 3D 공간 리빙 트윈 아키텍처"
+  },
+  "PHYSICAL BIO-FIELD EXECUTION PROOF • COSMOSEED INC.": {
+    "ko": "피지컬 바이오 필드 실행 검증(EXECUTION PROOF) • COSMOSEED INC."
+  },
+  "CosmoSeed AI Tech Specs ↗": {
+    "ko": "CosmoSeed AI 기술 사양서(Tech Specs) ↗"
+  },
+  "CosmoSeed Inc. ( ) demonstrates *SC's nocturnal Data Factory, Field Memory RAG, 5-Agent State Bus, and Yield-Lock computer vision governing living crops, water tanks, and RaaS robotics.": {
+    "ko": "CosmoSeed Inc. ( )는 생체 작물, 수조 및 RaaS 로보틱스를 통제하는 *SC의 야간 데이터 팩토리(Nocturnal Data Factory), 필드 메모리 RAG(Field Memory RAG), 5-에이전트 상태 버스(5-Agent State Bus) 및 수율 락(Yield-Lock) 컴퓨터 비전을 실증합니다."
+  },
+  "Landing Intelligence-Core into Smart Agriculture, Aquaculture & Origin Verification": {
+    "ko": "스마트 농업, 수산양식 및 원산지 검증 체계로의 인텔리전스 코어(Intelligence-Core) 실전 랜딩"
+  },
+  "Origin-Verified Specialty Produce & Green-Bio B2B Trade": {
+    "ko": "원산지 검증 프리미엄 특산물 및 그린 바이오 B2B 무역"
+  },
+  "Converting Verified Field Provenance Directly into Global B2B Margin": {
+    "ko": "검증된 산지 데이터(Provenance)의 글로벌 B2B 영업 마진 직접 전환"
+  },
+  "B2B Commodity & Bio-Input Categories Cleared via Scarlet-AI": {
+    "ko": "Scarlet-AI 기반 통관·결산 B2B 원자재 및 바이오 인풋 카테고리"
+  },
+  "Clean Balance-Sheet Isolation Between Deep-Tech OS and Physical Trade": {
+    "ko": "딥테크 OS와 실물 무역 간의 완벽한 대차대조표 격리(Clean Balance-Sheet Isolation)"
+  },
+  "01. Zero Inventory Drag on CosmoSeed Inc.": {
+    "ko": "01. CosmoSeed Inc.의 무재고(Zero Inventory Drag) 구조"
+  },
+  "02. Pre-Sold Forward Harvest Liquidity": {
+    "ko": "02. 선판매 선물 수확(Forward Harvest) 기반 유동성 확보"
+  },
+  "Under *SC's strict two-track commercialization rule, CosmoSeed Inc. (cosmoseed.sistarcompany.com) operates the agentic farming & verification OS while Scarlet-AI executes physical B2B off-take, dynamic pricing, and 8-country export clearing for sisFarm Verify origin-locked crops, alkaline Spirulina, and companion bio-inputs.": {
+    "ko": "*SC의 엄격한 투트랙 상업화 원칙에 따라 CosmoSeed Inc.(cosmoseed.sistarcompany.com)는 에이전틱 파밍 및 검증 OS를 운용하며, Scarlet-AI는 sisFarm Verify로 원산지가 락인된 작물, 알칼리성 스피룰리나 및 농업용 바이오 인풋에 대한 실물 B2B 오프테이크(Off-take), 다이내믹 프라이싱, 8개국 수출 통관·정산을 실행합니다."
+  },
+  "Inspect the upstream production & Yield-Lock verification solutions on cosmoseed.sistarcompany.com/solutions.html.": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html에서 업스트림 생산 및 Yield-Lock 검증 솔루션을 확인하십시오."
+  },
+  "Overseas buyers of premium Korean red pepper powder, functional herbs, and clean microalgae biomass hesitate to pay premium prices without tamper-evident origin proof. By pairing CosmoSeed Inc.'s sisFarm Verify telemetry with Scarlet-AI's cross-border clearinghouse, buyers scan a single QR to audit cultivation, weigh-in, and milling continuity before locking container allocations.": {
+    "ko": "한국산 프리미엄 고춧가루, 기능성 허브, 청정 미세조류 바이오매스의 해외 바이어들은 위·변조가 불가능한 원산지 증명 없이는 프리미엄 단가 지불을 주저합니다. CosmoSeed Inc.의 sisFarm Verify 텔레메트리와 Scarlet-AI의 크로스보더 결제·청산소를 결합함으로써 바이어는 단 한 번의 QR 스캔으로 재배, 계량, 제분 전 과정의 연속성을 감사한 후 컨테이너 배정을 확정할 수 있습니다."
+  },
+  "Four physical output streams generated on CosmoSeed-orchestrated farms flow directly into Scarlet-AI wholesale channels:": {
+    "ko": "CosmoSeed가 오케스트레이션하는 농장에서 생산되는 4가지 실물 생산물 스트림은 Scarlet-AI의 도매 채널로 직결됩니다:"
+  },
+  "Physical commodity title, freight insurance, and customs brokerage reside inside Scarlet-AI and SISTAR Korea Co., Ltd. (backed by PT. SISTAR Indonesia onshore import licenses), keeping CosmoSeed Inc. pure software/R&D.": {
+    "ko": "실물 원자재 소유권, 화물 보험 및 통관 대행은 Scarlet-AI와 씨스타코리아(주)(PT. SISTAR Indonesia의 현지 수입 라이선스 지원) 내부에서 소화되며, 이를 통해 CosmoSeed Inc.는 순수 소프트웨어/R&D 법인 구조를 유지합니다."
+  },
+  "Harvest & Trade Agent forecasts yield 2–4 weeks ahead of picking, allowing Ms. Scarlet to pre-allocate lots to vetted B2B buyers so produce moves directly from packing house to buyers without speculative storage.": {
+    "ko": "Harvest & Trade Agent는 수확 2~4주 전 산출량을 선제적으로 예측하여, Ms. Scarlet이 검증된 B2B 바이어에게 물량을 사전 배정함으로써 농산물이 투기적 재고 보관 없이 패킹하우스에서 바이어에게 직송되도록 지원합니다."
+  },
+  "1. Korean Specialty Produce": {
+    "ko": "1. 한국 프리미엄 특산 농산물"
+  },
+  "sisFarm Verify CCTV + Yield-Lock QR (e.g., Yeongyang red pepper, Cheongdo crops)": {
+    "ko": "sisFarm Verify CCTV + Yield-Lock QR (예: 영양 고추, 청도 농산물)"
+  },
+  "Premium F&B processors, Korean grocery chains & overseas importers": {
+    "ko": "프리미엄 F&B 가공업체, 한국 대형 식료품 체인 및 해외 임포터"
+  },
+  "Buy4Me 50% deposit pre-order + RCEP origin documentation": {
+    "ko": "Buy4Me 50% 계약금 기반 프리오더 + RCEP 원산지 증명 문서화"
+  },
+  "2. Culinary & Med-Derma Herbs": {
+    "ko": "2. 조리용 및 메디-더마틱 허브"
+  },
+  "Controlled-environment pesticide-free growth logs + batch COA": {
+    "ko": "통제 환경 무농약 재배 로그 + 배치별 시험성적서(COA)"
+  },
+  "K-Beauty formulators, Ayurvedic/botanical pet-care makers": {
+    "ko": "K-Beauty 포뮬레이터, 아유르베다/보태니컬 펫케어 제조사"
+  },
+  "Consolidated FCL export via SISTAR Korea Co., Ltd.": {
+    "ko": "SISTAR Korea Co., Ltd.를 통한 통합 FCL 수출"
+  },
+  "3. Alkaline Spirulina Biomass": {
+    "ko": "3. 알칼리성 스피룰리나 바이오매스"
+  },
+  "pH 9.5–10.5 low-contamination indoor photobioreactor logs": {
+    "ko": "pH 9.5–10.5 저오염 실내 광생물반응기(PBR) 배양 로그"
+  },
+  "Pet nutrition (SISPet), ornamental aquaculture (Aquasis) & nutraceutical mills": {
+    "ko": "반려동물 영양(SISPet), 관상용 양식(Aquasis) 및 뉴트라슈티컬 제조 공장"
+  },
+  "Internal *SC ecosystem off-take + external B2B raw-material supply": {
+    "ko": "내부 *SC 에코시스템 오프테이크(Off-take) + 외부 B2B 원원료 공급"
+  },
+  "4. Ornamental Aqua & Plants": {
+    "ko": "4. 관상용 수초 및 식물"
+  },
+  "Aqua & Bio Agent water-chemistry history + quarantine health check": {
+    "ko": "Aqua & Bio Agent 수질 화학 이력 분석 + 검역 건전성 평가"
+  },
+  "Urban aquarium retailers & 3D Living-Twin harvest subscribers": {
+    "ko": "도심형 아쿠아리움 리테일러 및 3D Living-Twin 하베스트 구독사"
+  },
+  "Regional O2O fulfillment & specialty live-transport rails": {
+    "ko": "권역별 O2O 풀필먼트 및 특수 생체 운송 레일망"
+  },
+  "Trade Category": {
+    "ko": "무역 카테고리"
+  },
+  "Origin & Quality Proof": {
+    "ko": "원산지 및 품질 검증"
+  },
+  "Target B2B Off-Takers": {
+    "ko": "목표 B2B 오프테이커"
+  },
+  "Scarlet-AI Clearing Mechanism": {
+    "ko": "Scarlet-AI 청산 메커니즘"
+  },
+  "sisFarm Verify Origin-Locked Export Staging": {
+    "ko": "sisFarm Verify 원산지 락인(Origin-Locked) 수출 스테이징"
+  },
+  "Korean Specialty Crops & Spirulina Bio-Inputs": {
+    "ko": "한국산 고부가가치 특화 작물 및 스피루리나 바이오 인풋(Bio-Inputs)"
+  },
+  "scarlet.ai Global B2B Forward Off-Take": {
+    "ko": "scarlet.ai 글로벌 B2B 선도 오프테이크(Forward Off-Take)"
+  },
+  "SCARLET-AI GLOBAL TRADE • COSMOSEED INC. COMMERCIAL OFF-TAKE DESK": {
+    "ko": "SCARLET-AI 글로벌 무역 • COSMOSEED INC. 커머셜 오프테이크 데스크"
+  },
+  "TWO-TRACK COMMERCIAL BRIDGE • SCARLET-AI x COSMOSEED": {
+    "ko": "투트랙 커머셜 브릿지 • SCARLET-AI x COSMOSEED"
+  },
+  "Cryptographic Mass-Verified Provenance on Every Export Lot": {
+    "ko": "모든 수출 로트(Lot) 단위의 암호학적 대량 검증 원산지 증명(Provenance)"
+  },
+  "Pre-Harvest Demand Aggregation via Buy4Me & Ms. Scarlet": {
+    "ko": "Buy4Me 및 Ms. Scarlet 기반 수확 전 수요 애그리게이션(Pre-Harvest Demand Aggregation)"
+  },
+  "Upfront Producer Payout at Shipment + 30–60d Buyer Terms": {
+    "ko": "선적 즉시 생산자 대금 선지급 + 바이어 대상 30–60일 여신 결제 조건"
+  },
+  "Direct Export Rails Linking KR, ID, VN, SG, JP, CN, US & IN": {
+    "ko": "KR, ID, VN, SG, JP, CN, US 및 IN을 연결하는 직수출 레일(Direct Export Rails)"
+  },
+  "01 • SOLVING AGRICULTURAL COUNTERFEITING IN CROSS-BORDER TRADE": {
+    "ko": "01 • 크로스보더 무역 내 농산물 위변조 및 부정유통 원천 해결"
+  },
+  "SCARLET-AI & SISTAR KOREA (GLOBAL B2B CLEARING)\">": {
+    "ko": "SCARLET-AI & SISTAR KOREA (글로벌 B2B 청산)\">"
+  },
+  "02 • TRADABLE ORIGIN-VERIFIED BIO PORTFOLIOS": {
+    "ko": "02 • 유동화 가능한 원산지 검증 바이오 포트폴리오"
+  },
+  "03 • WHY TWO-TRACK SEPARATION PROTECTS BOTH BUYERS & INVESTORS": {
+    "ko": "03 • 투트랙 분리 구조가 바이어와 투자자 모두를 보호하는 당위성"
+  },
+  "Explore Upstream Verification & Bio Solutions on CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.의 업스트림 검증 및 바이오 솔루션 포트폴리오 탐색"
+  },
+  "SCARLET-AI GLOBAL TRADE": {
+    "ko": "SCARLET-AI 글로벌 트레이드"
+  },
+  "Commercial B2B export and forward off-take desk on Scarlet-AI for CosmoSeed Inc. sisFarm Verify Yield-Lock specialty crops, Spirulina biomass, and pet/aqua bio-inputs.": {
+    "ko": "CosmoSeed Inc. sisFarm Verify 수확량 확정(Yield-Lock) 특화 작물, 스피루리나 바이오매스 및 펫/수산 양식용 바이오 인풋을 위한 Scarlet-AI 기반 커머셜 B2B 수출 및 선도 오프테이크(Forward Off-Take) 데스크."
+  },
+  "Agri/Aqua RaaS Robotics & 5-Tier 3D Spatial Display Marketplace": {
+    "ko": "농수산 RaaS 로보틱스 및 5계층 3D 공간 디스플레이 마켓플레이스"
+  },
+  "Helping Robotics & Optical Ventures Sell Globally Without Building Separate Sales Teams": {
+    "ko": "별도 영업 조직 구축 없는 로보틱스 및 광학 벤처의 글로벌 시장 진출 가속화"
+  },
+  "Four Standardized Hardware Lines Brokered on Scarlet-AI": {
+    "ko": "Scarlet-AI 기반 중개 표준 하드웨어 4대 라인업"
+  },
+  "Eliminating Vendor Lock-In While Accelerating Global Hardware Export": {
+    "ko": "벤더 록인(Vendor Lock-In) 종식 및 글로벌 하드웨어 수출 드라이브"
+  },
+  "01. Open Choice for Consumers & Farms": {
+    "ko": "01. 수요자 및 농가를 위한 개방형 선택권 보장"
+  },
+  "02. Cross-Border Export Channel via SISTAR Korea & ASEAN Hubs": {
+    "ko": "02. SISTAR 한국 본사 및 아세안(ASEAN) 거점을 통한 크로스보더 수출 채널 구축"
+  },
+  "Connecting certified hardware startups directly to farms, urban consumers, clinics, and municipal B2G buyers, Scarlet-AI serves as the commercial rental and dropship marketplace for CosmoSeed Inc.'s (cosmoseed.sistarcompany.com) Works with sisFarm hardware ecosystem—spanning field robotics (RaaS), plug-and-play sensor/verify kits, and 5 tiers of 3D living-twin spatial displays.": {
+    "ko": "검증된 하드웨어 스타트업을 영농 현장, 도시 소비자, 클리닉 및 지자체 B2G 조달처와 직접 연계하는 Scarlet-AI는 필드 로보틱스(RaaS), 플러그 앤 플레이 센서/검증 키트, 5단계 3D 리빙 트윈 공간 디스플레이를 망라하는 CosmoSeed Inc.(cosmoseed.sistarcompany.com)의 'Works with sisFarm' 하드웨어 생태계 전용 커머셜 렌탈 및 드롭시핑 마켓플레이스 역할을 수행합니다."
+  },
+  "See how third-party robotics, sensors, and 3D spatial displays plug into sisFarm the Agentic on cosmoseed.sistarcompany.com/platform.html.": {
+    "ko": "서드파티 로보틱스, 센서 및 3D 공간 디스플레이가 sisFarm the Agentic에 연동되는 파이프라인은 cosmoseed.sistarcompany.com/platform.html에서 확인하실 수 있습니다."
+  },
+  "Promising Korean and global hardware startups build capable greenhouse robots, water sensors, and transparent LEDs, yet struggle with fragmented rural sales and software integration. Once validated at CosmoSeed Inc.'s Cheongdo 4-season testbed, certified devices list directly on Scarlet-AI bundled with sisFarm AI subscriptions.": {
+    "ko": "국내외 유망 하드웨어 스타트업들은 고성능 온실 로봇, 수질 센서, 투명 LED 등을 개발하고 있으나, 파편화된 농촌 판로와 소프트웨어 통합의 한계에 직면해 있습니다. CosmoSeed Inc.의 청도 사계절 테스트베드에서 기술 검증(PoC)을 통과한 공인 디바이스는 sisFarm AI 구독 모델과 패키징되어 Scarlet-AI에 독점 등재됩니다."
+  },
+  "Buyers select the exact physical tier matching their budget while running on the same unified sisFarm cloud brain:": {
+    "ko": "수요처는 단일화된 sisFarm 클라우드 브레인을 기반으로 예산 규모에 최적화된 물리적 하드웨어 티어(Tier)를 선택할 수 있습니다:"
+  },
+  "Users are never forced into overpriced proprietary hardware; a student can start with an affordable Tier-1 optical kit while an enterprise lobby deploys Tier-4 transparent LEDs connected to the exact same R&D cultivation stream.": {
+    "ko": "고가의 특정 독점 하드웨어 도입을 강제하지 않으며, 학생 연구자는 엔트리급 Tier-1 광학 키트로 시작할 수 있고 엔터프라이즈 로비에는 동일한 R&D 재배 스트림과 동기화되는 Tier-4 투명 LED 시스템을 구축할 수 있습니다."
+  },
+  "Validated Korean ag-tech and display hardware ventures gain immediate export representation across Indonesia (PT. SISTAR Indonesia), Vietnam, and global B2B trade corridors.": {
+    "ko": "기술 검증을 마친 국내 애그테크 및 디스플레이 하드웨어 벤처는 인도네시아(PT. SISTAR Indonesia), 베트남 등 글로벌 B2B 무역 회랑 전역에서 즉각적인 수출 대행 및 현지 유통망 확보의 기회를 갖습니다."
+  },
+  "1. Universal Field & Verify Kits": {
+    "ko": "1. 범용 필드 및 검증(Verify) 키트"
+  },
+  "Multi-probe soil/water/climate hub + ~KRW 500K CCTV/scale Verify kit": {
+    "ko": "멀티 프로브 토양/수질/기후 허브 + 약 50만 원 상당 CCTV/중량 검증(Verify) 키트"
+  },
+  "Starter hardware kit + monthly sisFarm SaaS": {
+    "ko": "스타터 하드웨어 키트 + 월간 sisFarm SaaS 구독"
+  },
+  "Small/mid farms, rural mills & agricultural co-ops": {
+    "ko": "중소 농가, 농산물 가공 유통 시설 및 영농조합법인"
+  },
+  "2. Agri & Aqua RaaS Robotics": {
+    "ko": "2. 농수산 RaaS 로보틱스"
+  },
+  "Precision dosing/irrigation units, autonomous greenhouse carts, auto-feeders": {
+    "ko": "정밀 시비/관수 유닛, 온실용 자율주행 카트, 스마트 자동 급이기"
+  },
+  "Robotics-as-a-Service (monthly lease / per-task fee)": {
+    "ko": "서비스형 로보틱스(RaaS: 월 단위 리스 / 작업 단위 과금)"
+  },
+  "Space Bank farms, aging orchards & commercial aquaculture": {
+    "ko": "Space Bank 농가, 노후 과수원 및 상업용 양식 인프라"
+  },
+  "3. Personal & Office 3D Docks (Tier 1–3)": {
+    "ko": "3. 퍼스널 및 오피스용 3D 독 (Tier 1–3)"
+  },
+  "Optical Pyramid, Acrylic Palantir Orb, 45° Beamsplitter IR Touch Holo-Dock": {
+    "ko": "옵티컬 피라미드, 아크릴 팔란티어 오브, 45° 빔스플리터 IR 터치 홀로독"
+  },
+  "D2C / B2B hardware bundle + living-slot subscription": {
+    "ko": "D2C / B2B 하드웨어 번들 + 리빙 슬롯(Living-Slot) 구독 모델"
+  },
+  "Urban pet/plant lovers, executive offices, clinics & cafes": {
+    "ko": "도심형 반려동물·반려식물 케어 시장, 임원 집무실, 클리닉 및 프리미엄 카페"
+  },
+  "4. Architectural & B2G LED (Tier 4–5)": {
+    "ko": "4. 건축용 및 B2G 특화 LED (Tier 4–5)"
+  },
+  "P3.9 Glass Transparent LED (80%+ clear) & Immersive Smart-Farm Rooms": {
+    "ko": "P3.9 글래스 투명 LED (투과도 80% 이상) 및 몰입형 스마트팜 룸"
+  },
+  "Turnkey B2B/B2G project quote + annual content/OS license": {
+    "ko": "턴키 B2B/B2G 프로젝트 견적 + 연간 콘텐츠/OS 라이선스"
+  },
+  "Corporate ESG lobbies, schools (STEM) & municipal halls": {
+    "ko": "기업 ESG 쇼룸·로비, 교육 기관(STEM) 및 지자체 청사"
+  },
+  "Catalog Line": {
+    "ko": "제품 카탈로그 라인업"
+  },
+  "Representative Hardware SKUs": {
+    "ko": "대표 하드웨어 SKU"
+  },
+  "Deployment & Billing Model": {
+    "ko": "도입 및 과금 모델"
+  },
+  "Primary Buyers": {
+    "ko": "핵심 수요처"
+  },
+  "Agri/Aqua RaaS Robotics & Universal Sensor Kits": {
+    "ko": "애그리/아쿠아 RaaS 로보틱스 및 범용 센서 키트"
+  },
+  "Tier 2 Acrylic Orb & Tier 3 45-Deg IR Holo-Dock": {
+    "ko": "Tier 2 아크릴 오브 & Tier 3 45° IR 홀로독"
+  },
+  "Tier 4–5 Transparent P3.9 LED & B2G STEM Rooms": {
+    "ko": "Tier 4–5 투명 P3.9 LED & B2G STEM 룸"
+  },
+  "SCARLET-AI ROBOT & HARDWARE MARKET • WORKS WITH SISFARM ECOSYSTEM": {
+    "ko": "SCARLET-AI 로봇 & 하드웨어 마켓 • WORKS WITH SISFARM ECOSYSTEM"
+  },
+  "HARDWARE & RAAS MARKETPLACE • WORKS WITH SISFARM": {
+    "ko": "하드웨어 & RAAS 마켓플레이스 • WORKS WITH SISFARM"
+  },
+  "Certified Partner Dropship & RaaS Brokerage (No Factory Lock-Up)": {
+    "ko": "공인 파트너 드롭십 및 RaaS 브로커리지 (설비 자산 락인 부재)"
+  },
+  "Optical Pyramid, Palantir Orb, IR Holo-Dock to P3.9 Transparent LED": {
+    "ko": "옵티컬 피라미드, 팔란티어 오브, IR 홀로독부터 P3.9 투명 LED 제품군"
+  },
+  "Pre-Flashed Works-with-sisFarm Firmware & Standard Task JSON": {
+    "ko": "사전 플래싱된 Works-with-sisFarm 펌웨어 및 표준 태스크 JSON"
+  },
+  "Farms, Offices, Pet/Aqua Stores, Schools & Municipal Pavilions": {
+    "ko": "농장, 오피스, 펫/아쿠아 스토어, 교육 기관 및 지자체 파빌리온"
+  },
+  "01 • HARDWARE-AGNOSTIC DROPSHIP & RAAS BROKERAGE": {
+    "ko": "01 • 하드웨어 애그노스틱 드롭쉽 및 RaaS 중개"
+  },
+  "SCARLET-AI BROKERAGE -> FARM & URBAN DEPLOYMENT\">": {
+    "ko": "SCARLET-AI 브로커리지 -> 농업 및 도심 인프라 배포\">"
+  },
+  "02 • COMMERCIAL HARDWARE & RAAS CATALOG CATEGORIES": {
+    "ko": "02 • 상업용 하드웨어 및 RaaS 카탈로그 카테고리"
+  },
+  "03 • WIN-WIN FOR HARDWARE VENTURES & END BUYERS": {
+    "ko": "03 • 하드웨어 벤처 및 엔드 바이어를 위한 상생 모델"
+  },
+  "View Hardware API & 5-Tier Display Architecture on CosmoSeed": {
+    "ko": "CosmoSeed 기반 하드웨어 API 및 5-Tier 디스플레이 아키텍처 조회"
+  },
+  "Open cosmoseed.sistarcompany.com/platform.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기 ↗"
+  },
+  "SCARLET-AI ROBOT & HARDWARE MARKET": {
+    "ko": "SCARLET-AI 로봇 및 하드웨어 마켓플레이스"
+  },
+  "Hardware-agnostic RaaS robotics rental, universal sensor kits, and Works-with-sisFarm 5-Tier 3D spatial display brokerage on Scarlet-AI powered by CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc. 기반 Scarlet-AI를 통한 하드웨어 애그노스틱 RaaS 로보틱스 렌탈, 범용 센서 키트 및 Works-with-sisFarm 5-Tier 3D 공간 디스플레이 브로커리지"
+  },
+  "Y_reseller = &sum;_{j=1}^K [ GMV_j × (1 - &delta;_cashback) × M_tier(j) ] with CAC_{enterprise} → 0": {
+    "ko": "Y_reseller = &sum;_{j=1}^K [ GMV_j × (1 - &delta;_cashback) × M_tier(j) ] (CAC_{enterprise} → 0 조건 하)"
+  },
+  "CosmoSeed Inc. — Asset-Light AI Farming Orchestration & 5-Stream Economics": {
+    "ko": "CosmoSeed Inc. — 자산 경량화(Asset-Light) AI 파밍 오케스트레이션 및 5대 스트림 경제학"
+  },
+  "Cosmo Seed™ (Universal Business Model Blueprint) vs. CosmoSeed Inc. (AI Farming Company)": {
+    "ko": "Cosmo Seed™ (범용 비즈니스 모델 청사진) vs. CosmoSeed Inc. (AI 파밍 기업)"
+  },
+  "Diversified B2B, D2C & B2G Cashflow Engines of CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.의 다각화된 B2B, D2C 및 B2G 현금흐름 엔진"
+  },
+  "Adopting the Multi-Party Orchestration Blueprint via Qubit-Biz": {
+    "ko": "Qubit-Biz를 통한 다자간 오케스트레이션 블루프린트 도입"
+  },
+  "01. Regional Agricultural Cooperative & Smart-Village Licensing": {
+    "ko": "01. 지역 농업협동조합 및 스마트빌리지 라이선싱"
+  },
+  "02. 4-Way Qubit Offsetting Integration": {
+    "ko": "02. 4자간 Qubit 상쇄 결제(Offsetting) 통합"
+  },
+  "Within Qubit-Biz, CosmoSeed Inc. (cosmoseed.sistarcompany.com) stands as the flagship corporate spin-off demonstrating how *SC lands autonomous AI into capital-heavy physical life industries (agriculture, aquaculture, green-bio) with minimal land/factory CapEx through multi-party contract orchestration.": {
+    "ko": "Qubit-Biz 체계 내에서 CosmoSeed Inc.(cosmoseed.sistarcompany.com)는 다자간 계약 오케스트레이션을 통해 토지/공장 CapEx를 최소화하면서 자본 집약적인 실물 바이오 산업(농업, 수산업, 그린바이오)에 *SC의 자율형 AI를 성공적으로 안착시키는 플래그십 기업 분사(Spin-off) 모델을 제시합니다."
+  },
+  "Review CosmoSeed Inc.'s 5-stream monetization matrix, Phase 1–5 roadmap, and spin-off investment structure on cosmoseed.sistarcompany.com/investors.html.": {
+    "ko": "CosmoSeed Inc.의 5개 현금흐름 수익화 매트릭스, Phase 1~5 로드맵 및 스핀오프 투자 구조에 대한 상세 내용은 cosmoseed.sistarcompany.com/investors.html에서 확인하십시오."
+  },
+  "Across *SC, 'Cosmo Seed™' denotes the universal mathematical business-model blueprint derived from the Qubit Algorithm™ across all industries. When incorporating our dedicated smart-farming agent and AI farming intelligence subsidiary, leadership named the legal entity 'CosmoSeed Inc.' (cosmoseed.sistarcompany.com) to embody how a single digital seed orchestrates farms, robotics ventures, and global buyers simultaneously.": {
+    "ko": "*SC 전반에서 'Cosmo Seed™'는 전 산업군에 걸쳐 Qubit Algorithm™으로부터 도출된 범용 수학적 비즈니스 모델 블루프린트를 의미합니다. 경영진은 스마트팜 에이전트 및 AI 파밍 인텔리전스 전문 자회사를 설립하면서, 단일 디지털 시드(Seed)가 농가, 로보틱스 벤처, 글로벌 바이어를 동시에 오케스트레이션하는 구조를 형상화하여 해당 법인명을 'CosmoSeed Inc.'(cosmoseed.sistarcompany.com)로 명명하였습니다."
+  },
+  "Rather than relying on slow single-crop harvest cycles, CosmoSeed Inc. layers immediate Phase-1 verification SaaS with platform brokerage and subscription recurring revenue:": {
+    "ko": "CosmoSeed Inc.는 단일 작물의 장기 수확 주기에 의존하는 대신, 즉각적인 Phase 1 검증 SaaS에 플랫폼 중개 및 구독형 반복 수익(ARR)을 다층적으로 결합합니다:"
+  },
+  "Regional governments and agricultural federations can license the sisFarm Agentic OS and Verify stack to digitize local farms and protect geographical-indication (GI) specialty brands without building custom AI teams.": {
+    "ko": "지방자치단체 및 농업협동조합연합회는 독자적인 AI 전담 조직을 구축하지 않고도 sisFarm Agentic OS 및 Verify 스택을 라이선싱하여 지역 농가를 디지털화하고 지리적 표시제(GI) 특산물 브랜드를 보호할 수 있습니다."
+  },
+  "Partner farms and bio-producers can offset sisFarm SaaS and sensor kit deployment fees against committed forward harvest allocations sold through scarlet.ai—eliminating upfront cash barriers for rural adopters.": {
+    "ko": "협력 농가 및 바이오 생산자는 scarlet.ai를 통해 판매 약정된 선도 수확물 배정분을 담보로 sisFarm SaaS 및 센서 키트 도입 비용을 상쇄(Offsetting) 처리함으로써, 농어촌 도입 주체의 초기 현금 부담을 원천적으로 해소할 수 있습니다."
+  },
+  "Agricultural co-ops, local mills & bio-input producers": {
+    "ko": "농업협동조합, 지역 가공소 및 바이오 투입재 제조사"
+  },
+  "Monthly software fee + per-QR Yield-Lock issuance fee": {
+    "ko": "월간 소프트웨어 라이선스 비용 + QR 기반 Yield-Lock 건당 발행 수수료"
+  },
+  "Immediate Phase-1 cashflow solving urgent origin-fraud pain": {
+    "ko": "산지 위조·부정유통 이슈를 즉각 해결하는 Phase 1 선제적 현금흐름 창출"
+  },
+  "2. RaaS & Hardware Brokerage": {
+    "ko": "2. RaaS 및 하드웨어 중개"
+  },
+  "Certified sensor, robotics & 3D display startups": {
+    "ko": "인증 완료 센서, 로보틱스 및 3D 디스플레이 스타트업"
+  },
+  "20%–30% brokerage / API dispatch commission + preset certification": {
+    "ko": "20%~30% 중개/API 디스패치 커미션 + 사전 프리셋 인증 비용"
+  },
+  "Scales hardware catalog diversity with zero factory depreciation": {
+    "ko": "공장 감가상각 부담(Zero Factory Depreciation) 없이 하드웨어 카탈로그 다양성 확장"
+  },
+  "3. Remote 3D Living-Twin Subs": {
+    "ko": "3. 원격 3D 리빙 트윈(Living-Twin) 구독"
+  },
+  "Urban households, offices, clinics & pet/aqua hobbyists": {
+    "ko": "도심 가계, 오피스, 클리닉 및 펫/아쿠아 취미 소비자층"
+  },
+  "Monthly living-slot subscription + optional Tier 1–3 display bundle": {
+    "ko": "월간 리빙 슬롯 구독료 + Tier 1~3 디스플레이 옵션 번들"
+  },
+  "High-retention emotional engagement + real harvest delivery": {
+    "ko": "고유지율 정서적 인게이지먼트 + 실물 수확물 딜리버리 연계 모델"
+  },
+  "4. B2G / STEM Turnkey Packages": {
+    "ko": "4. B2G / STEM 턴키 패키지"
+  },
+  "Schools, agricultural tech centers & municipal ESG venues": {
+    "ko": "각급 교육기관, 농업기술센터 및 지자체 ESG 실증 거점"
+  },
+  "Turnkey installation package + annual OS maintenance retainer": {
+    "ko": "턴키 구축 패키지 + 연간 OS 유지보수 리테이너(Retainer)"
+  },
+  "Predictable institutional contracts backed by visual ESG impact": {
+    "ko": "가시화된 ESG 임팩트에 기반한 예측 가능한 기관 단위 장기 계약"
+  },
+  "5. Global Bio Off-Take Spread": {
+    "ko": "5. 글로벌 바이오 오프테이크(Off-Take) 스프레드"
+  },
+  "Overseas B2B importers & internal *SC pet/aqua brands": {
+    "ko": "해외 B2B 수입사 및 *SC 사내 펫/아쿠아 브랜드 라인업"
+  },
+  "B2B supply margin cleared via scarlet.ai & SISTAR Korea": {
+    "ko": "scarlet.ai 및 SISTAR Korea를 통해 청산·정산되는 B2B 공급 마진"
+  },
+  "Leverages *SC's 20+ yr trade licenses across 8 global bases": {
+    "ko": "전 세계 8개 글로벌 거점에 구축된 *SC의 20년+ 무역 라이선스 인프라 레버리지"
+  },
+  "Revenue Stream": {
+    "ko": "수익원(Revenue Stream)"
+  },
+  "Payer / Customer": {
+    "ko": "지급처 / 고객(Payer / Customer)"
+  },
+  "Billing Structure": {
+    "ko": "과금 구조(Billing Structure)"
+  },
+  "Strategic Moat & Scalability": {
+    "ko": "전략적 해자 및 스케일러빌리티(Strategic Moat & Scalability)"
+  },
+  "Asset-Light 4-Party Contract Orchestration": {
+    "ko": "에셋라이트(Asset-Light) 4자간 계약 오케스트레이션"
+  },
+  "5-Layer Compounding Software & Brokerage Revenue": {
+    "ko": "5계층 복리형 소프트웨어 및 중개 수익 모델"
+  },
+  "Phase 1–5 Global Scaling Roadmap": {
+    "ko": "Phase 1–5 글로벌 스케일링 로드맵"
+  },
+  "QUBIT-BIZ PHYSICAL VENTURE CASE • ASSET-LIGHT MULTI-PARTY ORCHESTRATION": {
+    "ko": "QUBIT-BIZ 피지컬 벤처 케이스 • 에셋라이트 멀티파티 오케스트레이션"
+  },
+  "SPIN-OFF IR & BIZ MODEL DOSSIER • COSMOSEED INC.": {
+    "ko": "스핀오프 IR 및 비즈니스 모델 도시에(Dossier) • COSMOSEED INC."
+  },
+  "Verify SaaS/QR, RaaS API Fee, 3D Twin Sub, B2G Kits & Trade Spread": {
+    "ko": "SaaS/QR, RaaS API 수수료, 3D 트윈 구독, B2G 키트 및 트레이딩 스프레드 실증"
+  },
+  "Hardware-Agnostic RaaS, Sensor & 3D Display Brokerage Take-Rate": {
+    "ko": "하드웨어 애그노스틱(Hardware-Agnostic) RaaS, 센서 및 3D 디스플레이 중개 테이크레이트(Take-Rate)"
+  },
+  "600-Pyeong R&D Anchor + Contracted Space-Bank Partner Farms": {
+    "ko": "600평 규모 R&D 앵커 거점 + 계약형 스페이스 뱅크(Space-Bank) 파트너 팜"
+  },
+  "Origin Verify Cashflow -> Living Twins -> 8-Country Ag-Bio Network": {
+    "ko": "원산지 검증 현금흐름 -> 리빙 트윈 -> 8개국 애그리바이오(Ag-Bio) 네트워크"
+  },
+  "01 • TERMINOLOGY & ARCHITECTURAL CLARITY": {
+    "ko": "01 • 용어 체계 및 아키텍처 명확성"
+  },
+  "5 INTERLOCKING REVENUE ENGINES\">": {
+    "ko": "5대 상호연동형 수익 엔진\">"
+  },
+  "02 • FIVE-LAYER MONETIZATION ARCHITECTURE": {
+    "ko": "02 • 5계층 수익화 아키텍처"
+  },
+  "03 • EXTERNAL TRANSPLANTATION FOR ENTERPRISE PARTNERS": {
+    "ko": "03 • 엔터프라이즈 파트너 대상 외부 이식(External Transplantation) 모델"
+  },
+  "Open CosmoSeed Inc. Investor & Business Model Portal": {
+    "ko": "CosmoSeed Inc. 투자자 및 비즈니스 모델 포털 열기"
+  },
+  "QUBIT-BIZ PHYSICAL VENTURE CASE": {
+    "ko": "QUBIT-BIZ 피지컬 벤처 실증 사례"
+  },
+  "How CosmoSeed Inc. (cosmoseed.sistarcompany.com) applies *SC's Qubit Algorithm to run an asset-light, 5-revenue-stream AI farming intelligence corporation—distinct from the universal Cosmo Seed business model framework.": {
+    "ko": "범용 Cosmo Seed 비즈니스 모델 프레임워크와 차별화하여, CosmoSeed Inc.(cosmoseed.sistarcompany.com)가 *SC의 Qubit Algorithm™을 적용해 에셋 라이트(Asset-Light) 기반 5대 수익 파이프라인의 AI 파밍 인텔리전스 기업을 운용하는 실증 메커니즘."
+  },
+  "04 • PETFOOD BANK": {
+    "ko": "04 • 펫푸드 뱅크(PETFOOD BANK)"
+  },
+  "Idle Farmland & Rural Facility Space Bank — Zero-CapEx Land Assetization": {
+    "ko": "유휴 농지 및 농촌 시설 스페이스 뱅크 — Zero-CapEx 토지 자산화"
+  },
+  "Solving Rural Demographic Aging Without Corporate Land Speculation": {
+    "ko": "기업형 부동산 투기 배제를 통한 농촌 인구 고령화의 구조적 해소"
+  },
+  "How Different Idle Spaces Plug into Qubit Space Bank": {
+    "ko": "다양한 유휴 공간이 Qubit Space Bank에 연동되는 구조"
+  },
+  "Real-Economy Contract Structure Free from Financial Speculation": {
+    "ko": "금융 투기성을 배제한 실물경제 기반 계약 구조"
+  },
+  "01. Pure Commercial Lease & Supply Contracts (Zero Unlicensed Deposit Risk)": {
+    "ko": "01. 순수 상업용 임대차 및 공급 계약 체결 (무인가 수신 리스크 완전 제거)"
+  },
+  "02. Cashless Input Upgrade via 4-Way Offsetting": {
+    "ko": "02. 4자간 상계 처리를 통한 무자본 인프라 업그레이드"
+  },
+  "Expanding Qubit Space Bank beyond urban 3PL warehouse sharing, *SC and CosmoSeed Inc. (cosmoseed.sistarcompany.com) convert underutilized rural greenhouses, aging farmers' orchards, aquaculture tanks, and off-peak local mills into tokenized production slots—generating recurring income for landowners without land-sale friction.": {
+    "ko": "도심형 3PL 창고 공유를 넘어, *SC 및 CosmoSeed Inc.(cosmoseed.sistarcompany.com)는 저활용 농촌 온실, 고령화된 과수원, 양식조, 비가동기 지역 도정 시설을 토큰화된 생산 슬롯으로 전환함으로써, 토지 매각에 따른 마찰 비용 없이 토지 소유자에게 지속적인 반복 수익을 창출하여 Qubit Space Bank를 확장하고 있습니다."
+  },
+  "See how idle farmland and aquaculture slots contract into sisFarm the Agentic on cosmoseed.sistarcompany.com/platform.html.": {
+    "ko": "cosmoseed.sistarcompany.com/platform.html에서 유휴 농지 및 양식 슬롯이 sisFarm the Agentic으로 계약 편입되는 프로세스를 확인하십시오."
+  },
+  "Across Korea and Asia, skilled farmers are aging while functional greenhouses, fish tanks, and regional milling facilities sit underutilized. Buying farmland outright traps AgTech startups in illiquid real estate. Qubit Space Bank registers these physical assets as standardized cultivation slots equipped with sisFarm universal sensors and RaaS robotics support.": {
+    "ko": "한국과 아시아 전역에서 숙련된 농업 인력은 고령화되고 기능적 온실, 양식장, 지역 가공 시설은 저활용 상태로 방치되고 있습니다. 농지를 직접 매입하는 방식은 애그테크(AgTech) 스타트업의 자본을 비유동적 부동산에 고착시킵니다. Qubit Space Bank는 이러한 실물 자산을 sisFarm 범용 센서 및 RaaS 로보틱스 지원을 탑재한 표준화된 재배 슬롯으로 등록합니다."
+  },
+  "Standardized contract templates inside Qubit ERP match asset condition to optimal crop or bio-production programs:": {
+    "ko": "Qubit ERP 내 표준화된 계약 템플릿은 자산 상태를 최적의 작물 또는 바이오 생산 프로그램과 정밀하게 매칭합니다:"
+  },
+  "Every Space Bank transaction is structured as a standard commercial facility-use, RaaS equipment-rental, or forward agricultural supply contract recorded in Qubit ERP—never an unregulated financial security.": {
+    "ko": "모든 Space Bank 트랜잭션은 Qubit ERP에 기록되는 표준 상업용 시설 이용, RaaS 장비 렌탈 또는 선도 농산물 공급 계약으로 구조화되며, 규제 미인가 금융 유가증권의 성격을 완전히 배제합니다."
+  },
+  "Landowners can equip their farms with sisFarm sensors and RaaS labor assistance with minimal upfront cash by offsetting equipment fees against verified harvest off-take.": {
+    "ko": "토지 소유자는 검증된 수확물의 수매 대금과 장비 수수료를 상계 처리함으로써, 초기 현금 투입을 최소화하여 농장에 sisFarm 센서 및 RaaS 노동 지원 시스템을 구축할 수 있습니다."
+  },
+  "1. Idle / Aging Greenhouses": {
+    "ko": "1. 유휴 및 노후 온실"
+  },
+  "Labor shortage & climate-control guesswork": {
+    "ko": "노동력 부족 및 직관에 의존하는 환경 제어 한계"
+  },
+  "Install universal sensor hub + RaaS dosing/irrigation + specialty herb crop": {
+    "ko": "범용 센서 허브 설치 + RaaS 정밀 양액/관수 제어 + 고부가가치 특수 허브 작물 도입"
+  },
+  "Base slot lease + shared B2B off-take margin via scarlet.ai": {
+    "ko": "기본 슬롯 임대료 + scarlet.ai 연계 B2B 수매 마진 쉐어"
+  },
+  "2. Specialty Crop Farms": {
+    "ko": "2. 특수 작물 농장"
+  },
+  "Origin dilution by middlemen eroding farmgate price": {
+    "ko": "유통 중개인에 의한 산지 희석 및 농가 수취 가격 하락"
+  },
+  "Deploy sisFarm Verify CCTV/scale kit & forward Buy4Me pre-orders": {
+    "ko": "sisFarm Verify CCTV/계량 키트 배치 및 Buy4Me 선도 사전 주문 체결"
+  },
+  "Premium verified B2B pricing settled at shipment": {
+    "ko": "출하 시점에 정산되는 프리미엄 검증 B2B 가격 체계"
+  },
+  "3. Indoor / Cleanroom Bays": {
+    "ko": "3. 실내 밀폐형 클린룸 베이"
+  },
+  "Vacant commercial or agricultural warehouse bays": {
+    "ko": "상업용 또는 농업용 유휴 창고 구획"
+  },
+  "Modular alkaline Spirulina photobioreactor or black-screen aqua slots": {
+    "ko": "모듈형 알칼리성 스피룰리나 광생물반응기 또는 블랙스크린 아쿠아 슬롯"
+  },
+  "ESG carbon-reduction data + SISPet/Aquasis bio-input revenue": {
+    "ko": "ESG 탄소 감축 데이터 + SISPet/Aquasis 바이오 투입재 매출"
+  },
+  "4. Regional Processing Mills": {
+    "ko": "4. 권역별 가공 플랜트"
+  },
+  "Seasonal idle capacity outside peak harvest weeks": {
+    "ko": "수확 성수기 외 계절적 유휴 설비 용량"
+  },
+  "Scheduled batch milling under 24/7 Yield-Lock CCTV verification": {
+    "ko": "24/7 Yield-Lock CCTV 검증 기반 스케줄 배치 가공"
+  },
+  "Per-kg verified processing toll credited in Qubit ERP": {
+    "ko": "Qubit ERP 내 크레딧으로 정산되는 kg당 검증 가공 수수료"
+  },
+  "Rural Space Category": {
+    "ko": "농촌 공간 카테고리"
+  },
+  "Typical Bottleneck Today": {
+    "ko": "현행 핵심 병목 요인"
+  },
+  "CosmoSeed + Space Bank Upgrade": {
+    "ko": "CosmoSeed + Space Bank 고도화"
+  },
+  "Settlement & Offsetting Structure": {
+    "ko": "정산 및 상계 구조"
+  },
+  "Idle Farmland & Aging Orchard Slot Assetization": {
+    "ko": "유휴 농지 및 노후 과수원 슬롯 자산화"
+  },
+  "AI Guardrailed Prescription & RaaS Dispatch": {
+    "ko": "AI 가드레일 기반 처방 및 RaaS 디스패치"
+  },
+  "Qubit ERP Automated Multi-Party Yield Split": {
+    "ko": "Qubit ERP 다자간 수확·수익 자동 분배"
+  },
+  "QUBIT BANKS EXTENSION • AGRICULTURAL & BIO SPACE BANK PROTOCOL": {
+    "ko": "QUBIT BANKS 확장 • 농업 및 바이오 SPACE BANK 프로토콜"
+  },
+  "SPACE BANK AG-BIO APPLICATION • COSMOSEED INC.": {
+    "ko": "SPACE BANK 애그리바이오(AG-BIO) 응용 • COSMOSEED INC."
+  },
+  "Contractual Slot Pooling Instead of Heavy Real-Estate Acquisition": {
+    "ko": "고비용 부동산 직접 인수 대안으로서의 계약 기반 슬롯 풀링"
+  },
+  "Automated Qubit ERP Settlement Across Landowner, RaaS & Platform": {
+    "ko": "토지 소유주, RaaS 및 플랫폼 간 Qubit ERP 자동 정산 체계"
+  },
+  "Legally Compliant Production-Slot Lease & Harvest Off-Take Credits": {
+    "ko": "규제 준수형 생산 슬롯 임대 및 수확물 오프테이크(Off-Take) 크레딧"
+  },
+  "Off-Season Greenhouse, Tank & Mill Capacity Utilization": {
+    "ko": "비수기 온실, 수조 및 가공 플랜트 설비 가동률 극대화"
+  },
+  "01 • UNLOCKING DORMANT RURAL INFRASTRUCTURE": {
+    "ko": "01 • 휴면 농촌 인프라의 자산화 및 가치 창출"
+  },
+  "SISFARM AI & RAAS -> AUTOMATED QUBIT ERP YIELD SPLIT\">": {
+    "ko": "SISFARM AI & RAAS -> 자동화된 QUBIT ERP 수익 배분(Yield Split)\">"
+  },
+  "02 • ELIGIBLE RURAL ASSET CLASSES": {
+    "ko": "02 • 적격 농촌 자산군(Eligible Rural Asset Classes)"
+  },
+  "03 • CLOSED-LOOP LEGAL & FINANCIAL GOVERNANCE": {
+    "ko": "03 • 폐쇄 루프(Closed-Loop) 법률 및 금융 거버넌스"
+  },
+  "Explore Space Bank Farm Contracting on CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc. 기반 Space Bank 농가 계약(Farm Contracting) 모델 탐색"
+  },
+  "QUBIT BANKS EXTENSION": {
+    "ko": "QUBIT BANKS 확장"
+  },
+  "Extending *SC Qubit Space Bank from urban 3PL warehouses to rural idle farmlands, aging orchards, greenhouses, and local mills in partnership with CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.와의 파트너십을 통해 *SC Qubit Space Bank의 범위를 도시형 3PL 물류센터에서 농촌 유휴 농지, 노후 과수원, 온실 및 지역 도정·가공 시설로 확장"
+  },
+  "Cheongdo 4-Season AgTech Testbed & Hardware Venture Alliance": {
+    "ko": "청도 사계절 애그테크(AgTech) 테스트베드 & 하드웨어 벤처 얼라이언스"
+  },
+  "Pooled Field Validation + Unified AI Brain + Shared 8-Country Export Rails": {
+    "ko": "통합 실증 필드 검증 + 단일 AI 브레인 + 8개국 글로벌 수출 레일 공유"
+  },
+  "How Ventures Collaborate Inside the Testbed Alliance": {
+    "ko": "테스트베드 얼라이언스 내 벤처 협업 메커니즘"
+  },
+  "Turning Fragmented SMEs into a Full-Stack Smart-Farming Consortium": {
+    "ko": "파편화된 중소기업군을 풀스택 스마트팜 컨소시엄으로 재편"
+  },
+  "01. Zero Redundant Software Burden for Hardware Makers": {
+    "ko": "01. 하드웨어 제조사를 위한 소프트웨어 중복 개발 부담 제로화"
+  },
+  "02. Direct ASEAN & Global Localization Bridge": {
+    "ko": "02. 아세안(ASEAN) 및 글로벌 현지화 직결 브릿지"
+  },
+  "Embodying Biz-Hub's “Together Gets Stronger” doctrine, CosmoSeed Inc. (cosmoseed.sistarcompany.com) opens its Gyeongsan R&D Center and Cheongdo 4-Season Living Testbed to independent sensor, agricultural robotics, aquaculture, and 3D optical display startups—solving field validation and global distribution together.": {
+    "ko": "Biz-Hub의 “Together Gets Stronger” 독트린을 구현하여, CosmoSeed Inc.(cosmoseed.sistarcompany.com)는 경산 R&D 센터와 청도 사계절 리빙 테스트베드를 센서, 농업 로보틱스, 스마트 양식, 3D 광학 디스플레이 분야의 독립 스타트업에 전면 개방함으로써 필드 검증과 글로벌 유통 과제를 공동 해결합니다."
+  },
+  "Learn about Gyeongsan R&D HQ, the Cheongdo 4-season testbed, and hardware venture partnership tracks on cosmoseed.sistarcompany.com/company.html.": {
+    "ko": "경산 R&D 본부, 청도 사계절 테스트베드 및 하드웨어 벤처 파트너십 트랙에 대한 상세 정보는 cosmoseed.sistarcompany.com/company.html 에서 확인하십시오."
+  },
+  "Hardware engineers rarely own 4-season test farms, AI multi-agent cloud stacks, and overseas import licenses simultaneously. Biz-Hub pools CosmoSeed Inc.'s living testbed with *SC's global trading network so partner ventures focus on hardware excellence while sharing GTM infrastructure.": {
+    "ko": "하드웨어 엔지니어가 사계절 실증 농장, AI 멀티 에이전트 클라우드 스택, 해외 수입 인허가를 동시에 자체 확보하는 것은 현실적으로 어렵습니다. Biz-Hub는 CosmoSeed Inc.의 리빙 테스트베드와 *SC의 글로벌 무역 네트워크를 통합(Pool)하여, 파트너 벤처가 GTM(시장 진출) 인프라를 공유하며 하드웨어의 기술적 완성도에 전념할 수 있도록 지원합니다."
+  },
+  "Structured collaboration pathways allow startups and research institutes to plug in within weeks:": {
+    "ko": "구조화된 협업 프레임워크를 통해 스타트업과 연구기관은 수 주 내에 즉각적인 시스템 연동(Plug-in)이 가능합니다:"
+  },
+  "Partner robotics and display firms do not need to build their own multilingual cloud dashboards, payment gateways, or AI agronomic models—sisFarm the Agentic provides the complete operating stack.": {
+    "ko": "파트너 로보틱스 및 디스플레이 기업은 다국어 클라우드 대시보드, 결제 게이트웨이, AI 농경 모델을 개별 구축할 필요가 없으며, sisFarm the Agentic이 완결된 운영 풀스택을 제공합니다."
+  },
+  "Once proven in Cheongdo's 4-season climate, tropicalized configurations deploy directly into Indonesia (PT. SISTAR Indonesia) and Vietnam aquaculture and high-value horticulture corridors.": {
+    "ko": "청도의 사계절 기후 환경에서 실증을 완료한 후, 열대 환경 최적화(Tropicalized) 구성을 인도네시아(PT. SISTAR Indonesia) 및 베트남 수산양식과 고부가가치 원예 벨트에 즉각 전개합니다."
+  },
+  "1. IoT & Water/Soil Sensor Makers": {
+    "ko": "1. IoT 및 수질/토양 센서 제조사"
+  },
+  "Humidity, fouling & thermal drift benchmarking across 4 seasons": {
+    "ko": "사계절 환경 전반의 습도, 파울링(오염 축적) 및 열 변위(Thermal Drift) 벤치마킹"
+  },
+  "Certified sisFarm Sense driver & auto-calibration profile": {
+    "ko": "공인 sisFarm Sense 드라이버 및 자동 보정 프로파일"
+  },
+  "Included in standard Space Bank & Verify starter kits": {
+    "ko": "표준 Space Bank & Verify 스타터 키트 기본 탑재"
+  },
+  "2. Agri / Aqua Robotics Startups": {
+    "ko": "2. 농업/수산 로보틱스 스타트업"
+  },
+  "Closed-loop actuation safety & ROI measurement on live crops/tanks": {
+    "ko": "실제 작물/수조 대상 폐루프 구동 안전성(Closed-loop actuation safety) 및 ROI 측정"
+  },
+  "Standard Task JSON & emergency stop guardrail compliance": {
+    "ko": "표준 Task JSON 및 비상 정지 가드레일 규격 준수"
+  },
+  "RaaS monthly lease placement across partner farms": {
+    "ko": "파트너 농가 대상 RaaS 월간 리스 공급 배치"
+  },
+  "3. 3D Projection & LED Vendors": {
+    "ko": "3. 3D 프로젝션 및 LED 벤더"
+  },
+  "Black-screen contrast, IR touch latency & optical preset tuning": {
+    "ko": "블랙스크린 명암비, IR 터치 레이턴시 및 광학 프리셋 튜닝"
+  },
+  "Works-with-sisFarm Tier 1–5 plug-and-play display profile": {
+    "ko": "Works-with-sisFarm 티어 1–5 플러그앤플레이 디스플레이 프로파일"
+  },
+  "Dropship & B2G exhibition sales via scarlet.ai": {
+    "ko": "scarlet.ai 기반 드롭쉬핑 및 B2G 전시 세일즈 연계"
+  },
+  "4. Regional Universities & Co-ops": {
+    "ko": "4. 지역 대학 및 협동조합(Co-ops)"
+  },
+  "Specialty crop cultivar trials & Yield-Lock origin verification pilots": {
+    "ko": "특화 작물 품종 실증 및 Yield-Lock 원산지 검증 파일럿"
+  },
+  "Joint agronomic RAG dataset & government R&D grant consortiums": {
+    "ko": "공동 농경 RAG 데이터셋 구축 및 정부 R&D 과제 컨소시엄 결성"
+  },
+  "Regional GI brand protection & premium export off-take": {
+    "ko": "지역 지리적 표시제(GI) 브랜드 보호 및 프리미엄 수출 오프테이크(Off-take) 연계"
+  },
+  "Partner Category": {
+    "ko": "파트너 카테고리"
+  },
+  "Joint Validation Scope at Testbed": {
+    "ko": "테스트베드 공동 실증 범위"
+  },
+  "Integration Artifact": {
+    "ko": "연계 통합 산출물"
+  },
+  "Commercial Co-Go-To-Market": {
+    "ko": "상업적 공동 시장진출(Commercial Co-GTM)"
+  },
+  "Gyeongsan R&D Command & Cheongdo 4-Season Test Lab": {
+    "ko": "경산 R&D 커맨드 센터 및 청도 4계절 실증 랩"
+  },
+  "Joint Sensor, Robotics & Optical Display Field Trials": {
+    "ko": "센서·로보틱스·광학 디스플레이 합동 필드 트라이얼(Field Trials)"
+  },
+  "Works with sisFarm Global Partner Certification": {
+    "ko": "Works with sisFarm 글로벌 파트너 인증"
+  },
+  "BIZ-HUB TECH BUILD ALLIANCE • LIVING R&D TESTBED & HARDWARE CO-CREATION": {
+    "ko": "BIZ-HUB 테크 빌드 얼라이언스 • 리빙 R&D 테스트베드 & 하드웨어 공동 창출(Co-Creation)"
+  },
+  "CO-CREATION LIVING LAB • COSMOSEED INC.": {
+    "ko": "공동 창출 리빙랩 • COSMOSEED INC."
+  },
+  "Real Korean Summer Heat & Winter Freeze Field Stress Validation": {
+    "ko": "한국 실환경 혹서기 폭염 및 혹한기 결빙 필드 스트레스 검증"
+  },
+  "Standard Telemetry & Task JSON Specs for Fast Venture Onboarding": {
+    "ko": "벤처의 신속한 온보딩을 위한 표준 텔레메트리 및 태스크 JSON 규격"
+  },
+  "Works-with-sisFarm Certification Unlocking Bundled B2B Sales": {
+    "ko": "번들형 B2B 매출 파이프라인을 개척하는 Works-with-sisFarm 인증"
+  },
+  "Immediate Overseas GTM via scarlet.ai & *SC Country Bases": {
+    "ko": "scarlet.ai 및 *SC 국가별 거점을 통한 즉각적인 해외 GTM 전개"
+  },
+  "01 • SOLVING THE HARDWARE STARTUP VALLEY OF DEATH": {
+    "ko": "01 • 하드웨어 스타트업 데스밸리(Valley of Death) 솔루션"
+  },
+  "CHEONGDO 4-SEASON LAB -> GLOBAL SCARLET-AI EXPORT\">": {
+    "ko": "청도 4계절 랩 -> 글로벌 SCARLET-AI 수출\">"
+  },
+  "02 • FOUR CO-CREATION TRACKS FOR TECH PARTNERS": {
+    "ko": "02 • 테크 파트너를 위한 4대 공동 창출(Co-Creation) 트랙"
+  },
+  "03 • SHARED INFRASTRUCTURE ADVANTAGE": {
+    "ko": "03 • 공유 인프라 기반의 전략적 우위"
+  },
+  "Connect with CosmoSeed Inc. R&D & Testbed Team": {
+    "ko": "CosmoSeed Inc. R&D 및 테스트베드 전담팀 협력 문의"
+  },
+  "Open cosmoseed.sistarcompany.com/company.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기 ↗"
+  },
+  "Spirulina Circular Bio-ESG — Turning Captured CO2 into Aqua & Pet Nutrition": {
+    "ko": "스피룰리나 순환형 바이오-ESG — 포집된 CO2를 수산 양식 및 반려동물 영양원으로 전환"
+  },
+  "Why Circular Internal Off-Take Makes Microalgae Carbon Capture Commercially Viable": {
+    "ko": "순환형 내부 오프테이크(Off-Take)가 미세조류 탄소 포집의 상업적 실행 가능성을 담보하는 이유"
+  },
+  "Value Realized Across Every Node of the Circular Bio Loop": {
+    "ko": "순환형 바이오 루프의 전 노드에 걸쳐 실현되는 가치"
+  },
+  "Collaborative Deployment Across Farms, Campuses & Corporate Venues": {
+    "ko": "농가, 캠퍼스 및 엔터프라이즈 거점에 걸친 협업적 배포 및 구축"
+  },
+  "01. Modular Space-Bank Installation in Idle Clean Bays": {
+    "ko": "01. 유휴 클린 베이(Clean Bay) 내 모듈형 스페이스-뱅크(Space-Bank) 구축"
+  },
+  "02. Verified Origin & Purity Documentation for B2B Formulators": {
+    "ko": "02. B2B 제형 배합사를 위한 검증된 원산지 및 고순도 인증 문서화"
+  },
+  "Advancing Biz-Hub's Zero Wastage Movement into living biotechnology, CosmoSeed Inc. (cosmoseed.sistarcompany.com) pairs AI-controlled alkaline Spirulina microalgae cultivation with internal *SC off-take—converting captured carbon dioxide directly into clean bioactive inputs for Aquasis and SISPet.": {
+    "ko": "Biz-Hub의 제로 웨이스트(Zero Wastage) 무브먼트를 첨단 생명공학으로 고도화하며, CosmoSeed Inc.(cosmoseed.sistarcompany.com)는 AI 제어 기반 알칼리성 스피룰리나 미세조류 배양 기술과 내부 *SC 오프테이크를 연계하여 포집된 이산화탄소를 Aquasis 및 SISPet 전용 청정 생리활성 원료로 직접 전환합니다."
+  },
+  "Explore the Spirulina carbon-reduction & circular bio-input architecture on cosmoseed.sistarcompany.com/solutions.html#esg.": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 에서 스피룰리나 탄소 감축 및 순환형 바이오 원료 아키텍처를 확인하십시오."
+  },
+  "Standalone microalgae ESG projects often stall because they lack guaranteed downstream buyers for harvested biomass. Within *SC, CosmoSeed Inc.'s AI-managed indoor Spirulina units plug directly into existing companion-animal and ornamental-aquaculture product lines—turning environmental carbon fixation into high-margin specialty raw materials.": {
+    "ko": "단독 미세조류 ESG 프로젝트는 수확된 바이오매스에 대한 확정적 다운스트림 수요처 부재로 인해 좌초되는 경우가 빈번합니다. *SC 생태계 내에서 CosmoSeed Inc.의 AI 관리형 실내 스피룰리나 유닛은 기존 반려동물 및 관상어 양식 제품 라인업에 즉각 통합되어, 환경적 탄소 고정 성과를 고마진 특수 원료로 전환합니다."
+  },
+  "A single microalgae cultivation batch generates simultaneous environmental, technical, and commercial outcomes:": {
+    "ko": "단일 미세조류 배양 배치는 환경적·기술적·상업적 성과를 동시에 창출합니다:"
+  },
+  "Compact indoor photobioreactor racks can be deployed inside vacant rural warehouse bays or corporate ESG pavilions, monitored remotely 24/7 by CosmoSeed Inc.'s Aqua & Bio Agent.": {
+    "ko": "컴팩트한 실내 광생물반응기(Photobioreactor) 랙은 농어촌의 유휴 창고 베이나 기업의 ESG 파빌리온에 즉각 배포될 수 있으며, CosmoSeed Inc.의 Aqua & Bio Agent를 통해 24시간 365일 원격 모니터링됩니다."
+  },
+  "Every harvested kilogram carries sisFarm Verify chain-of-custody logs, enabling petfood, aquaculture, and cosmetic formulators on scarlet.ai to source clean, traceable green-bio ingredients.": {
+    "ko": "수확되는 전 킬로그램 단위에는 sisFarm Verify의 관리 연속성(Chain-of-Custody) 로그가 부여되어, scarlet.ai 상의 펫푸드, 양식업 및 코스메슈티컬 제형 배합사들이 청정하고 추적 가능한 그린 바이오 원료를 안정적으로 조달할 수 있도록 지원합니다."
+  },
+  "CosmoSeed Inc. (Producer OS)": {
+    "ko": "CosmoSeed Inc. (생산자 OS)"
+  },
+  "AI photobioreactor control & batch verification": {
+    "ko": "AI 기반 광생물반응기 제어 및 배치(Batch) 검증"
+  },
+  "Aqua & Bio Agent optical dosing + sisFarm Verify QR": {
+    "ko": "Aqua & Bio Agent 광학 도징(Optical Dosing) + sisFarm Verify QR"
+  },
+  "Measurable CO2 bio-fixation metrics + steady biomass off-take": {
+    "ko": "정량화 가능한 CO2 생물학적 고정 지표 + 안정적인 바이오매스 오프테이크"
+  },
+  "Aquasis (Marine & Ornamental)": {
+    "ko": "Aquasis (해양 및 관상어 양식)"
+  },
+  "Direct live/fresh conditioning feed utilization": {
+    "ko": "생체/신선 컨디셔닝 사료의 직접 활용"
+  },
+  "High-carotenoid/phycocyanin ornamental fish & shrimp nutrition": {
+    "ko": "고농도 카로티노이드/피코시아닌 기반 관상어 및 갑각류 고기능성 영양원"
+  },
+  "Superior coloration, survival rate & zero-import-lag live feed": {
+    "ko": "탁월한 발색도, 생존율 극대화 및 수입 지연 제로(Zero-Import-Lag) 생먹이 공급"
+  },
+  "SISPet & Dermatology Lines": {
+    "ko": "SISPet 및 더마톨로지 라인"
+  },
+  "Functional companion nutrition & coat/skin bio-actives": {
+    "ko": "기능성 반려동물 뉴트리션 및 모질·피부 바이오 활성물질"
+  },
+  "Clean Korean Spirulina protein & antioxidant supplement input": {
+    "ko": "국내산 고순도 클린 스피루리나 단백질 및 항산화 보충 원료"
+  },
+  "Traceable domestic green-bio story for premium B2B buyers": {
+    "ko": "프리미엄 B2B 바이어를 위한 이력 추적 가능한 국내산 그린바이오 밸류 체인"
+  },
+  "Corporate & Municipal ESG Partners": {
+    "ko": "기업 및 지자체 ESG 파트너십"
+  },
+  "Modular indoor bioreactor sponsorship / B2G lobbies": {
+    "ko": "모듈형 실내 바이오리액터 스폰서십 및 B2G 대외협력 인프라"
+  },
+  "Live carbon-capture telemetry + Tier-4/5 display showcase": {
+    "ko": "실시간 탄소 포집 원격측정(Telemetry) 및 Tier-4/5 디스플레이 쇼케이스"
+  },
+  "Auditable physical ESG installation rather than paper offsets": {
+    "ko": "단순 서류상 탄소상쇄(Paper Offsets)를 대체하는 감사 가능한 물리적 ESG 설비 구축"
+  },
+  "Ecosystem Node": {
+    "ko": "에코시스템 노드"
+  },
+  "Role in Circular Loop": {
+    "ko": "순환 루프(Circular Loop) 내 핵심 역할"
+  },
+  "Key Technical / Product Deliverable": {
+    "ko": "핵심 기술 및 제품 딜리버러블(Deliverable)"
+  },
+  "Commercial & ESG Benefit": {
+    "ko": "상업적 수익성 및 ESG 편익"
+  },
+  "Indoor Alkaline Spirulina Photobioreactor CO2 Capture": {
+    "ko": "실내 알칼리성 스피루리나 광생물반응기 기반 CO2 포집"
+  },
+  "Zero-Waste Biomass Upcycling into Aquasis Live Feed": {
+    "ko": "Aquasis 생먹이로의 제로 웨이스트 바이오매스 업사이클링"
+  },
+  "Functional Phycocyanin & Protein Inputs for SISPet": {
+    "ko": "SISPet 전용 기능성 피코시아닌 및 고단백질 원료 피딩"
+  },
+  "BIZ-HUB ZERO-WASTAGE BIO CAMPAIGN • CARBON CAPTURE TO PET & AQUA NUTRITION": {
+    "ko": "BIZ-HUB 제로 웨이스트 바이오 캠페인 • 탄소 포집에서 펫 & 아쿠아 뉴트리션으로의 전환"
+  },
+  "CIRCULAR BIO-ESG • COSMOSEED x AQUASIS x SISPET": {
+    "ko": "순환형 바이오-ESG • COSMOSEED x AQUASIS x SISPET"
+  },
+  "Selective Alkaline Medium Suppressing Invading Microbes Naturally": {
+    "ko": "외부 잡균 오염을 자연 억제하는 선택적 알칼리 배지 기술"
+  },
+  "Photosynthetic Carbon Bio-Fixation into 60%+ Protein Microalgae": {
+    "ko": "단백질 60% 이상 함유 미세조류 기반 광합성 탄소 생체 고정(Bio-Fixation)"
+  },
+  "100% Internal & B2B Off-Take Across Aquasis, SISPet & Green-Bio": {
+    "ko": "Aquasis, SISPet 및 그린바이오 부문 전반의 100% 내부 소비 및 B2B 오프테이크(Off-Take)"
+  },
+  "Aqua & Bio Agent Controls Optical Density, Dosing & Harvest Timing": {
+    "ko": "Aqua & Bio Agent 기반 광학 밀도(OD), 투여량 및 수확 타이밍 정밀 제어"
+  },
+  "01 • PROFITABLE ESG WITHOUT SUBSIDY DEPENDENCE": {
+    "ko": "01 • 보조금 의존성을 탈피한 고수익 창출형 ESG"
+  },
+  "COSMOSEED AI -> AQUASIS & SISPET UPGRADE\">": {
+    "ko": "COSMOSEED AI -> AQUASIS & SISPet 업그레이드\">"
+  },
+  "02 • THREE-WAY ECOSYSTEM ENTANGLEMENT": {
+    "ko": "02 • 3원 생태계 얽힘(THREE-WAY ECOSYSTEM ENTANGLEMENT)"
+  },
+  "03 • JOINING THE CIRCULAR BIO CAMPAIGN": {
+    "ko": "03 • 순환형 바이오 캠페인 참여"
+  },
+  "See Spirulina Circular ESG Details on CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc. 스피룰리나 순환형 ESG 상세 정보 확인"
+  },
+  "BIZ-HUB ZERO-WASTAGE BIO CAMPAIGN": {
+    "ko": "BIZ-HUB 무손실(ZERO-WASTAGE) 바이오 캠페인"
+  },
+  "Circular bio-economy campaign uniting CosmoSeed Inc. alkaline Spirulina CO2 bio-fixation with Aquasis ornamental aquaculture feed and SISPet functional pet nutrition.": {
+    "ko": "CosmoSeed Inc.의 알칼리성 스피룰리나 CO2 생물학적 고정화 기술을 Aquasis 관상어 양식 사료 및 SISPet 기능성 펫 영양학과 통합한 순환형 바이오 경제 캠페인."
   }
 };
