@@ -1,4 +1,4 @@
-# *SC WEB MASTER SKILL & CONSTITUTIONAL ENGINEERING GUIDE (`master_skill.md` — v6.0)
+# *SC WEB MASTER SKILL & CONSTITUTIONAL ENGINEERING GUIDE (`master_skill.md` — v6.1)
 
 > **HOW EVERY DOMAIN & SUBDOMAIN GEMINI LM MUST USE THIS FILE:**
 > 1. **Read First, Code Second:** Pair this file with `master_prd.md` (Tier 1 Master Constitution). If your workspace or notebook also contains a local domain `prd.md` / `skill.md` (e.g., `sistar-medix`, `sispet`, `ca-korea`, `cosmoseed`), layer those local rules on top (Tier 2 Local Layer).
@@ -106,3 +106,38 @@ When working in independent brand repositories (`C:\projects\sispet` [root, `/da
    - **After Tier-A or `common_assets` Updates:** Run `build_nav_new.ps1` and `sync_all.ps1` (temporarily setting `$env:GEMINI_API_KEY = $null` around `sync_all.ps1` if incremental translation was already completed, then restoring in `finally`). This auto-pins the latest `master_prd.md` & `master_skill.md` to `.github/copilot-instructions.md`, `GEMINI.md`, `AGENTS.md`, `CLAUDE.md`, mirrors `common_assets` across all 12 public domains, and commits/pushes to GitHub.
    - **After Tier-B Updates:** Commit & push `C:\projects\sc_web\sc-sistarcompany` (`git -C ... push -u origin main`).
    - **After Tier-C Updates:** Commit & push the target brand repository (`git -C C:\projects\<repo> push -u origin main`).
+
+<!-- SC_SKILL_SUBDOMAIN_SOP_START -->
+---
+
+## 7. STANDALONE SUBDOMAIN -> `sc_web` MULTI-DOMAIN PROPAGATION SOP (MANDATORY WORKFLOW)
+
+Whenever the user introduces a newly created or upgraded standalone website on a subdomain/sub-path (e.g., `https://<brand-or-corp>.sistarcompany.com/`), execute the following **5-Step Propagation Engineering Workflow**:
+
+### Step 1. Deep Source & Taxonomy Analysis
+1. Inspect the standalone website's local repository (`C:\projects\<repo>`) or live structure to extract its verified identity, technology stack, product/solution lineup, B2B revenue mechanics, and subpage URLs.
+2. Inspect the current L1, L2 (`🔸`), and L3 (`▫️`) folder trees of the target `sc_web` repositories (`intelligence-core`, `biz-galaxy`, `scarlet-ai`, `qubit-biz`, `biz-hub`, `sc-sistarcompany` [including `connect` & Tier-B corporations], `challengers`, `partnership`, `ir-pitchdeck`, `media`, `biz-directory`).
+3. Enforce strict terminology hygiene—specifically keeping **`Cosmo Seed™`** (the universal `Qubit Algorithm™` business model framework) strictly distinct from **`CosmoSeed Inc.`** (`cosmoseed.sistarcompany.com`, the dedicated AI Farming Intelligence company).
+
+### Step 2. L2 / L3 Folder Creation, Renaming & Decision Rules
+- **When to Create/Update L3 (`▫️`) vs. L2 (`🔸`):**
+  - **`biz-galaxy`:** Create an **L3 (`0X_<slug>`)** under an existing L2 vertical if it is a sub-brand/line within that industry (e.g., under `02_sispet--petfood-general`); create or upgrade a dedicated **L2 (`XX_<slug>`)** (and optional L3 subpages beneath it) if it is an independent vertical company (e.g., `CosmoSeed Inc.`). Update sibling L2 pages where cross-vertical supply synergy exists.
+  - **`scarlet-ai` & `qubit-biz`:** Map to existing value-chain L2 categories first—creating a new **L3 (`0X_<slug>`)** monograph or upgrading an existing matching L3 page; create a new L2 category folder only when the domain introduces a value-chain pillar not covered by current L2s.
+  - **`intelligence-core`:** Place the underlying AI/sensor/agent/robotics engine as a new **L3 (`0X_<slug>`)** under the matching L2 tech pillar (or enrich the matching L2/L3 tech specs; add a new L2 + L3 if a brand-new core AI pillar is required).
+  - **`biz-hub` & `sc-sistarcompany` (+ `partnership`, `ir-pitchdeck`, `challengers`, `media`):** Create an L3 page or enrich relevant L1/L2 sections wherever shared infrastructure, corporate architecture, export origination, partner onboarding, or spin-off IR applies.
+  - **`connect` (`sc-sistarcompany/connect/index.html`):** Add clean external link entries (`target="_blank"`) under `▫ sistar family sites` (and `▫ sistar intelligences/ apps` for AI platforms/apps).
+- **Strict Folder Hygiene:** Every newly created or renamed L2/L3 folder MUST use two-digit ordering prefixes (`01_...`, `02_...`), contain `index.html` and `./storage/` (with locally stored visuals—zero fragile hotlinks), and follow `build_nav_new.ps1` slug conventions (`-` -> space, `--` -> `: `, `+` -> `/`, `~` -> `-`).
+
+### Step 3. Mandatory Top Live-Portal Jump Links on `sc_web` Pages
+Every newly created or upgraded page in **`biz-galaxy`**, **`scarlet-ai`**, **`qubit-biz`**, **`biz-hub`**, and **`intelligence-core`** dedicated to a standalone website MUST feature both standard jump components at the top of `<main class="sc-monograph">`:
+1. **Top-Right Action Button** inside `.sc-top-bar > .sc-action-btns`:
+   `<!-- SC_LIVE_JUMP_BTN_START --><a class="sc-btn-live-jump" href="https://<subdomain>.sistarcompany.com/" target="_blank" rel="noopener noreferrer">Official Site: <subdomain>.sistarcompany.com &#8599;</a><!-- SC_LIVE_JUMP_BTN_END -->`
+2. **Slim Launch Banner** directly below `<header>` / `<h1>`:
+   `<!-- SC_LIVE_JUMP_BANNER_START --><aside class="sc-live-jump-banner">...</aside><!-- SC_LIVE_JUMP_BANNER_END -->` linking directly to the standalone portal (or its matching deep page such as `/technology`, `/platform`, `/solutions`, `/investors`).
+
+### Step 4. Navigator Rebuild, Static Translation & GitHub Sync (Mandatory Atomic Finish)
+After creating, renaming, or updating any folders/HTMLs across `sc_web`:
+1. Run `C:\projects\sc_web\common_assets\build_nav_new.ps1` so `nav_new.js` reflects every new/renamed L2 & L3 folder across all 12 domains.
+2. Update `common_assets\sc_translations.js` for all newly added English headings, banners, and prose (via `node "C:\projects\sc_web\common_assets\update_translations.js" <domain> ko` and/or structured 5-language static dictionary entries).
+3. Run `C:\projects\sc_web\common_assets\sync_all.ps1` to auto-pin `master_prd.md` & `master_skill.md`, mirror `common_assets` across all 12 public repositories, and commit/push every modified domain repository to GitHub.
+<!-- SC_SKILL_SUBDOMAIN_SOP_END -->

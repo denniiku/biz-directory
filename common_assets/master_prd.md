@@ -1,4 +1,4 @@
-# *SC (SISTAR COMPANY — SIGNAL STAR UNIVERSE) MASTER PRD & SUPREME CONSTITUTIONAL DOCTRINE (v6.0)
+# *SC (SISTAR COMPANY — SIGNAL STAR UNIVERSE) MASTER PRD & SUPREME CONSTITUTIONAL DOCTRINE (v6.1)
 
 > **CANONICAL GOVERNANCE NOTICE FOR ALL DOMAIN & SUBDOMAIN GEMINI LMs, AGY CLI & VS CODE COPILOT:**
 > This document (`common_assets/master_prd.md`), paired with `common_assets/master_skill.md`, is the supreme constitutional bible for the entire `*SC (SISTAR Company)` web ecosystem. Whenever you operate inside a domain-specific or subdomain-specific Gemini LM, read Section 0 first to identify your exact Architectural Tier (Tier A, Tier B, or Tier C), uphold the unified `*SC` narrative and verified business facts, and layer any local folder `prd.md` on top (2-Tier Cascading Rule).
@@ -44,7 +44,7 @@ The `*SC` digital universe comprises **three distinct public architectural tiers
     - **`sispet.sistarcompany.com/ca-korea/`** — `CA KOREA × sisPet` 28-SKU 100% Korean Pet Nutrition B2B Import & Distribution Portal (`Newell` Hydrolyzed Grain-Free, `New Blue Cat` 7/15/20kg, Canine Breed Core, Pro Kennel Bulk & 10-in-1 Functional Treats; strict Zero Public Price Dumping policy).
     - **`sispet.sistarcompany.com/scarlettthecat/`** — `Scarlett the Cat` 6-SKU N.B.S. Korean Feline Functional Dry Nutrition & Turnkey Private-Label ODM Portal (`STC-01`–`STC-06`; `EN | ID`).
     - **`sispet.sistarcompany.com/foreveryoungdog/`** — `FOREVER-YOUNG Dog` 12-SKU N.B.S. Korean Canine Longevity Functional Dry Nutrition (`~8mm` & `~13mm` Large Bite, `FYD-01`–`FYD-12`) & Turnkey Private-Label ODM Portal (`EN | ID`).
-  - **`cosmoseed.sistarcompany.com`** — Agentic Smart-Farm OS, `sisFarm Verify` cryptographic origin QR, and 5-Tier 3D Spatial RaaS *(Two-track isolation: CosmoSeed provides pure Agentic Tech/OS while physical crop & hardware B2B off-take clears via `scarlet-ai` / `SISTAR Korea`)*.
+  - **`cosmoseed.sistarcompany.com`** (`C:\projects\cosmoseed`) — **`CosmoSeed Inc.`** (Dedicated AI Agentic Farming Intelligence & Smart Farming Orchestration Corporation operating `sisFarm the Agentic`, `sisFarm Verify` Yield-Lock QR, 5-Tier 3D Living Twins & Spirulina ESG; strictly distinct from the universal `Cosmo Seed™` business model framework; commercial B2B off-take & hardware/RaaS brokerage execute via `scarlet-ai`).
 
 ### Isolated Internal Management Portal (Strict Public Exclusion)
 - **`mgnt.sistarcompany.com`** (`C:\projects\sc_web\mgnt` / `C:\projects\mgnt_sistar`) — Internal management workspace. NEVER modify, sync, or expose `mgnt` unless the user explicitly instructs **"for `mgnt`"**.
@@ -103,3 +103,24 @@ The `*SC` digital universe comprises **three distinct public architectural tiers
      - Email: `sc@sistarcompany.com` (Brand desks: `sispet@sistarcompany.com`, `sistar-medix@sistarcompany.com`)
      - Korea HQ / Trade & R&D Desk: `+82 (0)10 2840 0485` (`Seoul / Yongin, Gyeonggi-do, Korea`)
      - Indonesia / ASEAN Command Desk: `+62 (0)81 394411 002` (`Bandung / Jakarta, Indonesia`)
+
+<!-- SC_PRD_SUBDOMAIN_RULE_START -->
+---
+
+## PART IV. STANDALONE SUBDOMAIN LAUNCH -> `sistarcompany.com` (`sc_web`) ECOSYSTEM PROPAGATION DOCTRINE
+
+### 4.1 Critical Terminology Disambiguation: `Cosmo Seed™` (Business Model) vs. `CosmoSeed Inc.` (AI Farming Company)
+- **`Cosmo Seed™` (Universal Business Model Blueprint):** Written as two words with `™`. Refers exclusively to the derivative business models generated from `One Spark` via the `Qubit Algorithm™` across `qubit-algorithm` and `qubit-biz`. It is a universal mathematical/commercial model framework, NOT a smart-farming company.
+- **`CosmoSeed Inc.` (`https://cosmoseed.sistarcompany.com/`):** Written as one word with `Inc.`. Refers exclusively to the standalone company incorporated for **Smart Farming Agent & AI Farming Intelligence** (`SISTAR Farming Intelligence, the Agentic` / `sisFarm the Agentic`). Do not conflate `CosmoSeed Inc.` with the general `Cosmo Seed™` business model framework.
+
+### 4.2 Domain-by-Domain Functional Mapping Rule When a New Standalone Subdomain Launches
+Whenever a new standalone Tier-C website (`*.sistarcompany.com` or sub-portal) is created or upgraded, its content and links must be analyzed and propagated across the `sc_web` ecosystem according to each domain's exact architectural role (avoiding repetitive copy-paste):
+
+1. **`connect` (`sistarcompany.com/connect/`):** Register the standalone portal link under `▫ sistar family sites`, and when applicable, link its core AI software/agentic app under `▫ sistar intelligences/ apps` (or B2B deal decks under `▫ sistar proposal`).
+2. **`biz-galaxy` (`biz-galaxy.sistarcompany.com`):** Present the standalone entity/brand within its industry vertical—either as a new/updated **3rd-level (`▫️` L3)** page under an existing 2nd-level (`🔸` L2) industry cluster, or as a dedicated **2nd-level (`🔸` L2)** vertical (with L3 sub-pages if multi-pillar), plus cross-links in synergistic sibling verticals. Top of page must display the standalone live portal link.
+3. **`intelligence-core` (`intelligence-core.sistarcompany.com`):** Extract the standalone portal's core AI, multi-agent, sensor/telemetry QA, RAG, ERP, or computer-vision robotics technology. Integrate it under the matching **2nd-level (`🔸` L2)** classification—either by creating a dedicated **3rd-level (`▫️` L3)** technical specification page, updating existing L2/L3 modules, or creating a new L2 category + L3 page when a new core AI discipline is introduced.
+4. **`scarlet-ai` (`scarlet-ai.sistarcompany.com`):** Extract the standalone project's physical commercial transactions—origin-verified goods, B2B container off-take, hardware/sensor/RaaS brokerage, shoppable media, or group buying. Place it inside the matching value-chain **2nd-level (`🔸` L2)** category as a new **3rd-level (`▫️` L3)** commercial page (or update an existing L3 / add a new L2 category), with the standalone portal link pinned at the top.
+5. **`qubit-biz` (`qubit-biz.sistarcompany.com`):** Extract the standalone project's replicable B2B SaaS, asset-light multi-party contract model, venture orchestration fee structure, or alternative asset bank (e.g., idle land/facility `Space Bank`). Place it inside the matching **2nd-level (`🔸` L2)** category as a new **3rd-level (`▫️` L3)** page (or update an existing L3 / add a new L2 category), with the standalone portal link pinned at the top.
+6. **`biz-hub` (`biz-hub.sistarcompany.com`):** Reflect shared R&D testbeds, co-creation alliances, idle resource pooling, hardware venture onboarding, zero-wastage circularity, or local franchise collaboration as an L2/L3 addition or update.
+7. **`sistar company` (`sc-sistarcompany`) & Extended Domains (`challengers`, `partnership`, `ir-pitchdeck`, `media`, `biz-directory`):** Analyze and update corporate architecture/founder-project tables, operating corporation export verticals (`sistar-korea`, `sistar-bh-korea`, `pt-sistar-indonesia`), B2B partner onboarding tracks (`partnership`), local operator task modules (`challengers`), spin-off/SPV investment structures (`ir-pitchdeck`), media showcases (`media`), and B2B directory listings (`biz-directory`).
+<!-- SC_PRD_SUBDOMAIN_RULE_END -->
