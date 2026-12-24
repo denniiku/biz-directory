@@ -121599,5 +121599,604 @@ window.SC_TRANSLATIONS = {
   },
   "INFRA 02 • O2O NEIGHBORHOOD ANCHOR": {
     "ko": "INFRA 02 • O2O 근린 앵커 거점"
+  },
+  "Transplant Our Autonomous Enterprise OS, 24h Venture Factory & 4-Way FinTech.": {
+    "ko": "*SC의 자율형 기업 운영체제(OS), 24시간 벤처 클로닝 팩토리 및 4자 무현금 상계 금융을 귀사에 즉시 이식하십시오.",
+    "id": "Transplantasikan OS Perusahaan Otonom, Pabrik Kloning Ventura 24 Jam & FinTech 4-Arah Kami.",
+    "vi": "Cấy ghép Hệ điều hành Doanh nghiệp Tự hành, Nhà máy Nhân bản Dự án 24h & FinTech 4 chiều.",
+    "zh-CN": "即刻移植我们的自主企业操作系统、24小时风险项目克隆工厂与四方无现金抵消金融。",
+    "ja": "自律型エンタープライズOS、24時間ベンチャークローニング工場＆4者間フィンテックを即時移植。"
+  },
+  "Compressing Routine G&A Overhead & Focusing Executive Time on High-Value Decisions.": {
+    "ko": "반복 행정 관리비(G&A)를 대폭 압축하고 경영진의 시간을 고부가가치 핵심 의사결정에 집중.",
+    "id": "Memangkas Beban Administrasi Rutin & Memfokuskan Waktu Eksekutif pada Keputusan Bernilai Tinggi.",
+    "vi": "Tinh gọn chi phí quản trị lặp lại & Tập trung thời gian lãnh đạo vào các quyết định giá trị cao.",
+    "zh-CN": "大幅压缩日常行政管理负担，让高管时间聚焦于高价值战略决策。",
+    "ja": "反復的な一般管理費（G&A）を圧縮し、経営陣の時間を高付加価値な意思決定へ集中。"
+  },
+  "Cloning 6-Language Brand Portals, Quantum Commerce Modules & Physical AI.": {
+    "ko": "6개 국어 브랜드 포털, 양자 상거래 결제·공동구매 모듈 및 피지컬 AI 로보틱스의 턴키 복제.",
+    "id": "Mengkloning Portal Merek 6-Bahasa, Modul Niaga Kuantum & AI Fisik Secara Turnkey.",
+    "vi": "Nhân bản trọn gói Cổng thương hiệu 6 ngôn ngữ, Mô-đun thương mại lượng tử & AI vật lý.",
+    "zh-CN": "一站式克隆六语种品牌门户、量子商业交易模块与实体物理 AI 自动化。",
+    "ja": "6言語ブランドポータル、量子コマース決済モジュール＆フィジカルAIのターンキー複製。"
+  },
+  "Open SaaS Specification →": {
+    "ko": "SaaS 명세 열기 →",
+    "id": "Buka Spesifikasi SaaS →",
+    "vi": "Mở thông số SaaS →",
+    "zh-CN": "打开 SaaS 技术规范 →",
+    "ja": "SaaS仕様を開く →"
+  },
+  "Open Forge Specification →": {
+    "ko": "벤처 포지 명세 열기 →",
+    "id": "Buka Spesifikasi Forge →",
+    "vi": "Mở thông số Forge →",
+    "zh-CN": "打开克隆工坊规范 →",
+    "ja": "フォージ仕様を開く →"
+  },
+  "enterprise os": {
+    "ko": "🔸 엔터프라이즈 OS"
+  },
+  "venture factory": {
+    "ko": "🔸 벤처 팩토리"
+  },
+  "media engine": {
+    "ko": "🔸 미디어 엔진"
+  },
+  "quantum banks": {
+    "ko": "🔸 퀀텀 뱅크"
+  },
+  "TRACKS 01 – 04": {
+    "ko": "트랙 01–04"
+  },
+  "Autonomous Enterprise OS Compressing Routine G&A Overhead & Focusing Executive Time on High-Value Decisions.": {
+    "ko": "반복적인 일반관리비(G&A) 오버헤드를 압축하고 최고경영진의 리소스를 고부가가치 의사결정에 집중시키는 자율형 엔터프라이즈 OS"
+  },
+  "How One Executive Voice Spark Flows Through RAG Memory into Reconciled ERP Books": {
+    "ko": "단 하나의 경영진 음성 스파크(Voice Spark)가 RAG 메모리를 거쳐 정합성이 검증된 ERP 원장으로 귀결되는 메커니즘"
+  },
+  "Institutional-Grade Multi-Entity Governance Without Six-Figure Seat Licensing": {
+    "ko": "수억 원대 좌석당 라이선스 비용 없는 기관급(Institutional-Grade) 다중 법인 거버넌스"
+  },
+  "Explore All 5 Subscribable Enterprise OS Modules": {
+    "ko": "구독형 엔터프라이즈 OS 5대 핵심 모듈 전체 살펴보기"
+  },
+  "Conventional Passive ERP + Siloed Chatbots vs. Qubit-Biz Autonomous Enterprise OS": {
+    "ko": "기존의 수동적 레거시 ERP + 사일로화된 챗봇 vs. Qubit-Biz 자율형 엔터프라이즈 OS"
+  },
+  "Qubit ERP (B2B SaaS Edition)": {
+    "ko": "Qubit ERP (B2B SaaS 에디션)"
+  },
+  "Exo-Brain & Wearable Telemetry (& I)": {
+    "ko": "Exo-Brain 및 웨어러블 텔레메트리 (& I)"
+  },
+  "Knowledge Networks (Vector & GraphRAG)": {
+    "ko": "지식 네트워크 (Vector & GraphRAG)"
+  },
+  "Growing multi-country SMEs and trading groups frequently drown in back-office complexity: disconnected spreadsheets, per-seat legacy ERP fees, lost employee know-how, and hours of daily status meetings. Autonomous Enterprise OS packages *SC's internal cognitive spine into a subscribable B2B SaaS suite—uniting c.a.n. (CEO ActionNote), Exo-Brain (& I) field capture, tenant-isolated Knowledge Networks (Private RAG), and Workspace-native Qubit ERP.": {
+    "ko": "성장 궤도에 오른 다국적 중소·중견기업(SME)과 무역 그룹은 파편화된 스프레드시트, 계정당 부과되는 레거시 ERP 수수료, 유실되는 사내 핵심 노하우, 수시간에 달하는 일일 업무 보고 등 백오피스 복잡성에 직면해 있습니다. Autonomous Enterprise OS는 *SC의 내부 인지 척추(Cognitive Spine)를 구독형 B2B SaaS 스위트로 패키징하여, c.a.n. (CEO ActionNote), Exo-Brain (& I) 현장 캡처, 테넌트 격리형 지식 네트워크(Private RAG), 그리고 Workspace 네이티브 Qubit ERP를 단일 생태계로 통합합니다."
+  },
+  "Traditional enterprise ERPs (such as SAP or Oracle) often cost mid-market firms hundreds of thousands of dollars in implementation consulting while still requiring human clerks to key in invoices, customs forms, and stock counts manually.": {
+    "ko": "SAP나 Oracle과 같은 기존 엔터프라이즈 ERP는 중견기업에 수십만 달러 규모의 구축 컨설팅 비용을 요구하면서도, 인보이스, 세관 신고서, 재고 실사 데이터를 실무진이 수작업으로 키인(Key-in)해야 하는 비효율을 여전히 내포하고 있습니다."
+  },
+  "Proven daily across SISTAR Korea Co., Ltd., SISTAR BH Korea, and PT. SISTAR Indonesia, Qubit ERP and Knowledge Networks deploy natively over Google Workspace and tenant-isolated Supabase/local edge servers—giving SMEs and multi-country trading groups automated multi-jurisdiction accounting, permanent corporate memory, and modular monthly SaaS pricing.": {
+    "ko": "SISTAR Korea Co., Ltd., SISTAR BH Korea 및 PT. SISTAR Indonesia 전반에서 매일 그 실효성이 검증된 Qubit ERP와 지식 네트워크(Knowledge Networks)는 Google Workspace 및 테넌트 격리형 Supabase/로컬 엣지 서버 환경에 네이티브로 배포되어, SME 및 다국적 무역 그룹에 자동화된 복합 관할권 회계, 영구적 기업 메모리, 모듈형 월간 SaaS 요금 체계를 제공합니다."
+  },
+  "*Comparison reflects typical SME/mid-market multi-entity workflows; onboarding timelines and monthly SaaS tiers scale with entity count, document volume, and custom webhook connectors.": {
+    "ko": "*본 비교 분석은 전형적인 SME/중견 다중 법인 워크플로우를 반영하며, 온보딩 소요 기간과 월간 SaaS 티어는 법인 수, 문서 트랜잭션 볼륨 및 커스텀 웹훅 커넥터 구성에 따라 유동적으로 확장됩니다."
+  },
+  "Select any Tier-3 module below to inspect its technical architecture, onboarding workflow, and standalone B2B SaaS deployment specs:": {
+    "ko": "기술 아키텍처, 온보딩 워크플로우 및 독립형 B2B SaaS 배포 사양을 확인하려면 아래의 Tier-3 모듈을 선택하십시오:"
+  },
+  "Converts a brief executive voice or text spark into structured JSON task trees across 8 departments, compressing daily admin oversight.": {
+    "ko": "경영진의 간결한 음성 또는 텍스트 스파크를 8개 부서 전반에 걸친 구조화된 JSON 태스크 트리로 즉각 변환하여, 일상적인 관리 감독 오버헤드를 극적으로 압축합니다."
+  },
+  "Event-driven multi-country finance, VAT/tax, customs invoice matching, 70/30 PG split clearing, and Vision AI warehouse audit.": {
+    "ko": "이벤트 드리븐 다국가 금융·세무/VAT, 통관 인보이스 매칭, 70/30 PG 분할 정산 및 비전 AI 창고 감사."
+  },
+  "Captures real-world factory, clinic, and negotiation context via edge hardware and indexes it directly into structured enterprise memory.": {
+    "ko": "엣지 하드웨어를 통해 실제 공장, 클리닉 및 협상 컨텍스트를 실시간 포착하여 정형화된 엔터프라이즈 메모리에 직접 인덱싱합니다."
+  },
+  "Turnkey B2B SaaS and Cosmo Seed™ module within *SC Qubit-Biz.": {
+    "ko": "*SC Qubit-Biz 내 턴키(Turnkey) B2B SaaS 및 Cosmo Seed™ 모듈."
+  },
+  "Tenant-isolated corporate knowledge vaults grounding executive briefs and customer agents in proprietary BOMs, contracts, and statutes.": {
+    "ko": "독자적인 BOM, 계약서 및 법령 데이터를 기반으로 최고 경영진 브리핑과 고객 대응 에이전트를 그라운딩(Grounding)하는 테넌트 격리형 기업 지식 볼트."
+  },
+  "1. Licensing & Setup Cost": {
+    "ko": "1. 라이선스 및 초기 구축 비용"
+  },
+  "Heavy upfront SI consulting fees + escalating per-user seat subscriptions across 5–8 tools.": {
+    "ko": "막대한 초기 SI 컨설팅 비용 + 5~8개 개별 툴 전반에 걸쳐 기하급수적으로 증가하는 시트(Seat)별 구독료."
+  },
+  "Workspace-Native Modular SaaS: Lean setup + predictable flat/tiered monthly retainers (or 4-Way ODM offset).": {
+    "ko": "워크스페이스 네이티브 모듈형 SaaS: 린(Lean)한 셋업 + 예측 가능한 정액제/티어형 월간 리테이너(또는 4-Way ODM 상계 구조)."
+  },
+  "2. Data Entry & Handoffs": {
+    "ko": "2. 데이터 입력 및 핸드오프(Handoffs)"
+  },
+  "Passive forms requiring manual re-typing across sales, customs, warehouse, and accounting.": {
+    "ko": "영업, 통관, 창고 및 회계 부서 전반에 걸쳐 수작업 재입력을 요구하는 수동적 양식 체계."
+  },
+  "Event-Driven Webhooks: Single checkout or B/L event updates inventory, VAT books, and partner payouts concurrently.": {
+    "ko": "이벤트 드리븐 웹훅: 단 한 번의 결제(Checkout) 또는 B/L 이벤트 발생 시 재고, 부가세 장부 및 파트너 정산금을 동시 업데이트."
+  },
+  "3. Corporate Knowledge": {
+    "ko": "3. 기업 지식 자산"
+  },
+  "Critical pricing, customs, and R&D know-how lost whenever senior staff depart.": {
+    "ko": "핵심 인력 이탈 시 손실되는 치명적인 프라이싱 정책, 통관 규무, R&D 노하우."
+  },
+  "Immortal Private RAG Vault: Indexes 100% of authorized dossiers, COAs, and field voice notes with source citations.": {
+    "ko": "영속적 프라이빗 RAG 볼트: 인가된 모든 보고서, COA(시험성적서), 현장 음성 노트를 출처 인용과 함께 100% 인덱싱."
+  },
+  "4. Executive Oversight": {
+    "ko": "4. 최고 경영진 거버넌스 및 통제력"
+  },
+  "Hours spent chasing departmental status reports and reconciling delayed spreadsheets.": {
+    "ko": "부서별 현황 보고 취합 및 지연된 스프레드시트 데이터 조율에 소모되는 과도한 시간."
+  },
+  "c.a.n. Cockpit & 08:00 AM Brief: Concise morning decision cards + voice-triggered departmental execution.": {
+    "ko": "c.a.n. 콕핏 및 오전 08:00 브리프: 핵심 요약 모닝 의사결정 카드 + 음성 기반 부서별 즉각 실행 체계."
+  },
+  "Conventional Legacy ERP & SaaS Sprawl": {
+    "ko": "기존 레거시 ERP 및 통제 불능의 SaaS 난립(Sprawl)"
+  },
+  "Qubit-Biz Autonomous Enterprise OS": {
+    "ko": "Qubit-Biz 자율 엔터프라이즈 OS"
+  },
+  "30-Second Voice Spark to Departmental Dispatch: Speaking a concise directive into c.a.n. and wearable & I hardware explodes intent into structured departmental JSON tasks.": {
+    "ko": "30초 음성 스파크(Spark) 발화로 부서별 디스패치 완료: c.a.n. 및 웨어러블 & I 하드웨어에 간결한 지침을 전달하면, 발화 의도가 부서별 정형화된 JSON 업무 태스크로 즉각 전개(Explode)됩니다."
+  },
+  "Workspace-Native & Hardware-Secured: Operating directly atop familiar cloud spreadsheets, pgvector databases, and hardware-authenticated tenant vaults.": {
+    "ko": "워크스페이스 네이티브 및 하드웨어 보안: 익숙한 클라우드 스프레드시트, pgvector 데이터베이스 및 하드웨어 인증 기반 테넌트 볼트 위에서 다이렉트 구동."
+  },
+  "c.a.n. & Wearable (& I): Capturing high-leverage founder and field BD insights without keyboard friction.": {
+    "ko": "c.a.n. & Wearable (& I): 키보드 입력의 마찰 없이 창업자의 고레버리지 영감과 현장 BD 인사이트를 실시간 포착."
+  },
+  "Zero-Leakage Knowledge Networks: Hybrid local/cloud vector vaults keeping proprietary BOMs and contracts strictly private.": {
+    "ko": "Zero-Leakage Knowledge Networks: 독점 BOM 및 계약 문서를 철저히 격리·보호하는 하이브리드 로컬/클라우드 벡터 볼트(Vector Vault)."
+  },
+  "Multi-Country VAT & Customs Sync: Ring-fenced entity accounting tailored for cross-border trade and distribution groups.": {
+    "ko": "다국가 VAT 및 관세 동기화: 크로스보더 무역 및 글로벌 유통 그룹에 최적화된 링펜스(Ring-fenced) 법인 회계 체계."
+  },
+  "← Qubit-Biz Overview": {
+    "ko": "← Qubit-Biz 개요"
+  },
+  "Inspect 5 Enterprise OS Modules &darr;": {
+    "ko": "5대 Enterprise OS 모듈 점검 &darr;"
+  },
+  "Request Enterprise Trial →": {
+    "ko": "엔터프라이즈 트라이얼 신청 →"
+  },
+  "INFOGRAPHIC 01 // END-TO-END COGNITIVE BACK-OFFICE PIPELINE": {
+    "ko": "인포그래픽 01 // 엔드투엔드 코그너티브 백오피스 파이프라인"
+  },
+  "TARGET ~30 MIN/DAY EXEC OPS": {
+    "ko": "목표: 일일 경영 운영(EXEC OPS) 30분 이내 완결"
+  },
+  "Captures executive voice sparks and field meeting context, structuring them into standardized JSON action schemas.": {
+    "ko": "경영진의 음성 스파크 및 현장 미팅 컨텍스트를 정밀 포착하여 표준화된 JSON 액션 스키마로 구조화."
+  },
+  "Cross-checks tasks against your company's private vector vault (contracts, BOM costs, HS tariffs, and clinical/QA SOPs).": {
+    "ko": "기업 전용 프라이빗 벡터 볼트(계약서, BOM 원가, HS 관세율, 임상/QA SOP)와 대조하여 실행 과제를 교차 검증."
+  },
+  "Automates multi-currency invoicing, VAT/withholding tax ledgers, customs docs, and 70/30 PG split settlements.": {
+    "ko": "다통화 인보이스 발행, 부가세/원천징수 원장, 통관 선적 서류, 70/30 PG 분할 정산 자동화."
+  },
+  "Vision Opname & Brief": {
+    "ko": "Vision Opname & 브리프"
+  },
+  "Reconciles physical warehouse stock via overhead optical cameras and delivers citation-backed 08:00 AM executive briefs.": {
+    "ko": "오버헤드 광학 카메라를 통해 물리적 창고 재고를 자동 대사(Reconciliation)하고 근거 데이터 기반의 08:00 AM 이그제큐티브 브리프 제공."
+  },
+  "01 // REPLACING BLOATED LEGACY ERPS WITH AGENTIC WORKSPACE AUTOMATION": {
+    "ko": "01 // 비대해진 레거시 ERP를 에이전틱 워크스페이스 자동화로 전격 대체"
+  },
+  "INFOGRAPHIC 02 // ENTERPRISE SOFTWARE ARCHITECTURE BENCHMARK": {
+    "ko": "인포그래픽 02 // 엔터프라이즈 소프트웨어 아키텍처 벤치마크"
+  },
+  "ILLUSTRATIVE MID-MARKET COMPARISON": {
+    "ko": "예시적 미드마켓 비교 분석"
+  },
+  "02 // TIER-3 ENTERPRISE OS SUB-SOLUTIONS": {
+    "ko": "02 // 티어-3 엔터프라이즈 OS 서브 솔루션"
+  },
+  "OS MODULE 01 • C-SUITE VOICE COCKPIT": {
+    "ko": "OS 모듈 01 • C-레벨 보이스 콕핏"
+  },
+  "OS MODULE 02 • WORKSPACE-NATIVE ERP": {
+    "ko": "OS 모듈 02 • 워크스페이스 네이티브 ERP"
+  },
+  "OS MODULE 03 • WEARABLE & EDGE MEMORY": {
+    "ko": "OS 모듈 03 • 웨어러블 & 엣지 메모리"
+  },
+  "SOLUTION 04": {
+    "ko": "솔루션 04"
+  },
+  "OS MODULE 04 • PRIVATE ENTERPRISE RAG": {
+    "ko": "OS 모듈 04 • 프라이빗 엔터프라이즈 RAG"
+  },
+  "Open cosmoseed.sistarcompany.com/investors.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기 ↗"
+  },
+  "24–72h Venture Cloning Factory Cloning 6-Language Brand Portals, Quantum Commerce Modules & Physical AI.": {
+    "ko": "24~72시간 벤처 클로닝 팩토리: 6개 국어 브랜드 포털, 퀀텀 커머스 모듈 및 피지컬 AI 복제·구축 인프라."
+  },
+  "Four Pre-Wired Building Blocks Cloned into Every Partner Venture": {
+    "ko": "모든 파트너 벤처에 즉시 복제·이식되는 4대 사전 연동(Pre-Wired) 빌딩 블록"
+  },
+  "Extending Venture Cloning from Web Portals into Warehouses & Smart Bio-Fields": {
+    "ko": "벤처 클로닝의 확장: 웹 포털을 넘어 첨단 물류 거점 및 스마트 바이오 필드까지"
+  },
+  "Explore All 4 Venture Factory & Physical AI Specifications": {
+    "ko": "4대 벤처 팩토리 및 피지컬 AI(Physical AI) 엔터프라이즈 사양 검토"
+  },
+  "Traditional Custom SI & Agency Build vs. Qubit-Biz Venture Cloning Factory": {
+    "ko": "전통적 커스텀 SI 및 에이전시 외주 구축 vs. Qubit-Biz 벤처 클로닝 팩토리"
+  },
+  "Qubit Marketplace Work": {
+    "ko": "Qubit Marketplace 구현 체계"
+  },
+  "Physical AI & Warehouse Robotics": {
+    "ko": "피지컬 AI(Physical AI) 및 웨어하우스 로보틱스"
+  },
+  "CosmoSeed Inc. — AI Farming Orchestration": {
+    "ko": "CosmoSeed Inc. — AI 파밍 오케스트레이션"
+  },
+  "Great manufacturers and domain specialists often sit on world-class formulations or hardware yet stall globally because building a multilingual B2B/D2C platform, wiring payment-split webhooks, and automating warehouse logistics traditionally takes 6–12 months. Powered by Qubit Factory™, Venture Cloning Factory clones our battle-tested master codebases, 6-language static translation dictionaries, Buy4Me / 70-30 PG commerce modules, and Vision AI Robotics into turnkey partner ventures within 24 to 72 hours.": {
+    "ko": "탁월한 제조 역량과 도메인 전문성을 갖춘 기업들이 독보적인 배합 포뮬러나 하드웨어를 보유하고도, 다국어 B2B/D2C 플랫폼 구축, 정산 분할(Payment-Split) 웹훅 연동, 물류 자동화에 통상 6~12개월이 소요되어 글로벌 확장에 난항을 겪고 있습니다. Qubit Factory™ 기반의 Venture Cloning Factory는 실전 검증을 거친 마스터 코드베이스, 6개 국어 정적 번역 딕셔너리, Buy4Me / 70-30 PG 커머스 모듈 및 비전 AI 로보틱스를 24~72시간 이내에 턴키(Turnkey) 파트너 벤처로 완벽히 복제·배포합니다."
+  },
+  "Unlike superficial website builders that stop at HTML templates, Venture Cloning Factory wires every cloned brand portal directly into Qubit ERP, Ms. Scarlet 24/7 B2B closing, and physical warehouse/field telemetry.": {
+    "ko": "단순 HTML 템플릿 수정에 그치는 표면적인 웹사이트 빌더와 달리, Venture Cloning Factory는 복제된 모든 브랜드 포털을 Qubit ERP, Ms. Scarlet 24/7 B2B 클로징 엔진, 그리고 물리적 웨어하우스/필드 원격 계측(Telemetry) 시스템과 직접 유기적으로 연동합니다."
+  },
+  "Our flagship physical-industry proof is CosmoSeed Inc. (cosmoseed.sistarcompany.com ↗)—our dedicated smart-farming AI spin-off corporation. Using this exact Venture Cloning and Physical AI stack, CosmoSeed Inc. orchestrates rural Space Bank farms, third-party RaaS robotics, sisFarm Verify CCTV/weigh-scale origin QR kits, and 5-Tier 3D Living-Twin spatial displays without heavy land or factory CapEx.": {
+    "ko": "당사의 실물 산업 부문 플래그십 실증 사례는 스마트 파밍 AI 전담 분사 법인인 CosmoSeed Inc. (cosmoseed.sistarcompany.com ↗)입니다. CosmoSeed Inc.는 바로 이 동일한 Venture Cloning 및 Physical AI 스택을 활용하여, 대규모 토지 매입이나 공장 CapEx 투자 없이도 지방 소재 Space Bank 농장, 서드파티 RaaS 로보틱스, sisFarm Verify CCTV/계량 스케일 원산지 QR 키트, 그리고 5-Tier 3D 리빙트윈(Living-Twin) 공간 디스플레이를 정교하게 오케스트레이션합니다."
+  },
+  "Select any Tier-3 module below to review our 6-language semantic web builder, turnkey quantum commerce modules, Physical AI robotics specs, or the CosmoSeed Inc. spin-off orchestration dossier:": {
+    "ko": "당사의 6개 국어 시맨틱 웹 빌더, 턴키 퀀텀 커머스 모듈, 피지컬 AI(Physical AI) 로보틱스 사양서, 또는 CosmoSeed Inc. 분사 오케스트레이션 투자 실사 도시에(Dossier)를 검토하시려면 아래의 Tier-3 모듈을 선택하십시오:"
+  },
+  "Clones fast, Schema.org GEO-indexed, 6-language static commercial portals and micro-SaaS storefronts from validated master codebases.": {
+    "ko": "검증된 마스터 코드베이스를 기반으로 Schema.org GEO 인덱싱이 적용된 고성능 6개 국어 정적 커머셜 포털 및 마이크로 SaaS 스토어프론트를 복제·구축합니다."
+  },
+  "Plugs Buy4Me 50% pre-order reverse auctions, B2B open-account tiers, and 70/30 PG rebate webhooks directly into partner brands.": {
+    "ko": "Buy4Me 50% 선주문 역경매 솔루션, B2B 외상거래(Open-Account) 티어링, 70/30 PG 리베이트 웹훅을 파트너 브랜드 인프라에 직접 임베딩합니다."
+  },
+  "Deploys overhead CCTV Vision Stock Opname and vendor-neutral Task JSON APIs for warehouse and field RaaS automation.": {
+    "ko": "물류 거점 및 현장 RaaS 자동화를 구현하기 위해 오버헤드 CCTV 비전 실시간 재고 실사(Stock Opname) 및 벤더 중립적 Task JSON API를 배포합니다."
+  },
+  "Live corporate spin-off case demonstrating asset-light 4-party farm, RaaS robotics, and Yield-Lock QR orchestration.": {
+    "ko": "자산 경량화(Asset-Light) 4자 협력 팜 모델, RaaS 로보틱스, Yield-Lock QR 오케스트레이션을 입증하는 엔터프라이즈 분사 실증 케이스."
+  },
+  "Simultaneous Digital & ODM Packaging Launch: Pairing 6-language static semantic web portals (like SISTAR MedIX and sisPet / CA KOREA / Scarlett / FYD) with turnkey bottle and micro-sachet supply.": {
+    "ko": "디지털 및 ODM 패키징 동시 론칭: 턴키 용기(Bottle) 및 마이크로 사셰(Micro-Sachet) 공급망과 6개 국어 정적 시맨틱 웹 포털(SISTAR MedIX 및 sisPet / CA KOREA / Scarlett / FYD 등)의 원스톱 결합 체계 구축."
+  },
+  "Physical AI & RaaS Calibration: Overhead optical Stock-Opname camera bars and standardized Task JSON controllers bridging cloud ERPs with physical floors.": {
+    "ko": "피지컬 AI(Physical AI) 및 RaaS 캘리브레이션: 오버헤드 광학 재고 실사(Stock-Opname) 카메라 바와 표준화된 Task JSON 컨트롤러를 통해 클라우드 ERP와 물리적 생산·물류 현장을 완벽히 가교."
+  },
+  "Modular Master Codebases: Proven across SISTAR MedIX, sisPet (DAZZLE, CA KOREA, Scarlett, FYD), and CosmoSeed Inc.": {
+    "ko": "모듈러 마스터 코드베이스: SISTAR MedIX, sisPet (DAZZLE, CA KOREA, Scarlett, FYD) 및 CosmoSeed Inc. 전반에서 상용화 검증 완료."
+  },
+  "Coupled ODM & Digital Cloning: Pairing instant digital brand portals with 50-day Korean GMP/HACCP private-label manufacturing.": {
+    "ko": "결합형 ODM & 디지털 클로닝: 즉각형 디지털 브랜드 포털과 50일 리드타임의 한국 GMP/HACCP PB 제조 역량의 결합."
+  },
+  "Physical AI & RaaS Plug-In: Extending digital venture cloning into automated inventory counting and field robotics.": {
+    "ko": "피지컬 AI & RaaS 플러그인: 디지털 벤처 클로닝을 자동화된 재고 실사 및 필드 로보틱스로 확장."
+  },
+  "← 01. Enterprise AI OS": {
+    "ko": "← 01. 엔터프라이즈 AI OS"
+  },
+  "Next: Growth, Talent & Media →": {
+    "ko": "다음: 성장, 인재 & 미디어 →"
+  },
+  "Explore 4 Cloning & Physical AI Modules &darr;": {
+    "ko": "4대 클로닝 및 피지컬 AI 모듈 살펴보기 &darr;"
+  },
+  "Live Spin-Off Proof: CosmoSeed Inc. ↗": {
+    "ko": "라이브 스핀오프 실증: CosmoSeed Inc. ↗"
+  },
+  "INFOGRAPHIC 01 // TURNKEY VENTURE-AS-A-SERVICE (VAAS) THROUGHPUT": {
+    "ko": "인포그래픽 01 // 턴키 벤처 서비스(VaaS) 스루풋"
+  },
+  "PRE-WIRED TO QUBIT ERP": {
+    "ko": "QUBIT ERP 사전 연동"
+  },
+  "6-Lang Semantic Portal": {
+    "ko": "6개 국어 시맨틱 포털"
+  },
+  "Zero-runtime-jolt EN/KR/ID/VN/CN/JP portals with Schema.org JSON-LD": {
+    "ko": "Schema.org JSON-LD 기반 런타임 지연 제로 EN/KR/ID/VN/CN/JP 포털"
+  },
+  "Plug & Play": {
+    "ko": "플러그 앤 플레이"
+  },
+  "Marketplace Work Modules": {
+    "ko": "마켓플레이스 워크 모듈"
+  },
+  "Buy4Me 50% pooling, B2B RFQ trays, QRIS & 70/30 PG cashback hooks": {
+    "ko": "Buy4Me 50% 풀링, B2B RFQ 트레이, QRIS 및 70/30 PG 캐시백 훅"
+  },
+  "Vision + RaaS": {
+    "ko": "비전 + RaaS"
+  },
+  "Physical AI Integration": {
+    "ko": "피지컬 AI 통합"
+  },
+  "Overhead optical Stock Opname, Yield-Lock QR & Task JSON robotics": {
+    "ko": "오버헤드 광학 재고 실사(Stock Opname), 수율 고정(Yield-Lock) QR 및 Task JSON 로보틱스"
+  },
+  "Modeled Cloning Target GM": {
+    "ko": "모델링된 클로닝 목표 매출총이익(GM)"
+  },
+  "Turnkey launch fee + recurring SaaS/royalty carry on shared codebases": {
+    "ko": "턴키 런칭 수수료 + 공유 코드베이스 기반 정기 SaaS/로열티 캐리"
+  },
+  "01 // DIGITAL STOREFRONTS GROUNDED IN PHYSICAL AI & ROBOTICS": {
+    "ko": "01 // 피지컬 AI 및 로보틱스 기반 디지털 스토어프론트"
+  },
+  "INFOGRAPHIC 02 // VENTURE LAUNCH VELOCITY & CAPEX COMPRESSION": {
+    "ko": "인포그래픽 02 // 벤처 런칭 속도 및 자본적 지출(CAPEX) 압축"
+  },
+  "ILLUSTRATIVE BUILD BENCHMARK": {
+    "ko": "실증 구축 벤치마크 분석"
+  },
+  "Time to 6-Lang Global Live": {
+    "ko": "글로벌 6개 국어 동시 라이브 소요 기간"
+  },
+  "Traditional SI / Web Agency: 6–12 Months Sequential Design, Dev & Translation": {
+    "ko": "기존 SI / 웹 에이전시: 6~12개월에 걸친 순차적 기획·개발·번역"
+  },
+  "Venture Cloning Factory: 24–72 Hours Master-Codebase Clone + Static AI Dict": {
+    "ko": "Venture Cloning Factory: 24~72시간 마스터 코드베이스 복제 + 정적 AI 사전"
+  },
+  "Upfront Tech CapEx": {
+    "ko": "초기 기술 CapEx (자본적 지출)"
+  },
+  "Traditional SI / Web Agency: $100K–$150K+ Custom Build & ERP Connector Fees": {
+    "ko": "기존 SI / 웹 에이전시: 10만~15만 달러 이상의 커스텀 구축 및 ERP 커넥터 연동 수수료"
+  },
+  "Venture Cloning Factory: Lean Turnkey Launch Fee (or 4-Way ODM/Space Offset)": {
+    "ko": "Venture Cloning Factory: 린(Lean) 턴키 론칭 비용 (또는 4자간 ODM/스페이스 오프셋 상쇄)"
+  },
+  "Commerce & ERP Readiness": {
+    "ko": "커머스 및 ERP 즉각 가동성 (Readiness)"
+  },
+  "Traditional SI / Web Agency: Brochure Site Disconnected from BNPL, VAT & 3PL": {
+    "ko": "기존 SI / 웹 에이전시: BNPL, VAT 및 3PL과 단절된 단순 소개용 브로슈어 사이트"
+  },
+  "Venture Cloning Factory: Pre-Wired to Qubit ERP, Buy4Me, 70/30 PG & Vision 3PL": {
+    "ko": "Venture Cloning Factory: Qubit ERP, Buy4Me, 70/30 PG 및 비전 3PL 사전 연동 완료"
+  },
+  "FORGE 01 • 24–72H PORTAL CLONING": {
+    "ko": "FORGE 01 • 24–72시간 포털 클로닝"
+  },
+  "FORGE 02 • TURNKEY COMMERCE INJECTION": {
+    "ko": "FORGE 02 • 턴키 커머스 인젝션"
+  },
+  "FORGE 03 • PHYSICAL AI & VISION": {
+    "ko": "FORGE 03 • 피지컬 AI & 비전"
+  },
+  "FORGE 04 • SPIN-OFF CASE DOSSIER": {
+    "ko": "FORGE 04 • 스핀오프 케이스 도시에"
+  },
+  "Qubit-Biz Transplant Our Autonomous Enterprise OS, 24h Venture Factory & 4-Way FinTech.": {
+    "ko": "Qubit-Biz 이식: 자율 엔터프라이즈 OS, 24시간 벤처 팩토리 및 4원 핀테크(4-Way FinTech)"
+  },
+  "5 Cosmo Seed™ Engines -> SaaS Subscriptions, Turnkey Cloning, MCP APIs & 4-Way Banks": {
+    "ko": "5대 Cosmo Seed™ 엔진 -> SaaS 구독, 턴키 클로닝, MCP API 및 4원 뱅크(4-Way Banks)"
+  },
+  "Compare Legacy ERP & Agency Outlay Against Qubit-Biz Turnkey Transplantation": {
+    "ko": "기존 레거시 ERP 및 대행사 지출 비용 대 Qubit-Biz 턴키 이식 비용 비교 분석"
+  },
+  "How Qubit-Biz Monetizes Software, Venture Cloning, FinTech & Agent APIs": {
+    "ko": "Qubit-Biz의 소프트웨어, 벤처 클로닝, 핀테크 및 에이전트 API 수익화 아키텍처"
+  },
+  "Explore All 4 B2B Solution Hubs & Execution Modules": {
+    "ko": "4대 B2B 솔루션 허브 및 실행 모듈 전체 탐색"
+  },
+  "Simulate First-Year CapEx/OpEx Compression Across Multi-Brand or Country Rollouts": {
+    "ko": "다중 브랜드 및 글로벌 롤아웃 전반의 1차년도 CapEx/OpEx 압축 시뮬레이션"
+  },
+  "Four High-Leverage Revenue Streams Powered by *SC's Shared AI Core": {
+    "ko": "*SC 공유 AI 코어(Shared AI Core) 기반 4대 고레버리지 수익원"
+  },
+  "Where Scarlet-AI trades physical products and containers, Qubit-Biz commercializes the business models (Cosmo Seed™), enterprise AI operating systems, and cashless clearing rails forged inside *SC Intelligence-Core. External manufacturers, clinic groups, and entrepreneurs adopt our battle-tested Qubit ERP, private Enterprise RAG, 24–72h 6-language Venture Cloning Factory, and 4-Way Qubit Offsetting—targeting 75%–85% modeled B2B software and solution gross margins.": {
+    "ko": "Scarlet-AI가 실물 제품 및 컨테이너 무역을 주도하는 반면, Qubit-Biz는 *SC Intelligence-Core 내에서 구축된 비즈니스 모델(Cosmo Seed™), 엔터프라이즈 AI 운영체제 및 무현금 청산 레일(Cashless Clearing Rails)을 상용화합니다. 외부 제조업체, 병원 체인 및 엔터프레너는 실전 검증을 거친 당사의 Qubit ERP, 프라이빗 엔터프라이즈 RAG, 24–72시간 6개 국어 지원 벤처 클로닝 팩토리 및 4-Way Qubit 상계(Offsetting) 엔진을 도입하여 모델링 기준 75%–85%의 B2B 소프트웨어 및 솔루션 매출총이익률(Gross Margin)을 달성합니다."
+  },
+  "Launching a multi-country B2B brand or modernizing a mid-sized manufacturer conventionally requires $100K–$150K+ in custom web/ERP integration fees, 6 months of SI consulting, and costly per-seat enterprise software licenses.": {
+    "ko": "다국가 B2B 브랜드를 론칭하거나 중견 제조업체를 현대화하려면 통상 10만~15만 달러 이상의 커스텀 웹/ERP 통합 수수료, 6개월간의 SI 컨설팅, 고비용의 유저 시트(per-seat)별 엔터프라이즈 소프트웨어 라이선스가 소요됩니다."
+  },
+  "Qubit-Biz compresses both capital outlay and time-to-market by cloning pre-validated master codebases, Workspace-native Qubit ERP ledgers, and 6-language static translation dictionaries—and even allows cash-constrained factories or farms to pay for digital transformation via 4-Way Qubit Offsetting (bartering physical ODM capacity or warehouse slots instead of upfront cash).": {
+    "ko": "Qubit-Biz는 사전 검증된 마스터 코드베이스, 워크스페이스 네이티브 Qubit ERP 원장 및 6개 국어 정적 번역 딕셔너리를 클로닝함으로써 자본 지출과 시장 출시 기간(Time-to-Market)을 획기적으로 압축합니다. 또한 유동성이 제한된 공장이나 농가가 선급 현금 대신 물리적 ODM 생산 역량이나 물류창고 슬롯을 물물교환하는 4-Way Qubit 상계를 통해 디지털 트랜스포메이션 비용을 결제할 수 있도록 지원합니다."
+  },
+  "*Illustrative simulation assuming a typical $65K custom multilingual portal/SI build baseline per venture (3–6 mo each) versus Qubit-Biz turnkey cloning ($4.5K–$8K setup equivalent + modular SaaS tier). Actual scope varies by custom integrations and regulatory filings.": {
+    "ko": "*벤처당 일반적인 6만 5천 달러 규모의 커스텀 다국어 포털/SI 구축 기준치(각 3~6개월 소요)와 Qubit-Biz 턴키 클로닝(4천 5백~8천 달러 상당 셋업 + 모듈형 SaaS 티어)을 비교 가정한 시뮬레이션 예시입니다. 실제 범위는 커스텀 연동 요건 및 규제 신고 사항에 따라 달라질 수 있습니다."
+  },
+  "The summary matrix below outlines our four external B2B commercialization tracks and modeled target gross-margin bands (illustrative planning figures; realized terms vary by enterprise deployment tier, local hosting requirements, and transaction mix):": {
+    "ko": "하단의 요약 매트릭스는 당사의 4대 외부 B2B 상용화 트랙 및 모델링된 목표 매출총이익률(Gross-margin) 밴드를 개괄합니다 (계획 수립을 위한 예시 수치이며, 실제 조건은 엔터프라이즈 배포 티어, 로컬 호스팅 요건 및 트랜잭션 믹스에 따라 상이함):"
+  },
+  "Select any Tier-2 B2B arena below to inspect its autonomous enterprise OS, 24-hour venture cloning pipeline, programmatic media/talent suite, or 4-Way quantum value banks:": {
+    "ko": "아래의 Tier-2 B2B 아레나를 선택하여 자율 엔터프라이즈 OS, 24시간 벤처 클로닝 파이프라인, 프로그래매틱 미디어/탤런트 스위트 또는 4원 양자 가치 뱅크(4-Way Quantum Value Banks)를 검토하십시오:"
+  },
+  "c.a.n. executive voice cockpit, Workspace-native Qubit ERP, Exo-Brain (& I) telemetry, and tenant-isolated Knowledge Networks (Private RAG).": {
+    "ko": "c.a.n. C-레벨 음성 조종석(Executive Voice Cockpit), 워크스페이스 네이티브 Qubit ERP, Exo-Brain (& I) 텔레메트리 및 테넌트 격리형 지식 네트워크(Private RAG)."
+  },
+  "6-language static Web Builder, turnkey Buy4Me & 70/30 PG commerce module injection, Physical AI Robotics, and CosmoSeed Inc. farm orchestration.": {
+    "ko": "6개 국어 정적 웹 빌더, 턴키 Buy4Me 및 70/30 PG 커머스 모듈 인젝션, 피지컬 AI 로보틱스, CosmoSeed Inc. 팜 오케스트레이션."
+  },
+  "Qubit Star fractional Challenger matching, daily 10-asset programmatic marketing suite, viral signal ads, and Qubit Planet gamified retention.": {
+    "ko": "Qubit Star 프랙셔널 챌린저 매칭, 일일 10종 에셋 프로그래매틱 마케팅 스위트, 바이럴 시그널 광고 및 Qubit Planet 게이미피케이션 리텐션."
+  },
+  "Cashless 4-Way Barter Offsetting, closed-loop Time/Space/Idea/Petfood value banks, idle farmland Space Bank, and K-SURE BNPL clearing.": {
+    "ko": "무현금 4자간 바터 상계(Cashless 4-Way Barter Offsetting), 폐쇄형 Time/Space/Idea/Petfood 가치 뱅크, 유휴 농지 Space Bank 및 K-SURE BNPL 청산 결제."
+  },
+  "Track 01. Enterprise AI OS & RAG": {
+    "ko": "Track 01. 엔터프라이즈 AI OS & RAG"
+  },
+  "Qubit ERP, c.a.n. ActionNote, Exo-Brain (& I) & Private Vector RAG": {
+    "ko": "Qubit ERP, c.a.n. ActionNote, Exo-Brain (& I) 및 프라이빗 벡터 RAG"
+  },
+  "Monthly B2B SaaS subscription + initial enterprise vault setup retainer": {
+    "ko": "월간 B2B SaaS 구독료 + 초기 엔터프라이즈 볼트(Vault) 구축 리테이너"
+  },
+  "75% – 85% Modeled Software GM": {
+    "ko": "75% – 85% 모델링 소프트웨어 매출총이익률(GM)"
+  },
+  "Track 02. Turnkey Venture Cloning": {
+    "ko": "Track 02. 턴키 벤처 클로닝(Turnkey Venture Cloning)"
+  },
+  "Daily 1 VIP Factory, 6-Lang Qubit Web Builder & Agency-in-a-Box": {
+    "ko": "Daily 1 VIP Factory, 6개 언어 지원 Qubit Web Builder 및 Agency-in-a-Box"
+  },
+  "Turnkey launch package fee + ongoing revenue share or minority equity carry": {
+    "ko": "턴키 론칭 패키지 수수료 + 지속적 수익 분배(Revenue Share) 또는 소수 지분 캐리(Minority Equity Carry)"
+  },
+  "80% – 85%+ Master-Codebase GM": {
+    "ko": "80% – 85%+ 마스터 코드베이스 매출총이익률(GM)"
+  },
+  "Track 03. Quantum FinTech & Banks": {
+    "ko": "Track 03. 퀀텀 핀테크 & 뱅크"
+  },
+  "4-Way Qubit Offsetting, Space/Time/Idea/Petfood Banks & BNPL": {
+    "ko": "4자간 Qubit 상계, Space/Time/Idea/Petfood 뱅크 및 BNPL"
+  },
+  "1.5%–4.0% multilateral clearing/factoring spread + platform 30% PG fee share": {
+    "ko": "1.5%–4.0% 다자간 청산/팩토링 스프레드 + 플랫폼 PG 수수료 30% 배분"
+  },
+  "70%+ Modeled FinTech Clearing GM": {
+    "ko": "70%+ 모델링 핀테크 청산 매출총이익률(GM)"
+  },
+  "Track 04. Agent-to-Agent MCP Tolls": {
+    "ko": "Track 04. 에이전트 간(Agent-to-Agent) MCP 통행료(Tolls)"
+  },
+  "Standardized MCP tools (run_qubit_algorithm, tariff/RAG queries)": {
+    "ko": "표준화된 MCP 도구 (run_qubit_algorithm, 관세/RAG 쿼리)"
+  },
+  "Metered per-call API billing & HTTP x402 agentic micropayments": {
+    "ko": "호출당 종량제(Metered) API 과금 및 HTTP x402 에이전틱 마이크로결제"
+  },
+  "80% – 88% Modeled API Toll GM": {
+    "ko": "80% – 88% 모델링 API 통행료 매출총이익률(GM)"
+  },
+  "Monetization Track": {
+    "ko": "수익화 트랙 (Monetization Track)"
+  },
+  "Flagship Products & Services": {
+    "ko": "주력 제품 및 서비스 (Flagship Products & Services)"
+  },
+  "Billing & Contracting Mechanism": {
+    "ko": "과금 및 계약 메커니즘 (Billing & Contracting Mechanism)"
+  },
+  "Modeled Target GM Band": {
+    "ko": "모델링 목표 GM(매출총이익률) 밴드"
+  },
+  "Venture-as-a-Service (VaaS) Blueprinting: Packaging *SC's dogfooded ERP, RAG, multilingual web builders, and trade-finance rails for turnkey partner deployment.": {
+    "ko": "서비스형 벤처(VaaS) 블루프린팅: 파트너의 턴키 배포를 위해 *SC가 내부 도그푸딩(dogfooding)으로 검증한 ERP, RAG, 다국어 웹 빌더 및 무역금융 레일 패키징"
+  },
+  "Turnkey SaaS & MCP Server Economy: Partners subscribe via lightweight Workspace/cloud connectors or invoke run_qubit_algorithm via metered MCP API calls.": {
+    "ko": "턴키 SaaS 및 MCP 서버 이코노미: 파트너사는 경량화된 Workspace/클라우드 커넥터를 통해 구독하거나, 종량제 MCP API 호출로 run_qubit_algorithm 구동"
+  },
+  "Tenant-Isolated SaaS Infrastructure: Hybrid cloud and local edge deployments safeguarding corporate trade secrets.": {
+    "ko": "테넌트 격리형 SaaS 인프라: 기업 영업비밀을 안전하게 보호하는 하이브리드 클라우드 및 로컬 엣지 배포 아키텍처"
+  },
+  "4-Way Space & Commodity Offsetting: Turning idle partner warehouse bays and ODM shifts into cashless SaaS payment credits.": {
+    "ko": "4자간 공간 및 현물 상계(Offsetting): 파트너사의 유휴 창고 베이(Bay) 및 ODM 가동조를 비현금성 SaaS 결제 크레딧으로 전환"
+  },
+  "Live Spin-Off Proof (CosmoSeed Inc. ↗): Asset-light 4-party farm, RaaS robotics, and Yield-Lock QR SaaS orchestration.": {
+    "ko": "실시간 스핀오프 실증 사례 (CosmoSeed Inc. ↗): 에셋라이트(Asset-light) 4자 농장, RaaS 로보틱스 및 Yield-Lock QR SaaS 오케스트레이션"
+  },
+  "← Track A: Scarlet-AI Trade": {
+    "ko": "← 트랙 A: Scarlet-AI 무역"
+  },
+  "Partner Onboarding →": {
+    "ko": "파트너 온보딩 →"
+  },
+  "01. Enterprise AI OS →": {
+    "ko": "01. 엔터프라이즈 AI OS →"
+  },
+  "02. Venture Cloning Factory": {
+    "ko": "02. 벤처 클로닝 팩토리"
+  },
+  "DX Cost & Speed Simulator &darr;": {
+    "ko": "DX 비용 및 속도 시뮬레이터 &darr;"
+  },
+  "INFOGRAPHIC 01 // FROM INTERNAL DOGFOODING TO EXTERNAL B2B MONETIZATION": {
+    "ko": "인포그래픽 01 // 내부 도그푸딩(Dogfooding)에서 외부 B2B 수익화로"
+  },
+  "MODELED TARGET 75%–85% SAAS GM": {
+    "ko": "모델링 목표 SaaS GM(매출총이익률) 75%–85%"
+  },
+  "01 // INTERACTIVE B2B ROI & LAUNCH-COMPRESSION SIMULATOR": {
+    "ko": "01 // 인터랙티브 B2B ROI 및 론칭 주기 단축 시뮬레이터"
+  },
+  "INFOGRAPHIC 02 // INTERACTIVE B2B COST & LAUNCH-TIME CALCULATOR": {
+    "ko": "인포그래픽 02 // 인터랙티브 B2B 비용 및 론칭 소요시간 계산기"
+  },
+  "ILLUSTRATIVE PLANNING ESTIMATES": {
+    "ko": "예시 기획 추정치"
+  },
+  "Brand Portals / Country Ventures to Launch": {
+    "ko": "론칭 대상 브랜드 포털 / 국가별 벤처 수"
+  },
+  "3 Portals": {
+    "ko": "3개 포털"
+  },
+  "Current Monthly ERP, SaaS & Agency Retainer Spend": {
+    "ko": "현재 월간 ERP, SaaS 및 에이전시 리테이너(Retainer) 지출액"
+  },
+  "$12,000 / mo": {
+    "ko": "$12,000 / 월"
+  },
+  "ESTIMATED FIRST-YEAR TRANSFORMATION DELTA": {
+    "ko": "추정 1차년도 트랜스포메이션 델타"
+  },
+  "Modeled Year-1 Cost Savings": {
+    "ko": "모델링 기반 1차년도 비용 절감액"
+  },
+  "CapEx + Annual Retainer Delta": {
+    "ko": "CapEx + 연간 리테이너 델타"
+  },
+  "Deployment Velocity": {
+    "ko": "배포 속도(Deployment Velocity)"
+  },
+  "3–9 Days": {
+    "ko": "3–9일"
+  },
+  "vs. ~9–18 Months Legacy SI": {
+    "ko": "레거시 SI(약 9–18개월 소요) 대비"
+  },
+  "Optional Cashless Payment: 4-Way ODM / Space Offset Eligible": {
+    "ko": "선택적 비현금 결제: 4-Way ODM / 스페이스 상계(Offset) 적용 가능"
+  },
+  "Request B2B Quote →": {
+    "ko": "B2B 견적 요청 →"
+  },
+  "02 // FOUR COMMERCIALIZATION & MONETIZATION TRACKS": {
+    "ko": "02 // 4대 상업화 및 수익화 트랙"
+  },
+  "INFOGRAPHIC 03 // B2B COMMERCIALIZATION & MARGIN ARCHITECTURE": {
+    "ko": "인포그래픽 03 // B2B 상업화 및 마진 아키텍처"
+  },
+  "03 // QUBIT-BIZ SOLUTION ARENAS": {
+    "ko": "03 // QUBIT-BIZ 솔루션 아레나"
+  },
+  "ARENA 01 • ENTERPRISE AI OS & RAG SAAS": {
+    "ko": "아레나 01 • 엔터프라이즈 AI OS & RAG SAAS"
+  },
+  "Open B2B Arena (5 Modules) →": {
+    "ko": "B2B 아레나 바로가기 (5개 모듈) →"
+  },
+  "ARENA 02 • 24–72H VENTURE CLONING & RAAS": {
+    "ko": "아레나 02 • 24–72시간 벤처 클로닝 & RAAS"
+  },
+  "Open B2B Arena (4 Modules) →": {
+    "ko": "B2B 아레나 바로가기 (4개 모듈) →"
+  },
+  "ARENA 03 • TALENT, AGENCY-IN-A-BOX & GAMES": {
+    "ko": "아레나 03 • 탤런트, 에이전시-인-어-박스 & 게임"
+  },
+  "ARENA 04 • 4-WAY OFFSETTING & QUBIT BANKS": {
+    "ko": "아레나 04 • 4-WAY 상계 & 큐비트 뱅크"
   }
 };
