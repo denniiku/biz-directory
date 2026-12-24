@@ -31,7 +31,8 @@
 
 ## 2. ANTI-AI-SLOP PHOTOREALISTIC IMAGE & WATERMARK PROTOCOL
 
-### 2.1 Authentic Real-World Photography Mandate (Zero Artificial "AI Look")
+### 2.1 Authentic Real-World Photography Mandate (Zero Artificial "AI Look" & Practical Object Focus)
+- **Practical Equipment & Object Priority (Minimize Human Portraits):** Prefer unoccupied, functional, real-world operational subjects—such as laboratory analyzers, GMP cleanroom machinery, cold-chain data loggers, insulated transport boxes, container bolt seals, POS/QR terminals, warehouse racking, and product/packaging hardware—keeping human portraits minimal so imagery feels tangible, utilitarian, and free of posed stock-photo artificiality.
 - **Strictly Forbidden Visual Clichés:**
   - Avoid glowing wireframe brains, floating neon holograms, cyberpunk purple/cyan lighting, plastic/wax skin textures, sci-fi control rooms, distorted hands, or garbled fake signage text.
 - **Required Documentary & Editorial Realism:**

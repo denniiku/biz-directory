@@ -117317,5 +117317,542 @@ window.SC_TRANSLATIONS = {
   },
   "Ayurvedic & Bio Botanicals": {
     "ko": "아유르베다 및 바이오 보태니컬"
+  },
+  "One Shared Infrastructure Multiplying Every Subsequent Venture.": {
+    "ko": "후속 벤처의 출시 속도와 자본 효율을 기하급수적으로 높이는 단일 공유 인프라.",
+    "id": "Satu Infrastruktur Bersama yang Melipatgandakan Setiap Ventura Berikutnya.",
+    "vi": "Một hạ tầng dùng chung nhân bội hiệu suất cho mọi dự án tiếp theo.",
+    "zh-CN": "赋能后续每一个衍生项目加速落地的统一共享基础设施。",
+    "ja": "後続するすべての新規事業の立ち上げ効率を飛躍させる単一共有インフラ。"
+  },
+  "Where Clinic Counters, Cold-Chain Pallets & Reorder Ledgers Sync Automatically.": {
+    "ko": "동물병원 카운터, 콜드체인 팔레트, 재발주 원장이 자동으로 동기화되는 실물 연동 CRM.",
+    "id": "Di Mana Kasir Klinik, Palet Rantai Dingin & Buku Besar Reorder Tersinkronisasi Otomatis.",
+    "vi": "Nơi quầy phòng khám, pallet chuỗi lạnh và sổ cái đặt hàng lại đồng bộ tự động.",
+    "zh-CN": "动物医院前台、冷链托盘与复购账本自动同步的实物流动 CRM。",
+    "ja": "動物病院カウンター・コールドチェーンパレット・再発注台帳が自動同期する実務連動CRM。"
+  },
+  "Built in Cleanrooms, Customs Ports & Cold-Chain Hubs Before Coding AI.": {
+    "ko": "AI 코딩 이전에 클린룸, 통관 항만, 콜드체인 물류 현장에서 먼저 구축된 25년 이상의 실증 자산.",
+    "id": "Dibangun di Cleanroom, Pelabuhan Bea Cukai & Hub Rantai Dingin Sebelum Menulis Kode AI.",
+    "vi": "Được tôi luyện từ phòng sạch, cảng hải quan và kho chuỗi lạnh trước khi lập trình AI.",
+    "zh-CN": "在编写 AI 代码之前，早已扎根于洁净车间、海关港口与冷链枢纽的25年实体积淀。",
+    "ja": "AI開発以前にクリーンルーム・通関港湾・コールドチェーン拠点で築き上げた25年超の実証基盤。"
+  },
+  "c.a.n. (CEO ActionNote)": {
+    "ko": "c.a.n. — CEO 액션노트"
+  },
+  "← Master Brochure": {
+    "ko": "마스터 브로슈어 →"
+  },
+  "ONE TASK, MULTI OUTCOMES": {
+    "ko": "One Task, Multi Outcomes (하나의 과업, 다중의 성과)"
+  },
+  "01 • CAPTURE": {
+    "ko": "01 / 포착(CAPTURE)"
+  },
+  "Intelligence-Core OS": {
+    "ko": "인텔리전스 코어 OS"
+  },
+  "12. media (SISTAR Studio & The SISTAR Post)": {
+    "ko": "12. 미디어 (SISTAR Studio & The SISTAR Post)"
+  },
+  "The 15 Founder Projects One Shared Infrastructure Multiplying Every Subsequent Venture.": {
+    "ko": "15대 파운더 프로젝트: 모든 후속 벤처의 승수적 확장을 견인하는 단일 공유 인프라."
+  },
+  "15 Interlocking Projects Across Cognitive OS, Bio-Health, AI Trade & GTM Cloning": {
+    "ko": "인지형 OS, 바이오·헬스케어, AI 무역 및 GTM 클로닝 전반에 걸친 15개 상호 연동 프로젝트"
+  },
+  "How a Single Field Event Triggers Concurrent Execution Across All Four Tiers": {
+    "ko": "단일 현장 이벤트가 4개 전체 계층에 걸쳐 동시 실행을 트리거하는 메커니즘"
+  },
+  "Granular Architecture Across All 15 Entangled Founder Projects": {
+    "ko": "15개 얽힘(Entangled) 파운더 프로젝트 전반의 세부 아키텍처"
+  },
+  "One Clinical Demand Signal -> Four Simultaneous Tier Outcomes": {
+    "ko": "단일 임상 수요 시그널 -> 4개 계층의 동시적 성과 창출"
+  },
+  "Project Code, Core Engine, Entanglement Output & Modeled Margin Profile": {
+    "ko": "프로젝트 코드, 코어 엔진, 얽힘 산출물(Entanglement Output) 및 모델링된 마진 프로파일"
+  },
+  "The 15 Founder Projects of *SC (SISTAR Company) are not 15 disconnected startups competing for separate administrative budgets. They are precision-sequenced capability multipliers grouped into four functional tiers: every completed node permanently internalizes core AI, clinical formulation, customs MAH, or FinTech clearing rails—driving marginal launch cost and time-to-market sharply downward for all sibling brands and spin-offs.": {
+    "ko": "*SC(SISTAR Company)의 15개 파운더 프로젝트는 개별 관리 예산을 두고 경쟁하는 15개의 단절된 스타트업이 아닙니다. 이들은 4개의 기능적 계층으로 정밀하게 시퀀싱된 역량 승수(Capability Multipliers)입니다. 완성된 모든 노드는 핵심 AI, 임상 포뮬레이션, 통관 MAH 또는 핀테크 정산 레일을 영구적으로 내재화하여, 모든 형제 브랜드와 스핀오프의 한계 출시 비용과 출시 기간(Time-to-Market)을 급격히 단축합니다."
+  },
+  "Because all 15 projects share the same vectorized Company RAG memory and Qubit ERP ledger, operational progress in one vertical compounds immediately across the others—whether launching hospital-exclusive veterinary lines, scaling multi-brand Korean petfood containers, or spinning off CosmoSeed Inc. (cosmoseed.sistarcompany.com, our dedicated smart-farming AI corporation, distinct from the universal Cosmo Seed™ business-model framework).": {
+    "ko": "15개 프로젝트 전체가 동일한 벡터화된 Company RAG 메모리와 Qubit ERP 원장을 공유하므로, 병원 전용 수의 라인 출시, 멀티 브랜드 한국 펫푸드 컨테이너 확장, 또는 범용 Cosmo Seed™ 비즈니스 모델 프레임워크와 구별되는 전용 스마트팜 AI 법인인 CosmoSeed Inc.(cosmoseed.sistarcompany.com)의 스핀오프 등 단일 버티컬의 운영적 진척은 다른 버티컬 전반에 즉각 복합적으로 전이됩니다."
+  },
+  "The matrix below outlines each project's core mechanism, ecosystem entanglement role, and modeled target margin profile (illustrative planning bands; realized margins vary by jurisdiction, order volume, and product mix):": {
+    "ko": "하기 매트릭스는 각 프로젝트의 핵심 메커니즘, 생태계 얽힘(Entanglement) 역할 및 모델링된 목표 마진 프로파일(예시적 계획 밴드이며, 실제 실현 마진은 관할권, 발주량 및 제품 믹스에 따라 상이함)을 개괄합니다:"
+  },
+  "Multi-currency B2B ledger automating invoice matching, 70/30 PG splits & 4-Way Offsetting.": {
+    "ko": "송장 매칭, 70/30 PG 분할 및 4자간 상계(4-Way Offsetting)를 자동화하는 다통화 B2B 원장."
+  },
+  "Shared financial spine across all portals • Target 75–85% SaaS GM": {
+    "ko": "모든 포털 전반의 공유 금융 스파인(Financial Spine) • 목표 SaaS GM 75–85%"
+  },
+  "Hybrid vector vault indexing 20+ yrs of customs HS codes, BOMs, clinical SOPs & MAH rules.": {
+    "ko": "20년 이상의 통관 HS 코드, BOM, 임상 SOP 및 MAH 규정을 인덱싱하는 하이브리드 벡터 볼트(Vector Vault)."
+  },
+  "Grounds quotes & compliance checks • Target 75–85% SaaS GM": {
+    "ko": "견적 및 컴플라이언스 검증의 근거 데이터 제공 • 목표 SaaS GM 75–85%"
+  },
+  "24/7 multilingual B2B procurement, RFQ quoting & departmental workflow swarm.": {
+    "ko": "24/7 다국어 B2B 조달, RFQ 견적 및 부서별 워크플로우 스웜(Workflow Swarm)."
+  },
+  "Automates routine buyer closing across 8 hubs • SaaS + Take-Rate": {
+    "ko": "8개 허브 전반의 일상적 바이어 클로징 자동화 • SaaS + Take-Rate"
+  },
+  "Executive voice/text cockpit converting morning insights into multi-center PRDs & tasks.": {
+    "ko": "모닝 인사이트를 다기관 PRD 및 태스크로 전환하는 경영진 음성/텍스트 콕핏(Cockpit)."
+  },
+  "Human-in-the-Loop Vibe Working command interface": {
+    "ko": "Human-in-the-Loop Vibe Working 커맨드 인터페이스"
+  },
+  "Clip-on field voice/context capture indexing offline trade negotiations into structured memory.": {
+    "ko": "오프라인 무역 협상을 구조화된 메모리로 인덱싱하는 클립온(Clip-on) 현장 음성/컨텍스트 캡처"
+  },
+  "Bridges physical field BD into Company RAG • Hardware + SaaS": {
+    "ko": "물리적 현장 BD를 Company RAG로 브릿징 • 하드웨어 + SaaS"
+  },
+  "AI-era psychometric assessment, Vibe Working certification & global Challenger incubation.": {
+    "ko": "AI 시대 심리측정 평가, Vibe Working 인증 및 글로벌 Challenger 인큐베이션"
+  },
+  "Supplies vetted S1–S6 operators across 8 international bases": {
+    "ko": "8개 글로벌 거점 전역에 검증된 S1–S6 오퍼레이터 공급"
+  },
+  "Algorithmic veterinary & phytogenic recipe design aligned to tropical stability & APQA/Kementan rules.": {
+    "ko": "열대 기후 안정성 및 APQA/Kementan 규제에 정렬된 알고리즘 기반 수의학 및 파이토제닉 레시피 설계"
+  },
+  "Accelerates custom clinic & private-label ODM SKU creation": {
+    "ko": "맞춤형 클리닉 및 PB(Private-Label) ODM SKU 개발 가속화"
+  },
+  "Veterinary clinical decision support & EMR integration (Petcentric Pro) linking POCT to Rx refills.": {
+    "ko": "POCT와 처방(Rx) 리필을 연계하는 동물용 임상의사결정지원시스템(CDSS) 및 EMR 통합 솔루션(Petcentric Pro)"
+  },
+  "Locks recurring hospital prescriptions • Target 70–80% SaaS/Data GM": {
+    "ko": "주기적 병원 처방 락인(Lock-in) 확보 • 목표 SaaS/데이터 매출총이익률(GM) 70–80%"
+  },
+  "Vet Clinic R&D & GMP Mfg": {
+    "ko": "동물의료 R&D 및 GMP 제조"
+  },
+  "ISO 13485 / KVGMP production of 19 POCT kits, OPTIBIO™ readers & 38 SISTAR MedIX SKUs.": {
+    "ko": "ISO 13485 / KVGMP 인증 기반 19종 POCT 키트, OPTIBIO™ 리더기 및 38개 SISTAR MedIX SKU 생산"
+  },
+  "Protected hospital-only anchor • Target 45–65% Mfg/Clinic GM": {
+    "ko": "보호장벽이 확보된 동물병원 전용 앵커 파이프라인 • 목표 제조/클리닉 매출총이익률(GM) 45–65%"
+  },
+  "Int'l Challenger Network": {
+    "ko": "글로벌 챌린저 네트워크"
+  },
+  "Decentralized local BD & fulfillment operators under 30% net-profit-sharing franchise-ship.": {
+    "ko": "30% 순이익 공유 프랜차이즈 체계 기반의 탈중앙화 현지 BD 및 풀필먼트 운영사망."
+  },
+  "Scales country presence without heavy fixed expatriate payroll": {
+    "ko": "과중한 주재원 고정 인건비 부담 없는 국가별 시장 입지(커버리지) 확장."
+  },
+  "Import & Distribute Int'l": {
+    "ko": "글로벌 수입 및 유통"
+  },
+  "Licensed onshore MAH hosting & 5-hub CDOB cold-chain distribution (PT. SISTAR Indonesia & VN).": {
+    "ko": "공인 역내 MAH 호스팅 및 5대 허브 CDOB 콜드체인 유통망 (PT. SISTAR Indonesia 및 VN)."
+  },
+  "Solves 18–24 month foreign licensing barriers for Korean/global makers": {
+    "ko": "한국 및 글로벌 제조사의 18~24개월 해외 인허가 진입 장벽 해소."
+  },
+  "AI Commerce Int'l Platform": {
+    "ko": "AI 커머스 글로벌 플랫폼"
+  },
+  "6 specialized B2B/O2O digital marketplaces with QRIS clearing & Rp 1,320 micro-sachet reach.": {
+    "ko": "QRIS 정산 결제 및 Rp 1,320 마이크로 샤셰 단위 유통망을 갖춘 6대 특화 B2B/O2O 디지털 마켓플레이스."
+  },
+  "70% PG cashback credit drives repeat wholesale & clinic retention": {
+    "ko": "70% PG 캐시백 크레딧을 통한 도매 및 클리닉 재구매·리텐션 극대화."
+  },
+  "AI Trade Int'l Platform": {
+    "ko": "AI 트레이드 글로벌 플랫폼"
+  },
+  "Buy4Me 50% deposit pooling, FCL consolidation, K-SURE export BNPL & 4-Way Offsetting.": {
+    "ko": "Buy4Me 50% 계약금 풀링, FCL 통합 선적, K-SURE 수출 BNPL 및 4자간 상계(4-Way Offsetting)."
+  },
+  "Compresses supplier receivable delays & multi-broker markups": {
+    "ko": "공급사 매출채권 회수 지연 및 다단계 중개 마진(마크업) 압축·최소화."
+  },
+  "Industrialized 24-hour cloning of 6-language localized B2B brand & spin-off web portals.": {
+    "ko": "6개 국어 현지화 B2B 브랜드 및 스핀오프 웹 포털의 24시간 단위 산업화된 복제(Cloning)."
+  },
+  "Powers rapid launches (MedIX, sisPet sub-brands, CosmoSeed Inc.)": {
+    "ko": "초고속 론칭 구동 (MedIX, SISPet 서브 브랜드, CosmoSeed Inc.)"
+  },
+  "Project Marketing Tool Package": {
+    "ko": "프로젝트 마케팅 툴 패키지"
+  },
+  "SISTAR Studio autonomous forge producing target 10 daily multilingual video/card/SEO assets per project.": {
+    "ko": "프로젝트당 일일 목표 10건의 다국어 비디오/카드뉴스/SEO 에셋을 생산하는 SISTAR Studio 자율형 포지(Forge)"
+  },
+  "Replaces costly agency retainers with organic GEO & live-commerce traffic": {
+    "ko": "고비용의 대행사 리테이너를 오가닉 GEO 및 라이브 커머스 트래픽으로 대체"
+  },
+  "Founder Project": {
+    "ko": "파운더 프로젝트 (Founder Project)"
+  },
+  "Core Technical & Commercial Mechanism": {
+    "ko": "핵심 기술 및 상업화 메커니즘"
+  },
+  "Entanglement Multiplier & Target Profile": {
+    "ko": "얽힘 승수(Entanglement Multiplier) 및 타깃 프로파일"
+  },
+  "Tier I Cognitive Hardware & OS Stack: Compact edge compute, wearable voice capture (& I / c.a.n.), and automated multi-agent task boards powering Vibe Working.": {
+    "ko": "Tier I 인지 하드웨어 & OS 스택: Vibe Working을 구동하는 초소형 엣지 컴퓨팅, 웨어러블 음성 캡처(& I / c.a.n.) 및 자동화된 멀티 에이전트 태스크 보드"
+  },
+  "Tier I & Physical AI Hardware: Embedded optical, wearable, and universal telemetry modules feeding clean real-world signals into Company RAG.": {
+    "ko": "Tier I & 피지컬 AI 하드웨어: Company RAG에 정제된 실세계 신호를 공급하는 임베디드 광학, 웨어러블 및 범용 원격측정(Telemetry) 모듈"
+  },
+  "Tier II Regulated Consumables: High-specificity rapid POCT cassettes and hospital-exclusive VetRx formulations anchoring repeat clinic demand.": {
+    "ko": "Tier II 규제 소모품: 동물병원의 반복 수요를 고정화(Anchor)하는 고특이도 신속 현장진단(POCT) 카세트 및 동물병원 전용 VetRx 제형"
+  },
+  "Tier III Consolidated FCL Rails: Multi-brand container pooling backed by RCEP/IK-CEPA tariff optimization and B/L trade finance.": {
+    "ko": "Tier III 통합 FCL 레일: RCEP/IK-CEPA 관세 최적화 및 선하증권(B/L) 무역금융 기반의 멀티 브랜드 컨테이너 풀링"
+  },
+  "Inspect Full 15-Project Matrix &darr;": {
+    "ko": "전체 15개 프로젝트 매트릭스 상세 검토 &darr;"
+  },
+  "Next: SISTAR CRM →": {
+    "ko": "다음: SISTAR CRM →"
+  },
+  "INFOGRAPHIC 01 // FOUR-TIER CAPABILITY-MULTIPLIER ARCHITECTURE": {
+    "ko": "인포그래픽 01 // 4계층 역량 승수 아키텍처 (FOUR-TIER CAPABILITY-MULTIPLIER ARCHITECTURE)"
+  },
+  "ILLUSTRATIVE TARGET BANDS": {
+    "ko": "예시 목표 밴드 (ILLUSTRATIVE TARGET BANDS)"
+  },
+  "Tier I: Enterprise AI Core": {
+    "ko": "Tier I: 엔터프라이즈 AI 코어"
+  },
+  "Tier II: Vet & Bio-Health": {
+    "ko": "Tier II: 수의학 및 바이오 헬스"
+  },
+  "Auto Formulator, Scarlet Vet CDSS & ISO/KVGMP Clinic Mfg (Target 45–65% Clinical GM)": {
+    "ko": "Auto Formulator, Scarlet Vet CDSS & ISO/KVGMP 임상 제조(Clinic Mfg) (목표 임상 GM 45–65%)"
+  },
+  "Tier III: Direct AI Trade": {
+    "ko": "Tier III: AI 직접 무역"
+  },
+  "Challenger Network, 5-Hub Onshore Import, AI Commerce & K-SURE BNPL Clearing": {
+    "ko": "챌린저 네트워크, 5대 허브 역내 수입, AI 커머스 및 K-SURE BNPL 정산"
+  },
+  "Tier IV: GTM Multipliers": {
+    "ko": "Tier IV: GTM 승수 효과(Multipliers)"
+  },
+  "24h 6-Language Daily 1 VIP Portal Factory & 10-Asset/Day Project Media Forge": {
+    "ko": "24시간 6개 국어 지원 일일 1개 VIP 포털 팩토리 및 일일 10개 에셋 프로젝트 미디어 포지(Forge)"
+  },
+  "01 // OPERATIONAL ENTANGLEMENT ACROSS PHYSICAL & DIGITAL NODES": {
+    "ko": "01 // 물리적 및 디지털 노드 전반의 운영적 얽힘(OPERATIONAL ENTANGLEMENT)"
+  },
+  "INFOGRAPHIC 02 // CROSS-TIER ENTANGLEMENT EXAMPLE": {
+    "ko": "인포그래픽 02 // 티어 간 얽힘(Cross-Tier Entanglement) 실사례"
+  },
+  "TRIGGER • TIER II (FP-08)": {
+    "ko": "트리거(TRIGGER) • TIER II (FP-08)"
+  },
+  "Clinic CDSS & POCT Signal": {
+    "ko": "클리닉 CDSS 및 POCT 시그널"
+  },
+  "Scarlet Vet CDSS and clinic EMR logs detect rising feline dermatology & urinary cases across ASEAN partner hospitals.": {
+    "ko": "Scarlet Vet CDSS 및 클리닉 EMR 로그가 ASEAN 파트너 병원 전반의 반려묘 피부과 및 비뇨기 질환 급증 추세를 탐지합니다."
+  },
+  "FORMULATE • TIER II (FP-07/09)": {
+    "ko": "포뮬레이션(FORMULATE) • TIER II (FP-07/09)"
+  },
+  "Auto-Formulate & GMP Run": {
+    "ko": "자동 포뮬레이션 및 GMP 생산 가동"
+  },
+  "Auto Formulator checks APQA/Kementan active limits and schedules KVGMP / ISO 13485 batch packaging.": {
+    "ko": "Auto Formulator가 APQA/Kementan 유효 성분 한도를 검증하고 KVGMP / ISO 13485 배치 패키징 일정을 수립합니다."
+  },
+  "CLEAR • TIER III (FP-11/13)": {
+    "ko": "통관 및 청산(CLEAR) • TIER III (FP-11/13)"
+  },
+  "BNPL & 5-Hub Cold Dispatch": {
+    "ko": "BNPL 및 5대 허브 콜드체인 출하"
+  },
+  "Buy4Me pools clinic reorders under K-SURE BNPL and ships via PT. SISTAR Indonesia's 5 CDOB hubs.": {
+    "ko": "Buy4Me가 K-SURE BNPL 구조 하에 클리닉 재주문을 통합 풀링(pooling)하여 PT. SISTAR Indonesia의 5대 CDOB 거점을 통해 출하합니다."
+  },
+  "10 Daily Assets & ERP Split": {
+    "ko": "일일 10개 에셋 생성 및 ERP 수익 분배"
+  },
+  "SISTAR Studio generates 6-language clinical briefs while Qubit ERP settles 70/30 PG reorder credits.": {
+    "ko": "SISTAR Studio가 6개 국어 임상 브리프를 생성하는 동시에 Qubit ERP가 70/30 PG 재주문 크레딧을 정산합니다."
+  },
+  "02 // COMPLETE 15-PROJECT SPECIFICATION & COMMERCIALIZATION DOSSIER": {
+    "ko": "02 // 15개 프로젝트 종합 상세 명세서 및 상용화 도시에(DOSSIER)"
+  },
+  "INFOGRAPHIC 03 // MASTER 15 FOUNDER PROJECTS SPECIFICATION TABLE": {
+    "ko": "인포그래픽 03 // 마스터 15대 파운더 프로젝트 상세 제원표"
+  },
+  "4 TIERS • 15 NODES": {
+    "ko": "4대 티어 • 15개 노드"
+  },
+  "SISTAR CRM Where Clinic Counters, Cold-Chain Pallets & Reorder Ledgers Sync Automatically.": {
+    "ko": "SISTAR CRM: 클리닉 카운터, 콜드체인 팔레트 및 재발주 원장이 실시간 자동 동기화되는 엔터프라이즈 플랫폼"
+  },
+  "From Counter Scan & Cold-Chain Logger to Automated Container Replenishment": {
+    "ko": "카운터 스캔 및 콜드체인 로거에서 컨테이너 단위 자동 재고 보충까지"
+  },
+  "Protecting Biological Potency & Preventing Stock-Outs Across 8 Corridors": {
+    "ko": "8개 무역 회랑 전역의 생물학적 역가 보전 및 결품(Stock-Out) 원천 방지"
+  },
+  "Zero Channel Cannibalization Between Veterinary Hospitals, Pet Retailers & Commercial Farms": {
+    "ko": "동물병원, 펫 리테일 및 상업용 축산 농가 간 유통 채널 잠식(Cannibalization) 제로화"
+  },
+  "How SISTAR CRM Isolates Clinical Pricing from Mass-Retail Channels": {
+    "ko": "SISTAR CRM이 클리닉 전문 가격 정책을 매스 리테일 유통망으로부터 격리·보호하는 메커니즘"
+  },
+  "Veterinary Hospitals & Labs": {
+    "ko": "동물병원 및 전문 검사기관(Labs)"
+  },
+  "Pet Shops, Salons & Provincial Dealers": {
+    "ko": "펫샵, 미용 살롱 및 지역 총판 딜러"
+  },
+  "Commercial Livestock, Mills & Co-Ops": {
+    "ko": "산업용 축산 농가, 사료 공장 및 농축산 협동조합"
+  },
+  "Conventional B2B CRMs function as passive address books requiring sales reps to type call notes manually—disconnected from actual warehouse lot expiry, cold-chain transit logs, or clinic prescription velocity. SISTAR CRM is wired directly into physical barcode/QR terminals, Petcentric Pro clinic EMRs, and Qubit ERP, turning real sell-through telemetry into automated replenishment and margin-protected account governance.": {
+    "ko": "기존의 B2B CRM은 영업 사원이 미팅 노트를 수동 입력해야 하는 수동적 주소록에 불과하여, 실제 물류창고의 로트 만료일, 콜드체인 운송 로그, 클리닉의 처방 속도와 완전히 단절되어 있었습니다. 반면 SISTAR CRM은 현장 바코드/QR 단말기, Petcentric Pro 클리닉 EMR 및 Qubit ERP와 직접 파이프라인으로 연결되어, 실시간 실판매(Sell-Through) 텔레메트리를 자동 재고 보충 및 마진 보호형 계정 거버넌스로 전환합니다."
+  },
+  "In veterinary diagnostics, vaccines, and medicated dermatology, customer retention depends on physical reliability: products must arrive within validated temperature bounds and replenish before clinic shelves run dry.": {
+    "ko": "동물의료 진단, 백신 및 약용 피부치료제 부문에서 고객 유지(Retention)의 핵심은 물리적 신뢰성에 있습니다. 즉, 제품은 엄격히 검증된 적정 온도 임계치 내에서 도착해야 하며, 클리닉 진열대의 재고가 소진되기 전에 선제적으로 보충되어야 합니다."
+  },
+  "SISTAR CRM links every B2B account—across SISTAR Korea Co., Ltd., PT. SISTAR Indonesia, and SISTAR Vietnam Inc.—to serialized batch numbers, 16-item COA certificates, and FEFO shelf-life timers. When a hospital's OPTIBIO™ diagnostic cartridge stock or SISTAR MedIX therapeutic inventory crosses its reorder threshold, the system prepares a one-tap restock draft complete with accumulated cashback credits.": {
+    "ko": "SISTAR CRM은 SISTAR Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc. 전역의 모든 B2B 계정을 직렬화된 배치(Batch) 번호, 16개 항목 COA(시험성적서), FEFO(선유효기간 선출고) 유통기한 타이머와 연동합니다. 특정 병원의 OPTIBIO™ 진단 카트리지 또는 SISTAR MedIX 전문 치료제 재고가 재발주 임계치에 도달하면, 누적된 캐시백 크레딧이 완벽히 반영된 원탭(One-Tap) 재발주 초안을 즉각 생성합니다."
+  },
+  "A common failure among healthcare distributors is allowing hospital-exclusive therapeutics to leak onto discount consumer marketplaces. SISTAR CRM enforces hard permissioning at the account-ID and SKU-catalog level:": {
+    "ko": "헬스케어 유통 업계에서 흔히 발생하는 치명적 실패는 병원 전용 전문 치료제가 할인 소비자 오픈마켓으로 유출되는 현상입니다. SISTAR CRM은 계정 ID 및 SKU 카탈로그 레벨에서 강력한 하드 퍼미셔닝(Hard Permissioning)을 강제합니다:"
+  },
+  "Verified veterinary license required. Unlocks 38 SISTAR MedIX SKUs, CHD Medics Rx diets, and 19 POCT / OPTIBIO™ assays with target 45%–65% protected clinic margins.": {
+    "ko": "수의사 면허 검증 필수. 38종의 SISTAR MedIX SKU, CHD Medics 처방식 사료, 19종의 POCT / OPTIBIO™ 진단 키트에 대한 접근 권한을 부여하며, 45%~65% 수준의 클리닉 보호 마진을 확약합니다."
+  },
+  "Authorized SRP wholesale access to sisPet (DAZZLE, CA KOREA 28 SKUs, Scarlett the Cat, FOREVER-YOUNG Dog), Iruka grooming, and Rp 1,320 micro-sachets.": {
+    "ko": "sisPet(DAZZLE, CA KOREA 28개 SKU, Scarlett the Cat, FOREVER-YOUNG Dog), Iruka 그루밍 라인업 및 Rp 1,320 마이크로 사셰에 대한 공인 권장소비자가격(SRP) 도매 유통 권한 부여."
+  },
+  "Container-scale B2B procurement for Sispharm biologics, USDA/AOAC mycotoxin-histamine food-safety kits, and CosmoSeed Inc. Yield-Lock verified bio-inputs.": {
+    "ko": "Sispharm 바이오제제, USDA/AOAC 공인 곰팡이독소·히스타민 식품안전 키트 및 CosmoSeed Inc. Yield-Lock 검증 바이오 원자재에 대한 컨테이너 단위 B2B 조달 지원."
+  },
+  "Point-of-Care Telemetry Capture: Clinic pharmacy POS, QRIS payment stands, and barcode scanners capture real dispense velocity without manual spreadsheet entry.": {
+    "ko": "현장 진료 시점(Point-of-Care) 텔레메트리 캡처: 클리닉 조제실 POS, QRIS 결제 스탠드, 바코드 스캐너를 통해 수기 스프레드시트 입력 없이 실제 처방 속도를 실시간 포착."
+  },
+  "Hardware-Linked Batch Governance: Serialized thermal barcode labels and electronic GPS/temperature loggers tie every pallet directly to the receiving clinic or dealer record.": {
+    "ko": "하드웨어 연동형 배치 거버넌스: 직렬화된 감열식 바코드 라벨과 전자식 GPS/온도 로거를 통해 모든 팔레트를 수령 클리닉 또는 딜러 원장에 직접 매핑."
+  },
+  "Anti-Diversion Serialization: Lot-coded barcode and QR labels safeguard territorial dealership rights and prevent unauthorized online price dumping.": {
+    "ko": "유통 교란 방지(Anti-Diversion) 직렬화: 로트 코드가 부여된 바코드 및 QR 라벨을 통해 지역별 딜러 독점권을 엄격히 방어하고 비인가 온라인 가격 덤핑을 원천 차단."
+  },
+  "5-Hub FEFO Synchronization: Multi-hub stock visibility supports target 98% order readiness across major urban and archipelago corridors.": {
+    "ko": "5대 허브 FEFO 동기화: 멀티 허브 재고 가시성을 통해 주요 도심 및 군도 물류 회랑 전반에서 목표치인 98%의 주문 준비율(Order Readiness)을 확보합니다."
+  },
+  "Next: 25+ Yr SISTAR Heritage →": {
+    "ko": "Next: 25년 이상의 SISTAR 헤리티지 →"
+  },
+  "Explore Scarlet-AI Clearing": {
+    "ko": "Scarlet-AI 청산(Clearing) 시스템 탐색"
+  },
+  "INFOGRAPHIC 01 // CLOSED-LOOP TELEMETRY-TO-RESTOCK PIPELINE": {
+    "ko": "INFOGRAPHIC 01 // 텔레메트리 기반 폐루프(Closed-Loop) 재고 보충 파이프라인"
+  },
+  "QUBIT ERP + MS. SCARLET SYNC": {
+    "ko": "QUBIT ERP + MS. SCARLET 동기화"
+  },
+  "POS, EMR & QRIS Scan": {
+    "ko": "POS, EMR 및 QRIS 스캔"
+  },
+  "Hospital dispenses, provincial B2B orders, and 6-marketplace checkouts log SKU velocity by account tier.": {
+    "ko": "병원 원내 처방·조제, 지방 B2B 수주, 6대 마켓플레이스 결제 데이터를 통합하여 계정 티어별 SKU 회전 속도(Velocity)를 실시간 기록합니다."
+  },
+  "02 • TRACE": {
+    "ko": "02 • 추적 (TRACE)"
+  },
+  "FEFO Lot & Thermal Audit": {
+    "ko": "FEFO 로트(Lot) 및 온도 감사(Thermal Audit)"
+  },
+  "Tracks batch expiration (First-Expired, First-Out) and +2&deg;C–8&deg;C cold-chain data-logger compliance across 5 hubs.": {
+    "ko": "5개 거점 허브 전반의 배치(Batch) 유효기간(선입선출/FEFO) 및 +2&deg;C–8&deg;C 콜드체인 데이터 로거 규정 준수 여부를 정밀 추적합니다."
+  },
+  "03 • REWARD": {
+    "ko": "03 • 보상 (REWARD)"
+  },
+  "70% PG Reorder Wallet": {
+    "ko": "70% PG 재발주 월렛(Reorder Wallet)"
+  },
+  "Automatically credits 70% of saved gateway spread and RPF rebates into each partner's next-order balance.": {
+    "ko": "절감된 결제 게이트웨이(PG) 스프레드 및 RPF 리베이트의 70%를 각 파트너사의 차기 발주 크레딧으로 자동 적립합니다."
+  },
+  "04 • RESTOCK": {
+    "ko": "04 • 재입고 (RESTOCK)"
+  },
+  "Pre-Emptive B2B Dispatch": {
+    "ko": "선제적(Pre-Emptive) B2B 출하"
+  },
+  "Ms. Scarlet sends pre-filled replenishment quotes and aggregates regional demand into fresh Korean FCL runs.": {
+    "ko": "Ms. Scarlet이 사전 입력된 보충 발주 견적을 송부하고, 권역별 수요를 집계하여 한국발 신규 FCL(만재 화물) 직송 운용으로 전환합니다."
+  },
+  "01 // LOT-LEVEL TRACEABILITY & PROACTIVE REPLENISHMENT": {
+    "ko": "01 // 로트 단위 추적성(Traceability) 및 선제적 재고 보충"
+  },
+  "02 // STRICT 3-CHANNEL B2B ACCOUNT & PRICE GOVERNANCE": {
+    "ko": "02 // 엄격한 3개 채널 B2B 계정 및 가격 거버넌스"
+  },
+  "INFOGRAPHIC 02 // ACCOUNT TIER & CATALOG RING-FENCING": {
+    "ko": "INFOGRAPHIC 02 // 계정 티어 및 카탈로그 링펜싱(Ring-Fencing)"
+  },
+  "AUTOMATED SKU PERMISSIONING": {
+    "ko": "자동화된 SKU 권한 제어 (AUTOMATED SKU PERMISSIONING)"
+  },
+  "ACCOUNT TIER A • LICENSED CLINICS": {
+    "ko": "어카운트 티어 A • 공인 인허가 클리닉"
+  },
+  "ACCOUNT TIER B • PET RETAIL & O2O": {
+    "ko": "어카운트 티어 B • 펫 리테일 및 O2O"
+  },
+  "ACCOUNT TIER C • AG, AQUA & BIO": {
+    "ko": "어카운트 티어 C • 농축산·수산·바이오 (AG, AQUA & BIO)"
+  },
+  "25+ Years of Physical Proof Built in Cleanrooms, Customs Ports & Cold-Chain Hubs Before Coding AI.": {
+    "ko": "AI 코딩에 앞서 클린룸, 통관 항구 및 콜드체인 허브 현장에서 25년 이상 구축해 온 물리적 실증(Physical Proof)."
+  },
+  "Five Eras of Physical Infrastructure Compounding into *SC Autonomous AI": {
+    "ko": "*SC 자율형 AI로 복리 축적(Compounding)된 5대 시대의 물리적 인프라"
+  },
+  "Two Decades of Solving Real Port Quarantine, Tropical Stability & Credit Friction": {
+    "ko": "실제 항만 검역, 열대 기후 안정성 및 신용 마찰을 해결해 온 20년의 궤적"
+  },
+  "How 25+ Years of Tangible Assets Become an Uncopyable AI Moat": {
+    "ko": "25년 이상의 실물 자산이 복제 불가능한 AI 해자(Moat)로 전환되는 메커니즘"
+  },
+  "Tangible Historical Assets Powering *SC's Autonomous Engines": {
+    "ko": "*SC 자율 구동 엔진을 구동하는 역사적 실물 자산군"
+  },
+  "Autonomous enterprise AI is only as trustworthy as the real-world domain memory inside it. *SC (SISTAR Company) did not begin as an abstract pitch deck—it evolved across more than a quarter-century of Korean In-Vitro Diagnostics (IVD), medical device engineering, KVGMP veterinary compounding, and 13-to-15+ years of licensed onshore import and cold-chain operations across Vietnam and Indonesia.": {
+    "ko": "엔터프라이즈 자율형 AI의 신뢰성은 그 내부에 내재된 실세계 도메인 메모리의 깊이에 의해 결정됩니다. *SC(SISTAR Company)는 추상적인 피치 덱에서 출발하지 않았습니다. 당사는 4반세기가 넘는 한국 체외진단(IVD), 의료기기 엔지니어링, KVGMP 동물의약품 조제 경험과 베트남 및 인도네시아 전역에서 13~15년 이상 공인된 온쇼어(Onshore) 수입 및 콜드체인 운영 역사를 거치며 진화해 왔습니다."
+  },
+  "Anyone can rent cloud GPUs in an afternoon; replicating 25 years of audited cleanroom batch records, USDA/FGIS and AOAC (#082502) food-safety validations, and 10-year Indonesian Kementan veterinary drug registrations requires years of capital, inspections, and local residency.": {
+    "ko": "누구나 반나절 만에 클라우드 GPU를 대여할 수 있지만, 25년간 감사(Audit)를 통과한 클린룸 배치 레코드, USDA/FGIS 및 AOAC(#082502) 식품 안전성 검증, 10년에 걸친 인도네시아 농무부(Kementan) 동물의약품 품목허가를 재현하려면 수년간의 자본 투입, 현장 실사 및 현지 주재 기반이 필수적입니다."
+  },
+  "Across South Korea, PT. SISTAR Indonesia, and Vietnam, our operating entities solved real equatorial supply-chain hazards—engineering 45&deg;C thermal-stress diagnostic pouches, stabilizing high-strength 4% Chlorhexidine veterinary shampoos in 316L vacuum reactors, and converting Rp 3.5 Billion of slow-moving regional stock into cash within 90 days via localized micro-sachet repacking.": {
+    "ko": "한국, PT. SISTAR Indonesia, 베트남에 걸친 당사 운영 법인들은 45°C 열적 스트레스 진단 파우치 엔지니어링, 316L 진공 반응기 내 4% 고농도 클로르헥시딘 동물용 샴푸 제형 안정화, 현지 맞춤형 마이크로 사셰 소포장 리패키징을 통한 35억 루피아 규모의 권역 내 부진 재고 90일 내 현금화 등 적도권 공급망의 실질적 리스크를 직접 해결해 왔습니다."
+  },
+  "Every historical Certificate of Analysis, customs tariff ruling, clinical stability curve, and regional sell-through ledger accumulated since 1996 is indexed inside Exo-Brain Company RAG—giving *SC's autonomous agents proprietary commercial grounding that generic public LLMs lack:": {
+    "ko": "1996년 이래 축적된 모든 시험성적서(CoA), 관세 품목분류 결정문, 임상 안정성 곡선 및 권역별 실판매 원장은 Exo-Brain Company RAG 내에 색인되어 있어, 범용 공공 LLM에는 전무한 *SC 자율 에이전트만의 독점적 상업적 그라운딩(Commercial Grounding)을 부여합니다:"
+  },
+  "1. Dual-Shore IVD & Medical Plants": {
+    "ko": "1. 듀얼 쇼어(Dual-Shore) IVD 및 의료기기 플랜트"
+  },
+  "Korea Mother Plant + 1,300 m&sup2; SHTP Vietnam Cleanroom (TÜV ISO 13485, ISO 9001, ISO/IEC 17025)": {
+    "ko": "한국 마더 플랜트 + 1,300m² 베트남 SHTP 클린룸 (TÜV ISO 13485, ISO 9001, ISO/IEC 17025)"
+  },
+  "Instant CDMO/OEM costing, 50-day private-label scheduling & ATIGA 0% ASEAN tariff routing.": {
+    "ko": "즉각적인 CDMO/OEM 원가 산출, 50일 납기 PB(Private-Label) 일정 수립 및 ATIGA 0% 아세안 특혜관세 라우팅."
+  },
+  "2. Veterinary Pharma & Food QA": {
+    "ko": "2. 동물의약품 및 식품 품질보증(QA)"
+  },
+  "KVGMP 38-SKU clinical dermatology/Rx spine, APQA CFS (M2016915/190) & USDA/AOAC #082502": {
+    "ko": "KVGMP 38개 품목(SKU) 임상 피부과/Rx 중추 라인업, APQA 자유판매증명(CFS M2016915/190) 및 USDA/AOAC #082502"
+  },
+  "Grounds Auto Formulator & Scarlet Vet CDSS in audited active stability and safety bounds.": {
+    "ko": "감사 검증된 활성 안정성 및 안전성 경계 내에서 Auto Formulator 및 Scarlet Vet CDSS 구동 그라운딩."
+  },
+  "3. ASEAN Onshore MAH & CDOB": {
+    "ko": "3. 아세안 온쇼어 품목허가권(MAH) 및 의약품유통관리기준(CDOB)"
+  },
+  "13+ yr Kementan PKH/BPOM importer + 5 Indonesia cold-chain hubs + 63-province Vietnam network": {
+    "ko": "13년 이상의 인도네시아 농무부 PKH/식약청 BPOM 공인 수입권 + 인도네시아 5대 거점 콜드체인 허브 + 베트남 63개 성급 유통망"
+  },
+  "Enables Ms. Scarlet to quote landed DDP/CIF delivery without 24-month licensing delays.": {
+    "ko": "24개월의 인허가 지연을 배제하고 Ms. Scarlet이 도착도 DDP/CIF 납품 견적을 즉각 산출할 수 있도록 지원."
+  },
+  "4. Multi-Container Trade Track Record": {
+    "ko": "4. 멀티 컨테이너 무역 실행 트랙레코드"
+  },
+  "10-container zero-inventory Korean petfood volume deals & Rp 3.5B 90-day NBS inventory turn": {
+    "ko": "10개 컨테이너 규모의 한국산 펫푸드 무재고(Zero-Inventory) 대량 거래 및 90일 만기 35억 루피아(Rp 3.5B) NBS 재고 회전"
+  },
+  "Trains Qubit ERP & Buy4Me demand-pooling algorithms on real regional cash-conversion data.": {
+    "ko": "역내 실제 현금전환(Cash-Conversion) 데이터 기반 Qubit ERP 및 Buy4Me 수요 통합(Demand-Pooling) 알고리즘 학습."
+  },
+  "Accumulated Heritage Asset": {
+    "ko": "축적된 헤리티지 자산"
+  },
+  "Verified Physical Credential / Scale": {
+    "ko": "검증된 물리적 크레덴셜 / 스케일"
+  },
+  "Encoded AI Capability Inside *SC Today": {
+    "ko": "현재 *SC 내에 구현된 인코딩 AI 역량"
+  },
+  "1996 / 2001 Korean Analytical Roots: Quarter-century foundation in monoclonal immunoassay conjugation, low-humidity membrane stability, and 16-parameter quantitative QC.": {
+    "ko": "1996 / 2001 한국 분석 과학의 기원: 단일클론 면역분석 결합체(Conjugation), 저습도 멤브레인 안정성, 16종 파라미터 정량 QC 분야에서 축적된 4반세기의 엔지니어링 토대."
+  },
+  "Field-Tested Cross-Border Discipline: High-security container bolt seals, phase-change vaccine cold boxes, and pre-cleared quarantine protocols honed across thousands of shipments.": {
+    "ko": "현장에서 검증된 크로스보더 실행 규율: 수천 회의 선적 과정을 거치며 고도화된 고보안 컨테이너 볼트 씰, 상변화물질(PCM) 백신 콜드박스, 사전 통관 검역 프로토콜."
+  },
+  "316L KVGMP Compounding Hardware: Vacuum emulsification and precision active stabilization powering hospital-grade veterinary dermatology.": {
+    "ko": "316L KVGMP 컴파운딩 하드웨어: 병원급 동물용 피부치료제 생산을 견인하는 진공 유화 및 정밀 활성물질 안정화 공정."
+  },
+  "Cross-Border ULD & FCL Execution: Over two decades of unbroken air and ocean freight dispatch linking Korean R&D with global buyers.": {
+    "ko": "크로스보더 ULD 및 FCL 실행 역량: 한국 R&D와 글로벌 바이어를 직결하며 20년 이상 무중단으로 전개된 항공 및 해상 화물 선적 운용."
+  },
+  "45&deg;C Equatorial Stability Validation: Environmental stress chambers verifying diagnostic and therapeutic shelf-life for tropical transit.": {
+    "ko": "45°C 적도 안정성 검증: 열대 수송 환경 하에서 진단 및 치료 물질의 유효 수명(Shelf-life)을 입증하는 환경 스트레스 챔버."
+  },
+  "Explore 8 Global Bases (SISTAR Int'l) →": {
+    "ko": "8대 글로벌 거점 살펴보기 (SISTAR Int'l) →"
+  },
+  "SISTAR BH Korea Portal ↗": {
+    "ko": "SISTAR BH Korea 포털 ↗"
+  },
+  "INFOGRAPHIC 01 // QUARTER-CENTURY EVOLUTIONARY TIMELINE": {
+    "ko": "INFOGRAPHIC 01 // 25년의 진화 타임라인"
+  },
+  "Korean IVD & Bio-Health Origination": {
+    "ko": "한국 체외진단(IVD) 및 바이오·헬스 산업의 태동"
+  },
+  "Established Korean immunodiagnostic strip, medical biopsy device (SafeCell™), and veterinary pharmaceutical R&D and GMP manufacturing base.": {
+    "ko": "한국 면역진단 스트립, 의료용 생검 기기(SafeCell™), 동물용 의약품 R&D 및 GMP 제조 인프라 구축."
+  },
+  "Global Exports & Vietnam Corridor": {
+    "ko": "글로벌 수출 및 베트남 회랑(Corridor)"
+  },
+  "Expanded to MEDICA global OEM buyers; founded SISTAR Vietnam Inc. (2011, HCMC/Hanoi) & Saigon Hi-Tech Park 1,300 m&sup2; Class 10,000 cleanroom (DFU).": {
+    "ko": "MEDICA 글로벌 OEM 바이어로의 확장; SISTAR Vietnam Inc. 설립(2011년, 호치민/하노이) 및 사이공 하이테크 파크 내 1,300m² 규모 Class 10,000 클린룸(DFU) 구축."
+  },
+  "Indonesia MAH & 5-Hub Cold-Chain": {
+    "ko": "인도네시아 MAH 및 5대 거점 콜드체인"
+  },
+  "Incorporated PT. SISTAR Indonesia (2013); secured Kementan PKH & BPOM import licenses, APQA CFS registrations, and 5 archipelago CDOB hubs.": {
+    "ko": "PT. SISTAR Indonesia 법인 설립(2013년); Kementan PKH 및 BPOM 수입 라이선스 확보, APQA CFS 등록 완료, 군도 전역 5대 CDOB 허브 구축."
+  },
+  "9 Divisions, SaaS & O2O Platforms": {
+    "ko": "9대 사업 부문, SaaS 및 O2O 플랫폼"
+  },
+  "Launched S-Quick GPS cold fleet, Petcentric Pro clinic EMR, 6 QRIS marketplaces, Studio Butter / mall.sisTV, and IPSA Academy.": {
+    "ko": "S-Quick GPS 콜드 플릿, Petcentric Pro 동물병원 EMR, 6개 QRIS 마켓플레이스, Studio Butter / mall.sisTV, IPSA Academy 론칭."
+  },
+  "*SC Unified Quantum AI Holding": {
+    "ko": "*SC 통합 양자 AI 지주사"
+  },
+  "Launched *SC, SISTAR Korea Co., Ltd. (AI Trade/BNPL), Qubit Algorithm™, Intelligence-Core, MedIX, sisPet portals & CosmoSeed Inc.": {
+    "ko": "*SC, SISTAR Korea Co., Ltd. (AI 무역/BNPL), Qubit Algorithm™, Intelligence-Core, MedIX, sisPet 포털 및 CosmoSeed Inc. 출범."
+  },
+  "01 // HARD-WON PHYSICAL INFRASTRUCTURE": {
+    "ko": "01 // 실증적 축적으로 완성된 물리적 인프라"
+  },
+  "02 // FROM HISTORICAL LEDGERS TO ZERO-ENTROPY AI MEMORY": {
+    "ko": "02 // 축적된 역사적 원장에서 제로 엔트로피 AI 메모리로"
+  },
+  "INFOGRAPHIC 02 // PHYSICAL HERITAGE -> COGNITIVE AI ADVANTAGE": {
+    "ko": "INFOGRAPHIC 02 // 물리적 헤리티지 -> 인지 AI 경쟁 우위"
+  },
+  "PROPRIETARY DOMAIN GROUNDING": {
+    "ko": "독자적 도메인 그라운딩"
   }
 };
