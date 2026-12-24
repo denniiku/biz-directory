@@ -118437,5 +118437,592 @@ window.SC_TRANSLATIONS = {
   },
   "1,300 m&sup2;": {
     "ko": "1,300㎡"
+  },
+  "Beyond Sequential Trade Friction to Concurrent Value Realization.": {
+    "ko": "순차적 선형 무역의 마찰을 넘어 동시적 다자 가치 실현으로.",
+    "id": "Melampaui Friksi Perdagangan Sekuensial Menuju Realisasi Nilai Serentak.",
+    "vi": "Vượt qua ma sát thương mại tuần tự để hiện thực hóa giá trị đồng thời.",
+    "zh-CN": "超越线性顺序贸易摩擦，实现多方价值同步兑现。",
+    "ja": "逐次的な線形貿易の摩擦を超え、同時的な多者間価値実現へ。"
+  },
+  "Compressing 30 Years of Global Enterprise Output into a 10-Year Horizon.": {
+    "ko": "기존 대기업 30년 규모의 글로벌 사업 산출물을 10년의 타임라인으로 전략 압축.",
+    "id": "Memadatkan Output Perusahaan Global 30 Tahun ke dalam Horizon 10 Tahun.",
+    "vi": "Nén thành quả 30 năm của tập đoàn toàn cầu vào tầm nhìn 10 năm.",
+    "zh-CN": "将传统跨国集团30年的全球业务产出战略压缩至10年周期。",
+    "ja": "従来型大企業30年分のグローバル事業アウトプットを10年の時間軸へ戦略圧縮。"
+  },
+  "Five Autonomous Engines, Agentic MCP Servers & 4-Way Qubit Banks.": {
+    "ko": "5대 자율 운영 엔진, 에이전틱 MCP 서버 경제 및 4차원 Qubit 가치 은행.",
+    "id": "Lima Mesin Otonom, Server MCP Agentik & Bank Qubit 4-Arah.",
+    "vi": "Năm động cơ tự hành, Máy chủ MCP tác tử & Ngân hàng Qubit 4 chiều.",
+    "zh-CN": "五大自主运营引擎、智能体 MCP 服务经济与四维 Qubit 价值银行。",
+    "ja": "5つの自律稼働エンジン、エージェンティックMCPサーバー経済＆4次元Qubitバンク。"
+  },
+  "Open Academic Monograph →": {
+    "ko": "학술 모노그래프 열기 →",
+    "id": "Buka Monograf Akademik →",
+    "vi": "Mở chuyên khảo học thuật →",
+    "zh-CN": "打开学术专著 →",
+    "ja": "学術モノグラフを開く →"
+  },
+  "Open Business Model Dossier →": {
+    "ko": "비즈니스 모델 문서 열기 →",
+    "id": "Buka Dokumen Model Bisnis →",
+    "vi": "Mở hồ sơ mô hình kinh doanh →",
+    "zh-CN": "打开商业模式档案 →",
+    "ja": "ビジネスモデル資料を開く →"
+  },
+  "ai learning pipeline": {
+    "ko": "AI 학습 파이프라인"
+  },
+  "ILLUSTRATIVE & TARGET BANDS": {
+    "ko": "예시 목표 밴드 (ILLUSTRATIVE TARGET BANDS)"
+  },
+  "One Spark, Infinite Galaxifying Compressing 30 Years of Global Enterprise Output into a 10-Year Horizon.": {
+    "ko": "One Spark, Infinite Galaxifying: 글로벌 엔터프라이즈의 30년 산출량을 10년의 시계(Horizon)로 압축."
+  },
+  "How One Validated Spark Expands into Multi-Country Commercial Reality": {
+    "ko": "단 하나의 검증된 불꽃(Spark)이 다국적 상용화 실체로 확장되는 메커니즘"
+  },
+  "From Overnight Crawler Ingestion to Deterministic QubitOS Tensor Execution": {
+    "ko": "야간 크롤러 데이터 인제스천부터 결정론적 QubitOS 텐서 실행까지"
+  },
+  "Peer-Review-Grade Research Papers & QubitOS Technical Specifications": {
+    "ko": "피어 리뷰급 연구 논문 및 QubitOS 기술 사양서"
+  },
+  "Step 1 (One Spark) -> Step 2 (QubitOS & 4 Operators) -> Step 3 (Multi-Domain Galaxifying)": {
+    "ko": "Step 1 (One Spark) -> Step 2 (QubitOS & 4 Operators) -> Step 3 (다차원 도메인 Galaxifying)"
+  },
+  "quantum biz": {
+    "ko": "양자 비즈니스 (Quantum Biz)"
+  },
+  "tri layer ai architecture": {
+    "ko": "3계층 AI 아키텍처 (Tri-Layer AI Architecture)"
+  },
+  "qubitos core engine": {
+    "ko": "QubitOS 핵심 엔진"
+  },
+  "solve challenges": {
+    "ko": "난제 해결 (Solve Challenges)"
+  },
+  "Under One Spark Galaxifying, we translate the mathematical operators of the Qubit Algorithm™ into the operational doctrine of Strategic Compression. By pairing 20+ years of lived international trade domain mastery with 24/7 autonomous multi-agent swarms and our hybrid edge-cloud QubitOS runtime, a lean leadership core operating with a cloud-native “Two Suitcases” footprint orchestrates up to 100 concurrent micro-projects across 8 global bases without bureaucratic bloat.": {
+    "ko": "One Spark Galaxifying 체제하에서, 당사는 Qubit Algorithm™의 수학적 연산자(Operators)를 '전략적 압축(Strategic Compression)'이라는 실행 교리로 치환합니다. 20년 이상 축적된 현장 글로벌 무역 전문성과 24/7 자율 멀티 에이전트 스웜, 그리고 하이브리드 엣지-클라우드 QubitOS 런타임을 결합함으로써, 클라우드 네이티브 'Two Suitcases' 풋프린트로 기동하는 린(Lean) 리더십 코어는 관료주의적 비대화 없이 8개 글로벌 거점에 걸쳐 최대 100개의 동시 마이크로 프로젝트를 오케스트레이션합니다."
+  },
+  "When a validated clinical formulation or trade insight (Step 1: The Spark) enters our engine, it never stalls in a single-channel manual launch. Unattended nocturnal crawlers feed structured market signals into vectorized whitepapers; our Tri-Layer AI Architecture (combining tabular Machine Learning, Deep Learning embeddings, and domain-grounded RAG) compiles deterministic QubitAlgorithmExecutionMatrix JSON payloads.": {
+    "ko": "검증된 임상 포뮬레이션이나 무역 인사이트(Step 1: The Spark)가 당사 엔진에 유입되는 즉시, 결코 단일 채널의 수동 론칭 단계에 정체되지 않습니다. 무인 야간 크롤러가 구조화된 시장 시그널을 벡터화된 백서로 피딩하며, 표 형식 머신러닝, 딥러닝 임베딩 및 도메인 기반 RAG를 결합한 3계층 AI 아키텍처(Tri-Layer AI Architecture)가 결정론적 QubitAlgorithmExecutionMatrix JSON 페이로드를 컴파일합니다."
+  },
+  "Those payloads trigger 20x Digital Superposition: a single core SKU—such as a Korean medicated veterinary shampoo or N.B.S. companion diet—is adapted across persona-targeted, SEO-structured, 6-language listings while coordinating pre-sold B2B container consolidation and local Challenger fulfillment.": {
+    "ko": "해당 페이로드는 20배 디지털 중첩(Digital Superposition)을 촉발합니다. 한국산 약용 동물 샴푸 또는 N.B.S. 반려동물 처방식과 같은 단일 핵심 SKU는 페르소나 타깃형·SEO 구조화된 6개 국어 리스팅으로 즉각 번안되는 동시에, 선판매 기반 B2B 컨테이너 통합 선적 및 현지 챌린저 풀필먼트를 유기적으로 통합 오케스트레이션합니다."
+  },
+  "Select any monograph below to read the complete, unabridged mathematical derivations, Tri-Layer AI architectures, Python/JSON tensor schemas, and computational proofs:": {
+    "ko": "완전한 무삭제 수학적 유도식, 3계층 AI 아키텍처, Python/JSON 텐서 스키마 및 계산적 증명을 확인하려면 아래 연구 모노그래프를 선택하십시오:"
+  },
+  "8-chapter mathematical formalization of Hilbert-space business wavefunctions, WKB tunneling, 4-Way Good Chain Offsetting, and 100-project MCSA execution.": {
+    "ko": "힐베르트 공간 비즈니스 파동함수, WKB 터널링, 4-Way 선순환 체인 상쇄(Good Chain Offsetting), 100개 프로젝트 동시 MCSA 실행에 대한 8개 챕터의 수학적 정식화."
+  },
+  "Mapping quantum superposition and entanglement operators onto deep-learning attention weights and multi-agent RAG memory.": {
+    "ko": "양자 중첩 및 얽힘 연산자를 딥러닝 어텐션 가중치와 멀티 에이전트 RAG 메모리에 정밀 매핑."
+  },
+  "Coupling the mathematical Qubit Algorithm™ propulsion core with the 24/7 unmanned Intelligence-Core execution engine.": {
+    "ko": "수학적 Qubit Algorithm™ 추진 코어와 24/7 무인 Intelligence-Core 실행 엔진의 통합 결합."
+  },
+  "Simultaneous value realization across multiple entangled commercial projects with near-zero redundant administrative drag.": {
+    "ko": "상호 얽힌 다중 상업 프로젝트 전반에서 관리적 비효율(drag)을 제로화하며 달성하는 동시적 가치 실현."
+  },
+  "Comprehensive taxonomy and 5-stage integrated operating mechanism uniting Machine Learning, Deep Learning, and Domain Fine-Tuning.": {
+    "ko": "머신러닝, 딥러닝 및 도메인 파인튜닝을 포괄 통합하는 체계적 분류체계(Taxonomy) 및 5단계 통합 운영 메커니즘."
+  },
+  "Standardized QubitOS JSON tensor schemas, 5 core software algorithms, pseudocode specifications, and computational complexity optimization.": {
+    "ko": "표준화된 QubitOS JSON 텐서 스키마, 5대 핵심 소프트웨어 알고리즘, 의사코드(pseudocode) 명세 및 계산 복잡도 최적화."
+  },
+  "Continuous nocturnal ingestion, vector indexing, and reinforcement feedback loops improving commercial decision accuracy.": {
+    "ko": "상업적 의사결정 정확도를 극대화하는 지속적인 야간 데이터 인제스천(nocturnal ingestion), 벡터 인덱싱 및 강화 피드백 루프."
+  },
+  "Practical resolution of cross-border customs, FX, MOQ, and working-capital bottlenecks through algorithmic constraint satisfaction.": {
+    "ko": "알고리즘 기반 제약 충족(constraint satisfaction) 모델을 통한 국경 간 통관, 외환(FX), MOQ 및 운전자본 병목 현상의 실효적 해소."
+  },
+  "Production deployment blueprint packaging QubitOS tensors into multi-tenant enterprise SaaS and agentic API services.": {
+    "ko": "QubitOS 텐서를 멀티테넌트 엔터프라이즈 SaaS 및 에이전틱(agentic) API 서비스로 패키징하는 상용 배포 청사진."
+  },
+  "“Two Suitcases” Cloud-Native Command: Ultra-lean executive mobility where humans govern relationships and strategic sparks while autonomous AI executes global administration 24/7.": {
+    "ko": "“Two Suitcases” 클라우드 네이티브 지휘 체계: 인간은 파트너십과 전략적 발화를 총괄하고, 자율 AI는 24/7 글로벌 관리 운영을 집행하는 극초경량(ultra-lean) 경영 모빌리티."
+  },
+  "Hybrid Edge-Cloud Compute: Pairing frontier cloud models with local high-memory edge workstations (Ollama / Dify / QubitOS runtime) for low-cost 24/7 execution and data sovereignty.": {
+    "ko": "하이브리드 에지-클라우드 컴퓨팅: 프론티어 클라우드 모델과 고용량 메모리 로컬 에지 워크스테이션(Ollama / Dify / QubitOS runtime)을 결합하여 24/7 저비용 실행 및 데이터 주권 확보."
+  },
+  "Vibe Coding & Self-Healing CI/CD: Turning structured JSON PRDs into live 6-language commercial web modules overnight.": {
+    "ko": "Vibe Coding 및 자가 치유(Self-Healing) CI/CD: 정형화된 JSON PRD를 익일 즉시 가동 가능한 6개 국어 상업용 웹 모듈로 구현."
+  },
+  "20x Marketplace Adaptation: Pairing physical clinical/pet formulations with persona-tailored shoppable media across 8 corridors.": {
+    "ko": "20배 마켓플레이스 전개율: 실물 임상/반려동물 제형을 8대 핵심 교역 회랑(corridors) 맞춤형 쇼퍼블 미디어와 연계."
+  },
+  "Quantized Emerging-Market Formats: Converting validated formulations into affordable single-dose sachets and pre-sold FCL runs.": {
+    "ko": "양자화된 신흥 시장 포맷: 검증된 제형을 고수익 단일 도즈 사셰(sachet) 및 선판매 기반 FCL 운용으로 전환."
+  },
+  "Browse All 9 Academic Papers &darr;": {
+    "ko": "학술 논문 9편 전체 검토하기 &darr;"
+  },
+  "Read Lead Paper: Biz Quantum Mechanics →": {
+    "ko": "리드 논문 열람: 비즈니스 양자역학(Biz Quantum Mechanics) →"
+  },
+  "Next: Cosmo Seed™ Models →": {
+    "ko": "다음: Cosmo Seed™ Models →"
+  },
+  "INFOGRAPHIC 01 // STRATEGIC COMPRESSION TELEMETRY": {
+    "ko": "INFOGRAPHIC 01 // 전략적 압축 텔레메트리(STRATEGIC COMPRESSION TELEMETRY)"
+  },
+  "MODELED LEVERAGE ARCHITECTURE": {
+    "ko": "모델링된 레버리지 아키텍처(MODELED LEVERAGE ARCHITECTURE)"
+  },
+  "30 Yrs → 10": {
+    "ko": "30년 → 10년"
+  },
+  "Output Horizon Compression": {
+    "ko": "산출 시계(Output Horizon)의 압축"
+  },
+  "24/7 nocturnal Data Factory + 9 AI Centers compounding daily execution": {
+    "ko": "24/7 무중단 심야 Data Factory + 일일 실행력을 복리 증식하는 9대 AI Center"
+  },
+  "Persona SKU Superposition": {
+    "ko": "페르소나 SKU 중첩 (Persona SKU Superposition)"
+  },
+  "1 core clinical/bio SKU adapted into up to 20 multilingual channel listings": {
+    "ko": "1개의 핵심 임상/바이오 SKU를 최대 20개의 다국어 채널 리스팅으로 확장 전환"
+  },
+  "Unified 5-stage pipeline feeding deterministic QubitOS JSON tensors": {
+    "ko": "결정론적 QubitOS JSON 텐서를 공급하는 단일화된 5단계 파이프라인"
+  },
+  "9 Papers": {
+    "ko": "9편의 학술 논문"
+  },
+  "Peer-Review-Grade Proofs": {
+    "ko": "동료 평가(Peer-Review)급 학술 증명"
+  },
+  "Full mathematical, neural, tensor & complexity monographs hosted below": {
+    "ko": "수학, 신경망, 텐서 및 복잡계 이론 전반을 망라한 연구 모노그래프 수록"
+  },
+  "01 // HYBRID EDGE-CLOUD QUBITOS & 20X SUPERPOSITION": {
+    "ko": "01 // 하이브리드 엣지-클라우드 QubitOS & 20배 중첩"
+  },
+  "INFOGRAPHIC 02 // WAVEFUNCTION EXPANSION PIPELINE": {
+    "ko": "인포그래픽 02 // 파동함수 확장 파이프라인"
+  },
+  "02 // COMPLETE L3 ACADEMIC & ENGINEERING MONOGRAPH REPOSITORY": {
+    "ko": "02 // L3 학술 및 엔지니어링 모노그래프 종합 리포지토리"
+  },
+  "MONOGRAPH 01 • ACADEMIC PAPER": {
+    "ko": "모노그래프 01 • 학술 논문"
+  },
+  "MONOGRAPH 02 • NEURAL MECHANISM": {
+    "ko": "모노그래프 02 • 신경망 메커니즘"
+  },
+  "MONOGRAPH 03 • DUAL ENGINES": {
+    "ko": "모노그래프 03 • 듀얼 엔진"
+  },
+  "MONOGRAPH 04 • MULTI-PROJECT VALUE": {
+    "ko": "모노그래프 04 • 멀티 프로젝트 가치 창출"
+  },
+  "MONOGRAPH 05 • TRI-LAYER AI": {
+    "ko": "모노그래프 05 • TRI-LAYER AI"
+  },
+  "MONOGRAPH 06 • QUBITOS CORE ENGINE": {
+    "ko": "모노그래프 06 • QUBITOS 코어 엔진"
+  },
+  "MONOGRAPH 07 • AI LEARNING PIPELINE": {
+    "ko": "모노그래프 07 • AI 학습 파이프라인"
+  },
+  "MONOGRAPH 08 • CHALLENGE RESOLUTION": {
+    "ko": "모노그래프 08 • 난제 해결"
+  },
+  "MONOGRAPH 09 • COMMERCIAL QUBITOS": {
+    "ko": "모노그래프 09 • 상업용 QubitOS"
+  },
+  "Cosmo Seed™ Business Models Five Autonomous Engines, Agentic MCP Servers & 4-Way Qubit Banks.": {
+    "ko": "Cosmo Seed™ 비즈니스 모델: 5대 자율 구동 엔진, 에이전틱 MCP 서버 및 4-Way Qubit Banks"
+  },
+  "Five Interlocking Operational Engines + Standardized MCP Agentic Monetization": {
+    "ko": "5대 상호연동형 운영 엔진 + 표준화된 MCP 에이전틱 수익화"
+  },
+  "The 4-Way Qubit Banks & Multilateral Good-Chain Offsetting": {
+    "ko": "4-Way Qubit Banks 및 다자간 재화 체인 상계 정산"
+  },
+  "Executive Blueprints, Cross-Project Matrices & AI Work Procedures": {
+    "ko": "경영진 청사진, 크로스 프로젝트 매트릭스 및 AI 업무 절차"
+  },
+  "How Physical, Spatial, Human & Software Assets Clear Without Cash Bottlenecks": {
+    "ko": "물리적·공간적·인적 및 소프트웨어 자산이 현금 유동성 병목 없이 청산·상계되는 메커니즘"
+  },
+  "project composition": {
+    "ko": "프로젝트 구성 체계"
+  },
+  "While the Qubit Algorithm™ defines the mathematical laws of our enterprise, Cosmo Seed™ is the standardized, replicable commercial blueprint that packages those laws into five autonomous operational engines, commercial SaaS applications, machine-callable Model Context Protocol (MCP) endpoints, and cashless 4-Way Qubit Bank clearinghouses.": {
+    "ko": "Qubit Algorithm™이 당사 엔터프라이즈의 수학적 법칙을 정의한다면, Cosmo Seed™는 이러한 법칙을 5대 자율 운영 엔진, 상용 SaaS 애플리케이션, 기계 호출형 Model Context Protocol (MCP) 엔드포인트 및 무현금 4-Way Qubit Bank 청산소로 패키징하는 표준화되고 복제 가능한 상용 청사진입니다."
+  },
+  "High-potential manufacturers, farms, and regional distributors often possess valuable surplus capacity—idle warehouse bays, off-peak cleanroom shifts, or raw botanical stock—while facing short-term cash constraints for AI transformation or overseas marketing.": {
+    "ko": "고성장 잠재력을 지닌 제조사, 농가 및 지역 유통업체는 유휴 물류창고 베이, 비피크 시간대 클린룸 교대조, 천연 식물성 원료 재고 등 가치 있는 잉여 생산능력을 보유하고 있으나, 동시에 AI 전환이나 해외 마케팅 추진을 위한 단기적 유동성 제약에 직면하는 경우가 많습니다."
+  },
+  "Cosmo Seed™ resolves this liquidity mismatch through 4-Way Qubit Banks (Idea Bank, Time Bank, Space Bank, and Commodity / Petfood Bank) governed by closed-loop commercial procurement vouchers inside Qubit ERP. An enterprise can offset *SC's AI DX or 6-language portal deployment against committed physical ODM allocation or shared regional fulfillment slots across Korea and PT. SISTAR Indonesia.": {
+    "ko": "Cosmo Seed™는 Qubit ERP 내 폐쇄형 상업 조달 바우처를 통해 거버넌스가 확립된 4-Way Qubit Banks(Idea Bank, Time Bank, Space Bank, Commodity / Petfood Bank)를 구축하여 이러한 유동성 불일치를 해소합니다. 기업은 *SC의 AI DX 솔루션 도입이나 6개 국어 포털 구축 비용을 한국 및 PT. SISTAR Indonesia 전역에 걸친 확약된 실물 ODM 배정량 또는 공유형 지역 풀필먼트 슬롯과 상계 정산할 수 있습니다."
+  },
+  "Explore the specialized L3 business-model monographs below for full operational specifications across cross-project management, project composition, strategic compression, and AI work procedures:": {
+    "ko": "프로젝트 간 교차 관리, 프로젝트 구성, 전략적 압축 및 AI 업무 프로세스 전반의 세부 운영 명세를 확인하려면 아래의 전문 L3 비즈니스 모델 모노그래프를 검토하십시오:"
+  },
+  "Bell-state cross-project management matrix orchestrating shared data, regulatory approvals, and liquidity across 15 to 100 nodes.": {
+    "ko": "15개에서 100개 노드 전반의 공유 데이터, 인허가 승인 규제 및 유동성을 오케스트레이션하는 벨 상태(Bell-state) 프로젝트 간 교차 관리 매트릭스."
+  },
+  "Institutional business-model report detailing the 5 Cosmo Seed™ engines, hybrid SaaS/trade monetization, and capital efficiency.": {
+    "ko": "5대 Cosmo Seed™ 엔진, 하이브리드 SaaS/무역 수익화 모델, 자본 효율성을 상세히 기술한 기관 투자용 비즈니스 모델 리포트."
+  },
+  "5-perspective spark explosion rules and TTP (Target, Timeline, Process) packaging for rapid low-risk venture composition.": {
+    "ko": "신속하고 리스크가 낮은 벤처 구성을 위한 5개 관점 스파크 폭발 규칙 및 TTP(Target, Timeline, Process) 패키징."
+  },
+  "Operational blueprint compressing conventional multi-decade conglomerate output into a lean 10-year AI-native horizon.": {
+    "ko": "전통적 대기업 집단이 수십 년에 걸쳐 달성하던 산출물을 10년의 린(Lean)한 AI-네이티브 기간으로 압축하는 운영 청사진."
+  },
+  "Standardized human-in-the-loop Vibe Working SOPs pairing c.a.n. executive directives with 24/7 autonomous departmental agents.": {
+    "ko": "c.a.n. 최고경영진 지침과 24/7 자율 부서별 에이전트를 결합한 표준화된 Human-in-the-loop Vibe Working SOP."
+  },
+  "KVGMP VetRx, Korean petfood, IVD strips & standardized Indian botanicals": {
+    "ko": "KVGMP 동물용 의약품, 한국산 펫푸드, 체외진단(IVD) 스트립 및 표준화된 인도산 보태니컬 원료"
+  },
+  "4-Way Good Chain Offsetting & Re:D zero-wastage shelf-life rotation": {
+    "ko": "4-Way Good Chain 상계 정산 및 Re:D 무폐기 유통기한 로테이션"
+  },
+  "Converts excess factory capacity into global export sales & AI DX upgrades": {
+    "ko": "공장 잉여 생산능력을 글로벌 수출 매출 및 AI DX 고도화로 전환"
+  },
+  "Bonded/regional warehouse bays, CDOB cold rooms & contracted farm slots": {
+    "ko": "보세/지역 물류창고 베이, CDOB 콜드룸 및 계약 농가 슬롯"
+  },
+  "Cubic-meter / pallet-slot credits reconciled automatically in Qubit ERP": {
+    "ko": "입방미터(Cubic-meter) / 팔레트 슬롯 크레딧의 Qubit ERP 내 자동 대차 정산"
+  },
+  "Lowers storage overhead across 8 hubs without speculative real-estate CapEx": {
+    "ko": "투기적 부동산 CapEx 없이 8개 글로벌 허브 전반의 보관 오버헤드 감축"
+  },
+  "Challenger specialist hours, validated R&D formulas & Vibe Coding templates": {
+    "ko": "챌린저 전문가 투입 시간, 검증된 R&D 포뮬레이션 및 Vibe Coding 템플릿"
+  },
+  "TTP task milestones & 30% net-profit-sharing / royalty attribution": {
+    "ko": "TTP 과업 마일스톤 및 30% 순이익 배분 / 로열티 귀속"
+  },
+  "Aligns global talent around realized commercial cashflow rather than fixed burn": {
+    "ko": "고정 번레이트(Burn-rate)가 아닌 실현된 상업적 현금흐름을 중심으로 글로벌 핵심 인재 정렬"
+  },
+  "4. Commercial SaaS & MCP Suite": {
+    "ko": "4. 커머셜 SaaS 및 MCP 스위트"
+  },
+  "Tiered B2B subscriptions + metered REST / HTTP x402 agentic API calls": {
+    "ko": "티어별 B2B 구독 모델 + 종량제 REST / HTTP x402 에이전틱 API 호출 체계"
+  },
+  "High-margin software recurring revenue alongside physical trade spreads": {
+    "ko": "실물 무역 마진 스프레드와 동반되는 고마진 소프트웨어 반복 매출(ARR)"
+  },
+  "Qubit Bank / Monetization Layer": {
+    "ko": "Qubit Bank / 수익화(Monetization) 레이어"
+  },
+  "Underlying Enterprise Asset": {
+    "ko": "기초 엔터프라이즈 자산"
+  },
+  "Clearing & Pricing Mechanism": {
+    "ko": "청산 및 가격 책정(Pricing) 메커니즘"
+  },
+  "Commercial Benefit to Participants": {
+    "ko": "참여 주체별 상업적 효익"
+  },
+  "Qubit Factory™ & Commerce™ in Action: Connecting physical ODM bottle/sachet lines directly with rapidly cloned 6-language digital storefronts.": {
+    "ko": "Qubit Factory™ 및 Commerce™ 실기동: 물리적 ODM 보틀/사셰 생산 라인과 즉각 복제 배포되는 6개 국어 디지털 스토어프론트의 직결 연계."
+  },
+  "Space Bank & Commodity Clearing: Converting underutilized warehouse bays, cold-room slots, and rural greenhouses into productive B2B clearing credits.": {
+    "ko": "Space Bank 및 원자재/상품 청산: 유휴 물류 베이(Bay), 저온 창고 슬롯, 지방 온실 인프라를 생산적 B2B 청산 크레딧으로 유동화 전환."
+  },
+  "MCP & REST API Metering: Standardized endpoints allowing external enterprise agents to invoke *SC trade and sourcing workflows.": {
+    "ko": "MCP 및 REST API 미터링: 외부 엔터프라이즈 에이전트가 *SC 무역 및 소싱 워크플로우를 직접 호출할 수 있도록 지원하는 표준화된 엔드포인트."
+  },
+  "Insured Trade Factoring: Pairing K-SURE export credit protection with discrete buyer credit tiers (Trial → Bundle → Container).": {
+    "ko": "보험 연계 무역 팩토링: K-SURE 수출신용보증과 차등화된 바이어 신용 등급(Trial → Bundle → Container)의 결합 체계 구축."
+  },
+  "Closed-Loop Fulfillment: Every physical parcel scan updates multi-party offsetting balances and 70/30 PG reorder credits in real time.": {
+    "ko": "폐쇄형 루프(Closed-Loop) 풀필먼트: 실물 화물 스캔 즉시 다자간 상계 정산 잔액 및 70/30 PG 재주문 크레딧 실시간 반영."
+  },
+  "Live Showcase: Qubit-Biz →": {
+    "ko": "라이브 쇼케이스: Qubit-Biz →"
+  },
+  "Browse 5 Model Dossiers &darr;": {
+    "ko": "5대 모델 도시에(Dossier) 열람 &darr;"
+  },
+  "INFOGRAPHIC 01 // THE COSMO SEED™ INFINITE SYNERGETIC LOOP": {
+    "ko": "인포그래픽 01 // COSMO SEED™ 무한 시너지 루프 (THE COSMO SEED™ INFINITE SYNERGETIC LOOP)"
+  },
+  "TARGET 75%–88% SOFTWARE GM": {
+    "ko": "목표 소프트웨어 매출총이익률(GM) 75%–88%"
+  },
+  "01 // CASHLESS LIQUIDITY & CLOSED-LOOP ASSET CLEARING": {
+    "ko": "01 // 무현금 유동성 및 폐쇄 루프 자산 청산"
+  },
+  "INFOGRAPHIC 02 // FOUR-DIMENSIONAL ASSET BANKS & SAAS MONETIZATION": {
+    "ko": "인포그래픽 02 // 4차원 자산 뱅크 및 SaaS 수익화"
+  },
+  "CLOSED-LOOP COMMERCIAL LEDGER": {
+    "ko": "폐쇄 루프 상업 원장"
+  },
+  "02 // COMPLETE L3 COSMO SEED™ BUSINESS-MODEL DOSSIERS": {
+    "ko": "02 // L3 COSMO SEED™ 비즈니스 모델 종합 도시에"
+  },
+  "MODEL 01 • CROSS-PROJECT MGMT": {
+    "ko": "모델 01 • 크로스 프로젝트 관리"
+  },
+  "MODEL 02 • EXECUTIVE BIZ REPORT": {
+    "ko": "모델 02 • 경영진 비즈니스 리포트"
+  },
+  "MODEL 03 • IDEAL PROJECT COMPOSING": {
+    "ko": "모델 03 • 최적 프로젝트 구조화"
+  },
+  "MODEL 04 • STRATEGIC COMPRESSION": {
+    "ko": "모델 04 • 전략적 압축"
+  },
+  "MODEL 05 • AI WORK PROCEDURES": {
+    "ko": "모델 05 • AI 업무 절차"
+  },
+  "The Qubit Algorithm™ & Cosmo Seed™ Beyond Sequential Trade Friction to Concurrent Value Realization.": {
+    "ko": "Qubit Algorithm™ 및 Cosmo Seed™: 순차적 무역 마찰을 넘어 동시적 가치 실현으로."
+  },
+  "Classical Newtonian Sequential Chain (Δt = 90–180 Days) vs. *SC Qubit Algorithm™ (Target t → 0)": {
+    "ko": "고전적 뉴턴식 순차 체인 (Δt = 90–180일) vs. *SC Qubit Algorithm™ (목표 t → 0)"
+  },
+  "The Five Quantum Business Laws Engineered into *SC's Execution Stack": {
+    "ko": "*SC의 실행 스택에 엔지니어링된 5대 양자 비즈니스 법칙"
+  },
+  "Classical Linear Baseline vs. *SC Qubit Algorithm™ Operating Targets": {
+    "ko": "고전적 선형 기준선(Baseline) vs. *SC Qubit Algorithm™ 운영 목표"
+  },
+  "Five Mathematical Operators Governing *SC Enterprise Execution": {
+    "ko": "*SC 엔터프라이즈 실행을 관장하는 5대 수학적 연산자"
+  },
+  "Operational & Financial Compression Across Six Core Dimensions": {
+    "ko": "6대 핵심 차원에 걸친 운영 및 재무적 압축"
+  },
+  "Domain 02 (qubit-algorithm) is the theoretical, empirical, and algorithmic propulsion engine behind the 12-domain universe of *SC (SISTAR Company). Forged from more than 20 years of overseas residency and frontline cross-border B2B execution across 8 countries, the Qubit Algorithm™ replaces sequential Newtonian business bottlenecks (A → B → C) with event-driven multi-party clearing, demand tunneling, and non-local cross-project synergy.": {
+    "ko": "도메인 02(qubit-algorithm)는 *SC(SISTAR Company)의 12개 도메인 유니버스를 이끄는 이론적·실증적·알고리즘적 추진 엔진입니다. 8개국에 걸친 20년 이상의 해외 주재 및 국경 간 B2B 최전선 실행 경험을 바탕으로 구축된 Qubit Algorithm™은 뉴턴 역학식 순차적 비즈니스 병목 현상(A → B → C)을 이벤트 기반 다자간 청산, 수요 터널링, 그리고 비국소적 크로스 프로젝트 시너지로 대체합니다."
+  },
+  "The Qubit Algorithm™ is not decorative physics phrasing. It models multi-stakeholder market states inside a Complex Hilbert Space (ℋ) and maps five foundational operators directly onto our Company RAG vector memory, QubitOS JSON tensors, Qubit ERP clearing webhooks, and 8-country supply corridors.": {
+    "ko": "Qubit Algorithm™은 단순한 수사적 물리학 표현이 아닙니다. 복소 힐베르트 공간(ℋ) 내에서 다자간 이해관계자 시장 상태를 모델링하며, 5개의 기반 연산자를 당사의 Company RAG 벡터 메모리, QubitOS JSON 텐서, Qubit ERP 청산 웹훅, 8개국 공급 회랑에 직접 매핑합니다."
+  },
+  "By encoding pre-order buyer energy (E_intent), state-backed export credit guarantees (K-SURE BNPL), and localized micro-sachet pricing (Rp 1,320) into deterministic execution matrices, capable manufacturers and local Challengers can scale cross-border volume with disciplined capital efficiency.": {
+    "ko": "사전 주문 바이어 에너지(E_intent), 정부 지원 수출보증(K-SURE BNPL), 현지화된 마이크로 사셰 가격 책정(Rp 1,320)을 결정론적 실행 매트릭스로 인코딩함으로써, 역량 있는 제조사와 현지 챌린저 기업들은 고도화된 자본 효율성을 유지하며 국경 간 거래량을 확장할 수 있습니다."
+  },
+  "The comparison below summarizes typical linear cross-border trade baselines alongside modeled target benchmarks across our 12 domains and 15 Founder Projects (realized outcomes vary by product category, regulatory jurisdiction, and container volume):": {
+    "ko": "하기 비교 지표는 당사의 12개 도메인 및 15개 Founder Projects 전반에 걸친 모델링된 목표 벤치마크와 전형적인 선형 국경 간 무역 기준선을 요약한 것입니다 (실제 성과는 제품 카테고리, 규제 관할권, 컨테이너 물량에 따라 상이할 수 있습니다):"
+  },
+  "1. Portal & Venture Launch": {
+    "ko": "1. 포털 구축 및 신규 사업(Venture) 출범"
+  },
+  "$150K–$500K custom build & 6–12 months agency lead time per country vertical.": {
+    "ko": "국가별 버티컬당 $150K~$500K 규모의 커스텀 구축 비용 및 6~12개월의 에이전시 리드타임 소요."
+  },
+  "24–72 Hour Localized Clone across 6 languages via Qubit Factory™ with minimal marginal CapEx.": {
+    "ko": "Qubit Factory™를 통한 한계 CapEx 최소화 및 6개 국어 현지화 클론 24~72시간 내 배포."
+  },
+  "Quantum Fluctuation • intelligence-core": {
+    "ko": "양자 요동(Quantum Fluctuation) • intelligence-core"
+  },
+  "2. Working Capital & MOQ": {
+    "ko": "2. 운전자본(Working Capital) 및 MOQ"
+  },
+  "Full speculative inventory outlay prior to sales; 90–180 day cash conversion cycle.": {
+    "ko": "매출 선행 전액 투기적 재고 지출; 90~180일에 달하는 현금전환주기(CCC)."
+  },
+  "Pre-Sold Container Pooling: 50% Buy4Me deposit + K-SURE BNPL supporting B/L supplier payout.": {
+    "ko": "사전 판매 기반 컨테이너 풀링: 50% Buy4Me 계약금 + B/L 기반 공급사 대금 결제를 지원하는 K-SURE BNPL 연계."
+  },
+  "WKB Tunneling • scarlet-ai": {
+    "ko": "WKB 터널링(WKB Tunneling) • scarlet-ai"
+  },
+  "3. Trade Clearing & PG Fees": {
+    "ko": "3. 무역 정산 및 PG 수수료"
+  },
+  "Sequential settlement across 3–4 intermediaries with 3%–8% FX and gateway leakage.": {
+    "ko": "3~4개 중개 기관을 통한 순차적 정산 구조 및 3%~8%에 달하는 환율(FX)·PG 수수료 누수."
+  },
+  "Concurrent Multi-Party Lock + 4-Way Qubit Offsetting & 70/30 PG Reorder Rebate.": {
+    "ko": "동시 다자간 락(Concurrent Multi-Party Lock) + 4-Way Qubit 상계 처리 및 70/30 PG 재주문 리베이트."
+  },
+  "Superposition • qubit-biz": {
+    "ko": "양자 중첩(Superposition) • qubit-biz"
+  },
+  "4. Merchandising & Media": {
+    "ko": "4. 머천다이징 및 미디어"
+  },
+  "Manual single-channel SKU listing; $5K–$15K/mo external agency retainers.": {
+    "ko": "수작업 단일 채널 SKU 리스팅; 월 $5K~$15K 규모의 외부 에이전시 리테이너 비용 발생."
+  },
+  "Up to 20x Persona SKU Adaptation + target 10 Daily Multilingual Media Assets (SISTAR Studio).": {
+    "ko": "최대 20배 페르소나 SKU 적응형 확장 + 일일 10건 목표의 다국어 미디어 애셋 생성(SISTAR Studio)."
+  },
+  "Wave Expansion • media": {
+    "ko": "파동 확장(Wave Expansion) • media"
+  },
+  "5. Emerging-Market Reach": {
+    "ko": "5. 신흥 시장 침투력(Emerging-Market Reach)"
+  },
+  "$25–$45 imported bulk bottles limited to top urban tiers; slow regional turn.": {
+    "ko": "최상위 도시 상권에 국한된 $25~$45 수입 벌크 용기 제품; 지방 거점의 저조한 재고 회전율."
+  },
+  "Rp 1,320 (~$0.085) Micro-Sachet Format (proven Rp 3.5B 90-day NBS inventory conversion) at target 45–65% GM.": {
+    "ko": "Rp 1,320(~약 $0.085) 마이크로 사셰 포맷(90일간 Rp 3.5B 규모 NBS 재고 전환 검증 완료) 및 목표 매출총이익률(GM) 45~65% 확보."
+  },
+  "Quantization • biz-hub + SC.ID": {
+    "ko": "양자화(Quantization) • biz-hub + SC.ID"
+  },
+  "6. Enterprise AI & MCP API": {
+    "ko": "6. 엔터프라이즈 AI & MCP API"
+  },
+  "Heavy external SaaS seat fees with no external software monetization.": {
+    "ko": "외부 소프트웨어 수익화 부재 및 과도한 외부 SaaS 시트(Seat) 라이선스 비용 발생."
+  },
+  "Internal Admin Automation + target 75%–88% Software GM on B2B SaaS & HTTP x402 MCP calls.": {
+    "ko": "내부 관리 자동화 + B2B SaaS 및 HTTP x402 MCP 호출 기반 75%–88% 목표 소프트웨어 매출총이익률(GM) 달성."
+  },
+  "Bell Entanglement • qubit-algorithm": {
+    "ko": "벨 얽힘(Bell Entanglement) • qubit-algorithm"
+  },
+  "Enterprise Dimension": {
+    "ko": "엔터프라이즈 차원"
+  },
+  "Classical Newtonian Baseline": {
+    "ko": "고전 뉴턴역학적 기준선(Baseline)"
+  },
+  "*SC Qubit Algorithm™ Benchmark / Target": {
+    "ko": "*SC Qubit Algorithm™ 벤치마크 / 타깃"
+  },
+  "Governing Operator & Engine": {
+    "ko": "지배 연산자(Governing Operator) 및 엔진"
+  },
+  "Field Solutions First, Formalization Second: Practical remedies to customs, MOQ, and receivable friction codified into reproducible Hilbert-space execution operators.": {
+    "ko": "현장 솔루션 우선, 공식화 후속 원칙: 통관, MOQ 및 미수금 마찰에 대한 실무적 해결책을 재현 가능한 힐베르트 공간(Hilbert-space) 실행 연산자로 코드화."
+  },
+  "Constructive Alignment & Noise Cancellation: Aligning buyer demand waves while canceling intermediary and ad-tax leakage via destructive interference.": {
+    "ko": "보강 간섭 정렬 및 노이즈 상쇄: 구매자 수요 파동을 보강 정렬하는 동시에 상쇄 간섭을 통해 중개 수수료 및 광고세 누출을 제거."
+  },
+  "Deterministic QubitOS Compute: Hybrid cloud and local edge-AI nodes compiling nocturnal market telemetry into structured JSON execution tensors.": {
+    "ko": "결정론적 QubitOS 컴퓨팅: 하이브리드 클라우드와 로컬 엣지 AI 노드가 야간 시장 원격측정(Telemetry) 데이터를 정형화된 JSON 실행 텐서로 컴파일."
+  },
+  "Physical Trade Synchronization: Pre-cleared FCL consolidation linking Korean GMP/HACCP production with licensed ASEAN cold-chain hubs.": {
+    "ko": "실물 무역 동기화: 한국의 GMP/HACCP 제조 공정과 인허가를 획득한 아세안(ASEAN) 콜드체인 허브를 직결하는 사전 통관 FCL 콘솔리데이션."
+  },
+  "Signal-to-Noise Discipline: Filtering speculative market volatility so capital deploys only when verified buyer demand collapses into committed orders.": {
+    "ko": "신호 대 잡음비(SNR) 규율: 투기적 시장 변동성을 필터링하여 검증된 구매자 수요가 확정 발주로 수축(Collapse)될 때에만 자본을 집행."
+  },
+  "Read 8-Chapter Academic Paper →": {
+    "ko": "8개 챕터 학술 논문 열람 →"
+  },
+  "Cosmo Seed™ Biz Models →": {
+    "ko": "Cosmo Seed™ 비즈니스 모델 →"
+  },
+  "Pillar I: One Spark Galaxifying (9 Papers) →": {
+    "ko": "Pillar I: One Spark Galaxifying (9편의 논문) →"
+  },
+  "Pillar II: Cosmo Seed™ Models (5 Dossiers)": {
+    "ko": "Pillar II: Cosmo Seed™ Models (5건의 핵심 보고서)"
+  },
+  "INFOGRAPHIC 01 // PARADIGM SHIFT IN CROSS-BORDER COMMERCE": {
+    "ko": "인포그래픽 01 // 크로스보더 커머스의 패러다임 전환"
+  },
+  "ILLUSTRATIVE WORKFLOW ARCHITECTURE": {
+    "ko": "워크플로우 아키텍처 예시도"
+  },
+  "Capital & MOQ Barrier": {
+    "ko": "자본 및 MOQ 장벽"
+  },
+  "Classical: Upfront Raw-Material CapEx + Speculative Container MOQ Stock Risk": {
+    "ko": "고전적 방식: 선행 원자재 CapEx + 투기적 컨테이너 MOQ 재고 리스크"
+  },
+  "Qubit WKB Tunneling: Buy4Me 50% Advance Deposit + 3-Mo Rolling Forecast (a → 0)": {
+    "ko": "Qubit WKB 터널링: Buy4Me 50% 사전 계약금 + 3개월 롤링 포캐스트 (a → 0)"
+  },
+  "Multi-Party Settlement": {
+    "ko": "다자간 동시 정산"
+  },
+  "Classical: 60–120d Sequential Settlement + 35%–60% Multi-Tier Broker Markups": {
+    "ko": "고전적 방식: 60–120일 순차 정산 + 35%–60% 다계층 브로커 마진"
+  },
+  "Qubit Superposition: Buyer + Maker + Freight + K-SURE BNPL Locked Simultaneously": {
+    "ko": "Qubit 중첩: 바이어 + 제조사 + 물류 + K-SURE BNPL 동시 락인"
+  },
+  "Cross-Project Expansion": {
+    "ko": "크로스 프로젝트 확장"
+  },
+  "Classical: Isolated Country Subsidiaries Duplicating Payroll, ERP & Ad Spend": {
+    "ko": "고전적 방식: 급여, ERP, 광고비가 중복 지출되는 격리된 국가별 해외법인"
+  },
+  "Bell Entanglement: One Validated Task Propagates Across 8 Hubs & 12 Domains": {
+    "ko": "벨 얽힘: 단 하나의 검증된 태스크가 8대 허브 및 12개 도메인으로 동시 전파"
+  },
+  "01 // COMPLEX HILBERT-SPACE FORMALISM IN PRODUCTION CODE": {
+    "ko": "01 // 프로덕션 코드 내 복소 힐베르트 공간 형식론"
+  },
+  "INFOGRAPHIC 02 // MASTER EQUATION SET & COMMERCIAL IMPLEMENTATION": {
+    "ko": "인포그래픽 02 // 마스터 방정식 세트 및 상용화 구현"
+  },
+  "QUBITOS TENSOR FORMALISM": {
+    "ko": "QubitOS 텐서 형식론"
+  },
+  "LAW 01 • QUANTUM FLUCTUATION": {
+    "ko": "법칙 01 • 양자 요동"
+  },
+  "A focused executive or clinical insight enters the 22:00–08:00 Data Factory and Vibe Coding pipeline, generating localized portals and derivative models at minimal upfront CapEx.": {
+    "ko": "집중도 높은 경영진 또는 임상적 인사이트가 22:00–08:00 데이터 팩토리 및 바이브 코딩 파이프라인으로 유입되어, 선행 CapEx 투입을 최소화하면서 현지화 포털 및 파생 모델을 생성합니다."
+  },
+  "LAW 02 • SUPERPOSITION": {
+    "ko": "법칙 02 • 양자 중첩"
+  },
+  "Qubit Link™ binds Buyer (B), GMP Maker (M), Logistics (L), and FinTech BNPL (F) into one event-driven contract so all parties lock margin concurrently.": {
+    "ko": "Qubit Link™는 바이어(B), GMP 제조사(M), 물류(L), 핀테크 BNPL(F)을 단일 이벤트 기반 계약으로 결속하여 모든 이해관계자의 마진을 동시에 확정합니다."
+  },
+  "LAW 03 • BELL ENTANGLEMENT": {
+    "ko": "법칙 03 • 벨 얽힘"
+  },
+  "LAW 04 • WKB TUNNELING": {
+    "ko": "법칙 04 • WKB 터널링"
+  },
+  "Buy4Me 50% advance deposits, 3-month Rolling Purchasing Forecasts (RPF), and K-SURE credit insurance shrink MOQ barrier width (a → 0) prior to production.": {
+    "ko": "Buy4Me 50% 선수금, 3개월 롤링 구매 예측(RPF), K-SURE 수출신용보험을 통해 생산 착수 전 MOQ 장벽 폭을 축소(a → 0)합니다."
+  },
+  "LAW 05 • DISCRETE QUANTIZATION": {
+    "ko": "제5법칙 • 이산 양자화 (DISCRETE QUANTIZATION)"
+  },
+  "Quantizes affordability into Rp 1,320 single-dose sachets and discrete B2B credit tiers (Trial → Bundle → FCL), paired with 70/30 PG fee cashback.": {
+    "ko": "가격 수용성(Affordability)을 Rp 1,320 1회분 사셰 및 단계별 B2B 여신 티어(Trial → Bundle → FCL)로 양자화하고, 70/30 PG 수수료 캐시백과 연동합니다."
+  },
+  "APPLIED SYNTHESIS • TWO PILLARS": {
+    "ko": "실행적 종합 • 2대 핵심 축 (APPLIED SYNTHESIS • TWO PILLARS)"
+  },
+  "QubitOS JSON → 5 Engines + MCP x402": {
+    "ko": "QubitOS JSON → 5개 엔진 + MCP x402"
+  },
+  "Operationalized across Sub-Domain 01 (One Spark Galaxifying) and Sub-Domain 02 (Cosmo Seed™ Business Models).": {
+    "ko": "서브도메인 01(One Spark Galaxifying) 및 서브도메인 02(Cosmo Seed™ 비즈니스 모델) 전반에 걸쳐 유기적으로 작동화(Operationalized)됩니다."
+  },
+  "02 // EMPIRICAL & MODELED PERFORMANCE BENCHMARKS": {
+    "ko": "02 // 실증 데이터 및 모델링 기반 성과 벤치마크"
+  },
+  "INFOGRAPHIC 03 // ENTERPRISE PERFORMANCE DELTA MATRIX": {
+    "ko": "인포그래픽 03 // 엔터프라이즈 성과 델타 매트릭스"
+  },
+  "One Spark Vacuum Genesis": {
+    "ko": "One Spark 진공 창생 (Vacuum Genesis)"
+  },
+  "Concurrent Multi-Party Lock": {
+    "ko": "동시 다자간 락 (Concurrent Multi-Party Lock)"
+  },
+  "Clinical validation in Node A (e.g., SISTAR MedIX in Korea) triggers MAH dossier prep in , micro-sachet ODM, and 10 daily media assets.": {
+    "ko": "노드 A(예: 한국 SISTAR MedIX)에서의 임상 검증은 즉각적인 MAH 허가 서류 준비, 마이크로 사셰 ODM, 일일 10건의 미디어 자산 생성을 촉발(Trigger)합니다."
+  },
+  "Pre-Sold Barrier Penetration": {
+    "ko": "선판매 기반 장벽 관통 (Pre-Sold Barrier Penetration)"
+  },
+  "Tiered Credit & Micro-Sachets": {
+    "ko": "단계별 여신 및 마이크로 사셰 (Tiered Credit & Micro-Sachets)"
   }
 };
