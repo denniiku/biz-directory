@@ -117854,5 +117854,552 @@ window.SC_TRANSLATIONS = {
   },
   "PROPRIETARY DOMAIN GROUNDING": {
     "ko": "독자적 도메인 그라운딩"
+  },
+  "One Borderless AI & Physical Trade Highway.": {
+    "ko": "국경 없는 단일 AI 및 실물 국제무역 하이웨이.",
+    "id": "Satu Jalan Raya Perdagangan Fisik & AI Lintas Batas.",
+    "vi": "Một trục cao tốc Thương mại Vật lý & AI xuyên biên giới.",
+    "zh-CN": "无国界的一体化 AI 与实体跨境贸易高速通道。",
+    "ja": "国境を越える単一のAI＆実物国際貿易ハイウェイ。"
+  },
+  "Central AI Command, K-Brand Origination & 25+ Yr Bio-Manufacturing Spine.": {
+    "ko": "중앙 AI 컨트롤타워, K-브랜드 수출 오리지네이션 및 25년+ 바이오 제조 중추.",
+    "id": "Komando Pusat AI, Originasi Merek Korea & Tulang Punggung Bio-Manufaktur 25+ Tahun.",
+    "vi": "Trung tâm chỉ huy AI, Khởi nguồn thương hiệu Hàn Quốc & Trụ cột sản xuất sinh học hơn 25 năm.",
+    "zh-CN": "中央 AI 指挥中枢、韩国品牌出口策源地与25年+生物制造脊梁。",
+    "ja": "中央AIコマンド、Kブランド輸出オリジネーション＆25年超のバイオ製造基盤。"
+  },
+  "ASEAN's #1 Animal Health Market Anchor: 5 CDOB Hubs, Statutory MAH & 9 Divisions.": {
+    "ko": "아세안 1위 동물헬스 시장 거점: 5대 CDOB 콜드체인 허브, 법정 MAH 인허가 및 9대 사업부.",
+    "id": "Jangkar Pasar Kesehatan Hewan #1 ASEAN: 5 Hub CDOB, Lisensi Resmi MAH & 9 Divisi.",
+    "vi": "Trụ cột thị trường Thú y số 1 ASEAN: 5 trung tâm lạnh CDOB, giấy phép MAH & 9 khối kinh doanh.",
+    "zh-CN": "东盟第一大动物保健市场核心枢纽：5大 CDOB 冷链中心、法定 MAH 牌照与9大事业部。",
+    "ja": "ASEAN最大アニマルヘルス市場の要衝：5大CDOBコールドチェーン拠点・法定MAHライセンス・9事業部。"
+  },
+  "Indochina Dual-Engine: 63-Province Distribution & Saigon Hi-Tech Park Cleanroom.": {
+    "ko": "인도차이나 듀얼 엔진: 베트남 63개 성 유통망 & 사이공 하이테크 파크 클린룸 제조.",
+    "id": "Mesin Ganda Indocina: Distribusi 63 Provinsi & Cleanroom Saigon Hi-Tech Park.",
+    "vi": "Động cơ kép Đông Dương: Mạng lưới phân phối 63 tỉnh thành & Phòng sạch Khu Công nghệ cao Sài Gòn.",
+    "zh-CN": "印支半岛双引擎：越南63省分销网络与西贡高科技园区洁净室制造基地。",
+    "ja": "インドシナ・デュアルエンジン：ベトナム全63省流通網＆サイゴンハイテクパーク・クリーンルーム工場。"
+  },
+  "SISTAR BH Korea Co., Ltd.": {
+    "ko": "SISTAR BH Korea Co. Ltd."
+  },
+  "02. SC Indonesia": {
+    "ko": "02_sc-인도네시아"
+  },
+  "03. SC Vietnam": {
+    "ko": "03_sc-베트남"
+  },
+  "SISTAR Korea Co., Ltd. ↗": {
+    "ko": "(주)SISTAR Korea ↗"
+  },
+  "FP-03 Agent Builder & Ms. Scarlet": {
+    "ko": "FP-03 에이전트 빌더 & Ms. Scarlet"
+  },
+  "FP-08 Scarlet Vet CDSS": {
+    "ko": "FP-08 Scarlet 수의 임상의사결정지원시스템(Vet CDSS)"
+  },
+  "SISTAR Korea (AI Trade/BNPL) & SISTAR BH Korea (IVD/GMP)": {
+    "ko": "SISTAR Korea (AI 무역/BNPL) 및 SISTAR BH Korea (체외진단/GMP)"
+  },
+  "Agent Builder & Ms. Scarlet": {
+    "ko": "에이전트 빌더 & Ms. Scarlet"
+  },
+  "Exo-Brain & Wearable (& I)": {
+    "ko": "Exo-Brain & 웨어러블(& I)"
+  },
+  "SC Korea [SC.KR] Central AI Command, K-Brand Origination & 25+ Yr Bio-Manufacturing Spine.": {
+    "ko": "SC Korea [SC.KR] 중앙 AI 관제 본부, K-브랜드 오리지네이션 및 25년 이상의 바이오 제조 핵심 인프라."
+  },
+  "Clean Separation Between Asset-Light AI Global Trade & Regulated GMP Bio-Manufacturing": {
+    "ko": "에셋 라이트(Asset-Light) AI 글로벌 무역과 규제 승인 기반 GMP 바이오 제조의 구조적 분리"
+  },
+  "Originating High-Margin Korean Diagnostics, Veterinary Therapeutics, Pet Nutrition & Ag-AI": {
+    "ko": "고마진 한국산 진단 기술, 동물용 치료제, 펫 뉴트리션 및 Ag-AI 제품군 오리지네이션"
+  },
+  "From Korean Cleanroom & Partner Mills to Pre-Financed Global FCL Dispatch": {
+    "ko": "국내 클린룸 및 파트너 공장에서 사전 금융 기반 글로벌 FCL 디스패치까지"
+  },
+  "South Korea serves as the technological, clinical R&D, and export-finance origination engine of *SC. To maintain institutional balance-sheet clarity, SC Korea operates through two ring-fenced legal corporations: SISTAR Korea Co., Ltd. (our asset-light AI international trading, multi-brand FCL consolidation, and K-SURE BNPL headquarters) and SISTAR BH Korea Co., Ltd. (our 25+ year ISO 13485 diagnostic and KVGMP veterinary pharmaceutical manufacturer).": {
+    "ko": "대한민국은 *SC의 기술, 임상 R&D 및 수출 금융 오리지네이션 엔진 역할을 수행합니다. 기관 차원의 대차대조표 투명성을 유지하기 위해, SC Korea는 리스크가 차단된(ring-fenced) 두 독립 법인을 통해 운영됩니다. 에셋 라이트(Asset-Light) AI 국제 무역, 멀티 브랜드 FCL 콘솔리데이션 및 K-SURE BNPL 본부인 SISTAR Korea Co., Ltd., 그리고 25년 이상의 업력을 보유한 ISO 13485 체외진단 및 KVGMP 동물용 의약품 제조사인 SISTAR BH Korea Co., Ltd.입니다."
+  },
+  "Inspect dedicated 5-page institutional portals for both Korean legal entities—covering AI trade finance, 19 POCT & OPTIBIO™ specs, 16-item HPLC COA release, and OEM/CDMO terms.": {
+    "ko": "AI 무역 금융, 19종의 POCT 및 OPTIBIO™ 규격, 16개 항목 HPLC COA 출하 승인, OEM/CDMO 계약 조건을 포괄하는 두 한국 법인의 전용 5페이지 기관 포털을 확인하십시오."
+  },
+  "Global buyers prize Korean veterinary, diagnostic, pet-nutrition, and green-bio products for clinical reliability, yet overseas distributors often struggle to meet single-factory container MOQs or navigate Korean export paperwork across five separate suppliers.": {
+    "ko": "글로벌 바이어들은 임상적 신뢰성을 기반으로 한국산 동물 의약, 진단, 펫 뉴트리션 및 그린바이오 제품을 높이 평가하지만, 해외 디스트리뷰터들은 단일 공장 컨테이너 단위의 최소주문수량(MOQ) 충족이나 5개 분산 공급업체에 걸친 한국 수출 통관 서류 처리에 종종 어려움을 겪습니다."
+  },
+  "SC Korea solves both bottlenecks simultaneously. Our in-house R&D labs and KVGMP lines originate proprietary clinical anchors, while our Yongin/Busan export consolidation desk combines third-party Korean partner factories (including 70-year HACCP petfood mills and Gyeongsan/Cheongdo CosmoSeed Inc. origin-verified specialty crops) under one unified commercial invoice, one RCEP/IK-CEPA Certificate of Origin, and one K-SURE insured credit facility.": {
+    "ko": "SC Korea는 이 두 가지 병목 현상을 동시에 해소합니다. 자체 R&D 연구소와 KVGMP 라인을 통해 독자적인 임상 앵커 제품군을 오리지네이션하는 한편, 용인/부산 수출 콘솔리데이션 데스크를 통해 국내 제3자 파트너 공장들(70년 전통의 HACCP 펫푸드 제조시설 및 원산지 검증을 완료한 경산/청도 CosmoSeed Inc. 특화 작물 포함)의 제품을 단일 상업송장, 단일 RCEP/IK-CEPA 원산지증명서, 단일 K-SURE 부보 신용 공여(Credit Facility) 하에 통합 선적합니다."
+  },
+  "0% Factory CapEx Mandate: Pure AI trade orchestration, Scarlet-AI global deal desk & 24/7 Intelligence-Core engineering.": {
+    "ko": "공장 CapEx 0% 원칙: 순수 AI 무역 오케스트레이션, Scarlet-AI 글로벌 딜 데스크 및 24/7 인텔리전스 코어 엔지니어링."
+  },
+  "Multi-Brand Buyer's Consolidation: Pools CHD Medics, sisPet (DAZZLE, CA KOREA 28 SKUs, Scarlett, FYD), K-Beauty & CosmoSeed Inc. exports into mixed FCLs.": {
+    "ko": "멀티 브랜드 바이어 콘솔리데이션: CHD Medics, sisPet (DAZZLE, CA KOREA 28 SKUs, Scarlett, FYD), K-Beauty 및 CosmoSeed Inc. 수출 품목을 혼적 FCL(Mixed FCL)로 통합."
+  },
+  "K-SURE Export BNPL: Upfront B/L supplier liquidity paired with 30–60 day credit terms for vetted overseas importers.": {
+    "ko": "K-SURE 수출 BNPL: B/L 발행 즉시 공급사 유동성을 선지급하고, 적격 심사를 통과한 해외 수입사에는 30~60일의 여신 조건을 부여."
+  },
+  "4 Specialized R&D Labs: Monoclonal immunoassay conjugation, multiplex qPCR/ELISA, OPTIBIO™ optical firmware & food toxicology.": {
+    "ko": "4대 특화 R&D 연구소: 단일클론 면역분석 컨주게이션, 다중 qPCR/ELISA, OPTIBIO™ 광학 펌웨어 및 식품 독성학."
+  },
+  "Audited Certifications: TÜV ISO 13485, ISO 9001, ISO/IEC 17025, Korean KVGMP/APQA CFS, USDA/FGIS & AOAC (#082502).": {
+    "ko": "감사 완료 공인 인증: TÜV ISO 13485, ISO 9001, ISO/IEC 17025, 대한민국 KVGMP/APQA CFS, USDA/FGIS 및 AOAC (#082502)."
+  },
+  "Core Product Spine: 19 Vet/Swine POCT kits, SafeCell™ zero-leak biopsy devices & 38 hospital-exclusive SISTAR MedIX SKUs.": {
+    "ko": "핵심 제품 중추(Spine): 19종의 수의/양돈 POCT 키트, SafeCell™ 무누출 생검 기기 및 38종의 원내 전용 SISTAR MedIX SKU."
+  },
+  "Korean Export Origination Corridor: Automated port dispatch linking Seoul/Gyeonggi consolidation hubs directly with ASEAN, North American, and global ports.": {
+    "ko": "한국발 수출 오리지네이션 코리도: 서울/경기 통합 집하 허브와 아세안, 북미 및 글로벌 항만을 직결하는 자동화 항만 디스패치 체계."
+  },
+  "Low-Humidity (<20% RH) Korean IVD Engineering: Precision gold-conjugate and europium-fluorescence membrane dispensing originating master diagnostic reels.": {
+    "ko": "저습도(<20% RH) 정밀 한국 IVD 엔지니어링: 마스터 진단 릴을 생산하는 초정밀 골드 컨주게이트 및 유로퓸 형광 멤브레인 디스펜싱 공정."
+  },
+  "Busan FCL Maritime Gateway: High-frequency container sailings serving ASEAN, Japan, China, India, and North American ports.": {
+    "ko": "부산 FCL 해상 게이트웨이: 아세안, 일본, 중국, 인도 및 북미 항만을 직결 운항하는 고빈도 정기선 컨테이너 운송."
+  },
+  "100% Korean Nutrition Alliances: Partnered HACCP & ISO 9001 cleanroom mills producing 46+ companion nutrition SKUs for global export.": {
+    "ko": "100% 한국산 뉴트리션 얼라이언스: 글로벌 수출용 46종 이상의 반려동물 영양식 SKU를 양산하는 파트너십 기반 HACCP 및 ISO 9001 클린룸 플랜트."
+  },
+  "Incheon Express Cold-Air Hub: Rapid dispatch of temperature-sensitive diagnostic reagents, reference panels, and evaluation samples.": {
+    "ko": "인천 급송 콜드에어 허브: 온도 민감 진단 시약, 표준 패널 및 평가용 검체의 신속 항공 디스패치 체계."
+  },
+  "SISTAR Korea (AI Trade) ↗": {
+    "ko": "SISTAR Korea (AI 무역) ↗"
+  },
+  "2 LIVE KOREAN CORP PORTALS": {
+    "ko": "운영 중인 한국 법인 포털 2선"
+  },
+  "Open SISTAR Korea ↗": {
+    "ko": "SISTAR Korea 바로가기 ↗"
+  },
+  "Open SISTAR BH Korea ↗": {
+    "ko": "SISTAR BH Korea 바로가기 ↗"
+  },
+  "INFOGRAPHIC 01 // RING-FENCED DUAL-CORPORATION GOVERNANCE IN KOREA": {
+    "ko": "인포그래픽 01 // 대한민국 링펜스(Ring-Fenced) 듀얼 코퍼레이션 거버넌스"
+  },
+  "SEOUL & YONGIN, GYEONGGI-DO": {
+    "ko": "서울 및 경기도 용인"
+  },
+  "ENTITY A • ASSET-LIGHT AI TRADE & FINTECH HQ": {
+    "ko": "엔티티 A • 에셋라이트(Asset-Light) AI 트레이드 & 핀테크 HQ"
+  },
+  "ENTITY B • 25+ YR IVD, MEDICAL DEVICE & KVGMP MANUFACTURER": {
+    "ko": "엔티티 B • 25년+ 업력의 IVD, 의료기기 및 KVGMP 제조사"
+  },
+  "01 // KOREAN FORMULATION AUTHORITY & EXPORT CONSOLIDATION": {
+    "ko": "01 // 한국 포뮬레이션 공인 제조 역량 및 수출 콘솔리데이션"
+  },
+  "INFOGRAPHIC 02 // SC.KR EXPORT ORIGINATION & FINTECH PIPELINE": {
+    "ko": "인포그래픽 02 // SC.KR 수출 오리지네이션 & 핀테크 파이프라인"
+  },
+  "10-CONTAINER VOLUME TRACK RECORD": {
+    "ko": "10개 컨테이너 물동량 실적(Track Record)"
+  },
+  "GMP & HACCP Sourcing": {
+    "ko": "GMP 및 HACCP 기반 소싱"
+  },
+  "Combines SISTAR BH Korea IVD/VetRx batches with vetted Korean petfood (DAZZLE, CA KOREA, N.B.S.) & sisFarm Verify bio-inputs.": {
+    "ko": "SISTAR BH Korea의 IVD(체외진단)/동물용 의약품(VetRx) 배치(batch)를 철저히 검증된 한국산 펫푸드(DAZZLE, CA KOREA, N.B.S.) 및 sisFarm Verify 바이오 투입재와 전략적으로 결합합니다."
+  },
+  "Multi-Brand FCL Mix": {
+    "ko": "멀티 브랜드 FCL 통합 믹스"
+  },
+  "Buy4Me aggregates multi-SKU regional demand so importers unlock full-container ocean freight rates without single-SKU overstock.": {
+    "ko": "Buy4Me는 지역별 다중 SKU 수요를 애그리게이션하여, 수입업체가 단일 SKU의 재고 과잉 리스크 없이 만재화물(FCL) 해상 운임 경쟁력을 확보할 수 있도록 지원합니다."
+  },
+  "K-SURE & FTA Shield": {
+    "ko": "K-SURE 및 FTA 실드"
+  },
+  "Issues IK-CEPA / RCEP / KORUS preferential origin forms (0%–5% target duty) alongside K-SURE backed 30–60 day B2B BNPL terms.": {
+    "ko": "K-SURE 기반의 30–60일 B2B BNPL 여신 조건과 함께 IK-CEPA / RCEP / KORUS 특혜원산지증명서(목표 관세율 0%–5%)를 발급합니다."
+  },
+  "Direct Onshore Handoff": {
+    "ko": "직접 온쇼어 핸드오프"
+  },
+  "Ships directly into , SISTAR Vietnam, and 6 partner bases with zero broker leakage.": {
+    "ko": "중개인 수수료 누출(broker leakage) 없이 온쇼어 거점, SISTAR Vietnam 및 6개 파트너 기지로 직배송합니다."
+  },
+  "SC Indonesia [SC.ID] ASEAN's #1 Animal Health Market Anchor: 5 CDOB Hubs, Statutory MAH & 9 Divisions.": {
+    "ko": "SC Indonesia [SC.ID] 아세안 1위 동물의약품/헬스케어 시장 앵커: 5대 CDOB 허브, 법적 MAH 및 9개 사업본부."
+  },
+  "Why Indonesia Anchors *SC's Physical & Digital Expansion in Southeast Asia": {
+    "ko": "인도네시아가 동남아시아 전역에서 *SC의 피지컬 및 디지털 확장의 핵심 앵커가 되는 이유"
+  },
+  "From Companion Clinics to 15.75M-Ton Aquaculture—Powered by Nationwide Indonesian AI & Scientific Talent": {
+    "ko": "반려동물 임상 클리닉부터 1,575만 톤 규모의 수산양식 산업까지—인도네시아 전역의 AI 및 과학기술 인재를 통한 도약"
+  },
+  "5 CDOB Fulfillment Hubs × 9 Integrated Business Divisions × 6 QRIS Marketplaces": {
+    "ko": "5대 CDOB 풀필먼트 허브 × 9개 통합 사업본부 × 6대 QRIS 마켓플레이스"
+  },
+  "Home to over 270 million citizens across 17,000+ islands, Indonesia is *SC's primary commercial growth anchor in Southeast Asia. Operated for 13+ years by our direct onshore corporation PT. SISTAR Indonesia, this node unites statutory Kementan RI & BPOM import licenses (MAH), 5 archipelago CDOB cold-chain hubs, 9 specialized business divisions, 6 QRIS digital marketplaces, and a nationwide talent alliance with premier Indonesian universities and clinical institutions.": {
+    "ko": "17,000개 이상의 군도 전역에 2억 7,000만 명 이상의 인구를 보유한 인도네시아는 동남아시아에서 *SC의 중추적인 상업적 성장 앵커입니다. 당사의 현지 직영 법인인 PT. SISTAR Indonesia가 13년 이상 운영해 온 이 노드는 인도네시아 농무부(Kementan RI) 및 식약청(BPOM)의 법적 수입 허가(MAH), 5개 군도 CDOB 콜드체인 허브, 9개 특화 사업본부, 6개 QRIS 디지털 마켓플레이스, 그리고 인도네시아 유수 대학 및 임상 기관과의 전국적 인재 얼라이언스를 통합 구축하고 있습니다."
+  },
+  "Explore our full Bahasa Indonesia & English corporate portal covering Kementan/BPOM MAH hosting, 5-hub CDOB logistics SLAs, Petcentric Pro clinic SaaS, and all 9 operating divisions.": {
+    "ko": "Kementan/BPOM MAH 호스팅, 5개 허브 CDOB 물류 SLA, Petcentric Pro 동물병원 EMR SaaS, 9개 전 사업본부를 포괄하는 인도네시아어 및 영어 공식 기업 포털을 확인하십시오."
+  },
+  "Over 70% of specialized veterinary therapeutics and diagnostic assays in Indonesia are imported, yet foreign brands struggle against 18-to-24-month licensing lead times, 32&deg;C+ archipelago transit heat, and fragmented sub-dealer credit. PT. SISTAR Indonesia resolves all three barriers through active Kementan Ditjen PKH 10-year registrations, BPOM CDOB cold rooms, and 0%–5% IK-CEPA preferential tariff clearing.": {
+    "ko": "인도네시아 내 특화 동물용 치료제 및 체외진단 어세이의 70% 이상이 수입에 의존하고 있으나, 해외 브랜드들은 18~24개월에 달하는 인허가 리드타임, 32°C를 상회하는 군도 내 운송 고온 환경, 영세 서브 딜러 신용도 파편화라는 장벽에 직면해 있습니다. PT. SISTAR Indonesia는 유효한 Kementan Ditjen PKH 10년 품목 허가, BPOM CDOB 콜드룸 인프라, 0%–5% IK-CEPA 특혜관세 통관 체계를 통해 이 세 가지 병목을 완벽히 해소합니다."
+  },
+  "Beyond physical logistics, PT. SISTAR Indonesia functions as an onshore AI brain and innovation platform: our core operators and Challengers span across Indonesia, collaborating closely with leading national institutions, veterinary associations (PDHI's 13,500+ practitioners), research bodies, and premier universities to deploy top-tier Indonesian AI engineering and clinical talent across Petcentric Pro hospital EMRs, BiOnDi QRIS commerce, livestock biosecurity (SISPharm), and smart marine aquaculture.": {
+    "ko": "물리적 물류를 넘어, PT. SISTAR Indonesia는 온쇼어 AI 두뇌이자 혁신 플랫폼으로 기능합니다. 인도네시아 전역에 배치된 당사의 핵심 오퍼레이터와 챌린저들은 유수 국립 기관, 수의사회(13,500명 이상의 수의사가 소속된 PDHI), 연구 기관 및 최상위 대학과 긴밀히 협력하여 Petcentric Pro 동물병원 EMR, BiOnDi QRIS 커머스, 축산 바이오시큐리티(SISPharm), 스마트 해양 양식 전반에 인도네시아 최고 수준의 AI 엔지니어링 및 임상 인재 역량을 실전 전개하고 있습니다."
+  },
+  "1. Clinical Vet & Bio-Pharma": {
+    "ko": "1. 임상 수의학 및 바이오 제약"
+  },
+  "Tanjung Priok / Jakarta & Bandung HQ • PDHI & University Vet Teaching Hospitals": {
+    "ko": "탄중 프리옥 / 자카르타 및 반둥 본사 • PDHI(인도네시아 수의사회) 및 대학 부속 동물병원"
+  },
+  "Hospital-exclusive 38 SISTAR MedIX SKUs, 19 POCT kits & vaccines (target 45–65% clinic margin).": {
+    "ko": "병원 전용 SISTAR MedIX 38종 SKU, POCT 진단 키트 19종 및 백신 포트폴리오 (동물병원 목표 마진율 45~65%)."
+  },
+  "2. AI, Clinic SaaS & QRIS Malls": {
+    "ko": "2. AI, 클리닉 SaaS 및 QRIS 커머스"
+  },
+  "Nationwide AI engineering talent & academic R&D network + 6 specialized marketplaces": {
+    "ko": "전국 단위 AI 엔지니어링 핵심 인력 및 학술 R&D 네트워크 + 6개 특화 마켓플레이스"
+  },
+  "Digital EMR prescription lock-in, instant QRIS clearing & 70% PG reorder cashback retention.": {
+    "ko": "디지털 EMR 처방 락인(Lock-in), QRIS 즉시 정산 및 PG 재구매 캐시백 기반 70% 리텐션 확보."
+  },
+  "3. Cold-Chain 3PL & Live Media": {
+    "ko": "3. 콜드체인 3PL 및 라이브 미디어"
+  },
+  "Jakarta, Bandung, Surabaya, Medan & Bali/Makassar CDOB hubs (target 2–6h Metro SLA)": {
+    "ko": "자카르타, 반둥, 수라바야, 메단 및 발리/마카사르 CDOB 거점 허브 (메트로 권역 2~6시간 SLA 목표)"
+  },
+  "Protects +2&deg;C–8&deg;C biologicals while driving low-CAC live-commerce & Sistar Fair adoption.": {
+    "ko": "+2°C~8°C 생물학적 제제 콜드체인 보전 및 저CAC 라이브 커머스와 Sistar Fair 온보딩 가속화."
+  },
+  "4. Companion Retail & Academy": {
+    "ko": "4. 반려 리테일 및 아카데미"
+  },
+  "Certified national groomer cohort, O2O stores, sisPet.id & Tier-2/3 provincial dealers": {
+    "ko": "국가 공인 전문 그루머 코호트, O2O 매장, sisPet.id 및 2·3선 지방 유통 딜러 네트워크"
+  },
+  "Scales Korean petfood (DAZZLE, CA KOREA, Scarlett, FYD), grooming & Rp 1,320 micro-sachets.": {
+    "ko": "한국산 펫푸드(DAZZLE, CA KOREA, Scarlett, FYD), 그루밍 용품 및 Rp 1,320 마이크로 샤쉐(소포장) 스케일업."
+  },
+  "Operational Cluster": {
+    "ko": "운영 클러스터"
+  },
+  "Divisions & Digital Platforms": {
+    "ko": "사업부 및 디지털 플랫폼"
+  },
+  "Regional Hub & Institutional Tie-In": {
+    "ko": "지역 거점 및 기관 협력 네트워크"
+  },
+  "Commercial & Margin Role": {
+    "ko": "상업화 및 마진 기여 역할"
+  },
+  "Equatorial Cold-Chain Execution (S-Quick): Validated +2&deg;C to +8&deg;C storage and GPS-tracked refrigerated last-mile delivery protecting biological potency across 38 provinces.": {
+    "ko": "적도 콜드체인 실행(S-Quick): 검증된 +2&deg;C ~ +8&deg;C 보관 및 GPS 추적 냉장 라스트마일 운송을 통해 38개 주 전역에서 생물학적 역가(Biological Potency) 완벽 보존."
+  },
+  "Blue-Economy & Livestock Biosecurity: Supporting Indonesia's 15.75M-ton aquaculture sector and commercial poultry integrators with diagnostics, biologics, and water telemetry.": {
+    "ko": "블루 이코노미 및 축산 바이오시큐리티: 진단 솔루션, 바이오의약품, 수질 텔레메트리를 통해 인도네시아 1,575만 톤 규모 양식업 및 상업용 양계 인티그레이터 지원."
+  },
+  "Direct Port-to-Coldroom Clearing: Pre-validated API-U and Kementan/SKI permits expediting container release at Tanjung Priok and Tanjung Perak.": {
+    "ko": "항만-저온저장고 직결 통관(Direct Port-to-Coldroom Clearing): 사전 검증된 API-U 및 Kementan/SKI 인허가를 통해 탄중 프리옥(Tanjung Priok) 및 탄중 페락(Tanjung Perak) 항만 컨테이너 반출 가속화."
+  },
+  "PDHI Clinical Network Trust: Serving urban feline and companion hospitals with zero discount-marketplace price leakage.": {
+    "ko": "PDHI 임상 네트워크 신뢰도: 할인 마켓플레이스 가격 유출(Price Leakage) 제로 정책을 바탕으로 도시형 반려묘 및 반려동물 전문 병원에 공급."
+  },
+  "Commercial Poultry & Livestock Scale: Supplying vaccines, rapid disease-screening kits, and feed premixes across Java, Sumatra, and Eastern Indonesia.": {
+    "ko": "상업용 가금류 및 축산 스케일: 자바, 수마트라, 동부 인도네시아 전역에 백신, 신속 질병 스크리닝 키트, 사료 프리믹스 공급."
+  },
+  "Official Portal: PT. SISTAR Indonesia ↗": {
+    "ko": "공식 포털: PT. SISTAR Indonesia ↗"
+  },
+  "LIVE ONSHORE CORP PORTAL (ID | EN)": {
+    "ko": "실시간 온쇼어(Onshore) 법인 포털 (ID | EN)"
+  },
+  "INFOGRAPHIC 01 // ASEAN #1 MARKET FUNDAMENTALS & ONSHORE FOOTPRINT": {
+    "ko": "인포그래픽 01 // 아세안 1위 시장 펀더멘털 및 온쇼어 풋프린트"
+  },
+  "MARKET ESTIMATES & VERIFIED INFRASTRUCTURE": {
+    "ko": "시장 추정치 및 검증된 인프라"
+  },
+  "2036 Projected Pet Market": {
+    "ko": "2036년 예상 반려동물 시장 규모"
+  },
+  "Expanding from ~$3.07B (~9.5% projected CAGR) + ASEAN #1 Animal Health ($1.58B)": {
+    "ko": "약 30억 7,000만 달러 규모에서 확장(예상 CAGR 약 9.5%) + 아세안 1위 동물 헬스케어 시장(15억 8,000만 달러)"
+  },
+  "~75% Feline": {
+    "ko": "반려묘 비중 약 75%"
+  },
+  "Cat-Dominant Households": {
+    "ko": "반려묘 우세 가구(Cat-Dominant Households)"
+  },
+  "Drives structural clinic demand for feline dermatology, POCT & UroScan": {
+    "ko": "반려묘 피부과 질환, POCT 및 UroScan에 대한 동물병원 구조적 수요 견인"
+  },
+  "5 CDOB Hubs": {
+    "ko": "5개 CDOB 거점 허브"
+  },
+  "Target 98% In-Stock SLA": {
+    "ko": "98% 재고 가용성(In-Stock) SLA 목표"
+  },
+  "Jakarta, Bandung, Surabaya, Medan & Bali/Makassar serving 38 provinces": {
+    "ko": "자카르타, 반둥, 수라바야, 메단 및 발리/마카사르 거점을 통한 38개 주 공급 커버리지"
+  },
+  "Rp 3.5B": {
+    "ko": "35억 루피아(Rp 3.5B)"
+  },
+  "90-Day NBS Cash Turn": {
+    "ko": "90일 NBS 현금 회전 주기(Cash Turn)"
+  },
+  "Proven inventory conversion via localized Rp 1,320 humidity-sealed micro-sachets": {
+    "ko": "현지화된 1,320루피아 방습 밀폐 마이크로 사셰(micro-sachets)를 통해 입증된 재고 회전 전환율"
+  },
+  "01 // FULL-SPECTRUM ECOSYSTEM & NATIONWIDE ACADEMIC-AI COLLABORATION": {
+    "ko": "01 // 풀스펙트럼 생태계 및 국가 단위 산학 AI 협력"
+  },
+  "INFOGRAPHIC 02 // ARCHIPELAGO EXECUTION MATRIX": {
+    "ko": "인포그래픽 02 // 군도형 실행 매트릭스"
+  },
+  "38-PROVINCE COVERAGE": {
+    "ko": "38개 성(Province) 전역 커버리지"
+  },
+  "SC Vietnam [SC.VN] Indochina Dual-Engine: 63-Province Distribution & Saigon Hi-Tech Park Cleanroom.": {
+    "ko": "SC Vietnam [SC.VN] 인도차이나 듀얼 엔진: 63개 성 유통망 & 사이공 하이테크 파크 클린룸"
+  },
+  "15+ Years of Bilateral Korea–Vietnam Technology Transfer & Market Penetration": {
+    "ko": "15년 이상의 한-베트남 양자 기술 이전 및 시장 침투 성과"
+  },
+  "Manufacturing High-Specificity Diagnostics Inside ASEAN While Serving 63 Provinces Directly": {
+    "ko": "ASEAN 역내 고특이도 진단 기기 직접 제조 및 63개 성 직공급 체계 구축"
+  },
+  "How SC.VN Combines Korean IP, SHTP Cleanroom Arbitrage & 63-Province Distribution": {
+    "ko": "SC.VN의 한국 IP, SHTP 클린룸 아비트라지 및 63개 성 유통망 통합 메커니즘"
+  },
+  "Operating continuously in Vietnam since 2011 (15+ years), SC Vietnam combines two strategic assets rarely held under one roof: SISTAR Vietnam Inc.—commanding dual commercial hubs in Ho Chi Minh City and Hanoi reaching hospitals, swine/poultry integrators, and companion clinics across all 63 provinces—and DIAGNOSIS F Co., Ltd (DFU), our 1,300 m&sup2; Class 10,000 IVD cleanroom plant inside Saigon Hi-Tech Park (SHTP).": {
+    "ko": "2011년 이래 15년 이상 베트남 현지에서 지속 운영되어 온 SC Vietnam은 단일 기업 체제에서 보기 드문 두 가지 전략적 핵심 자산을 융합하고 있습니다. 호치민과 하노이의 듀얼 상업 허브를 통해 전국 63개 성의 종합병원, 양돈·양계 인티그레이터, 반려동물 클리닉을 직결하는 SISTAR Vietnam Inc., 그리고 사이공 하이테크 파크(SHTP) 내 1,300m² 규모의 Class 10,000 IVD 클린룸 제조 기지인 DIAGNOSIS F Co., Ltd(DFU)가 그것입니다."
+  },
+  "Access our nationwide Vietnamese healthcare distribution portal (sistar.com.vn) and our Saigon Hi-Tech Park cleanroom diagnostic facility portal (dfu.com.vn).": {
+    "ko": "베트남 전역 헬스케어 유통 포털(sistar.com.vn) 및 사이공 하이테크 파크 클린룸 진단 생산 시설 포털(dfu.com.vn) 바로가기."
+  },
+  "Vietnam stands as one of Asia's fastest-growing medical, companion-animal, swine, and seafood-export economies. Through SISTAR Vietnam Inc., we supply hospital pathology suites (including SafeCell™ zero-leak formalin biopsy systems), commercial swine and poultry farms (rapid ASFV, PCV2, and avian screening), seafood canneries (USDA/AOAC mycotoxin and histamine assays), and urban veterinary clinics.": {
+    "ko": "베트남은 아시아에서 의료, 반려동물, 양돈 및 수산물 수출 분야가 가장 역동적으로 성장하는 경제권 중 하나입니다. 당사는 SISTAR Vietnam Inc.를 통해 대형병원 병리학과(SafeCell™ 무누출 포말린 생검 시스템 포함), 상업용 양돈·가금류 농장(ASFV, PCV2 및 조류 질환 신속 스크리닝), 수산물 통조림 가공공장(USDA/AOAC 승인 마이코톡신 및 히스타민 분석), 도심형 동물병원 등에 핵심 솔루션을 공급하고 있습니다."
+  },
+  "Simultaneously, our DFU plant in Saigon Hi-Tech Park pairs Korean monoclonal conjugate IP from SISTAR BH Korea with high-yield cleanroom assembly and ATIGA Form D (0% intra-ASEAN import duty)—supplying PT. SISTAR Indonesia and regional OEM partners at a structural landed-cost advantage, supported by Vietnam's agile software and AI engineering Challenger cohorts.": {
+    "ko": "이와 동시에 사이공 하이테크 파크의 DFU 제조 공장은 SISTAR BH Korea의 단클론 접합체(monoclonal conjugate) IP를 고수율 클린룸 패키징 공정 및 ATIGA Form D(ASEAN 역내 무관세) 혜택과 결합하여 운용합니다. 이를 통해 베트남의 민첩한 소프트웨어 및 AI 엔지니어링 챌린저 그룹의 기술 지원을 바탕으로, PT. SISTAR Indonesia 및 역내 OEM 파트너사에 구조적 도착원가(landed-cost) 우위를 확보한 완제품을 공급하고 있습니다."
+  },
+  "Saigon Hi-Tech Park (SHTP) Manufacturing Base: 1,300 m&sup2; Korean-transferred Class 10,000 cleanroom holding TÜV Rheinland ISO 13485, ISO 9001, and ISO/IEC 17025 certifications.": {
+    "ko": "사이공 하이테크 파크(SHTP) 제조 기지: TÜV 라인란드 ISO 13485, ISO 9001 및 ISO/IEC 17025 인증을 획득한 1,300m² 규모의 한국 기술 이전 Class 10,000 클린룸."
+  },
+  "Point-of-Care Clinical Adoption: Supplying pathology departments, veterinary hospitals, and regional quarantine labs with benchtop analyzers and rapid POCT panels.": {
+    "ko": "현장진단(POCT) 임상 적용: 병리학과, 동물병원, 지역 검역소에 벤치탑 분석기 및 신속 POCT 패널 공급."
+  },
+  "Dual HCMC & Hanoi Command: Direct coverage from southern commercial and port hubs to northern ministry and hospital networks.": {
+    "ko": "호치민-하노이 듀얼 커맨드: 남부 상업·항만 허브부터 북부 정부 부처 및 중앙병원 네트워크에 이르는 직접 관할권."
+  },
+  "25+ Core Cleanroom QA Specialists: Operating dehumidified assembly, ultrasonic cassette sealing, and reference-sera lot release at SHTP.": {
+    "ko": "25인 이상의 핵심 클린룸 QA 전문 인력: SHTP 내 항습 제습 조립, 초음파 카세트 실링, 표준혈청 기반 로트 출하 승인 공정 전담 운용."
+  },
+  "Mekong Aquaculture & Food Safety: Supplying rapid pathogen, antibiotic-residue, and histamine screening across Vietnam's seafood export belt.": {
+    "ko": "메콩 수산 양식 및 식품 안전: 베트남 핵심 수산물 수출 벨트 전역에 병원체, 항생제 잔류물, 히스타민 신속 스크리닝 솔루션 공급."
+  },
+  "SHTP Plant (dfu.com.vn) ↗": {
+    "ko": "SHTP 제조 공장 (dfu.com.vn) ↗"
+  },
+  "2 LIVE VIETNAM PORTALS": {
+    "ko": "2개 실시간 운영 베트남 포털"
+  },
+  "Visit dfu.com.vn ↗": {
+    "ko": "dfu.com.vn 방문하기 ↗"
+  },
+  "INFOGRAPHIC 01 // INDOCHINA COMMERCIAL & CLEANROOM SCALE": {
+    "ko": "인포그래픽 01 // 인도차이나 상업화 및 클린룸 생산 인프라 규모"
+  },
+  "EST. 2011 • HCMC & HANOI": {
+    "ko": "2011년 설립 • 호치민 및 하노이 거점"
+  },
+  "15+ Yrs": {
+    "ko": "15년 이상의 업력"
+  },
+  "Onshore Vietnam Tenure": {
+    "ko": "베트남 온쇼어(Onshore) 사업 영위 기간"
+  },
+  "Dual HCMC & Hanoi offices serving medical, vet & food-safety buyers": {
+    "ko": "의료, 수의학 및 식품 안전 바이어를 전담하는 호치민·하노이 듀얼 거점 오피스"
+  },
+  "SHTP Class 10K Cleanroom": {
+    "ko": "SHTP Class 10K 클린룸"
+  },
+  "<20% RH dehumidified rapid-diagnostic lines & 25+ QA/QC specialists": {
+    "ko": "상대습도(RH) 20% 미만 항습 신속진단 생산 라인 및 25인 이상의 QA/QC 전문 인력"
+  },
+  "0% ATIGA": {
+    "ko": "0% ATIGA 특혜관세"
+  },
+  "Intra-ASEAN Tariff Shield": {
+    "ko": "아세안 역내 무관세 실드(Tariff Shield)"
+  },
+  "Form D preferential origin shipping duty-free into Indonesia & ASEAN": {
+    "ko": "Form D 특혜원산지증명을 통한 인도네시아 및 아세안 전역 무관세 선적"
+  },
+  "63 Prov.": {
+    "ko": "전국 63개 성(省)"
+  },
+  "Nationwide Clinical Reach": {
+    "ko": "전국 단위 임상 네트워크 커버리지"
+  },
+  "Pathology labs, swine/poultry biosecurity, Mekong aqua & pet clinics": {
+    "ko": "병리 검사 센터, 양돈·가금류 생물보안, 메콩 수산양식 및 반려동물 클리닉"
+  },
+  "01 // KOREAN IP + SAIGON HI-TECH PARK COST & TARIFF ADVANTAGE": {
+    "ko": "01 // 한국 IP + 사이공 하이테크 파크(SHTP) 원가 및 관세 경쟁우위"
+  },
+  "INFOGRAPHIC 02 // TRIANGULAR KOREA – VIETNAM – ASEAN SUPPLY ARCHITECTURE": {
+    "ko": "인포그래픽 02 // 한국-베트남-아세안 3각 공급망 아키텍처"
+  },
+  "TÜV TRIPLE-ISO CERTIFIED": {
+    "ko": "TÜV 3대 ISO(Triple-ISO) 인증 획득"
+  },
+  "Eight Global Bases, One Borderless AI & Physical Trade Highway.": {
+    "ko": "8대 글로벌 거점, 하나의 국경 없는 AI 및 피지컬 트레이드 하이웨이."
+  },
+  "Select Any International Node to Inspect Local Licenses, Entities & Trade Roles": {
+    "ko": "글로벌 노드를 선택하여 현지 라이선스, 법인 실체 및 무역 역할을 확인하십시오"
+  },
+  "Pre-Cleared Customs, Preferential FTA Treaties & Zero-Broker Cross-Border Corridors": {
+    "ko": "사전 통관 승인, 특혜 FTA 협정 및 무(無)중개 국경 간 직통 회랑"
+  },
+  "How the 8 International Hubs Interlock Across Origination, Mfg, Clearing & Last-Mile": {
+    "ko": "8대 글로벌 허브가 소싱(Origination), 제조, 통관 및 라스트마일에 걸쳐 상호 연동되는 메커니즘"
+  },
+  "Software alone cannot clear biologicals through customs or maintain +2&deg;C–8&deg;C cold-chain integrity across tropical archipelagos. Built over more than 20 years of overseas residency and frontline market execution, SISTAR Int'l links four direct operating legal corporations in Korea, Indonesia, and Vietnam with four strategic capital, hardware, clinical, and botanical corridors in Singapore, China, Japan, the USA, and India.": {
+    "ko": "소프트웨어 단독으로는 생물학적 제제의 통관을 완결하거나 열대 군도 전역에서 +2°C–8°C 콜드체인의 무결성을 유지할 수 없습니다. 20년 이상의 해외 현지 체류 및 최전선 시장 실행력을 기반으로 구축된 SISTAR Int'l은 한국, 인도네시아, 베트남의 4대 직접 운영 법인과 싱가포르, 중국, 일본, 미국, 인도의 4대 전략적 자본·하드웨어·임상·천연물 회랑을 유기적으로 결합합니다."
+  },
+  "In cross-border healthcare, veterinary diagnostics, and functional nutrition, profitability is frequently won or lost at customs. Independent exporters routinely lose 15%–30% in avoidable import duties, port demurrage, and multi-layered national importer markups.": {
+    "ko": "국경 간 헬스케어, 동물용 진단 및 기능성 영양 시장에서 수익성은 통관 단계에서 결정되는 경우가 빈번합니다. 독립 수출기업들은 회피 가능한 수입 관세, 항만 체선료(Demurrage), 다단계 국가별 수입상 마진으로 인해 통상 15%–30%의 손실을 입고 있습니다."
+  },
+  "SISTAR Int'l combines automated treaty routing inside Company RAG (RCEP, IK-CEPA, ATIGA, VKFTA, and KORUS—typically compressing import duties toward 0%–5% on qualifying origin goods) with our own statutory import licenses at PT. SISTAR Indonesia and SISTAR Vietnam Inc.": {
+    "ko": "SISTAR Int'l은 사내 RAG 기반 자동화 협정 라우팅(RCEP, IK-CEPA, ATIGA, VKFTA, 한미 FTA 등을 통해 원산지 적격 품목에 대한 수입 관세를 통상 0%–5% 수준으로 압축)과 PT. SISTAR Indonesia 및 SISTAR Vietnam Inc.가 보유한 법적 수입 라이선스를 결합합니다."
+  },
+  "1. Korean Origination & GMP Spine": {
+    "ko": "1. 한국 소싱(Origination) 및 GMP 중추"
+  },
+  "AI trade orchestration, K-SURE BNPL, multi-brand FCL pooling, IVD & VetRx manufacturing.": {
+    "ko": "AI 무역 오케스트레이션, K-SURE BNPL, 멀티 브랜드 FCL 풀링, 체외진단(IVD) 및 동물용 의약품(VetRx) 제조."
+  },
+  "2. ASEAN Onshore MAH & Cleanroom": {
+    "ko": "2. 아세안 온쇼어 품목허가권자(MAH) 및 클린룸"
+  },
+  "ATIGA (0% Intra-ASEAN Duty), Kementan PKH, BPOM CDOB & VN MOH/DAH": {
+    "ko": "ATIGA (아세안 역내 0% 관세), 인도네시아 Kementan PKH, BPOM CDOB 및 베트남 MOH/DAH"
+  },
+  "Statutory MAH import hosting, 5-hub cold-chain delivery (38 ID + 63 VN provinces) & SHTP IVD production.": {
+    "ko": "법정 MAH 수입 호스팅, 5대 허브 기반 콜드체인 공급망(인도네시아 38개 주 + 베트남 63개 성·시) 및 SHTP 체외진단(IVD) 제조 인프라."
+  },
+  "3. Hardware, Botanicals & Longevity": {
+    "ko": "3. 하드웨어, 식물원료(Botanicals) 및 론제비티(Longevity)"
+  },
+  "[SC.CN] China, [SC.JP] Japan & [SC.IN] India": {
+    "ko": "[SC.CN] 중국, [SC.JP] 일본 및 [SC.IN] 인도"
+  },
+  "RCEP & CEPA Bilateral Sourcing • Standardized COA & Phytogenic QC": {
+    "ko": "RCEP 및 CEPA 양자 소싱 체계 • 표준화된 COA 및 식물성 원료 QC"
+  },
+  "IoT/3D optical components, senior pet clinical formulations & Ayurvedic active raw materials.": {
+    "ko": "IoT/3D 광학 부품, 노령 반려동물 임상 포뮬레이션 및 아유르베다 활성 원료."
+  },
+  "4. Global FinTech, IP & SaaS Capital": {
+    "ko": "4. 글로벌 핀테크, 지식재산권(IP) 및 SaaS 자본"
+  },
+  "[SC.SG] Singapore & [SC.US] United States": {
+    "ko": "[SC.SG] 싱가포르 및 [SC.US] 미국"
+  },
+  "USPTO Patent Corridor, USDA/AOAC Standards & Regional SPV Treasury": {
+    "ko": "USPTO 특허 회랑, USDA/AOAC 표준 규격 및 권역별 SPV 트레저리(Treasury)"
+  },
+  "Cross-border FinTech netting, institutional JV/SPV onboarding & global B2B SaaS licensing.": {
+    "ko": "국경 간 핀테크 네팅(Netting), 기관급 JV/SPV 온보딩 및 글로벌 B2B SaaS 라이선싱."
+  },
+  "Corridor Cluster": {
+    "ko": "코리도 클러스터(Corridor Cluster)"
+  },
+  "Operating Entities / Nodes": {
+    "ko": "운영 법인 / 거점 노드(Nodes)"
+  },
+  "Preferential Treaty & Regulatory Rail": {
+    "ko": "특혜 무역협정 및 규제 레일(Regulatory Rail)"
+  },
+  "Primary Commercial Deliverable": {
+    "ko": "핵심 상업적 딜리버러블(Primary Commercial Deliverable)"
+  },
+  "Synchronized Air & Ocean Corridors: Combining consolidated FCL sea freight with temperature-controlled ULD air cargo across 8 international nodes.": {
+    "ko": "동기화된 항공·해상 복합 코리도: 8개 글로벌 노드 전반에서 FCL 해상 통합 운송과 정밀 온도제어 ULD 항공 화물 네트워크를 유기적으로 결합."
+  },
+  "Pre-Shipment Tariff & Dossier Alignment: Matching 10-digit HS codes, Certificates of Origin, and destination Ministry permits before containers leave port.": {
+    "ko": "선적 전 관세 분류 및 인허가 도시에(Dossier) 정합성 검증: 컨테이너 출항 전 10자리 HS 코드, 원산지증명서(C/O), 도착국 주무부처 인허가를 사전에 완벽 매칭."
+  },
+  "Intra-Asian Maritime Spine: High-frequency vessel rotations linking Busan and Incheon directly with Jakarta, Surabaya, Ho Chi Minh City, and Singapore.": {
+    "ko": "아시아 역내 해상 핵심 축(Maritime Spine): 부산·인천과 자카르타, 수라바야, 호치민, 싱가포르를 직결하는 고빈도 선박 로테이션 운용."
+  },
+  "On-Site Fulfillment Execution: Skilled local warehouse and cold-chain teams managing FEFO lot rotation across regional hubs.": {
+    "ko": "현지 풀필먼트 실행 체계: 숙련된 로컬 물류창고 및 콜드체인 전담 조직을 통한 권역별 거점 내 FEFO(선유효기간 선출고) 로트 관리 최적화."
+  },
+  "Harmonized Cross-Border QA: Lot-by-lot analytical verification ensuring seamless quarantine and clinical acceptance in every destination market.": {
+    "ko": "조화된 국경 간 QA 체계: 로트별 정밀 분석 검증을 통해 전 수입국 시장에서의 무결점 통관·검역 및 임상 적합성 확보."
+  },
+  "01. SC Korea HQ →": {
+    "ko": "01. SC Korea 본사(HQ) →"
+  },
+  "INFOGRAPHIC 01 // 8-COUNTRY GLOBAL CORRIDOR DIRECTORY": {
+    "ko": "인포그래픽 01 // 8개국 글로벌 코리도(Corridor) 디렉터리"
+  },
+  "CLICK NODE TO OPEN DOSSIER": {
+    "ko": "노드 클릭 시 상세 도시에(Dossier) 열람"
+  },
+  "SC Korea (Dual HQ)": {
+    "ko": "SC Korea (듀얼 HQ)"
+  },
+  "AI Trade & K-SURE BNPL HQ (SISTAR Korea) + 25-Yr IVD & KVGMP Mfg (SISTAR BH Korea).": {
+    "ko": "AI 무역 & K-SURE BNPL 본부 (SISTAR Korea) + 25년 업력의 IVD 및 KVGMP 제조 거점 (SISTAR BH Korea)."
+  },
+  "Open Node →": {
+    "ko": "노드 열람 →"
+  },
+  "SC Indonesia (5 Hubs)": {
+    "ko": "SC Indonesia (5대 허브)"
+  },
+  "13+ Yr MAH Importer (PT. SISTAR Indonesia), 5 CDOB cold hubs, 9 divisions & 38 provinces.": {
+    "ko": "13년 이상의 MAH 수입 유통사 (PT. SISTAR Indonesia), 5개 CDOB 콜드체인 허브, 9개 사업부 및 38개 주 전역 공급망 구축."
+  },
+  "SC Vietnam (HCMC & SHTP)": {
+    "ko": "SC Vietnam (호치민 & SHTP)"
+  },
+  "15+ Yr 63-province hospital/vet network + 1,300 m&sup2; SHTP Class 10,000 IVD cleanroom (DFU).": {
+    "ko": "15년 이상의 63개 성 병원/동물병원 네트워크 + 1,300 m&sup2; 규모 SHTP Class 10,000 IVD 클린룸 (DFU)."
+  },
+  "Regional FinTech clearing, multi-currency SPV/JV treasury & ASEAN IP governance hub.": {
+    "ko": "역내 핀테크 청산(Clearing), 다통화 SPV/JV 트레저리(Treasury) 및 아세안 IP 거버넌스 허브."
+  },
+  "Precision IoT/optical hardware components, primary packaging molds & bilateral B2B sourcing.": {
+    "ko": "정밀 IoT/광학 하드웨어 컴포넌트, 1차 패키징 금형 및 양자간(Bilateral) B2B 소싱 거점."
+  },
+  "Senior pet longevity science, high-trust clinical standards & premium companion D2C/B2B.": {
+    "ko": "노령 반려동물 항노화 과학, 고신뢰 임상 표준 및 프리미엄 반려시장 D2C/B2B 전개."
+  },
+  "USPTO patented diagnostics (UroScan), USDA/AOAC benchmarks, KORUS FTA & global SaaS.": {
+    "ko": "USPTO 특허 진단 기술(UroScan), USDA/AOAC 표준 벤치마크, KORUS FTA 및 글로벌 SaaS."
+  },
+  "Standardized Ayurvedic phytogenic actives, veterinary biologics alliances & 4-Way barter sourcing.": {
+    "ko": "표준화 아유르베다 식물생리활성물질(Phytogenic Actives), 동물용 생물학적 제제 제휴 및 4자 구상무역(4-Way Barter) 소싱 체계."
+  },
+  "01 // TARIFF TUNNELING & ONSHORE REGULATORY SOVEREIGNTY": {
+    "ko": "01 // 관세 터널링 및 온쇼어 규제 주권"
+  },
+  "INFOGRAPHIC 02 // CROSS-BORDER VALUE-CHAIN DIVISION OF LABOR": {
+    "ko": "인포그래픽 02 // 크로스보더 가치사슬 분업 체계"
+  },
+  "TREATY & LICENSE MATRIX": {
+    "ko": "조약 및 라이선스 매트릭스"
   }
 };
