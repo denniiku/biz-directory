@@ -33880,11 +33880,11 @@ window.SC_TRANSLATIONS = {
     "ja": "Cosmo Seed™ モデルを探索する ->"
   },
   "Print / Export PDF": {
-    "ko": "인쇄 / PDF 내보내기",
+    "ko": "인쇄 / PDF 저장",
     "id": "Cetak / Ekspor PDF",
     "vi": "In / Xuất PDF",
     "zh-CN": "打印 / 导出 PDF",
-    "ja": "印刷 / PDF エクスポート"
+    "ja": "印刷 / PDF保存"
   },
   "CHAPTER I • EMPIRICAL GENESIS & PARADIGM SHIFT": {
     "ko": "제1장 • 실증적 기원 및 패러다임 전환",
@@ -107909,7 +107909,8 @@ window.SC_TRANSLATIONS = {
     "ja": "✨ 左側メニューよりSISTAR Universeの全貌をご高覧・探索いただき、次なる革新的インスピレーションをお見出しください。"
   },
   "Exo-Brain & RAG": {
-    "ja": "Exo-Brain ＆ RAG"
+    "ja": "Exo-Brain ＆ RAG",
+    "ko": "Exo-Brain 및 RAG"
   },
   "SISTAR Studio & Post": {
     "ja": "SISTAR Studio ＆ ポストプロダクション",
@@ -116749,5 +116750,572 @@ window.SC_TRANSLATIONS = {
   },
   "AI Trade OS": {
     "ko": "AI 트레이드 OS"
+  },
+  "Decentralized Market Execution on One Shared Cognitive Spine.": {
+    "ko": "하나의 공유된 AI 두뇌 위에서 기민하게 작동하는 탈중앙 시장 실행 구조.",
+    "id": "Eksekusi Pasar Terdesentralisasi di Atas Satu Tulang Punggung Kognitif Terpadu.",
+    "vi": "Thực thi thị trường phi tập trung trên một trục trí tuệ nhận thức dùng chung.",
+    "zh-CN": "基于统一认知中枢的去中心化市场敏捷执行架构。",
+    "ja": "単一の共有コグニティブ基盤上で稼働する分散型マーケット実行構造。"
+  },
+  "Why Linear Trade is Ending—and How Agentic AI Rewrites Global Commerce.": {
+    "ko": "선형 무역의 시대는 왜 저물고 있으며, 에이전틱 AI는 글로벌 상거래를 어떻게 재편하는가.",
+    "id": "Mengapa Perdagangan Linear Berakhir—dan Bagaimana AI Agentik Menulis Ulang Niaga Global.",
+    "vi": "Vì sao thương mại tuyến tính khép lại—và cách Agentic AI viết lại thương mại toàn cầu.",
+    "zh-CN": "为何线性贸易时代正在终结——智能体 AI 如何重构全球商业秩序。",
+    "ja": "なぜ線形貿易の時代が終わり、エージェンティックAIが世界の商取引を塗り替えるのか。"
+  },
+  "The Quantum-Concurrent AI & International Trading Enterprise.": {
+    "ko": "양자 동시성 기반 AI 커머스 및 글로벌 국제무역 홀딩 엔터프라이즈.",
+    "id": "Perusahaan Induk AI Konkuren-Kuantum & Perdagangan Internasional.",
+    "vi": "Tập đoàn Thương mại Quốc tế & AI Đồng thời Lượng tử.",
+    "zh-CN": "量子并发 AI 商业与国际跨境贸易控股集团。",
+    "ja": "量子同時性AIコマース＆国際トレーディング・ホールディングス。"
+  },
+  "Open Master Brochure →": {
+    "ko": "마스터 브로슈어 열기 ->"
+  },
+  "*SC (SISTAR Company) The Quantum-Concurrent AI & International Trading Enterprise.": {
+    "ko": "*SC (SISTAR Company): 양자 동시성 AI 및 국제 무역 기업"
+  },
+  "IATA & IADA": {
+    "ko": "IATA 및 IADA"
+  },
+  "The 6-Layer, 12-Domain *SC Architecture Decentralized Market Execution on One Shared Cognitive Spine.": {
+    "ko": "단일 공유 인지 중추(Cognitive Spine) 기반 탈중앙화 시장 실행 체계: 6계층·12개 도메인 *SC 아키텍처."
+  },
+  "Functional Role Separation Across All 12 Public Domains": {
+    "ko": "12개 공개 도메인 전반에 걸친 기능적 역할 분리"
+  },
+  "Backend Blueprint Vault vs. Direct Legal Corporations vs. Commercial Brand Subdomains": {
+    "ko": "백엔드 청사진 볼트(Blueprint Vault) vs. 직속 법인체 vs. 상용 브랜드 서브도메인"
+  },
+  "How Core AI IP, Direct Legal Corporations & Brand Subdomains Interlock": {
+    "ko": "핵심 AI IP, 직속 법인체 및 브랜드 서브도메인의 상호 연동 메커니즘"
+  },
+  "When an enterprise spans mathematical R&D, unmanned AI software, cross-border B2B trade finance, clinical diagnostics, and smart-farming spin-offs, putting everything on a single monolithic website creates confusion for buyers and investors alike. *SC engineered a 6-Layer, 12-Domain Constellation paired with 3-Tier Corporate & IP Ring-Fencing—giving every market participant a dedicated portal while sharing one unified backend brain.": {
+    "ko": "엔터프라이즈의 사업 영역이 수학적 R&D, 무인 AI 소프트웨어, 국가 간 B2B 무역 금융, 임상 진단, 스마트팜 스핀오프에 걸쳐 광범위하게 전개될 때, 이를 단일 모놀리식 웹사이트에 통합 배치하는 것은 바이어와 기관 투자자 모두에게 구조적 혼선을 초래합니다. 이에 *SC는 3단계 기업 및 IP 링펜싱(Ring-Fencing)과 결합된 '6계층·12도메인 콘스텔레이션'을 구축하여, 단일 통합 백엔드 브레인을 공유하면서도 모든 시장 참여자에게 최적화된 독립 전용 포털을 제공합니다."
+  },
+  "To protect core holding intellectual property while enabling rapid commercial specialization, *SC partitions its digital and legal footprint into three complementary tiers (while keeping internal administrative systems strictly isolated):": {
+    "ko": "지주사 핵심 지식재산(IP)의 절대적 보호와 신속한 상업적 전문화를 동시에 달성하기 위해, *SC는 내부 행정 관리 시스템을 완벽히 격리한 상태에서 디지털 및 법적 거점을 3개의 상호보완적 계층으로 분할 운용합니다:"
+  },
+  "Tier A (The 12 Master Blueprint Domains) publishes our institutional strategy, mathematical models (including the universal Cosmo Seed™ business-model framework), and cross-domain knowledge base. Tier B (4 Direct Operating Corporations) houses audited, jurisdiction-specific B2B trade, ISO/KVGMP manufacturing, and ASEAN MAH cold-chain fulfillment—led by SISTAR Korea Co., Ltd., SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, and SISTAR Vietnam Inc.": {
+    "ko": "Tier A(12대 마스터 블루프린트 도메인)는 기관급 전략, 수학적 모델(범용 Cosmo Seed™ 비즈니스 모델 프레임워크 포함) 및 크로스 도메인 지식 베이스를 공표합니다. Tier B(4대 직영 법인)는 SISTAR Korea Co., Ltd., SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc.를 필두로 감사 검증을 마친 관할권별 B2B 무역, ISO/KVGMP 인증 제조, 아세안(ASEAN) MAH 콜드체인 풀필먼트를 총괄·수행합니다."
+  },
+  "Tier C (Independent Commercial Brand & Spin-Off Subdomains) operates dedicated product catalogs and B2B RFQ workflows—including SISTAR MedIX, CHD Medics, sisPet (DAZZLE, CA KOREA, Scarlett the Cat, FOREVER-YOUNG Dog), Proposals, and CosmoSeed Inc. (cosmoseed.sistarcompany.com, our dedicated smart-farming AI corporation).": {
+    "ko": "Tier C(독립 상업 브랜드 및 스핀오프 서브도메인)는 SISTAR MedIX, CHD Medics, SISPet(DAZZLE, CA KOREA, Scarlett the Cat, FOREVER-YOUNG Dog), Proposals, 그리고 스마트팜 AI 전담 법인인 CosmoSeed Inc.(cosmoseed.sistarcompany.com)를 포함하여 전용 제품 카탈로그 및 B2B RFQ 워크플로우를 가동합니다."
+  },
+  "Modular Enterprise Blueprint: Clear separation between master architectural governance, direct legal corporations, and dedicated commercial brand storefronts.": {
+    "ko": "모듈형 엔터프라이즈 블루프린트: 마스터 아키텍처 거버넌스, 직영 법인, 전용 상업 브랜드 스토어프런트 간의 명확한 역할 분리 체계 확립."
+  },
+  "Structured Interconnect: Synchronized API webhooks, static 6-language dictionaries, and ring-fenced repository deployment across every tier.": {
+    "ko": "구조화된 상호 연결(Structured Interconnect): 전 계층에 걸친 실시간 동기화 API 웹훅, 6개 국어 정적 딕셔너리, 링펜스(Ring-fenced) 격리 저장소 배포."
+  },
+  "Zero-CORS Decentralized Hosting: Mirrored static assets and pre-built multilingual dictionaries deliver fast, jolt-free page transitions worldwide.": {
+    "ko": "Zero-CORS 탈중앙 호스팅: 미러링된 정적 에셋과 사전 빌드된 다국어 딕셔너리를 기반으로 전 세계 어디서나 지연 없는 초고속 무중단 페이지 전환 실현."
+  },
+  "Digital-to-Physical Parity: Every web domain connects directly to physical fulfillment hubs, customs licenses, or SaaS clearing ledgers.": {
+    "ko": "디지털-물리 페리티(Digital-to-Physical Parity): 모든 웹 도메인이 물리적 풀필먼트 허브, 통관 라이선스 또는 SaaS 정산 원장(Clearing Ledger)과 직접 연계."
+  },
+  "Next: Master Brochure →": {
+    "ko": "다음: 마스터 브로슈어 →"
+  },
+  "Open Connect Gateway": {
+    "ko": "Open Connect 게이트웨이"
+  },
+  "INFOGRAPHIC 01 // CANONICAL 6-LAYER, 12-DOMAIN CONSTELLATION": {
+    "ko": "인포그래픽 01 // 표준 6계층 및 12도메인 콘스텔레이션"
+  },
+  "SHARED NAV + 6-LANG STATIC ENGINE": {
+    "ko": "공유 네비게이션 + 6개 국어 정적 엔진"
+  },
+  "01. sistarcompany.com (Flagship HQ, 8 Bases & Alliances)": {
+    "ko": "01. sistarcompany.com (플래그십 본사, 8대 글로벌 거점 및 얼라이언스)"
+  },
+  "02. qubit-algorithm (5 Quantum Business Laws)": {
+    "ko": "02. qubit-algorithm (5대 양자 비즈니스 법칙)"
+  },
+  "LAYER 02 • CORE AI VAULT": {
+    "ko": "LAYER 02 • 코어 AI 볼트"
+  },
+  "03. intelligence-core (9 AI Centers, Company RAG, Qubit ERP & Data Factory)": {
+    "ko": "03. intelligence-core (9대 AI 센터, 전사 RAG, Qubit ERP 및 데이터 팩토리)"
+  },
+  "LAYER 03 • DUAL STAGES": {
+    "ko": "LAYER 03 • 듀얼 스테이지"
+  },
+  "04. scarlet-ai (Volume Deals, Buy4Me, K-SURE BNPL & 70/30 PG)": {
+    "ko": "04. scarlet-ai (대량 거래 솔루션, Buy4Me, K-SURE BNPL 및 70/30 PG)"
+  },
+  "05. qubit-biz (Cosmo Seed™ Models, Space Bank & Offsetting)": {
+    "ko": "05. qubit-biz (Cosmo Seed™ 모델, 스페이스 뱅크 및 상쇄 결제)"
+  },
+  "LAYER 04 • INDUSTRY ARENAS": {
+    "ko": "LAYER 04 • 산업 아레나"
+  },
+  "06. biz-galaxy (MedIX, sisPet, Aquasis, CosmoSeed Inc. & Verticals)": {
+    "ko": "06. biz-galaxy (MedIX, SISPet, Aquasis, CosmoSeed Inc. 및 버티컬 영역)"
+  },
+  "07. biz-hub (“Together Gets Stronger” Pooled ODM & Testbeds)": {
+    "ko": "07. biz-hub (“함께할 때 강력해지는” 공동 집약형 ODM & 테스트베드)"
+  },
+  "LAYER 05 • 3 PARTICIPANTS": {
+    "ko": "LAYER 05 • 3대 핵심 참여 주체"
+  },
+  "08. challengers (Vibe Working & 30% Profit-Share)": {
+    "ko": "08. challengers (Vibe Working & 30% 이익 공유)"
+  },
+  "09. partnership (B2B Onboarding)": {
+    "ko": "09. partnership (B2B 온보딩)"
+  },
+  "10. ir-pitchdeck (Holding, SPV & JV Capital)": {
+    "ko": "10. ir-pitchdeck (지주사, SPV 및 JV 자본)"
+  },
+  "LAYER 06 • OPEN LIQUIDITY": {
+    "ko": "LAYER 06 • 개방형 유동성(OPEN LIQUIDITY)"
+  },
+  "11. biz-directory (Open B2B Proposals)": {
+    "ko": "11. biz-directory (개방형 B2B 제안 체계)"
+  },
+  "01 // THREE-TIER GOVERNANCE & BALANCE-SHEET ISOLATION": {
+    "ko": "01 // 3계층 거버넌스 및 대차대조표 격리(BALANCE-SHEET ISOLATION)"
+  },
+  "INFOGRAPHIC 02 // THREE-TIER RING-FENCED ECOSYSTEM ARCHITECTURE": {
+    "ko": "인포그래픽 02 // 3계층 링펜스(Ring-Fenced) 생태계 아키텍처"
+  },
+  "IP PROTECTED • LIABILITY ISOLATED": {
+    "ko": "IP 보호 • 법적 책임 격리"
+  },
+  "Constitutional HQ & Physics": {
+    "ko": "규범 총괄 본부 및 물리 체계(Constitutional HQ & Physics)"
+  },
+  "AI Trade & Model Replication": {
+    "ko": "AI 무역 & 모델 복제(AI Trade & Model Replication)"
+  },
+  "Talent, Partners & Investors": {
+    "ko": "핵심 인재, 파트너 및 기관 투자자"
+  },
+  "B2B Directory & Media Forge": {
+    "ko": "B2B 디렉토리 및 미디어 포지(Media Forge)"
+  },
+  "The Great Paradigm Shift Why Linear Trade is Ending—and How Agentic AI Rewrites Global Commerce.": {
+    "ko": "위대한 패러다임 시프트: 선형 무역의 종말과 에이전틱 AI가 글로벌 커머스를 재정의하는 메커니즘"
+  },
+  "Four Structural Compressions Driving the New Commercial Order": {
+    "ko": "새로운 상거래 질서를 견인하는 4대 구조적 압축"
+  },
+  "Five Interlocking Paradigm Shifts Reshaping AI, Commerce & Cross-Border Trade": {
+    "ko": "AI, 커머스 및 크로스보더 무역 지형을 재편하는 5대 상호 연동형 패러다임 시프트"
+  },
+  "Legacy Linear Commerce vs. Quantum-Concurrent AI Commerce": {
+    "ko": "레거시 선형 커머스 vs. 양자 동시성(Quantum-Concurrent) AI 커머스"
+  },
+  "From Passive SaaS Tools to 24/7 Agentic Execution": {
+    "ko": "수동적 SaaS 툴에서 24/7 상시 자율 구동 에이전틱 실행 체제로의 진화"
+  },
+  "From Multi-Broker Chains to Simultaneous Clearing": {
+    "ko": "다단계 중개 체인에서 동시 청산(Simultaneous Clearing)으로의 전환"
+  },
+  "From Speculative Stock Push to Pre-Aggregated Demand": {
+    "ko": "투기적 재고 푸시에서 사전 집계된 수요(Pre-Aggregated Demand)로의 전환"
+  },
+  "From Receivable Risk & FX Drain to Insured BNPL & Offsetting": {
+    "ko": "매출채권 리스크 및 외환 손실에서 보증형 BNPL 및 상계(Offsetting)로의 전환"
+  },
+  "From Capital-Heavy Branch Empires to Federated Human-AI Alliances": {
+    "ko": "자본 집약적 지사 확장 모델에서 인간-AI 연합 연동 체계로의 전환"
+  },
+  "How the Five Mega Trends Replace Classical Trade Bottlenecks": {
+    "ko": "5대 메가 트렌드가 전통적 무역 병목 현상을 해소하는 메커니즘"
+  },
+  "Why *SC (SISTAR Company) is Built for This Exact Inflection Point": {
+    "ko": "*SC (SISTAR Company)가 정확히 이러한 변곡점을 위해 설계된 이유"
+  },
+  "Global commercial activities and cross-border trading are undergoing a structural phase transition. For decades, international commerce relied on sequential, capital-heavy chains (A -> B -> C): speculative MOQ inventory production, multi-tiered middlemen, 60-to-120-day receivable delays, and rising digital advertising tolls. In an economy where autonomous AI agents sense demand, verify compliance, and coordinate trade finance concurrently, linear human-bound workflows face severe structural compression.": {
+    "ko": "글로벌 상업 활동과 크로스보더 무역은 현재 구조적 상전이(Phase Transition)를 겪고 있습니다. 수십 년간 국제 무역은 투기적 MOQ 재고 생산, 다단계 중개 유통, 60~120일에 달하는 매출채권 회수 지연, 급증하는 디지털 광고 수수료 등 순차적이고 자본 집약적인 사슬(A -> B -> C)에 의존해 왔습니다. 자율 AI 에이전트가 수요를 감지하고, 컴플라이언스를 검증하며, 무역금융을 동시 다발적으로 조율하는 경제 체제 하에서, 인간 노동에 종속된 선형적 워크플로우는 치명적인 구조적 압축에 직면해 있습니다."
+  },
+  "This transition is not a single software upgrade—it is a simultaneous restructuring across enterprise workflows, supply-chain clearing, inventory physics, trade liquidity, and global expansion:": {
+    "ko": "이러한 전환은 단순한 소프트웨어 업그레이드가 아닙니다. 이는 엔터프라이즈 워크플로우, 공급망 청산, 재고 물리학, 무역 유동성, 글로벌 확장에 걸친 전방위적 동시 재구조화입니다."
+  },
+  "Legacy: Large clerical teams manually operating passive ERPs, market research, and agency outsourcing. The Shift: Autonomous nocturnal crawlers harvest wholesale prices and tariff shifts overnight; grounded Company RAG prepares morning executive briefs; human leaders focus on strategic judgment (Vibe Working) while multi-agent pipelines execute routine operations.": {
+    "ko": "레거시: 수동적 ERP 운영, 시장 조사 및 에이전시 외주에 의존하는 대규모 사무 인력. 전환(The Shift): 자율 야간 크롤러가 밤새 도매가와 관세 변동을 수집하고, 그라운딩된 사내 Company RAG가 경영진을 위한 모닝 브리핑을 생성하며, 다중 에이전트 파이프라인이 일상적 오퍼레이션을 실행하는 동안 인간 리더는 전략적 판단(Vibe Working)에 집중합니다."
+  },
+  "Legacy: Step-by-step handoffs across export brokers, importers, and wholesalers leaking 35%–60% in intermediary markups. The Shift: Agent-coordinated trade clearinghouses bind Buyer, Maker, Logistics, and Trade Finance into one synchronized transaction—matching container consolidation, FTA origin rules, and onshore MAH permits prior to dispatch.": {
+    "ko": "레거시: 수출 브로커, 수입업자, 도매상으로 이어지는 단계별 인수인계 과정에서 35%~60%에 달하는 중간 마진 누수 발생. 전환(The Shift): 에이전트 조율 기반 무역 청산소(Trade Clearinghouse)가 바이어, 제조사, 물류, 무역금융을 단일 동기화 트랜잭션으로 결합하며, 출하 전 컨테이너 혼적(Consolidation), FTA 원산지 규정, 역내 MAH 인허가를 사전 매칭합니다."
+  },
+  "Legacy: Gambling heavy upfront capital on unsold inventory, then paying 25%–35% of revenue in platform ad-taxes. The Shift: Conversational procurement agents and point-of-prescription clinic networks lock buyer intent and 50% advance deposits before batch production, amplified by daily shoppable video studios and 70% PG reorder rebates.": {
+    "ko": "레거시: 미판매 재고에 대규모 초기 자본을 베팅한 후 매출의 25%~35%를 플랫폼 광고세로 지출. 전환(The Shift): 대화형 조달 에이전트와 처방 시점(Point-of-Prescription) 클리닉 네트워크가 배치(Batch) 생산 전 구매 의향과 50% 선수금을 선제 확보하며, 일간 쇼퍼블 비디오 스튜디오와 70% PG 재주문 리베이트를 통해 이를 극대화합니다."
+  },
+  "Legacy: Open-account exporter credit risk, double SWIFT FX conversion spreads, and 90-day supplier cash crunches. The Shift: State-backed export credit insurance (K-SURE) paired with regional B2B BNPL rails unlocks upfront B/L liquidity for factories and 30–60 day terms for buyers, while 4-Way Qubit Offsetting nets cross-border value across goods, SaaS, media, and warehouse space.": {
+    "ko": "레거시: 사후송금방식(Open-Account) 수출 신용 리스크, 이중 SWIFT 환전 스프레드, 공급사의 90일 현금 유동성 경색. 전환(The Shift): 정부 보증 수출신용보험(K-SURE)과 권역별 B2B BNPL 레일의 결합으로 제조사에는 선제적 B/L 유동성을, 바이어에게는 30~60일 여신 조건을 제공하는 동시에, 4-Way Qubit Offsetting을 통해 상품, SaaS, 미디어, 창고 공간 전반의 크로스보더 가치를 다자간 상계 처리합니다."
+  },
+  "Previously, entering 8 international markets required costly foreign branch payroll and custom regional software—leaving AI infrastructure concentrated among giant tech conglomerates. Today, validated business engines clone into 6-language localized portals within 24 hours, operated locally by revenue-sharing SISTAR Challengers and federated IATA / IADA alliance partners.": {
+    "ko": "과거에는 8개 글로벌 시장에 진입하기 위해 막대한 해외 지사 인건비와 맞춤형 현지 소프트웨어가 필요했고, 이에 따라 AI 인프라는 거대 테크 독점 기업에 집중되었습니다. 오늘날, 검증된 비즈니스 엔진은 24시간 이내에 6개 언어로 현지화된 포털로 복제되며, 수익 배분형 SISTAR Challengers 및 연합 IATA / IADA 얼라이언스 파트너들에 의해 현지에서 직접 운영됩니다."
+  },
+  "Recognizing a macroeconomic mega trend is straightforward; operating a live architecture that masters both autonomous multi-agent AI and licensed physical cross-border trade is rare. Software-only startups typically lack Indonesian BPOM/Kementan import licenses, cold-chain warehouses, and ISO 13485 / KVGMP cleanrooms. Traditional trading firms rarely possess the systems engineering required to build vector RAG brains or automated multi-party clearing ledgers.": {
+    "ko": "거시경제적 메가트렌드를 식별하는 것은 명료하나, 자율형 멀티 에이전트 AI와 인허가 기반 실물 크로스보더 무역을 동시에 장악하는 실운영 아키텍처를 가동하는 것은 극히 드뭅니다. 순수 소프트웨어 스타트업은 통상 인도네시아 BPOM/Kementan 수입 허가, 콜드체인 물류 인프라, ISO 13485 / KVGMP 클린룸 역량이 부재합니다. 반면 전통 종합상사는 벡터 RAG 브레인이나 자동화된 다자간 정산 원장을 구축할 시스템 엔지니어링 역량을 거의 보유하지 못하고 있습니다."
+  },
+  "*SC (SISTAR Company) bridges both disciplines inside one operational system—uniting over 20 years of lived 8-hub trade, diagnostic manufacturing, and PT. SISTAR Indonesia onshore distribution with the Qubit Algorithm™ and Intelligence-Core. At the convergence of autonomous AI and physical global commerce, *SC turns structural disruption into shared commercial growth.": {
+    "ko": "*SC (SISTAR Company)는 단일 운영 시스템 내에서 이 두 영역을 완벽히 융합합니다. 20년 이상 축적된 8대 거점 무역, 진단 제조, PT. SISTAR Indonesia 온쇼어 유통 역량을 Qubit Algorithm™ 및 Intelligence-Core와 결합합니다. 자율형 AI와 실물 글로벌 커머스의 수렴점에서, *SC는 구조적 단절을 상호 연계된 상업적 성장으로 전환합니다."
+  },
+  "1. Enterprise Operations": {
+    "ko": "1. 엔터프라이즈 운영 (Enterprise Operations)"
+  },
+  "Manual back-office administration, fragmented SaaS tools, and rising fixed SG&A payroll.": {
+    "ko": "수작업 백오피스 행정, 파편화된 SaaS 툴, 지속 상승하는 판관비(SG&A) 고정 인건비 부담."
+  },
+  "24/7 Unmanned Cognitive OS: Nocturnal scraping, grounded Company RAG, c.a.n. Vibe Working & Qubit ERP.": {
+    "ko": "24/7 무인 인지 OS: 야간 데이터 스크래핑, 팩트 기반 사내 RAG, c.a.n. Vibe Working 및 Qubit ERP."
+  },
+  "2. Cross-Border Trade": {
+    "ko": "2. 크로스보더 무역 (Cross-Border Trade)"
+  },
+  "Multi-tier broker chains (A -> B -> C), customs holds, and 60–120 day payment delays.": {
+    "ko": "다단계 브로커 체인(A -> B -> C), 통관 보류, 60~120일에 달하는 대금 정산 지연."
+  },
+  "Synchronized Multi-Party Clearing: Direct factory-to-onshore MAH corridors with target t = 0 B/L settlement.": {
+    "ko": "동기화된 다자간 정산 체계: 목표 t = 0 B/L 결제를 동반한 제조공장 직결 온쇼어 MAH 코리더."
+  },
+  "3. Inventory & CAC": {
+    "ko": "3. 재고 및 고객획득비용 (Inventory & CAC)"
+  },
+  "Speculative upfront MOQ inventory risk plus heavy paid-advertising & PG platform tolls.": {
+    "ko": "투기적 선행 MOQ 재고 리스크 및 막대한 유료 광고비·PG 플랫폼 수수료 부담."
+  },
+  "Demand Tunneling & Retention: 50% pre-order deposits, Rp 1,320 micro-sachets, 10 daily media assets & 70/30 PG rebates.": {
+    "ko": "수요 터널링 및 리텐션: 50% 사전 주문 계약금, Rp 1,320 마이크로 파우치, 일 10건의 미디어 자산 생성 및 70/30 PG 리베이트."
+  },
+  "4. Cross-Project Synergy": {
+    "ko": "4. 크로스 프로젝트 시너지 (Cross-Project Synergy)"
+  },
+  "Isolated country and product silos; work in Country A yields no automatic output in Country B.": {
+    "ko": "국가별·제품군별 고립된 사일로; A국가에서의 업무가 B국가의 자동화된 산출물로 직결되지 못하는 구조."
+  },
+  "Entangled Execution: One clinical, farm, or trade event updates regulatory, BOM, and B2B portals across 8 hubs.": {
+    "ko": "양자얽힘형 실행 (Entangled Execution): 단 하나의 임상, 팜(farm) 또는 무역 이벤트가 8대 거점 전역의 인허가 규제, BOM 및 B2B 포털을 동시 갱신."
+  },
+  "5. Global Expansion": {
+    "ko": "5. 글로벌 확장 (Global Expansion)"
+  },
+  "12–24 months per overseas branch setup; dependence on centralized Big-Tech ecosystems.": {
+    "ko": "해외 지사 설립당 12~24개월 소요; 중앙집권적 빅테크 생태계에 대한 전적인 종속."
+  },
+  "Infinite Galaxifying: 24-hour 6-language portal cloning + 30% profit-sharing SISTAR Challengers alliance.": {
+    "ko": "Infinite Galaxifying: 24시간 내 6개 국어 포털 복제 배포 및 30% 이익 공유 기반 SISTAR Challengers 얼라이언스."
+  },
+  "Mega-Trend Dimension": {
+    "ko": "메가트렌드 평가 차원"
+  },
+  "Legacy Newtonian Commerce (Linear Model)": {
+    "ko": "레거시 뉴턴식 커머스 (선형 모델)"
+  },
+  "Emerging Paradigm (*SC Quantum-Concurrent Model)": {
+    "ko": "신흥 패러다임 (*SC 양자-동시성 모델)"
+  },
+  "Structural Transition in Global Supply Chains: Moving from fragmented broker handoffs to synchronized, pre-cleared multimodal trade corridors.": {
+    "ko": "글로벌 공급망의 구조적 대전환: 파편화된 중개인 인계 방식에서 사전 통관 기반 동기화된 복합운송 무역 회랑 체제로의 이행."
+  },
+  "Liquidity Engineering Desk: Structuring K-SURE export credit protection, RCEP/CEPA duty optimization, and 4-Way multilateral offsetting.": {
+    "ko": "유동성 엔지니어링 데스크: K-SURE 수출신용보증, RCEP/CEPA 관세 최적화 및 4자 다자간 상계(4-Way Multilateral Offsetting) 구조화."
+  },
+  "Automated Maritime Corridors: Direct FCL consolidation bypassing multi-tier broker leakage across Asia and North America.": {
+    "ko": "자동화된 해상 회랑: 아시아 및 북미 전역의 다단계 중개 수수료 누수를 우회하는 직송 FCL 통합 운송."
+  },
+  "Algorithmic Fulfillment & Vision QA: Connecting nocturnal demand telemetry directly to warehouse staging and RaaS robotics.": {
+    "ko": "알고리즘 기반 풀필먼트 및 비전 QA: 야간 수요 텔레메트리를 물류창고 스테이징 및 RaaS 로보틱스와 실시간 직접 연동."
+  },
+  "8-Base Borderless Federation: Empowering regional makers, clinics, and Challengers to trade directly across global corridors.": {
+    "ko": "8대 거점 국경 없는 연합체(8-Base Borderless Federation): 역내 제조업체, 클리닉 및 챌린저 기업들이 글로벌 회랑을 통해 직거래할 수 있도록 구조적 권능 부여."
+  },
+  "INFOGRAPHIC 01 // FROM NEWTONIAN FRICTION TO QUANTUM CONCURRENCY": {
+    "ko": "인포그래픽 01 // 뉴턴식 마찰에서 양자 동시성(Quantum Concurrency)으로"
+  },
+  "TARGET ARCHITECTURAL BENCHMARKS": {
+    "ko": "목표 아키텍처 벤치마크"
+  },
+  "Settlement Compression": {
+    "ko": "결제·정산 주기 압축 (Settlement Compression)"
+  },
+  "Target B/L supplier payout via K-SURE BNPL & simultaneous multi-party clearing": {
+    "ko": "K-SURE BNPL 및 동시 다자간 클리어링을 통한 선하증권(B/L) 발급 시점 공급업체 대금 지급"
+  },
+  "50% Pre-Lock": {
+    "ko": "50% 사전 락인 (50% Pre-Lock)"
+  },
+  "Demand Tunneling": {
+    "ko": "수요 터널링 (Demand Tunneling)"
+  },
+  "Buy4Me advance deposits & clinic subscriptions reduce blind MOQ inventory risk": {
+    "ko": "Buy4Me 선수금 디포짓 및 클리닉 정기 구독 모델을 통한 블라인드 MOQ 재고 리스크 절감"
+  },
+  "Agentic Back-Office": {
+    "ko": "에이전틱 백오피스 (Agentic Back-Office)"
+  },
+  "Nocturnal scraping, zero-entropy RAG & Qubit ERP replace repetitive manual silos": {
+    "ko": "야간 데이터 스크래핑, 제로 엔트로피 RAG 및 Qubit ERP를 통한 반복적 수작업 사일로 대체"
+  },
+  "6-Language Venture Clone": {
+    "ko": "6개 국어 지원 벤처 복제 모델 (6-Language Venture Clone)"
+  },
+  "Daily 1 VIP Factory deploys localized B2B portals without expatriate branch bloat": {
+    "ko": "주재원 파견을 통한 지사 조직 비대화 없이 '일일 1 VIP 팩토리' 기반 현지화 B2B 포털 배포"
+  },
+  "01 // CATEGORICAL ANALYSIS OF THE FIVE MEGA TRENDS": {
+    "ko": "01 // 5대 메가트렌드 범주별 심층 분석"
+  },
+  "CATEGORY 01 • ENTERPRISE AI & WORKFLOW": {
+    "ko": "카테고리 01 • 엔터프라이즈 AI 및 워크플로우"
+  },
+  "CATEGORY 02 • INTERNATIONAL SUPPLY CHAINS": {
+    "ko": "카테고리 02 • 글로벌 공급망"
+  },
+  "CATEGORY 03 • COMMERCIAL & MARKETING MODEL": {
+    "ko": "카테고리 03 • 커머셜 및 마케팅 모델"
+  },
+  "CATEGORY 05 • GLOBAL SCALING TOPOLOGY": {
+    "ko": "카테고리 05 • 글로벌 스케일링 토폴로지"
+  },
+  "02 // PARADIGM SYNTHESIS & THE *SC VERDICT": {
+    "ko": "02 // 패러다임 종합 및 *SC의 최종 판정"
+  },
+  "INFOGRAPHIC 02 // FIVE-DIMENSION PARADIGM COMPARISON": {
+    "ko": "인포그래픽 02 // 5차원 패러다임 비교 분석"
+  },
+  "STRUCTURAL BENCHMARK": {
+    "ko": "구조적 벤치마크"
+  },
+  "The Qubit Algorithm™ & 24-Hour Unmanned Data Factory": {
+    "ko": "Qubit Algorithm™ 및 24시간 무인 데이터 팩토리"
+  },
+  "Industrialized Venture Replication Paired with K-SURE BNPL, 4-Way Offsetting & Micro-Sachet Localization": {
+    "ko": "K-SURE BNPL, 4자간 상계 결제 및 마이크로 사셰 현지화와 결합된 산업화된 벤처 복제 체계"
+  },
+  "Eight International Hubs & Dual-Return Institutional Unit Economics": {
+    "ko": "8대 글로벌 허브 및 듀얼 리턴 기반 기관급 유닛 이코노믹스"
+  },
+  "Overnight Signal Harvesting -> Zero-Entropy RAG -> 08:00 c.a.n. Brief -> Daytime Multi-Agent Execution": {
+    "ko": "야간 시그널 하베스팅 -> 제로 엔트로피 RAG -> 08:00 c.a.n. 브리핑 -> 주간 멀티 에이전트 실행"
+  },
+  "Cosmo Seed™ 5 Operational Engines × 3 Proprietary Clearing Mechanisms": {
+    "ko": "Cosmo Seed™ 5대 운영 엔진 × 3대 독점 클리어링 메커니즘"
+  },
+  "Global Corridor Roles & Institutional Evaluation Summary": {
+    "ko": "글로벌 코리도 역할 및 기관 투자 평가 요약"
+  },
+  "*SC (SISTAR Company / Signal Star Universe) is an AI-Native Venture Studio, Enterprise Cognitive Operating System, and Cross-Border Commerce Holding Company. Forged from more than twenty years of on-the-ground international business development, overseas residency, and regulated bio-health manufacturing, *SC unites physical trade sovereignty with 24/7 autonomous multi-agent intelligence (*SC AI Centers Int'l) and our proprietary Qubit Algorithm™.": {
+    "ko": "*SC(SISTAR Company / Signal Star Universe)는 AI-네이티브 벤처 스튜디오이자 엔터프라이즈 인지 운영체제(Cognitive OS), 그리고 크로스보더 커머스 지주회사입니다. 20년 이상의 현지 글로벌 사업 개발, 해외 주재 이력, 규제 기반 바이오·헬스케어 제조 경험을 바탕으로 구축된 *SC는 실물 무역 주권과 24/7 자율 멀티 에이전트 인텔리전스(*SC AI Centers Int'l), 그리고 독점적인 Qubit Algorithm™을 결합합니다."
+  },
+  "SISTAR — Success In Shared Talent, AI-Driven Relationships: Integrating historical Korean, Indonesian, and Vietnamese operating groups into one borderless holding enterprise.": {
+    "ko": "SISTAR — Success In Shared Talent, AI-Driven Relationships: 한국, 인도네시아, 베트남의 역사적 운영 그룹들을 단일 국경 없는 지주회사 체제로 통합합니다."
+  },
+  "Rather than adding linear headcount for every market corridor, *SC formalizes five laws of quantum mechanics into executable commercial software—(1) Fluctuation (One Spark, Infinite Galaxifying), (2) Superposition (target t = 0 simultaneous multi-party clearing), (3) Entanglement (One Task, Multi Outcomes across 12 domains), (4) Tunneling (pre-order buyer deposits & micro-sachets bypassing inventory walls), and (5) Destructive Interference (compressing middleman and PG fee waste)—operated daily through our 4-phase nocturnal-to-daytime pipeline:": {
+    "ko": "각 시장 코리도마다 선형적으로 인력을 충원하는 대신, *SC는 양자역학의 5대 법칙을 실행 가능한 상업용 소프트웨어로 정식화했습니다 — (1) 양자 요동(One Spark, Infinite Galaxifying), (2) 중첩(목표 t = 0 동시 다자간 클리어링), (3) 얽힘(12개 도메인에 걸친 One Task, Multi Outcomes), (4) 터널링(사전 주문 바이어 예치금 및 재고 장벽을 우회하는 마이크로 사셰), (5) 상쇄 간섭(중간 유통 및 PG 수수료 낭비 압축). 이는 일일 4단계 '야간-주간 파이프라인'을 통해 가동됩니다:"
+  },
+  "Every replicable business model generated inside *SC is structured as a Cosmo Seed™—powered by five synergistic engines: 1. Qubit Factory™ (24h 6-language portal & SaaS cloning), 2. Qubit Commerce™ (Scarlet-AI conversational procurement & Buy4Me demand pooling), 3. Qubit Star™ (fractional global Challenger matching), 4. Qubit Link™ (3-party cross-border B2B clearing), and 5. Qubit Flow™ (back-to-back international price-spread arbitrage). (Note: While Cosmo Seed™ is our universal business-model framework, CosmoSeed Inc. at cosmoseed.sistarcompany.com operates as our standalone smart-farming AI corporation.)": {
+    "ko": "*SC 내부에서 생성되는 모든 복제 가능한 비즈니스 모델은 Cosmo Seed™로 구조화되며, 5개의 시너지 엔진을 통해 구동됩니다: 1. Qubit Factory™ (24시간 6개 언어 포털 및 SaaS 복제), 2. Qubit Commerce™ (Scarlet-AI 대화형 조달 및 Buy4Me 수요 풀링), 3. Qubit Star™ (글로벌 챌린저 분할 매칭), 4. Qubit Link™ (3자간 크로스보더 B2B 클리어링), 5. Qubit Flow™ (백투백 글로벌 가격 스프레드 차익거래). (참고: Cosmo Seed™가 당사의 범용 비즈니스 모델 프레임워크인 반면, cosmoseed.sistarcompany.com의 CosmoSeed Inc.는 독립된 스마트팜 AI 법인으로 운영됩니다.)"
+  },
+  "To remove working-capital bottlenecks in cross-border B2B trade, *SC combines K-SURE export credit insurance and regional BNPL partners (supporting upfront B/L supplier settlement and 30–60 day buyer terms), 4-Way Qubit Offsetting (cashless multilateral bartering across Physical Goods, AI SaaS, Media IP, and Shared Warehouse/Farm Space), and a 70% / 30% PG Fee Rebate Loop that rewards repeat clinic and wholesale buyers.": {
+    "ko": "크로스보더 B2B 무역의 운전자본 병목현상을 해소하기 위해, *SC는 K-SURE 한국무역보험공사 수출신용보증 및 현지 BNPL 파트너(선적서류(B/L) 기반 공급사 선지급 및 바이어 30~60일 여신 지원), 4자간 Qubit 상계 결제(실물 상품, AI SaaS, 미디어 IP, 공유 물류창고/농장 공간 간의 무현금 다자간 물물교환), 그리고 반복 구매 병원 및 도매 바이어에게 보상을 제공하는 70% / 30% PG 수수료 리베이트 루프를 결합합니다."
+  },
+  "Anchored by four direct operating corporations and federated IATA / IADA alliances, *SC operates across eight international corridors while presenting institutional investors with a balanced dual-return profile (modeled target software and trade gross-margin bands summarized below):": {
+    "ko": "4개의 직접 운영 법인과 IATA / IADA 연합 동맹을 기반으로, *SC는 8개 글로벌 코리도 전반에서 운영되는 동시에 기관 투자자들에게 균형 잡힌 듀얼 리턴 프로파일을 제시합니다(모델링된 목표 소프트웨어 및 무역 매출총이익률 밴드는 하단 요약):"
+  },
+  "1. Operating Overhead Efficiency": {
+    "ko": "1. 운영 오버헤드 효율성"
+  },
+  "Lean Fixed G&A • 24/7 AI Leverage": {
+    "ko": "린(Lean) 고정 일반관리비(G&A) • 24/7 AI 레버리지"
+  },
+  "Nocturnal Data Factory, Company RAG, Qubit ERP, and 30% profit-share Challengers avoid heavy expatriate branch payroll.": {
+    "ko": "Nocturnal Data Factory, Company RAG, Qubit ERP, 그리고 30% 이익 공유 기반 Challengers 모델을 통해 고비용의 해외 주재원 지사 인건비 지출을 원천 배제합니다."
+  },
+  "2. Track I: AI & Cognitive OS": {
+    "ko": "2. 트랙 I: AI & Cognitive OS"
+  },
+  "75% – 85% Target GM (B2B SaaS)": {
+    "ko": "75% – 85% 목표 GM (B2B SaaS)"
+  },
+  "Low marginal replication cost across Qubit ERP, Company RAG, sisFarm Verify, and 24h cloned partner portals.": {
+    "ko": "Qubit ERP, Company RAG, sisFarm Verify 및 24시간 실시간 복제 파트너 포털 전반에 걸친 극히 낮은 한계 복제 비용."
+  },
+  "3. Track II: Vet/IVD & Direct Trade": {
+    "ko": "3. 트랙 II: 동물용 체외진단(Vet/IVD) & 직교역(Direct Trade)"
+  },
+  "45% – 65% Target GM (Clinical/B2B)": {
+    "ko": "45% – 65% 목표 GM (임상/B2B)"
+  },
+  "Hospital-exclusive SISTAR MedIX (38 SKUs), 19 POCT + OPTIBIO™ cartridges, and consolidated Korean FCL exports.": {
+    "ko": "병원 전용 SISTAR MedIX (38개 SKU), 19종의 POCT + OPTIBIO™ 카트리지, 그리고 통합 한국발 FCL 수출 체계."
+  },
+  "4. Working Capital & Credit Shield": {
+    "ko": "4. 운전자본 & 신용 리스크 방어(Credit Shield)"
+  },
+  "50% Pre-Deposit + B/L BNPL": {
+    "ko": "50% 선납 계약금 + B/L BNPL"
+  },
+  "Buy4Me advance deposits, K-SURE export credit insurance, and 4-Way Qubit Offsetting protect balance-sheet liquidity.": {
+    "ko": "Buy4Me 선수금 예치, K-SURE 수출신용보증, 그리고 4자 간 Qubit 상계(4-Way Qubit Offsetting)를 통한 대차대조표상 유동성 방어."
+  },
+  "5. Defensible Physical-Digital Moat": {
+    "ko": "5. 난공불락의 피지컬-디지털 해자(Defensible Physical-Digital Moat)"
+  },
+  "20+ Yrs BD + Triple ISO / MAH": {
+    "ko": "20년 이상의 BD 역량 + 트리플 ISO / MAH"
+  },
+  "TÜV ISO 13485 & 17025 plants, KVGMP, and active Kementan/BPOM import licenses encoded into enterprise RAG memory.": {
+    "ko": "TÜV ISO 13485 & 17025 공장, KVGMP, 그리고 유효한 Kementan/BPOM 수입 라이선스를 엔터프라이즈 RAG 메모리에 구조화하여 인코딩."
+  },
+  "Modeled Target Benchmark": {
+    "ko": "모델링된 목표 벤치마크"
+  },
+  "Underlying Mechanism & Structural Moat": {
+    "ko": "기저 메커니즘 및 구조적 해자"
+  },
+  "Physical & Cognitive Convergence: Pairing 25+ years of Korean R&D and ISO/KVGMP bio-manufacturing heritage with 24/7 autonomous AI trade orchestration.": {
+    "ko": "물리적·인지적 융합(Physical & Cognitive Convergence): 25년 이상의 한국 R&D 및 ISO/KVGMP 바이오 제조 헤리티지를 24/7 자율 AI 무역 오케스트레이션과 결합."
+  },
+  "Tropical Micro-Sachet & NBS Velocity: Converting bulk healthcare formulations into humidity-sealed single-dose sachets (such as our Rp 1,320 ASEAN format that cleared Rp 3.5B of stock within 90 days).": {
+    "ko": "열대형 마이크로 사셰 & NBS 유통 속도: 벌크 헬스케어 포뮬레이션을 습도 밀봉 1회용 단일 용량 사셰로 전환(90일 내 35억 루피아 규모 재고를 전량 소진한 1,320 루피아 ASEAN 포맷 등)."
+  },
+  "Direct Ocean FCL Corridors: Multi-brand buyer consolidation under RCEP, IK-CEPA, ATIGA, and KORUS preferential tariff frameworks.": {
+    "ko": "직항 해상 FCL 코리더: RCEP, IK-CEPA, ATIGA 및 KORUS 특혜관세 프레임워크 기반의 멀티 브랜드 바이어 콘솔리데이션(Consolidation)."
+  },
+  "Razor-and-Blade Clinical Moat: Installed diagnostic analyzers and hospital EMR software driving recurring consumable reorders.": {
+    "ko": "면도기-면도날(Razor-and-Blade) 임상 해자: 기설치된 진단 분석 장비와 병원 EMR 소프트웨어를 통해 반복적으로 발생하는 소모품 재발주 파이프라인."
+  },
+  "Licensed Onshore Cold-Chain: 5 CDOB hubs in Indonesia and 63-province coverage in Vietnam converting digital demand into physical delivery.": {
+    "ko": "라이선스 기반 온쇼어 콜드체인: 인도네시아 5대 CDOB 허브와 베트남 63개 성 전역 커버리지를 바탕으로 디지털 수요를 물리적 공급으로 실현."
+  },
+  "Companion Annex: 15 Founder Projects →": {
+    "ko": "별첨 부록: 15대 파운더 프로젝트 →"
+  },
+  "CHAPTERS I – II // APPLIED QUANTUM BUSINESS MECHANICS & 24/7 NEURAL INFRASTRUCTURE": {
+    "ko": "제I – II장 // 응용 양자 비즈니스 역학 및 24/7 뉴럴 인프라"
+  },
+  "INFOGRAPHIC 01 // *SC AI CENTERS INT'L 24-HOUR CLOSED-LOOP PIPELINE": {
+    "ko": "인포그래픽 01 // *SC AI CENTERS INT'L 24시간 폐루프 파이프라인"
+  },
+  "VIBE WORKING OPERATING RHYTHM": {
+    "ko": "VIBE WORKING 운용 리듬"
+  },
+  "Nocturnal Web & Field Crawl": {
+    "ko": "야간 웹 및 필드 크롤링"
+  },
+  "Unattended crawlers harvest global B2B wholesale prices, marketplace rankings, HS-code tariff notices, and farm/clinic telemetry while teams sleep.": {
+    "ko": "조직이 수면을 취하는 동안 무인 크롤러가 글로벌 B2B 도매가, 마켓플레이스 순위, HS 코드 관세 고시 및 농장/클리닉 텔레메트리 데이터를 자율 수집합니다."
+  },
+  "Zero-Entropy RAG & Margin Sim": {
+    "ko": "제로 엔트로피 RAG 및 마진 시뮬레이션"
+  },
+  "Hybrid vector memory grounds raw signals against 20+ years of internal BOMs, APQA/BPOM dossiers, and landed FTA duty calculations.": {
+    "ko": "하이브리드 벡터 메모리가 수집된 원시 신호를 20년 이상의 사내 BOM, APQA/BPOM 도시에 및 도착지 기준(Landed) FTA 관세 산출 내역과 대조 검증(Grounding)합니다."
+  },
+  "c.a.n. Executive Approval": {
+    "ko": "c.a.n. 최고경영진 승인"
+  },
+  "Leadership reviews a concise morning brief via c.a.n. (CEO ActionNote), issuing voice directives or one-tap Human-in-the-Loop approvals.": {
+    "ko": "경영진은 c.a.n.(CEO ActionNote)을 통해 집약된 모닝 브리프를 검토하고, 음성 지시를 하달하거나 원탭 Human-in-the-Loop 승인을 집행합니다."
+  },
+  "Multi-Agent Commercial Swarm": {
+    "ko": "멀티 에이전트 커머셜 스웜"
+  },
+  "Ms. Scarlet dispatches B2B quotes, SISTAR Studio publishes 10 daily media assets, and Qubit ERP reconciles multi-currency ledgers.": {
+    "ko": "Ms. Scarlet이 B2B 견적을 발송하고, SISTAR Studio가 일일 10건의 미디어 에셋을 배포하며, Qubit ERP가 다중 통화 원장을 대사합니다."
+  },
+  "CHAPTERS III – IV // COSMO SEED™ 5 CORE ENGINES & FINTECH CLEARING TOPOLOGY": {
+    "ko": "제III – IV장 // COSMO SEED™ 5대 핵심 엔진 및 핀테크 청산 토폴로지"
+  },
+  "INFOGRAPHIC 02 // SYNERGETIC VENTURE LOOP & FINTECH LIQUIDITY RAILS": {
+    "ko": "인포그래픽 02 // 시너지적 벤처 루프 및 핀테크 유동성 레일"
+  },
+  "INFINITE SYNERGETIC LOOP": {
+    "ko": "무한 시너지 루프"
+  },
+  "CHAPTERS V – VI // 8 GLOBAL TRADE CORRIDORS & INSTITUTIONAL INVESTMENT COMMITTEE MATRIX": {
+    "ko": "제V – VI장 // 8대 글로벌 무역 회랑 및 기관 투자위원회 매트릭스"
+  },
+  "INFOGRAPHIC 03 // 8 INTERNATIONAL BASES & MODELED IC BENCHMARKS": {
+    "ko": "INFOGRAPHIC 03 // 8대 글로벌 거점 및 모델링된 IC 벤치마크"
+  },
+  "VERIFIED ENTITIES & TARGET RANGES": {
+    "ko": "검증된 법인 및 타깃 레인지"
+  },
+  "01 • [SC.KR] KOREA HQ": {
+    "ko": "01 • [SC.KR] 한국 본사"
+  },
+  "02 • [SC.ID] INDONESIA": {
+    "ko": "02 • [SC.ID] 인도네시아"
+  },
+  "03 • [SC.VN] VIETNAM": {
+    "ko": "03 • [SC.VN] 베트남"
+  },
+  "SISTAR Vietnam (HCMC/Hanoi) + 1,300 m&sup2; DFU IVD Plant": {
+    "ko": "SISTAR Vietnam (호치민/하노이) + 1,300 m&sup2; DFU IVD 플랜트"
+  },
+  "04 • [SC.SG] SINGAPORE": {
+    "ko": "04 • [SC.SG] 싱가포르"
+  },
+  "Cross-border treasury, regional SPV structuring & IP governance": {
+    "ko": "크로스보더 트레저리, 역내 SPV 구조화 및 IP 거버넌스"
+  },
+  "05 • [SC.CN] CHINA": {
+    "ko": "05 • [SC.CN] 중국"
+  },
+  "Precision packaging, optical/IoT components & bilateral B2B": {
+    "ko": "정밀 패키징, 광학/IoT 부품 및 양자간 B2B"
+  },
+  "06 • [SC.JP] JAPAN": {
+    "ko": "06 • [SC.JP] 일본"
+  },
+  "High-longevity companion clinical standards & premium D2C/B2B": {
+    "ko": "초장수 반려동물 임상 표준 및 프리미엄 D2C/B2B"
+  },
+  "07 • [SC.US] USA": {
+    "ko": "07 • [SC.US] 미국"
+  },
+  "UroScan diagnostic patent corridor, KORUS FTA & global SaaS": {
+    "ko": "UroScan 진단 특허 코리도, KORUS FTA 및 글로벌 SaaS"
+  },
+  "08 • [SC.IN] INDIA": {
+    "ko": "08 • [SC.IN] 인도"
+  },
+  "Standardized phytogenic actives & 4-Way barter raw-material sourcing": {
+    "ko": "표준화된 식물성 유효성분 및 4-Way 바터 원자재 소싱"
+  },
+  "COMPANION VOLUME • TECHNICAL & COMMERCIAL ANNEX": {
+    "ko": "부속 편람 • 기술 및 상업화 부록"
+  },
+  "Proceed to the 15 Founder Projects Investment Dossier": {
+    "ko": "15대 파운더 프로젝트 투자 도시에(Dossier)로 이동"
+  },
+  "Inspect granular specifications, entanglement triggers, and commercialization models across all 15 capability-multiplying projects.": {
+    "ko": "15개 역량 증폭 프로젝트 전반의 상세 기술 명세, 얽힘 트리거 및 사업화 모델을 정밀 검토하십시오."
+  },
+  "Open 15 Founder Projects →": {
+    "ko": "15대 파운더 프로젝트 공개 →"
+  },
+  "AI Trade, R&D & KVGMP": {
+    "ko": "AI 무역, R&D 및 KVGMP"
+  },
+  "• 5 CDOB Hubs, MAH & 9 Divisions": {
+    "ko": "• 5대 CDOB 허브, MAH 및 9개 사업부문"
+  },
+  "SHTP Cleanroom & 63 Prov.": {
+    "ko": "SHTP 클린룸 및 63개 성(省)"
+  },
+  "FinTech & JV Clearing": {
+    "ko": "핀테크 및 JV 결제·청산"
+  },
+  "Hardware & Supply Chain": {
+    "ko": "하드웨어 및 공급망"
+  },
+  "Senior Pet & Bio-Tech": {
+    "ko": "시니어 펫 및 바이오테크"
+  },
+  "AI Standards & USPTO IP": {
+    "ko": "AI 표준 및 USPTO 지식재산권(IP)"
+  },
+  "Ayurvedic & Bio Botanicals": {
+    "ko": "아유르베다 및 바이오 보태니컬"
   }
 };
