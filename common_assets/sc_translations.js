@@ -10766,7 +10766,7 @@ window.SC_TRANSLATIONS = {
     "ja": "支給額、グループ配分、個人評価を算出するマスターファイルです。パフォーマンス評価（I–V）がここに記録され、最終的な報酬額を直接決定します。"
   },
   "Monthly Sales I.csv": {
-    "ko": "Monthly Sales I.csv",
+    "ko": "월간 매출 I.csv",
     "id": "Monthly Sales I.csv",
     "vi": "Monthly Sales I.csv",
     "zh-CN": "Monthly Sales I.csv",
@@ -10780,7 +10780,7 @@ window.SC_TRANSLATIONS = {
     "ja": "プロジェクト目標と業務計画を詳細に定義し、各サイクルでチームに割り当てられる共有予算の規模決定を支援します。"
   },
   "Dashboard I.csv": {
-    "ko": "Dashboard I.csv",
+    "ko": "대시보드 I.csv",
     "id": "Dashboard I.csv",
     "vi": "Dashboard I.csv",
     "zh-CN": "Dashboard I.csv",
@@ -125439,5 +125439,580 @@ window.SC_TRANSLATIONS = {
   },
   "SCHEMA.ORG GEO INDEXED": {
     "ko": "SCHEMA.ORG 지리적 공간 인덱싱 완료"
+  },
+  "Focus on Human Trust & Field Insights; Let 9 AI Centers Run Your Back-Office.": {
+    "ko": "인간적 신뢰와 현장 통찰에 집중하십시오. 반복 백오피스는 9대 AI 센터가 뒷받침합니다.",
+    "id": "Fokus pada Kepercayaan Manusia & Wawasan Lapangan; Biarkan 9 Pusat AI Menjalankan Back-Office Anda.",
+    "vi": "Tập trung vào niềm tin con người & thấu hiểu thực địa; để 9 Trung tâm AI vận hành hậu cần.",
+    "zh-CN": "专注于人际信任与一线洞察，让九大 AI 中心全天候支撑您的后台运营。",
+    "ja": "人間的な信頼と現場の洞察に集中を。バックオフィス業務は9つのAIセンターが支えます。"
+  },
+  "Plug Your Factory, Clinic, Distribution Rail, or Hardware into 8 Global Bases.": {
+    "ko": "귀사의 공장, 동물병원, 유통망 또는 하드웨어를 8개국 글로벌 거점과 즉시 연결하십시오.",
+    "id": "Hubungkan Pabrik, Klinik, Jalur Distribusi, atau Perangkat Keras Anda ke 8 Basis Global.",
+    "vi": "Kết nối nhà máy, phòng khám, kênh phân phối hoặc phần cứng của bạn vào 8 cứ điểm toàn cầu.",
+    "zh-CN": "将您的工厂、动物医院、分销渠道或智能硬件接入八国全球商业网络。",
+    "ja": "貴社の工場・動物病院・流通網・ハードウェアを8カ国のグローバル拠点へ接続。"
+  },
+  "Software-Grade Operating Leverage Anchored in 25+ Years of Physical Trade & Bio-Mfg.": {
+    "ko": "25년 이상의 실물 무역·바이오 제조 기반 위에 구축된 소프트웨어급 영업 레버리지.",
+    "id": "Leverage Operasional Setara Perangkat Lunak yang Berakar pada 25+ Tahun Perdagangan Fisik & Bio-Manufaktur.",
+    "vi": "Đòn bẩy vận hành cấp độ phần mềm đặt trên nền tảng hơn 25 năm thương mại vật lý & sản xuất sinh học.",
+    "zh-CN": "植根于25余年实体跨境贸易与生物制造积淀的软件级运营杠杆架构。",
+    "ja": "25年超の実物貿易・バイオ製造基盤に裏打ちされたソフトウェア級の営業レバレッジ。"
+  },
+  "Replacing Paid-Ad Burn with Daily 6-Language Shoppable Video & Authority Journalism.": {
+    "ko": "소모적인 유료 광고비 대신 매일 생성되는 6개 국어 쇼퍼블 비디오와 전문 저널리즘으로 오가닉 성장을 구현합니다.",
+    "id": "Menggantikan Bakar Uang Iklan dengan Video Niaga 6-Bahasa Harian & Jurnalisme Otoritatif.",
+    "vi": "Thay thế chi phí quảng cáo trả phí bằng video mua sắm 6 ngôn ngữ mỗi ngày & báo chí chuyên ngành.",
+    "zh-CN": "以每日六语种可购物视频与权威行业简报替代高昂付费广告消耗。",
+    "ja": "消耗的な有料広告費を、日次6言語ショッパブル動画と専門ジャーナリズムへ転換。"
+  },
+  "Print / Export IR Summary": {
+    "ko": "IR 요약 인쇄 / PDF 저장",
+    "id": "Cetak / Ekspor Ringkasan IR",
+    "vi": "In / Xuất bản tóm tắt IR",
+    "zh-CN": "打印 / 导出 IR 摘要",
+    "ja": "IR概要の印刷／PDF保存"
+  },
+  "30% Net-Profit Share": {
+    "ko": "순이익 30% 성과 배분(Net Profit Share)"
+  },
+  "SISTAR Challengers Focus on Human Trust & Field Insights; Let 9 AI Centers Run Your Back-Office.": {
+    "ko": "SISTAR Challengers는 인간적 신뢰와 현장 인사이트에 집중하십시오. 백오피스 운영은 9대 AI 센터가 전담합니다."
+  },
+  "Estimate Monthly 30% Net-Profit Share Across Four Challenger Role Archetypes": {
+    "ko": "4대 Challenger 역할 아키타입별 월간 30% 순이익 배분 추정치"
+  },
+  "From Bounded TTP Sprints to Regional Joint-Venture Co-Foundership": {
+    "ko": "제약 조건 기반 TTP 스프린트에서 권역별 합작법인(JV) 공동 창업자로의 도약"
+  },
+  "Explore Challenger Programs & Onboarding Guides": {
+    "ko": "Challenger 프로그램 및 온보딩 가이드 탐색"
+  },
+  "Tiered Autonomy, AI Tooling Access & Upside Structure": {
+    "ko": "단계별 자율성, AI 툴링 접근 권한 및 업사이드 수익 구조"
+  },
+  "In the AI era, talented regional business developers, veterinary advisors, groomers, and digital creators should not be trapped in clerical spreadsheets—nor shut out of global equity upside. SISTAR Challengers equips independent operators across 8 international corridors with our Korean/global GMP product portfolios, 24/7 Ms. Scarlet quoting, and daily SISTAR Studio media assets under a transparent, modeled 30% project net-profit-sharing alignment.": {
+    "ko": "AI 시대에 역량 있는 지역 비즈니스 개발자(BD), 수의 어드바이저, 미용 전문가, 디지털 크리에이터들이 단순 행정용 스프레드시트에 갇히거나 글로벌 지분 업사이드에서 배제되어서는 안 됩니다. SISTAR Challengers는 8개 글로벌 코리더 전반의 독립 사업자들에게 한국 및 글로벌 GMP 제품 포트폴리오, 24/7 Ms. Scarlet 견적 솔루션, 데일리 SISTAR Studio 미디어 에셋을 지원하며, 투명하게 모델링된 30% 프로젝트 순이익 배분 체계로 이해관계를 완벽히 일치시킵니다."
+  },
+  "*Illustrative simulation assuming the selected net project contribution margin after landed COGS/logistics and a modeled 30% Challenger profit-share pool settled on the 25th monthly cycle. Realized payouts depend on product mix, collection completion, and local tax rules.": {
+    "ko": "*도착 기준 매출원가(COGS) 및 물류비를 차감한 프로젝트 순기여마진과 매월 25일 정산 주기로 모델링된 30% Challenger 수익 배분 풀을 가정한 예시 시뮬레이션입니다. 실현 지급액은 제품 믹스, 대금 수금 완료 여부 및 현지 세법에 따라 변동될 수 있습니다."
+  },
+  "Unlike gig-economy platforms that commoditize workers into low-margin tasks, SISTAR Challengers offers a clear six-tier institutional career path calibrated with Mind Company psychometric mentoring and SISTAR Edu playbooks.": {
+    "ko": "노동자를 저마진 단순 업무의 소모품으로 전락시키는 긱 이코노미 플랫폼과 달리, SISTAR Challengers는 Mind Company의 심리측정학적 멘토링과 SISTAR Edu 플레이북으로 정밀 보정된 명확한 6단계 기관급 커리어 패스를 제시합니다."
+  },
+  "New entrants begin with zero upfront franchise fees by completing bounded 14-to-30-day TTP (Target, Timeline, Process) sprints—and scale progressively into territory leaders, Mint-Colored O2O store partners, or equity-holding regional JV co-founders.": {
+    "ko": "신규 진입자는 초기 가맹비 전액 면제 조건으로 14~30일간의 한정적 TTP(Target, Timeline, Process) 스프린트를 완수하며 시작하여, 테리토리 리더, 민트 컬러 O2O 스토어 파트너, 나아가 지분을 보유한 권역별 합작법인(JV) 공동 창업자로 점진적 확장을 이룹니다."
+  },
+  "*Progression milestones and profit-share tiers reflect standard *SC Challenger agreements; specific equity carry and JV governance follow local corporate statutes.": {
+    "ko": "*성장 마일스톤 및 수익 배분 티어는 표준 *SC Challenger 계약 조건을 반영하며, 구체적인 지분 캐리(Equity Carry) 및 JV 거버넌스는 현지 상법 및 기업 법규를 따릅니다."
+  },
+  "Apply to join SISTAR Challengers Int'l and Team SISTAR Company — global talent onboarding and 30% profit-sharing venture alliance.": {
+    "ko": "SISTAR Challengers Int'l 및 Team SISTAR Company 합류 지원 — 글로벌 인재 온보딩 및 30% 이익 공유 벤처 얼라이언스."
+  },
+  "*SC (SISTAR Company) - Vibe Working : Intelligence on Tap - A Borderless 30% Net Profit-Sharing Meritocracy & AI Specialist Academy.": {
+    "ko": "*SC (SISTAR Company) - Vibe Working : Intelligence on Tap - 국경 없는 30% 순이익 배분 능력주의 시스템 및 AI 전문가 아카데미."
+  },
+  "14–30 day TTP validation sprints (clinic intros, localization, video reels, or group-buy host)": {
+    "ko": "14–30일 단위 TTP 실증 스프린트 (클리닉 파이프라인 연계, 로컬라이제이션, 비디오 릴스 제작 또는 공동구매 호스팅)"
+  },
+  "SISTAR Studio media kit, SisCart referral links & C04 SOP onboarding": {
+    "ko": "SISTAR Studio 미디어 키트, SisCart 추천 링크 및 C04 SOP 온보딩 지원"
+  },
+  "Per-milestone TTP sprint payout + reseller spread & 70% PG reorder credits": {
+    "ko": "마일스톤별 TTP 스프린트 보상 지급 + 리셀러 스프레드 마진 및 70% PG 재발주 크레딧"
+  },
+  "S3 – S4 • Project & Store Lead": {
+    "ko": "S3 – S4 • 프로젝트 & 스토어 리드 (Project & Store Lead)"
+  },
+  "Manages a city/provincial B2B vertical or operates a SISTAR Mint-Colored O2O node": {
+    "ko": "도시/주 단위 B2B 버티컬 총괄 관리 또는 SISTAR 민트 컬러 오프라인-온라인(O2O) 거점 노드 운영"
+  },
+  "Dedicated 6-lang portal, Ms. Scarlet RFQ agent, sample kits & CDOB cold-chain dispatch": {
+    "ko": "전용 6개국어 포털, Ms. Scarlet 견적(RFQ) 에이전트, 샘플 키트 및 CDOB 콜드체인 물류 출하 배정"
+  },
+  "Modeled 30% project net-profit share settled monthly via Qubit ERP": {
+    "ko": "Qubit ERP를 통해 매월 결제 정산되는 모델링 기반 프로젝트 순이익 30% 배분권"
+  },
+  "S5 – S6 • Country & JV Partner": {
+    "ko": "S5 – S6 • 국가 총괄 & 합작법인(JV) 파트너 (Country & JV Partner)"
+  },
+  "Leads national vertical expansion or co-founds a specialized spin-off / regional SPV": {
+    "ko": "국가 단위 버티컬 확장 주도 또는 특화 스핀오프 / 지역 특수목적법인(SPV) 공동 설립"
+  },
+  "Full 9-AI-Center orchestration, K-SURE BNPL trade-finance limits & custom GMP ODM lines": {
+    "ko": "9대 AI 센터 풀 오케스트레이션, K-SURE BNPL 무역금융 한도 배정 및 맞춤형 GMP ODM 제조 라인 가동"
+  },
+  "30% operating profit share + JV / Spin-Off equity co-ownership": {
+    "ko": "영업이익 30% 지분 배분 + JV / 스핀오프 법인 지분 공동 소유권 부여"
+  },
+  "Challenger Tier": {
+    "ko": "챌린저 티어 (Challenger Tier)"
+  },
+  "Operational Scope": {
+    "ko": "운영 및 실행 범위 (Operational Scope)"
+  },
+  "Provided *SC AI & Supply Arsenal": {
+    "ko": "제공되는 *SC AI 및 공급 인프라 아스널 (Supply Arsenal)"
+  },
+  "Compensation & Upside Structure": {
+    "ko": "보상 체계 및 업사이드(수익 공유) 구조"
+  },
+  "High-Trust Field Execution: Local Challengers focus on building hospital, distributor, and community relationships while Qubit ERP automates invoicing, customs, and 25th monthly settlements.": {
+    "ko": "고신뢰 현장 실행력: 현지 챌린저가 병의원, 총판 및 커뮤니티 파트너십 구축에 집중하는 동안 Qubit ERP가 인보이스 발행, 통관 및 매월 25일 정산 프로세스를 완전 자동화합니다."
+  },
+  "Location-Independent Vibe Working: Operating across Seoul, Jakarta, Bandung, Ho Chi Minh City, Singapore, Tokyo, or Los Angeles with full AI Center backing.": {
+    "ko": "위치 독립적 바이브 워킹(Location-Independent Vibe Working): 전방위 AI 센터의 인프라 지원을 바탕으로 서울, 자카르타, 반둥, 호치민, 싱가포르, 도쿄, 로스앤젤레스 전역에서 자유롭게 비즈니스를 전개합니다."
+  },
+  "Media & Live-Commerce Challengers: Hosting localized mall.sisTV product streams backed by daily Studio scripts.": {
+    "ko": "미디어 & 라이브 커머스 챌린저: 일 단위로 정밀 지원되는 Studio 스크립트를 기반으로 현지화된 mall.sisTV 라이브 프로덕트 스트리밍을 주관합니다."
+  },
+  "IPSA & O2O Store Operators: Turning certified grooming and clinical skills into thriving neighborhood anchors.": {
+    "ko": "IPSA & O2O 스토어 오퍼레이터: 공인된 프로페셔널 그루밍 및 임상 역량을 지역 내 핵심 앵커 거점 비즈니스로 스케일업합니다."
+  },
+  "Trade & Supply-Chain Specialists: Coordinating regional FCL customs clearing and hospital replenishment across 8 hubs.": {
+    "ko": "무역 & 공급망 스페셜리스트: 8개 글로벌 거점 허브 전역에서 권역별 FCL 통관 집행 및 병의원 보충 발주(Replenishment) 로지스틱스를 조율합니다."
+  },
+  "Qubit Star™ TTP System": {
+    "ko": "Qubit Star™ TTP 시스템"
+  },
+  "B2B Partnership →": {
+    "ko": "B2B 파트너십 →"
+  },
+  "Profit-Share Simulator &darr;": {
+    "ko": "수익 배분 시뮬레이터 &darr;"
+  },
+  "S1–S6 Progression Ladder": {
+    "ko": "S1–S6 승급 체계"
+  },
+  "INFOGRAPHIC 01 // INTERACTIVE CHALLENGER PROFIT-SHARE & REORDER SIMULATOR": {
+    "ko": "인포그래픽 01 // 인터랙티브 챌린저 수익 배분 및 재발주 시뮬레이터"
+  },
+  "ILLUSTRATIVE SETTLEMENT MODEL": {
+    "ko": "예시적 정산 모델"
+  },
+  "Monthly Attributed Project Gross Sales (USD)": {
+    "ko": "월간 귀속 프로젝트 총매출 (USD)"
+  },
+  "$35,000 / mo": {
+    "ko": "$35,000 / 월"
+  },
+  "MODELED MONTHLY CHALLENGER ATTRIBUTION": {
+    "ko": "모델링된 월간 챌린저 귀속액"
+  },
+  "25th Monthly ERP Settlement": {
+    "ko": "매월 25일 ERP 정산"
+  },
+  "Buyer 70% PG Reorder Pool": {
+    "ko": "바이어 70% PG 재발주 풀"
+  },
+  "Locks Repeat Client Retention": {
+    "ko": "반복 고객 리텐션 락인 확보"
+  },
+  "Annualized Operator Share: $42,840 / yr": {
+    "ko": "연환산 오퍼레이터 배분액: $42,840 / 연"
+  },
+  "Apply via Email →": {
+    "ko": "이메일 지원 →"
+  },
+  "01 // VIBE WORKING & THE S1 – S6 PROGRESSION LADDER": {
+    "ko": "01 // 바이브 워킹(VIBE WORKING) 및 S1 – S6 승급 체계"
+  },
+  "INFOGRAPHIC 02 // S1 – S6 CHALLENGER PROGRESSION & AUTHORITY MATRIX": {
+    "ko": "인포그래픽 02 // S1 – S6 챌린저 승급 및 권한 매트릭스"
+  },
+  "ILLUSTRATIVE CAREER RUBRIC": {
+    "ko": "예시적 커리어 루브릭"
+  },
+  "DETAILED CHAPTERS & SUB-MONOGRAPHS": {
+    "ko": "상세 챕터 및 세부 모노그래프"
+  },
+  "SECTION 01": {
+    "ko": "섹션 01"
+  },
+  "Open Challenger Guide (4 L3) →": {
+    "ko": "챌린저 가이드(4 L3) 열람 →"
+  },
+  "Open Challenger Guide (1 L3) →": {
+    "ko": "오픈 챌린저 가이드 (1 L3) →"
+  },
+  "Challenger Execution Track Track A: Regional Clinical / Vet Hospital BD Director (~34% Typical Net Project Margin) Track B: Provincial Petfood & B2B Wholesale Consolidator (~26% Typical Net Margin) Track C: Mint-Colored O2O Salon / Refill Node Operator (~32% Service + Pickup Margin) Track D: Shoppable Media Creator / Vibe AI SaaS Closer (~42% Digital/Media Net Margin)": {
+    "ko": "챌린저 실행 트랙 Track A: 권역 임상 / 동물병원 BD 디렉터 (~34% 통상 프로젝트 순마진율) Track B: 광역 펫푸드 및 B2B 도매 콘솔리데이터 (~26% 통상 순마진율) Track C: 민트 컬러 O2O 살롱 / 리필 노드 운영사 (~32% 서비스 + 픽업 마진율) Track D: 쇼퍼블 미디어 크리에이터 / Vibe AI SaaS 클로저 (~42% 디지털/미디어 순마진율)"
+  },
+  "Redirecting to https://proposal.sistarcompany.com/...": {
+    "ko": "https://proposal.sistarcompany.com/ 로 리다이렉트 중..."
+  },
+  "Global B2B Partnership Plug Your Factory, Clinic, Distribution Rail, or Hardware into 8 Global Bases.": {
+    "ko": "글로벌 B2B 파트너십: 귀사의 생산 시설, 클리닉, 유통 인프라 또는 하드웨어를 8대 글로벌 거점에 직접 연계하십시오."
+  },
+  "Choose Your Entry Coordinate Inside the *SC Enterprise Ecosystem": {
+    "ko": "*SC 엔터프라이즈 생태계 내 진입 좌표를 선택하십시오"
+  },
+  "From Initial Credential Check & Sample Kit to First Consolidated Shipment": {
+    "ko": "초기 자격 검증(Credential Check) 및 샘플 키트부터 최초 통합 선적(Consolidated Shipment)까지"
+  },
+  "Explore Detailed Partnership Tracks & Programs": {
+    "ko": "상세 파트너십 트랙 및 프로그램 탐색"
+  },
+  "Four Milestones From Inquiry to Live Cross-Border Execution": {
+    "ko": "문의부터 실시간 크로스보더(Cross-Border) 실행까지의 4대 마일스톤"
+  },
+  "Cross-border expansion should not require two years of solo regulatory waiting, speculative single-SKU container bets, or six-figure software integration bills. *SC Partnership provides structured commercial onboarding across six partner archetypes—connecting your capabilities directly to SISTAR Korea Co., Ltd. (K-SURE BNPL & FCL consolidation), SISTAR BH Korea (ISO 13485 / KVGMP CDMO), PT. SISTAR Indonesia (5 CDOB cold hubs & MAH), SISTAR Vietnam, and CosmoSeed Inc.": {
+    "ko": "국경 간 확장은 2년간의 규제 인허가 대기, 단일 SKU 컨테이너에 대한 투기적 베팅, 막대한 소프트웨어 통합 비용을 수반해서는 안 됩니다. *SC 파트너십은 6대 파트너 아키타입에 최적화된 체계적 상업 온보딩을 제공하여, 귀사의 핵심 역량을 SISTAR Korea Co., Ltd.(K-SURE BNPL 및 FCL 통합 선적), SISTAR BH Korea(ISO 13485 / KVGMP CDMO), PT. SISTAR Indonesia(5대 CDOB 콜드체인 허브 및 MAH), SISTAR Vietnam, CosmoSeed Inc.와 직접 결합합니다."
+  },
+  "Inspect commercial terms for the SISTAR Fair 3-Card Promotion, Multi-Brand Container Consolidation, Onshore ASEAN MAH Hosting, and Private-Label ODM on proposal.sistarcompany.com.": {
+    "ko": "proposal.sistarcompany.com에서 SISTAR Fair 3-Card 프로모션, 멀티브랜드 컨테이너 통합 선적, 역내 아세안(ASEAN) MAH 호스팅 및 프라이빗 라벨(PB) ODM에 대한 상업적 조건을 확인하십시오."
+  },
+  "We replace drawn-out distributor negotiations with a structured four-step onboarding protocol supported by AI Center 01 (Team BD & Team RA). Before any volume commitment is requested, our regulatory and trade desk maps your 10-digit HS tariff codes, destination MAH pathway, and channel ring-fencing boundaries.": {
+    "ko": "당사는 소모적인 유통사 협상을 AI Center 01(Team BD 및 Team RA)이 주도하는 구조화된 4단계 온보딩 프로토콜로 대체합니다. 최소 물량 약정(Volume Commitment)을 요구하기에 앞서, 당사의 규제 및 무역 데스크가 귀사의 10자리 HS 관세 코드, 진출국 MAH 인허가 경로, 채널 링펜싱(Ring-fencing) 경계를 정밀하게 매핑합니다."
+  },
+  "Where upfront cash is tight, eligible manufacturing and logistics partners can utilize 4-Way Qubit Offsetting—exchanging off-peak production capacity or warehouse bays for 6-language portal deployment, SISTAR Studio media packages, and international sales representation.": {
+    "ko": "초기 유동성이 제한적인 경우, 적격 제조 및 물류 파트너는 '4-Way Qubit 상계(Offsetting)' 모델을 활용할 수 있습니다. 비성수기 유휴 생산 케파 또는 물류 베이(Bay)를 6개 국어 포털 구축, SISTAR Studio 미디어 패키지, 글로벌 독점 판매 대행 권한과 상호 교환하십시오."
+  },
+  "*Timelines reflect typical pre-registered or mixed-FCL onboarding; new statutory veterinary drug or medical-device registrations vary by destination Ministry review schedules.": {
+    "ko": "*표시된 일정은 통상적인 기등록 품목 또는 혼적 FCL 온보딩 기준이며, 신규 법정 동물용의약품 또는 의료기기 인허가 등록은 진출국 관할 부처의 심사 일정에 따라 변동될 수 있습니다."
+  },
+  "Global Partner Onboarding, Commercial Integration & Co-Creation Gateway of *SC (SISTAR Company): Interactive Onboarding Protocols, 20-Track B2B Offer Sheet Execution, API & ERP Integration, and Joint Venture Structuring.": {
+    "ko": "*SC(SISTAR Company)의 글로벌 파트너 온보딩, 상업적 통합 및 공동 창출(Co-Creation) 게이트웨이: 대화형 온보딩 프로토콜, 20-트랙 B2B 오퍼 시트 실행, API 및 ERP 시스템 통합, 합작투자(JV) 구조화."
+  },
+  "Detailed monograph and operational guide under partnership.sistarcompany.com.": {
+    "ko": "partnership.sistarcompany.com에서 상세 모노그래프 및 운영 가이드를 확인하십시오."
+  },
+  "Step 01. Credential & Fit Check": {
+    "ko": "Step 01. 자격 검증 및 적합성 평가(Credential & Fit Check)"
+  },
+  "Days 1 – 3": {
+    "ko": "1~3일차"
+  },
+  "Submit company license, ISO/GMP/HACCP or clinic credentials via Ms. Scarlet / email.": {
+    "ko": "Ms. Scarlet 또는 이메일을 통해 사업자등록증, ISO/GMP/HACCP 인증서 혹은 병·의원 자격 증빙 제출."
+  },
+  "Gated access to confidential FOB/CIF tiers on proposal.sistarcompany.com": {
+    "ko": "proposal.sistarcompany.com 내 대외비 FOB/CIF 티어에 대한 인가된 게이트 접근 권한 부여"
+  },
+  "Step 02. Sample & Landed Sim": {
+    "ko": "Step 02. 샘플 검증 및 인도가격(Landed Cost) 시뮬레이션"
+  },
+  "Days 4 – 14": {
+    "ko": "4~14일차"
+  },
+  "Dispatch evaluation sample box + simulate RCEP/IK-CEPA/ATIGA duty & BNPL credit limit.": {
+    "ko": "평가용 샘플 박스 발송 및 RCEP/IK-CEPA/ATIGA 관세율·BNPL 여신 한도 시뮬레이션 실행."
+  },
+  "Verified landed margin sheet & territorial channel non-overlap agreement": {
+    "ko": "검증된 인도가격 마진 시트(Landed Margin Sheet) 및 권역별 채널 비경합 협약서 체결"
+  },
+  "Step 03. Portal & MAH Wiring": {
+    "ko": "Step 03. 포털 구축 및 MAH 연동"
+  },
+  "Days 15 – 30": {
+    "ko": "15~30일차"
+  },
+  "Clone 6-language brand/dealer storefront (if ODM/brand) & align onshore MAH import labels.": {
+    "ko": "6개 국어 지원 브랜드/딜러 스토어프론트 복제(ODM/브랜드 적용 시) 및 역내 MAH 수입 라벨링 정합화."
+  },
+  "Live digital RFQ tray, QRIS/PG split hooks & SISTAR Studio launch assets": {
+    "ko": "라이브 디지털 RFQ 트레이, QRIS/PG 분할 정산 훅(Split Hooks) 및 SISTAR Studio 론칭 에셋 배포"
+  },
+  "Step 04. First FCL / Pool Launch": {
+    "ko": "Step 04. 초도 FCL 및 풀(Pool) 론칭"
+  },
+  "Day 30+": {
+    "ko": "30일차 이후"
+  },
+  "Execute mixed-brand FCL shipment, SisCart pre-order pool, or Cheongdo RaaS deployment.": {
+    "ko": "멀티 브랜드 혼적 FCL 선적, SisCart 프리오더 풀(Pool), 또는 청도 RaaS 배치 실행."
+  },
+  "Active recurring reorder loop with 70% PG fee cashback & Qubit ERP tracking": {
+    "ko": "70% PG 수수료 캐시백 및 Qubit ERP 추적 기반의 활성화된 정기 재주문 루프 확립"
+  },
+  "Onboarding Step": {
+    "ko": "온보딩 단계"
+  },
+  "Typical Window": {
+    "ko": "표준 소요 기간"
+  },
+  "Core Due-Diligence & Setup Action": {
+    "ko": "핵심 실사(Due-Diligence) 및 셋업 실행 과제"
+  },
+  "Partner Deliverable": {
+    "ko": "파트너 핵심 인도물(Deliverable)"
+  },
+  "Direct Factory-to-Onshore Solidarity: Helping specialized GMP, HACCP, and hardware makers export across 8 corridors without multi-broker margin erosion.": {
+    "ko": "공장 직결형 온쇼어(Onshore) 연대: 전문화된 GMP, HACCP 및 하드웨어 제조사가 다단계 중개 마진 잠식 없이 8대 무역 회랑(Corridor) 전역으로 직수출할 수 있도록 지원."
+  },
+  "Tangible Evaluation First: Qualified clinic, distributor, and ODM applicants receive curated physical evaluation kits paired with landed-cost FTA simulations.": {
+    "ko": "실물 평가 우선 원칙: 적격 병원, 유통사 및 ODM 파트너를 대상으로 FTA 인코텀즈 수입 총비용(Landed-cost) 시뮬레이션이 수반된 맞춤형 실물 평가 키트를 제공합니다."
+  },
+  "Mixed-FCL Importer Advantage: Combine 46+ Korean petfood SKUs, clinical topicals, and IVD kits in one container.": {
+    "ko": "Mixed-FCL 수입사 전용 우대: 46개 이상의 K-펫푸드 SKU, 임상용 외용제, 체외진단(IVD) 키트를 단일 컨테이너로 통합 선적 지원."
+  },
+  "Clinical Hospital Alliance: Protected Tier-A veterinary pricing paired with point-of-care analyzer placement.": {
+    "ko": "임상 병원 얼라이언스: 현장진단(POCT) 분석기 공급(Placement)과 연계된 최상위 Tier-A 동물병원 전용 공급가 보장."
+  },
+  "AgTech & RaaS Partner Desk: Onboard idle farmland (Space Bank), robotics, and municipal B2G rooms with CosmoSeed Inc. ↗": {
+    "ko": "AgTech & RaaS 파트너 데스크: CosmoSeed Inc.와 함께 유휴 농지(스페이스 뱅크), 자동화 로보틱스 및 지자체 B2G 조달 파이프라인을 온보딩하십시오. ↗"
+  },
+  "Official Deal Decks: proposal.sistarcompany.com ↗": {
+    "ko": "공식 딜 덱(Deal Decks): proposal.sistarcompany.com ↗"
+  },
+  "Investor IR →": {
+    "ko": "투자자 IR →"
+  },
+  "6 Partner Tracks &darr;": {
+    "ko": "6대 파트너십 트랙 &darr;"
+  },
+  "Review Live Deal Proposals ↗": {
+    "ko": "진행 중인 딜 제안서(Live Deal Proposals) 검토 ↗"
+  },
+  "READY-TO-EXECUTE DEAL PROPOSALS": {
+    "ko": "즉시 실행 가능한 딜 제안서 (READY-TO-EXECUTE DEAL PROPOSALS)"
+  },
+  "Open proposal.sistarcompany.com ↗": {
+    "ko": "proposal.sistarcompany.com 바로가기 ↗"
+  },
+  "INFOGRAPHIC 01 // SIX SPECIALIZED B2B PARTNERSHIP TRACKS": {
+    "ko": "인포그래픽 01 // 6대 특화 B2B 파트너십 트랙"
+  },
+  "RING-FENCED CHANNEL PROTECTION": {
+    "ko": "링펜스(Ring-Fenced) 유통 채널 독점 보호 체계"
+  },
+  "01 // TRANSPARENT 4-STEP PARTNER ONBOARDING": {
+    "ko": "01 // 투명한 4단계 파트너 온보딩 프로세스"
+  },
+  "INFOGRAPHIC 02 // FAST-TRACK ONBOARDING TIMELINE": {
+    "ko": "인포그래픽 02 // 패스트트랙 온보딩 타임라인"
+  },
+  "TYPICAL ONBOARDING CADENCE": {
+    "ko": "표준 온보딩 케이던스 (TYPICAL ONBOARDING CADENCE)"
+  },
+  "AGTECH, ROBOTICS & B2G PARTNERSHIP TRACK • COSMOSEED INC.": {
+    "ko": "애그테크(AGTECH), 로보틱스 & B2G 파트너십 트랙 • COSMOSEED INC."
+  },
+  "CosmoSeed Partner Desk ↗": {
+    "ko": "CosmoSeed 파트너 데스크 ↗"
+  },
+  "Open Partnership Dossier →": {
+    "ko": "파트너십 도시에(Dossier) 열람 →"
+  },
+  "Partner with CosmoSeed Inc. ( ) for 4-season Cheongdo hardware validation, Yield-Lock origin QR certification, and 8-country B2B off-take via .": {
+    "ko": "CosmoSeed Inc. ( )와의 전략적 파트너십을 통해 사계절 청도 하드웨어 실증, Yield-Lock 원산지 QR 인증, 및 를 통한 8개국 B2B 오프테이크(Off-take) 계약을 확보하십시오."
+  },
+  "Onboard Idle Farmland (Space Bank), RaaS Hardware Ventures & Municipal STEM Pavilions": {
+    "ko": "유휴 농지(Space Bank), RaaS 하드웨어 벤처 및 지자체 STEM 파빌리온 온보딩"
+  },
+  "01 // DUAL-TRACK UNIT ECONOMICS & DEFENSIBLE PHYSICAL MOAT": {
+    "ko": "01 // 듀얼 트랙 유닛 이코노믹스 & 방어 가능한 실물 경제적 해자(Defensible Physical Moat)"
+  },
+  "INFOGRAPHIC 02 // INTERACTIVE DUAL-TRACK PORTFOLIO MIX SIMULATOR": {
+    "ko": "인포그래픽 02 // 인터랙티브 듀얼 트랙 포트폴리오 믹스 시뮬레이터"
+  },
+  "ILLUSTRATIVE PLANNING BANDS": {
+    "ko": "예시적 전략 기획 밴드(Illustrative Planning Bands)"
+  },
+  "Revenue Mix: Track B (AI SaaS, Cloning & MCP) vs. Track A (Physical Trade/Bio)": {
+    "ko": "매출 믹스: 트랙 B (AI SaaS, 클로닝 & MCP) vs. 트랙 A (실물 무역/바이오)"
+  },
+  "35% SaaS / 65% Trade": {
+    "ko": "35% SaaS / 65% 실물 무역"
+  },
+  "MODELED BLENDED PORTFOLIO METRICS": {
+    "ko": "모델링된 통합(Blended) 포트폴리오 지표"
+  },
+  "Modeled Blended Gross Margin": {
+    "ko": "모델링된 통합 매출총이익률(Blended Gross Margin)"
+  },
+  "Weighted Dual-Track GM": {
+    "ko": "가중 듀얼 트랙 GM"
+  },
+  "Working-Capital Discipline": {
+    "ko": "운전자본 규율(Working-Capital Discipline)"
+  },
+  "Pre-Deposit + Insured B/L": {
+    "ko": "사전 계약금 + 보험 부보 B/L"
+  },
+  "Fixed Admin Shield: 24/7 AI Core + 30% Profit-Share Challengers": {
+    "ko": "고정 관리비 방어 체계(Fixed Admin Shield): 24/7 AI 코어 + 30% 이익 공유형 챌린저"
+  },
+  "Request Data Room →": {
+    "ko": "데이터룸 열람 요청 →"
+  },
+  "DEDICATED SPIN-OFF IR TRACK • COSMOSEED INC.": {
+    "ko": "스핀오프 전용 IR 트랙 • COSMOSEED INC."
+  },
+  "CosmoSeed IR Portal ↗": {
+    "ko": "CosmoSeed IR 포털 ↗"
+  },
+  "Open IR Chapter →": {
+    "ko": "IR 챕터 열람 →"
+  },
+  "Gross-Margin Assumption Scenario Base Planning Midpoint (55% Physical/Clinical GM • 80% AI SaaS/API GM) Conservative Band Floor (45% Physical Trade GM • 75% AI SaaS GM) Clinical/IP Enriched Upper Band (65% VetRx/IVD GM • 85% AI SaaS/MCP GM)": {
+    "ko": "매출총이익률(Gross-Margin) 추정 시나리오 기준 기획 중간값 (실물/임상 GM 55% • AI SaaS/API GM 80%) 보수적 밴드 하한선 (실물 무역 GM 45% • AI SaaS GM 75%) 임상/IP 강화 상한 밴드 (동물의약품(VetRx)/IVD GM 65% • AI SaaS/MCP GM 85%)"
+  },
+  "Review our dedicated smart-farming AI spin-off ( )—isolating high-margin Agentic OS & Origin-Verify SaaS IP from physical commodity trade cleared on .": {
+    "ko": "당사의 스마트 파밍 AI 전용 스핀오프( )를 검토하십시오 — 에서 결제·청산되는 실물 원자재 무역으로부터 고마진 Agentic OS 및 원산지 검증(Origin-Verify) SaaS IP를 분리합니다."
+  },
+  "CosmoSeed Inc. — Asset-Light AI Farming Intelligence & Two-Track Valuation Architecture": {
+    "ko": "CosmoSeed Inc. — 에셋 라이트(Asset-Light) AI 파밍 인텔리전스 & 듀얼 트랙 밸류에이션 아키텍처"
+  },
+  "SISTAR Media & Studio Replacing Paid-Ad Burn with Daily 6-Language Shoppable Video & Authority Journalism.": {
+    "ko": "SISTAR Media & Studio: 일일 6개 국어 쇼퍼블 비디오 및 권위적 저널리즘을 통해 유료 광고비 소진(Ad Burn) 구조를 근본적으로 대체"
+  },
+  "From Overnight Market Signal to 6-Language Video, AI Search Indexing & QR Checkout": {
+    "ko": "익일 시장 시그널 포착부터 6개 국어 비디오 생성, AI 검색 인덱싱 및 QR 체크아웃까지의 완결적 파이프라인"
+  },
+  "Building Permanent Digital Real Estate Instead of Renting Fleeting Ad Clicks": {
+    "ko": "일회성 광고 클릭 임차가 아닌 영구적 디지털 자산(Real Estate) 구축"
+  },
+  "Explore Media Channels, Publications & Studio Archives": {
+    "ko": "미디어 채널, 간행물 및 스튜디오 아카이브 탐색"
+  },
+  "Channel Mandate, Output Cadence & Commercial Conversion Link": {
+    "ko": "채널별 핵심 과업, 산출 주기 및 상업적 전환 연계 구조"
+  },
+  "Global brands routinely surrender 25%–35% of gross revenue to paid social-media bidding and external creative retainers. Powered by AI Center 03 (MEDIA_CENTER) and Founder Project 15, *SC Media operates an in-house programmatic content engine—combining SISTAR Studio / Studio Butter (targeting 10+ daily localized video, clinical detailer, and social assets per active venture), The SISTAR Post (citation-grounded B2B trade & clinical briefings), and mall.sisTV instant QR video commerce.": {
+    "ko": "글로벌 브랜드들은 통상 총매출의 25%~35%를 유료 소셜 미디어 비딩 및 외부 크리에이티브 대행료로 소진합니다. AI Center 03(MEDIA_CENTER) 및 Founder Project 15 기반 하에, *SC Media는 SISTAR Studio / Studio Butter(활성 벤처당 일일 10개 이상의 현지화 비디오, 임상 디테일러, 소셜 에셋 산출 타깃), The SISTAR Post(인용 기반 B2B 무역 및 임상 브리핑), mall.sisTV 실시간 QR 비디오 커머스를 결합한 인하우스 프로그래매틱 콘텐츠 엔진을 가동합니다."
+  },
+  "Veterinarians, hospital procurement directors, and international FCL importers rarely make purchasing decisions from flashy banner ads—they respond to credible clinical data, transparent regulatory guides, and authentic product demonstrations.": {
+    "ko": "수의사, 병원 구매 총괄 책임자 및 글로벌 FCL 수입사는 화려한 배너 광고만으로 구매 결정을 내리지 않습니다. 이들은 신뢰도 높은 임상 데이터, 투명한 규제 가이드라인, 그리고 실증적인 제품 시연에 반응합니다."
+  },
+  "*SC Media pairs The SISTAR Post's long-form editorial authority with Studio Butter (PT. SISTAR Indonesia Divisi 07) and Korean studio live-commerce streams—and packages the entire automated workflow externally as Agency-in-a-Box on Qubit-Biz.": {
+    "ko": "*SC Media는 The SISTAR Post의 롱폼 에디토리얼 권위와 Studio Butter(PT. SISTAR Indonesia Divisi 07) 및 한국 스튜디오의 라이브 커머스 스트림을 결합하며, 전체 자동화 워크플로우를 Qubit-Biz 상의 Agency-in-a-Box 형태로 외부에 패키징 제공합니다."
+  },
+  "*SC SISTAR Studio: Institutional monograph detailing the zero-sunk-capex media architecture, automated AI content generation pipelines, 20-track B2B offer sheets, and unmanned shoppable video networks.": {
+    "ko": "*SC SISTAR Studio: 무매몰 자본적지출(Zero-Sunk-CAPEX) 미디어 아키텍처, 자동화 AI 콘텐츠 생성 파이프라인, 20트랙 B2B 오퍼 시트, 무인 쇼퍼블 비디오 네트워크를 상술한 기관용 모노그래프."
+  },
+  "*SC The SISTAR Post: Institutional monograph detailing the zero-sunk-capex global journalism wire, automated macroeconomic trade analysis, 20-track B2B offer sheets, and IATA/IADA verified newsroom.": {
+    "ko": "*SC The SISTAR Post: 무매몰 자본적지출(Zero-Sunk-CAPEX) 글로벌 저널리즘 와이어, 자동화 거시경제 무역 분석, 20트랙 B2B 오퍼 시트, IATA/IADA 검증 뉴스룸을 상술한 기관용 모노그래프."
+  },
+  "1. SISTAR Studio (KR & Global Forge)": {
+    "ko": "1. SISTAR Studio (KR & 글로벌 거점)"
+  },
+  "6-language product videos, packaging visuals, clinical detailers & 3D twin showcases": {
+    "ko": "6개 국어 제품 비디오, 패키징 비주얼, 임상 디테일러 및 3D 트윈 쇼케이스"
+  },
+  "All 15 Founder Projects & Biz-Galaxy vertical brands": {
+    "ko": "15개 Founder Project 전반 및 Biz-Galaxy 버티컬 브랜드"
+  },
+  "Compresses external creative agency burn while supplying daily GTM assets": {
+    "ko": "외부 크리에이티브 에이전시 비용 지출을 압축하는 동시에 일일 GTM 에셋 지속 공급"
+  },
+  "2. The SISTAR Post (Editorial & GEO Desk)": {
+    "ko": "2. The SISTAR Post (에디토리얼 & GEO 데스크)"
+  },
+  "FTA/MAH trade briefings, veterinary clinical reviews & quantum-commerce whitepapers": {
+    "ko": "FTA/MAH 무역 브리핑, 수의학 임상 리뷰 및 퀀텀 커머스 백서"
+  },
+  "B2B importers, hospital directors, VCs & AI search crawlers": {
+    "ko": "B2B 수입사, 병원 경영진, VC 및 AI 검색 크롤러"
+  },
+  "High-trust inbound B2B RFQ generation into scarlet-ai & proposal": {
+    "ko": "scarlet-ai 연계 고신뢰 인바운드 B2B 견적요청서(RFQ) 생성 및 제안 체계"
+  },
+  "3. Studio Butter & sisTV (Divisi 07 Indonesia & ASEAN)": {
+    "ko": "3. Studio Butter & sisTV (디비전 07 인도네시아 & 아세안)"
+  },
+  "Localized Bahasa/Vietnamese live-commerce broadcasts & short-form QR reels": {
+    "ko": "현지화된 바하사/베트남어 라이브커머스 방송 및 숏폼 QR 릴스"
+  },
+  "Pet households, groomers, resellers & clinic communities": {
+    "ko": "반려가구, 전문 그루머, 리셀러 및 클리닉 커뮤니티"
+  },
+  "Instant QRIS checkout on mall.sisTV & SisCart regional pools": {
+    "ko": "mall.sisTV 기반 즉각적 QRIS 결제 및 SisCart 권역별 유동성 풀"
+  },
+  "Turnkey daily multilingual content & GEO landing-page subscription for SMEs": {
+    "ko": "중소·중견 제조기업(SME)을 위한 턴키형 일간 다국어 콘텐츠 및 GEO 랜딩페이지 구독 솔루션"
+  },
+  "External export manufacturers & Biz-Hub ODM partners": {
+    "ko": "대외 수출 제조사 및 Biz-Hub ODM 파트너"
+  },
+  "Recurring B2B subscription or 4-Way ODM barter revenue via qubit-biz": {
+    "ko": "qubit-biz 기반 정기 B2B 구독 수익 또는 4자간(4-Way) ODM 바터 매출"
+  },
+  "Media Division": {
+    "ko": "미디어 사업부"
+  },
+  "Primary Content Format": {
+    "ko": "핵심 콘텐츠 포맷"
+  },
+  "Direct Monetization & Ecosystem Link": {
+    "ko": "직접 수익화 및 생태계 연계 구조"
+  },
+  "In-House Cinematography × Programmatic Localization: Shooting real clinical, companion, and bio-field products once and adapting scripts, captions, and QR checkout overlays across EN, KR, ID, VN, CN, and JP.": {
+    "ko": "자체 시네마토그래피 × 프로그래머틱 현지화: 실제 임상, 반려동물, 바이오 필드 제품을 1회 실사 촬영 후 EN, KR, ID, VN, CN, JP 전반에 걸쳐 스크립트, 자막, QR 결제 오버레이를 동적 변환"
+  },
+  "The SISTAR Post Editorial Desk: Publishing deep-dive cross-border tariff briefings, veterinary dermatology clinical notes, and smart-farming origin whitepapers.": {
+    "ko": "The SISTAR Post 에디토리얼 데스크: 심층 크로스보더 관세 브리핑, 수의 피부과학 임상 노트 및 스마트팜 원산지 백서 발행"
+  },
+  "Documentary Product Visuals: Authentic optical photography free from artificial stock clichés.": {
+    "ko": "다큐멘터리 프로덕트 비주얼: 인위적인 스톡 클리셰를 배제한 정통 광학 실사 촬영"
+  },
+  "6-Language Voice & Briefing Podcasts: Turning written monographs into accessible executive and clinical audio briefs.": {
+    "ko": "6개 국어 음성 & 브리핑 팟캐스트: 서면 모노그래프를 경영진 및 임상의 전용 고접근성 오디오 브리프로 변환"
+  },
+  "Zero-Friction Video-to-Cart: Connecting mobile viewers directly to pre-sold group-buys and 70% PG reorder wallets.": {
+    "ko": "마찰 없는 비디오-투-카트(Video-to-Cart): 모바일 시청자를 사전 판매형 공동구매 및 70% PG 재주문 월렛으로 직접 전환 연결"
+  },
+  "Shoppable Mall: Scarlet-AI →": {
+    "ko": "쇼퍼블 몰: Scarlet-AI →"
+  },
+  "4-Stage Organic Pipeline &darr;": {
+    "ko": "4단계 오가닉 파이프라인 &darr;"
+  },
+  "4 Core Media Channels": {
+    "ko": "4대 핵심 미디어 채널"
+  },
+  "INFOGRAPHIC 01 // ORGANIC ATTENTION-TO-TRANSACTION PIPELINE": {
+    "ko": "인포그래픽 01 // 오가닉 어텐션-투-트랜잭션 파이프라인"
+  },
+  "01 • SIGNAL BRIEF": {
+    "ko": "01 • 시그널 브리프"
+  },
+  "Nightly Trend & RAG Hook": {
+    "ko": "나이틀리 트렌드 & RAG 훅"
+  },
+  "Data Factory & Company RAG surface high-intent clinical, pet-nutrition, and trade topics backed by verified COA facts.": {
+    "ko": "Data Factory 및 Company RAG는 검증된 COA 데이터를 기반으로 구매 의도가 높은 임상, 반려동물 영양, 무역 핵심 아젠다를 발굴 및 도출합니다."
+  },
+  "02 • FORGE (10+ / DAY)": {
+    "ko": "02 • 포지 (일 10건 이상)"
+  },
+  "SISTAR Studio Render": {
+    "ko": "SISTAR Studio 렌더"
+  },
+  "Produces target 10+ daily localized short-form reels, hospital detailer cards, and technical monographs across 6 languages.": {
+    "ko": "6개 국어 전반에 걸쳐 일일 10건 이상의 타깃 맞춤형 숏폼 릴스, 병의원 디테일러 카드 및 테크니컬 모노그래프를 정밀 생성합니다."
+  },
+  "03 • INDEX (SEO / GEO)": {
+    "ko": "03 • 인덱스 (SEO / GEO)"
+  },
+  "The SISTAR Post Authority": {
+    "ko": "The SISTAR Post 오소리티"
+  },
+  "Publishes Schema.org JSON-LD structured articles engineered for organic discovery across search engines and enterprise AI assistants.": {
+    "ko": "검색 엔진 및 엔터프라이즈 AI 어시스턴트 전반의 오가닉 탐색에 최적화 설계된 Schema.org JSON-LD 구조화 아티클을 배포합니다."
+  },
+  "04 • CONVERT": {
+    "ko": "04 • 컨버트"
+  },
+  "Embedded video QR codes route consumers to SisCart group-buys and B2B buyers straight into 24/7 Ms. Scarlet RFQ closing.": {
+    "ko": "임베디드 비디오 QR 코드를 통해 일반 소비자를 SisCart 공동구매로, B2B 바이어를 24/7 실시간 가동되는 Ms. Scarlet RFQ 클로징 파이프라인으로 직결 라우팅합니다."
+  },
+  "01 // AUTHORITY JOURNALISM MEETS SHOPPABLE VIDEO": {
+    "ko": "01 // 오소리티 저널리즘과 쇼퍼블 비디오의 융합"
+  },
+  "INFOGRAPHIC 02 // FOUR-PILLAR *SC MEDIA ECOSYSTEM": {
+    "ko": "인포그래픽 02 // 4대 축 *SC 미디어 에코시스템"
+  },
+  "6-LANGUAGE SYNDICATION": {
+    "ko": "6개 국어 신디케이션"
+  },
+  "Open Media Channel →": {
+    "ko": "미디어 채널 바로가기 →"
+  },
+  "SECTION 02": {
+    "ko": "섹션 02"
   }
 };
