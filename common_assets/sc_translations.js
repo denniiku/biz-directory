@@ -121044,5 +121044,560 @@ window.SC_TRANSLATIONS = {
   },
   "Replaced Legacy PG / Broker Fee Benchmark 6.0% Typical Cross-Border PG + Sub-Broker Spread 4.5% Regional B2B Gateway & FX Handling Spread 8.0% Marketplace Commission + Ad-Toll Benchmark": {
     "ko": "대체된 레거시 PG / 브로커 수수료 벤치마크 6.0% 전형적 크로스보더 PG + 서브 브로커 스프레드 4.5% 역내 B2B 게이트웨이 및 FX 취급 스프레드 8.0% 마켓플레이스 수수료 + 광고 통행세(Ad-Toll) 벤치마크"
+  },
+  "50% Pre-Order Demand Pooling, Challenger Resell & Zero-Wastage Rotation.": {
+    "ko": "50% 선입금 수요 집약 공동구매, 글로벌 챌린저 리셀 및 FEFO 재고 제로 순환 엔진.",
+    "id": "Pengumpulan Permintaan Pra-Pesan 50%, Resell Challenger & Rotasi Zero-Wastage.",
+    "vi": "Gom cầu đặt trước 50%, Mạng lưới bán lại Challenger & Luân chuyển hàng tồn Zero-Wastage.",
+    "zh-CN": "50% 预付定金集采破壁、全球挑战者分销与 FEFO 零浪费库存周转引擎。",
+    "ja": "50%前受金による需要集約共同購入、チャレンジャー再販＆FEFOゼロウェイスト在庫循環。"
+  },
+  "Micro-Sachet Kitting, Vision AI Shared 3PL & Neighborhood Mint Nodes.": {
+    "ko": "마이크로 사셰 온디맨드 소분, 비전 AI 공유 3PL 물류 및 동네 Mint O2O 픽업·체험 거점.",
+    "id": "Pengemasan Mikro-Sachet, 3PL Bersama Vision AI & Gerai O2O Lingkungan Mint.",
+    "vi": "Đóng gói gói nhỏ theo yêu cầu, Kho 3PL chia sẻ Vision AI & Điểm O2O khu phố Mint.",
+    "zh-CN": "微型袋按需分装、视觉 AI 共享 3PL 仓储与社区 Mint O2O 体验自提节点。",
+    "ja": "マイクロサシェ小分けODM、ビジョンAI共有3PL＆地域密着型Mint O2Oピックアップ拠点。"
+  },
+  "Neighborhood Group-Buying Unlocking Factory Tiers & Cold-Locker Pickup.": {
+    "ko": "동네 기반 수요 응집으로 공장 도매가를 해금하고 스마트 냉장 락커로 수령하는 공동구매.",
+    "id": "Pembelian Kelompok Lingkungan yang Membuka Harga Pabrik & Ambil di Loker Dingin.",
+    "vi": "Mua chung theo khu phố mở khóa giá sỉ nhà máy & Nhận hàng tại tủ khóa lạnh thông minh.",
+    "zh-CN": "社区集采解锁工厂批发阶梯价，智能冷链自提柜便捷取货。",
+    "ja": "地域単位の共同購入で工場卸価格を解放し、スマート冷蔵ロッカーで受け取る近隣コマース。"
+  },
+  "Asset-Light Neighborhood Pet Wellness, Eco-Refill & O2O Pickup Hubs.": {
+    "ko": "자산경량화 동네 펫 웰니스 스파, 친환경 보태니컬 리필 바 및 O2O 픽업 커뮤니티 거점.",
+    "id": "Hub Kebugaran Hewan Lingkungan Asset-Light, Isi Ulang Ramah Lingkungan & Pickup O2O.",
+    "vi": "Điểm O2O chăm sóc thú cưng tinh gọn, Trạm chiết rót sinh thái & Nhận hàng khu phố.",
+    "zh-CN": "轻资产社区宠物健康洗护、植物洗发水环保续装吧与 O2O 自提中心。",
+    "ja": "アセットライトな地域ペットウェルネス・エコリフィルバー＆O2Oピックアップ拠点。"
+  },
+  "Open Venue Specification →": {
+    "ko": "세부 플랫폼 명세 열기 →",
+    "id": "Buka Spesifikasi Venue →",
+    "vi": "Mở thông số sàn →",
+    "zh-CN": "打开专席技术规范 →",
+    "ja": "プラットフォーム仕様を開く →"
+  },
+  "Inspect O2O / 3PL Spec →": {
+    "ko": "O2O / 3PL 명세 열기 →",
+    "id": "Lihat Spesifikasi O2O / 3PL →",
+    "vi": "Xem thông số O2O / 3PL →",
+    "zh-CN": "查看 O2O / 3PL 规范 →",
+    "ja": "O2O / 3PL仕様を開く →"
+  },
+  "← 02. AI Marketplaces": {
+    "ko": "02. AI 마켓플레이스"
+  },
+  "SISTAR Mint-Colored Shop": {
+    "ko": "SISTAR 민트 컬러 숍"
+  },
+  "02 • CONSOLIDATE": {
+    "ko": "02 • 화물 집적 및 통합 집하 (CONSOLIDATE)"
+  },
+  "K-SURE BNPL & 4-Way Offset": {
+    "ko": "K-SURE BNPL 및 4자간 상계 정산 (4-Way Offset)"
+  },
+  "Robot Market": {
+    "ko": "로보틱스 마켓플레이스 (Robot Market)"
+  },
+  "SISTAR Studio Media →": {
+    "ko": "SISTAR Studio 미디어 →"
+  },
+  "MARKET 04 • WORKS WITH SISFARM": {
+    "ko": "MARKET 04 • SISFARM 연동 시스템"
+  },
+  "SisCart & NearBuy Neighborhood Group-Buying Unlocking Factory Tiers & Cold-Locker Pickup.": {
+    "ko": "SisCart & NearBuy 하이퍼로컬 공동구매: 공장도 단가 티어 진입 및 콜드 라커 픽업 연동."
+  },
+  "Four Structural Levers Compressing Retail Markup & Last-Mile Cost": {
+    "ko": "리테일 마진(Retail Markup) 및 라스트마일 비용을 구조적으로 압축하는 4대 레버"
+  },
+  "How Regional Demand Waves Collapse Directly into Pre-Allocated Cross-Dock Zones": {
+    "ko": "지역 수요 파동(Demand Waves)이 사전 할당된 크로스도킹 존으로 직접 수렴(Collapse)하는 메커니즘"
+  },
+  "District Intent Wave -> Q* Threshold Unlock -> Direct Cross-Dock & Locker Drop": {
+    "ko": "권역별 구매 의향 파동(District Intent Wave) → Q* 임계값 언락(Threshold Unlock) → 다이렉트 크로스도크 및 스마트 라커 드롭"
+  },
+  "Individual pet households, independent veterinary clinics, and neighborhood pet shops rarely command container-level factory pricing on their own. SisCart aggregates verified regional purchase intent (Buy4Me) by district—such as South Jakarta, Bandung, Surabaya, or Ho Chi Minh City—unlocking factory wholesale price tiers once cluster volume reaches threshold Q*, and fulfilling orders via +2&deg;C–8&deg;C smart cold lockers, Mint-Colored pickup nodes, or S-Quick couriers.": {
+    "ko": "개별 반려가구, 독립 동물병원 및 로컬 펫숍이 단독으로 컨테이너 단위의 공장도 공급가(Factory Pricing)를 확보하는 것은 구조적으로 불가능합니다. SisCart는 남부 자카르타, 반둥, 수라바야, 호치민 등 권역별로 검증된 지역 구매 의향(Buy4Me)을 집계하여, 클러스터 물량이 임계치 Q*에 도달하는 즉시 공장 직발주 도매가 티어를 개방합니다. 이후 주문 건은 +2°C–8°C 스마트 콜드 라커, 민트 컬러 픽업 노드 또는 S-Quick 배송망을 통해 즉각 풀필먼트됩니다."
+  },
+  "Standard e-commerce warehouses hold thousands of slow-moving SKUs for months while paying high urban rent and individual parcel courier rates on every single box.": {
+    "ko": "기존 이커머스 풀필먼트 센터는 높은 도심 임대료를 부담하며 수천 개의 저회전 SKU를 수개월간 적재하고, 단일 출고 박스마다 개별 택배 운임을 지출하는 비효율을 수반합니다."
+  },
+  "On SisCart, demand is pooled before regional cross-dock dispatch. Whether 50 multi-cat households and catteries in Bandung pool orders for CA KOREA 20kg bags and Scarlett the Cat functional recipes, or a cluster of veterinary clinics in Jabodetabek jointly locks a pallet of diagnostic consumables via PT. SISTAR Indonesia, each pallet arrives pre-assigned to its destination district.": {
+    "ko": "SisCart에서는 지역 크로스도크 배차 이전에 수요 풀링(Pooling)이 선행 완료됩니다. 반둥 지역 50여 곳의 다묘 가정과 캐터리가 CA KOREA 20kg 대용량 백 및 Scarlett the Cat 기능성 포뮬러를 공동 발주하든, 자보데타벡(Jabodetabek) 동물병원 클러스터가 PT. SISTAR Indonesia를 통해 진단 시약 팔레트를 공동 락인(Lock-in)하든, 모든 팔레트는 입고 시점에 이미 최종 목적 권역별로 사전 할당(Pre-assigned)되어 유입됩니다."
+  },
+  "SisCart NearBuy Cold Click-and-Collect: Temperature-controlled neighborhood smart lockers and local O2O pickup anchors cut last-mile failed-delivery costs while protecting product freshness.": {
+    "ko": "SisCart NearBuy 콜드 클릭앤컬렉트(Cold Click-and-Collect): 정밀 온습도 제어 스마트 로컬 라커와 지역 거점 O2O 픽업 앵커를 구축하여, 제품의 신선도와 활성을 완벽히 보존하는 동시에 라스트마일 배송 실패 비용을 근본적으로 제거합니다."
+  },
+  "Pre-Allocated District Cross-Docking: Incoming containers split immediately onto color-zoned district pallets rather than sitting in long-term speculative storage.": {
+    "ko": "권역 사전 할당형 크로스도킹(Pre-Allocated District Cross-Docking): 입고된 컨테이너는 투기적 장기 보관(Speculative Storage) 단계 없이, 컬러 코드로 식별된 권역별 목적지 팔레트로 즉각 분할 환적됩니다."
+  },
+  "Thermal Integrity to the Neighborhood: Insulated totes preserve probiotic, supplement, and tropical soft-kibble quality during district drops.": {
+    "ko": "지역 엔드포인트 단열 무결성(Thermal Integrity): 특수 단열 토트(Insulated Totes)를 적용하여 권역별 라스트 드롭 단계에서도 유산균, 영양제, 고온다습 기후용 소프트 사료의 물리·화학적 품질 변질을 완벽히 차단합니다."
+  },
+  "Hyper-Local NearBuy Dispatch: Agile 2-wheel and light-van micro-routes serving dense Asian residential districts.": {
+    "ko": "하이퍼로컬 NearBuy 마이크로 디스패치: 아시아 고밀도 주거 권역에 최적화된 기동성 높은 2륜차 및 경형 밴 마이크로 라우팅을 가동합니다."
+  },
+  "Multi-Pet Household Value: Group-buy tiers make premium Korean nutrition accessible to multi-cat and multi-dog families.": {
+    "ko": "다둥이(Multi-Pet) 가구 밸류 프로포지션: 볼륨 결집형 공동구매 티어를 통해 다묘·다견 가정에도 한국산 최고급 뉴트리션 솔루션에 대한 접근성을 제도적으로 보장합니다."
+  },
+  "← Demand & Resell Hub": {
+    "ko": "← 수요 결집 및 리셀 허브 (Demand & Resell Hub)"
+  },
+  "INFOGRAPHIC 01 // SISCART & BUY4ME OPERATING MECHANICS": {
+    "ko": "INFOGRAPHIC 01 // SISCART & BUY4ME 운영 메커니즘(OPERATING MECHANICS)"
+  },
+  "LIVE IN INDONESIA (DIV. 03) & ASEAN": {
+    "ko": "인도네시아(DIV. 03) 및 ASEAN 전역 실시간 가동 중"
+  },
+  "Buyer-Led Reverse Bid": {
+    "ko": "바이어 주도형 역경매(Buyer-Led Reverse Bid)"
+  },
+  "Participants set target price & wait window (t_wait) instead of paying ad-inflated retail": {
+    "ko": "참여자는 마케팅 비용이 전가된 소비자가격을 수용하는 대신, 목표 조달가(P_target)와 허용 대기 기간(t_wait)을 직접 설정"
+  },
+  "50% Lock": {
+    "ko": "50% 락인(50% Lock)"
+  },
+  "Pre-Funded MOQ Trigger": {
+    "ko": "사전 예치 기반 MOQ 발주 트리거(Pre-Funded MOQ Trigger)"
+  },
+  "Escrowed advance commitment triggers batch dispatch with minimal unsold stock": {
+    "ko": "에스크로 기반 사전 확약을 통해 미판매 재고를 최소화하며 배치(일괄) 출고를 트리거"
+  },
+  "Cluster Drop": {
+    "ko": "클러스터 드롭 (Cluster Drop)"
+  },
+  "Consolidated Last-Mile": {
+    "ko": "통합 라스트마일 (Consolidated Last-Mile)"
+  },
+  "Single batch drop to district lockers or Mint shops lowers per-order freight": {
+    "ko": "권역별 보관함 또는 민트 샵으로의 단일 배치 드롭을 통한 주문당 물류비 절감"
+  },
+  "70% Rebate": {
+    "ko": "70% 리베이트"
+  },
+  "Saved PG Spread Credit": {
+    "ko": "절감된 PG 스프레드 크레딧"
+  },
+  "70% of captured gateway/broker fee savings returned to buyer reorder wallets": {
+    "ko": "확보된 PG/중개 수수료 절감분의 70%를 바이어 재주문 지갑으로 환원"
+  },
+  "01 // ZERO-WAREHOUSE-BLOAT CROSS-DOCKING": {
+    "ko": "01 // 창고 비대화 제로 크로스도킹 (ZERO-WAREHOUSE-BLOAT CROSS-DOCKING)"
+  },
+  "INFOGRAPHIC 02 // BUY4ME WAVE AGGREGATION & CROSS-DOCK ARCHITECTURE": {
+    "ko": "인포그래픽 02 // BUY4ME 웨이브 집적 및 크로스독 아키텍처"
+  },
+  "MINIMAL SPECULATIVE STOCK": {
+    "ko": "투기적 재고 최소화"
+  },
+  "Demand & Resell Engine 50% Pre-Order Demand Pooling, Challenger Resell & Zero-Wastage Rotation.": {
+    "ko": "Demand & Resell Engine: 50% 사전 주문 수요 풀링, 챌린저 리셀 및 무폐기(Zero-Wastage) 순환 회전"
+  },
+  "Simulate District Buyer Pooling, Factory Price-Tier Unlock & 50% Escrow Commitment": {
+    "ko": "권역별 바이어 풀링, 공장 단가 티어 해금 및 50% 에스크로 확약 시뮬레이션"
+  },
+  "Turning Local Shopkeepers, Groomers & Challengers into Zero-Inventory Distributors—While Preventing Expiry Waste": {
+    "ko": "유통기한 경과 폐기를 원천 차단함과 동시에 지역 상점주, 그루머 및 챌린저를 무재고 유통 파트너로 전환"
+  },
+  "Explore All 3 Execution Venues Under Demand & Resell Engine": {
+    "ko": "Demand & Resell Engine 기반 3대 실행 베뉴 탐색"
+  },
+  "How SisCart, Challenger Resell & Zero-Wastage Protect Cash Conversion": {
+    "ko": "SisCart, 챌린저 리셀 및 무폐기 메커니즘이 현금전환주기(Cash Conversion)를 방어하는 프로세스"
+  },
+  "SisCart & NearBuy Regional Pooling": {
+    "ko": "SisCart 및 NearBuy 권역별 풀링"
+  },
+  "Zero-Inventory Resell & Margin Share": {
+    "ko": "무재고 리셀 및 마진 셰어"
+  },
+  "Zero-Wastage Time-Deals & Re:D Rotation": {
+    "ko": "무폐기 타임딜 및 Re:D 순환 회전"
+  },
+  "Manufacturing or importing speculative stock first and praying for buyers later is the root cause of retail working-capital collapse. Demand & Resell Engine operationalizes the Qubit Algorithm™'s WKB tunneling principle: aggregating verified buyer and reseller intent (E_intent) via 50% advance deposits to unlock factory MOQs, returning 70% of saved payment-gateway spreads to participants, and rotating shelf-life inventory proactively before markdowns erode brand equity.": {
+    "ko": "투기적 재고를 선제 제조·수입한 후 사후 수요에 의존하는 방식은 리테일 운전자본 붕괴의 근본 원인입니다. Demand & Resell Engine은 Qubit Algorithm™의 WKB 터널링 원리를 작동시킵니다. 즉, 50% 사전 예치금을 통해 검증된 바이어 및 리셀러 구매 의향(E_intent)을 집적하여 공장 MOQ를 해금하고, 절감된 결제 게이트웨이(PG) 스프레드의 70%를 참여자에게 환원하며, 가격 할인이 브랜드 에쿼티를 훼손하기 전에 유통기한 잔여 재고를 선제적으로 순환시킵니다."
+  },
+  "*Illustrative tier curve (0%–14% early pool discount; 22% at 50+ MOQ unlock; 28% at 80+ container-tier unlock). Actual tier thresholds vary by brand and corridor.": {
+    "ko": "*예시적 티어 커브 (초기 풀 0%~14% 할인, 50+ MOQ 달성 시 22% 해제, 80+ 컨테이너 티어 달성 시 28% 해제). 실제 티어 임계값은 브랜드 및 물류 코리더(corridor)에 따라 상이함."
+  },
+  "Beyond consumer group buying, Demand & Resell Engine powers decentralized wholesale distribution across 8 countries without heavy fixed sales-rep payroll. Local pet groomers, micro-retailers, and SISTAR Challengers share AI-generated mall.sisTV product clips and SisCart links within their communities—earning transparent reseller spreads plus 70% payment-fee cashback credits while Scarlet-AI handles dropship fulfillment.": {
+    "ko": "단순 소비자 공동구매를 넘어, Demand & Resell Engine은 과도한 영업 인력 고정비 지출 없이 8개국 전역에서 탈중앙화된 도매 유통을 견인합니다. 현지 펫 미용실, 마이크로 리테일러, SISTAR Challengers는 AI가 생성한 mall.sisTV 제품 클립과 SisCart 링크를 자체 커뮤니티에 공유하여 투명한 리셀러 스프레드와 70%의 결제 수수료 캐시백 크레딧을 확보하며, 드롭쉽 풀필먼트는 Scarlet-AI가 전담 처리합니다."
+  },
+  "For inventory already on shore, our Zero-Wastage engine monitors First-Expired, First-Out (FEFO) timers inside Qubit ERP. Long before shelf life becomes critical, stock is dynamically routed into flash bundle pools or repacked under our field-proven NBS Micro-Sachet Protocol—which historically converted Rp 3.5 Billion of slow-moving Indonesian inventory into cash within 90 days.": {
+    "ko": "이미 현지에 입고된 재고의 경우, Zero-Wastage 엔진이 Qubit ERP 내부의 선유통기한 선출(FEFO) 타이머를 실시간 모니터링합니다. 유통기한이 임계치에 도달하기 훨씬 이전에 재고는 플래시 번들 풀로 동적 라우팅되거나, 현장 검증을 마친 당사의 NBS Micro-Sachet Protocol을 통해 소포장 재패키징됩니다. 본 프로토콜은 과거 인도네시아에서 35억 루피아 규모의 부진 재고를 90일 이내에 현금화한 바 있습니다."
+  },
+  "Select any Tier-3 venue below to inspect its hyper-local group-buying workflow, reseller profit-split mechanics, or FEFO zero-wastage liquidity protocol:": {
+    "ko": "아래 티어 3 거점 중 하나를 선택하여 초국지적(hyper-local) 공동구매 워크플로우, 리셀러 수익 배분 메커니즘, 또는 FEFO 제로 웨이스트 유동화 프로토콜을 점검하십시오:"
+  },
+  "Neighborhood demand aggregation unlocking factory tiers via 50% pre-order deposits, cold-locker drops, and 70% PG fee reorder credits.": {
+    "ko": "50% 선주문 디포짓, 콜드 로커 드롭, 70% PG 수수료 재주문 크레딧을 통해 공장 출하 티어를 해제하는 인근 지역 수요 집적."
+  },
+  "Equips local Challengers, groomers, and social sellers across 8 countries with AI sales catalogs, dropship fulfillment, and instant PG split payouts.": {
+    "ko": "8개국 전역의 현지 Challengers, 펫 미용사, 소셜 셀러에게 AI 세일즈 카탈로그, 드롭쉽 풀필먼트, 즉각적인 PG 분할 정산을 지원."
+  },
+  "Proactive FEFO shelf-life rotation and NBS micro-sachet repacking converting slow-moving inventory into rapid cashflow before expiry.": {
+    "ko": "유통기한 만료 전 선제적 FEFO 순환 및 NBS 마이크로 사셰(micro-sachet) 재패키징을 실행하여 부진 재고를 신속한 현금 흐름으로 전환."
+  },
+  "High single-unit retail markups & factory MOQ barriers.": {
+    "ko": "과도한 단품 소매 마크업 및 공장 MOQ 진입 장벽."
+  },
+  "50% advance-deposit district pooling & cluster cross-dock drops (WKB Tunneling).": {
+    "ko": "50% 선납금 기반 지구(District) 풀링 및 클러스터 크로스도크 드롭 (WKB Tunneling)."
+  },
+  "Unlocks wholesale tier pricing + low-cost cold-locker / Mint pickup.": {
+    "ko": "도매 티어 프라이싱 해제 + 저비용 콜드 로커 / Mint 픽업."
+  },
+  "Prohibitive fixed HR & ad cost to reach Tier-2/3 cities.": {
+    "ko": "2·3선 도시 침투를 저해하는 막대한 고정 인건비 및 광고비."
+  },
+  "Zero-inventory social/B2B reselling armed with Ms. Scarlet & 70/30 PG webhook splits.": {
+    "ko": "Ms. Scarlet 및 70/30 PG 웹훅 분할 정산으로 무장한 무재고 소셜/B2B 리셀링."
+  },
+  "Local merchants & Challengers earn immediate margin + reorder credits.": {
+    "ko": "현지 상인 및 Challengers의 즉각적 마진 확보 및 재주문 크레딧 부여."
+  },
+  "Expiry write-offs & brand-damaging fire-sale dumping.": {
+    "ko": "유효기간 만료로 인한 대손 상각 및 브랜드 가치를 훼손하는 덤핑 투매."
+  },
+  "Automated FEFO countdown triggers, multi-pack flash pools & Rp 1,320 NBS repacking.": {
+    "ko": "자동화된 FEFO 카운트다운 트리거, 멀티팩 플래시 풀링 및 1,320루피아 NBS 재패키징."
+  },
+  "Recovers working capital cleanly while protecting flagship SRP integrity.": {
+    "ko": "플래그십 권장소비자가격(SRP)의 무결성을 보호하는 동시에 운전자본을 무결하게 회수."
+  },
+  "Sub-Engine Venue": {
+    "ko": "서브 엔진 베뉴(Sub-Engine Venue)"
+  },
+  "Total Pool Volume: $2,167 • 70% PG Rebate Pool: $91": {
+    "ko": "총 풀 규모(Total Pool Volume): $2,167 • 70% PG 리베이트 풀: $91"
+  },
+  "Open SisCart Spec →": {
+    "ko": "SisCart 명세 열람 →"
+  },
+  "01 // ZERO-FIXED-HR RESELLING & PROACTIVE FEFO LIQUIDITY": {
+    "ko": "01 // 고정 인건비 제로(Zero-Fixed-HR) 리셀링 및 선제적 FEFO 유동성"
+  },
+  "INFOGRAPHIC 02 // THREE DEMAND & LIQUIDITY SUB-ENGINES": {
+    "ko": "인포그래픽 02 // 3대 수요 및 유동성 서브 엔진"
+  },
+  "CLOSED-LOOP WORKING CAPITAL": {
+    "ko": "폐쇄 루프형 운전자본(CLOSED-LOOP WORKING CAPITAL)"
+  },
+  "02 // TIER-3 DEMAND, RESELL & ZERO-WASTAGE VENUES": {
+    "ko": "02 // 티어-3 수요, 리셀 및 폐기 제로(Zero-Wastage) 베뉴"
+  },
+  "VENUE 01 • REVERSE-AUCTION GROUP BUY": {
+    "ko": "베뉴 01 • 역경매 기반 공동구매(REVERSE-AUCTION GROUP BUY)"
+  },
+  "VENUE 02 • CHALLENGER & DEALER RESELL": {
+    "ko": "베뉴 02 • 챌린저 및 딜러 리셀(CHALLENGER & DEALER RESELL)"
+  },
+  "VENUE 03 • FEFO LIQUIDITY ENGINE": {
+    "ko": "베뉴 03 • FEFO 유동성 엔진(FEFO LIQUIDITY ENGINE)"
+  },
+  "Participating District Buyers / Resellers": {
+    "ko": "참여 권역 바이어 / 리셀러"
+  },
+  "Representative Group-Buy Basket Archetype Cattery & Multi-Pet Bundle ($60 Baseline Basket • 50-Buyer Pallet MOQ) Neighborhood Pet-Shop Reseller Pack ($180 Baseline Case • 50-Case MOQ) Regional Clinic Consumable Pool ($320 Diagnostic/Care Pack • 50-Unit MOQ)": {
+    "ko": "대표 공동구매 바스켓 아키타입: 캐터리 및 다견·다묘 번들 ($60 기준 바스켓 • 50인 바이어 팔레트 MOQ) / 근린 펫숍 리셀러 팩 ($180 기준 케이스 • 50케이스 MOQ) / 지역 클리닉 소모품 풀 ($320 진단/케어 팩 • 50유닛 MOQ)"
+  },
+  "SISTAR Mint-Colored Shop Asset-Light Neighborhood Pet Wellness, Eco-Refill & O2O Pickup Hubs.": {
+    "ko": "SISTAR 민트색 숍(Mint-Colored Shop): 에셋라이트(Asset-Light) 근린형 반려동물 웰니스, 친환경 리필 및 O2O 픽업 허브."
+  },
+  "Four Stacked Revenue & Traffic Engines Inside One Compact Footprint": {
+    "ko": "컴팩트한 공간(Footprint) 내 적층된 4대 수익 및 트래픽 엔진"
+  },
+  "Complementing—Never Competing With—Partner Veterinary Hospitals": {
+    "ko": "파트너 동물병원과의 절대적 상생 및 보완—비경쟁 원칙 고수"
+  },
+  "Conventional Heavy-Inventory Pet Store vs. SISTAR Mint-Colored O2O Node": {
+    "ko": "전통적 재고 집약형(Heavy-Inventory) 펫숍 vs. SISTAR 민트색 O2O 노드"
+  },
+  "Pure online marketplaces struggle with physical trust and last-mile shipping costs, while traditional large-format pet stores burn heavy capital on oversized leases and slow-moving shelf inventory. SISTAR Mint-Colored Shop (evolved from our real-world Iruka and IPSA Grooming Academy operations in Indonesia and Korea) transforms compact neighborhood spaces into high-turn 4-in-1 O2O community anchors—combining SisCart click-and-collect, self-service pet aesthetic spas, zero-waste botanical shampoo refill bars, and home preventive health screening.": {
+    "ko": "순수 온라인 마켓플레이스는 물리적 신뢰 확보 및 라스트마일 배송 비용의 한계에 직면해 있으며, 전통적인 대형 오프라인 펫숍은 과도한 임대료와 회전율이 낮은 매대 재고로 막대한 자본을 소진(burn)하고 있습니다. SISTAR 민트색 숍(인도네시아 및 한국의 실제 Iruka 및 IPSA 그루밍 아카데미 운영 모델에서 진화)은 컴팩트한 근린 공간을 고회전 4-in-1 O2O 커뮤니티 앵커로 탈바꿈시킵니다. 이는 SisCart 클릭앤컬렉트, 셀프 반려동물 에스테틱 스파, 제로 웨이스트 보태니컬 샴푸 리필 바, 홈 예방 건강 스크리닝을 유기적으로 결합합니다."
+  },
+  "Unlike grey-market pet shops that undercut nearby veterinarians by illegally selling clinical prescription drugs, every SISTAR Mint-Colored Shop strictly respects *SC's channel ring-fencing.": {
+    "ko": "전문 처방 의약품을 불법 유통하여 인근 수의사의 진료권을 침해하고 가격을 덤핑하는 그레이마켓 펫숍과 달리, 모든 SISTAR 민트색 숍은 *SC의 채널 링펜싱(Channel Ring-Fencing) 규정을 엄격히 준수합니다."
+  },
+  "The shop focuses on daily preventive hygiene, sisPet functional nutrition (DAZZLE, CA KOREA, Scarlett the Cat, FOREVER-YOUNG Dog), Iruka aesthetic grooming, and zero-plastic bulk botanical refills. Whenever a pet shows abnormal urinary color shifts on UroScan litter or acute dermatological lesions during a bath, the store's POS/tablet refers the owner directly to the nearest partner veterinary hospital stocking SISTAR MedIX clinical therapeutics.": {
+    "ko": "본 매장은 일상적 예방 위생, SISPet 기능성 뉴트리션(DAZZLE, CA KOREA, Scarlett the Cat, FOREVER-YOUNG Dog), Iruka 에스테틱 그루밍, 플라스틱 프리 벌크 보태니컬 리필에 집중합니다. 반려동물이 UroScan 모래에서 비정상적인 소변 색상 변화를 보이거나 목욕 중 급성 피부 병변이 감지될 경우, 매장 POS/태블릿 시스템은 SISTAR MedIX 전문 치료제를 구비한 가장 가까운 파트너 동물병원으로 보호자를 즉각 연계(Referral)합니다."
+  },
+  "*Comparison illustrates structural operating differences; local store fit-out costs, lease terms, and revenue mix vary by city, floor area, and S1–S6 Challenger partnership tier.": {
+    "ko": "*본 비교는 구조적 운영 차이를 설명하기 위한 것이며, 로컬 매장 인테리어 시공비, 임대 조건 및 매출 믹스는 도시, 전용 면적, S1–S6 Challenger 파트너십 티어에 따라 상이할 수 있습니다."
+  },
+  "1. Inventory & Shelf Space": {
+    "ko": "1. 재고 및 매대 공간(Inventory & Shelf Space)"
+  },
+  "Large capital tied up in hundreds of slow-moving bulk bags risking expiry write-offs.": {
+    "ko": "수백 개의 저회전 대용량 포대 제품에 대규모 자본이 잠식되어 유효기간 경과로 인한 재고 평가손실(write-off) 리스크 상존."
+  },
+  "Lean Curated Display + Pre-Sold Pickup: Stocks fast-moving sachets/refills while bulky 15–20kg bags arrive pre-sold via SisCart.": {
+    "ko": "린 큐레이션 디스플레이 + 선판매 픽업 체계: 고회전 소포장 파우치 및 리필 제품 중심 입고, 15–20kg 대용량 포대는 SisCart를 통한 사전 판매 후 현장 픽업 연계."
+  },
+  "2. Staffing & Operations": {
+    "ko": "2. 인력 운용 및 오퍼레이션"
+  },
+  "High fixed multi-staff retail payroll with idle weekday downtime.": {
+    "ko": "주중 유휴 시간대 발생에도 불구하고 다인 상주 체제에 따른 고정 인건비 부담 과중."
+  },
+  "Self-Checkout & Booking Kiosk: Automated QRIS/POS tablet + scheduled self-spa slots & IPSA-trained Challenger operators.": {
+    "ko": "셀프 체크아웃 및 예약 키오스크: 자동화 QRIS/POS 태블릿 결제 + 예약제 셀프 스파 슬롯 및 IPSA 인증 전문 챌린저 오퍼레이터 배치."
+  },
+  "3. Customer Acquisition": {
+    "ko": "3. 고객 획득 (CAC)"
+  },
+  "Relies passively on expensive main-street foot traffic and local flyers.": {
+    "ko": "고비용 메인 상권의 단순 유동인구 및 로컬 전단지에 수동적으로 의존."
+  },
+  "Built-In Digital Funnel: Scarlet-AI, mall.sisTV, and regional group-buy pickups route online neighbors straight to the shop door.": {
+    "ko": "내장형 디지털 퍼널: Scarlet-AI, mall.sisTV 및 지역 공동구매 픽업 거점을 통해 온라인 인근 고객을 매장으로 직접 유입 유도."
+  },
+  "4. Vet Hospital Relationship": {
+    "ko": "4. 동물병원 연계 관계"
+  },
+  "Adversarial price competition over leaked clinical SKUs.": {
+    "ko": "처방/임상 전용 SKU의 비공식 유출로 인한 소모적·적대적 가격 출혈 경쟁."
+  },
+  "Symbiotic Triage Partner: Refers acute clinical cases to nearby partner vet clinics while handling post-clinic daily maintenance & grooming.": {
+    "ko": "공생적 트리아지(Triage) 파트너십: 급성 임상 질환 케이스는 인근 제휴 동물병원으로 신속 리퍼럴(이관)하고, 퇴원 후 일상적 케어 및 그루밍은 전담 처리."
+  },
+  "Store Dimension": {
+    "ko": "매장 포맷 비교"
+  },
+  "Conventional Brick-and-Mortar Pet Store": {
+    "ko": "전통적 오프라인(Brick-and-Mortar) 펫 스토어"
+  },
+  "SISTAR Mint-Colored O2O Neighborhood Node": {
+    "ko": "SISTAR 민트 컬러 O2O 로컬 노드(Neighborhood Node)"
+  },
+  "Signature Sage-Mint & Birch Architecture: Calm, hygienic, compact neighborhood footprint stocked only with high-velocity pre-ordered packs, Rp 1,320 trial sachets, and daily wellness essentials.": {
+    "ko": "시그니처 세이지 민트 & 버치 아키텍처: 고회전 선주문 패키지, Rp 1,320 체험용 소포장 파우치, 일상 웰니스 필수재만을 큐레이션하여 적재한 차분하고 위생적인 초밀착형 로컬 컴팩트 매장."
+  },
+  "Self-Service Pet Spa & Zero-Waste Refill Bar: Pet parents bathe companions comfortably without home bathroom mess and refill reusable amber bottles with fresh botanical formulas.": {
+    "ko": "셀프서비스 펫 스파 & 제로웨이스트 리필 바: 반려인이 가정 내 욕실 오염 없이 쾌적하게 목욕을 진행하며, 다회용 앰버 보틀에 신선한 보태니컬 포뮬러를 즉시 리필할 수 있는 구조."
+  },
+  "IPSA Grooming Standards: Skin-barrier-friendly bathing temperature, pH-balanced botanical washes, and low-stress drying protocols.": {
+    "ko": "IPSA 그루밍 표준: 피부 장벽 보호 입욕 온도 준수, pH 밸런스드 보태니컬 세정제, 저스트레스 건조 프로토콜 확립."
+  },
+  "Zero-Wastage Refill Economy: Lowering packaging cost per milliliter for pet owners while cutting single-use HDPE plastic waste.": {
+    "ko": "제로웨이스트 리필 이코노미: ml당 패키징 원가를 절감하여 반려인의 비용 부담을 낮추고, 일회용 HDPE 플라스틱 폐기물 원천 감축 실현."
+  },
+  "Idle Space Conversion: Underutilized neighborhood storefronts convert rapidly into modular Mint-Colored community anchors.": {
+    "ko": "유휴 공간 전환 모델: 저활용 로컬 유휴 점포를 모듈형 민트 컬러 커뮤니티 앵커로 신속하게 전환 구축."
+  },
+  "← O2O & Fulfillment Hub": {
+    "ko": "← O2O 및 풀필먼트 허브"
+  },
+  "Biz-Hub Franchiseship": {
+    "ko": "Biz-Hub 프랜차이즈십"
+  },
+  "Challenger S1–S6 Operator →": {
+    "ko": "Challenger S1–S6 오퍼레이터 →"
+  },
+  "INFOGRAPHIC 01 // 4-IN-1 NEIGHBORHOOD UNIT ECONOMICS": {
+    "ko": "INFOGRAPHIC 01 // 4-IN-1 근린 거점 유닛 이코노믹스"
+  },
+  "IRUKA + IPSA + SISCART SYNERGY": {
+    "ko": "IRUKA + IPSA + SISCART 시너지"
+  },
+  "01 • Pickup": {
+    "ko": "01 • 픽업"
+  },
+  "SisCart O2O Drop Node": {
+    "ko": "SisCart O2O 드롭 노드"
+  },
+  "Zero-shipping-fee neighborhood pickup driving weekly foot traffic into the store": {
+    "ko": "배송비 제로(Zero) 근린 픽업을 통한 주간 매장 방문객(Foot Traffic) 유입 견인"
+  },
+  "02 • Pet Spa": {
+    "ko": "02 • 펫 스파"
+  },
+  "Self-Bath & IPSA Grooming": {
+    "ko": "셀프 배스 & IPSA 그루밍"
+  },
+  "Ergonomic stainless wash bays & certified groomer skin/coat care sessions": {
+    "ko": "인체공학적 스테인리스 워시 베이 및 공인 그루머의 스킨/코트 케어 세션"
+  },
+  "03 • Refill Bar": {
+    "ko": "03 • 리필 바"
+  },
+  "Eco-Refill & Sachet Trial": {
+    "ko": "에코 리필 & 사쉐 트라이얼"
+  },
+  "By-the-gram botanical shampoo dispensers & Rp 1,320 single-dose sachet wall": {
+    "ko": "그램(g) 단위 계량형 보태니컬 샴푸 디스펜서 및 Rp 1,320 단일 용량 사쉐 월(Wall)"
+  },
+  "04 • Triage": {
+    "ko": "04 • 트리아지"
+  },
+  "Preventive Check & Vet Link": {
+    "ko": "예방적 검진 & 전문의(Vet) 연계"
+  },
+  "UroScan home urinary crystals & skin checks referring acute cases to partner clinics": {
+    "ko": "UroScan 가정용 요로 결석 및 피부 검사를 통한 급성 의심 환자 파트너 동물병원 연계"
+  },
+  "01 // ZERO-WASTAGE REFILL & CLINICAL REFERRAL HARMONY": {
+    "ko": "01 // 제로 웨이스트(Zero-Wastage) 리필 및 임상 의뢰 연계 체계"
+  },
+  "INFOGRAPHIC 02 // O2O FRANCHISESHIP & SPACE-CONVERSION BENCHMARK": {
+    "ko": "INFOGRAPHIC 02 // O2O 프랜차이즈십 & 공간 전환 벤치마크"
+  },
+  "ILLUSTRATIVE STORE MODEL": {
+    "ko": "스토어 예시 모델"
+  },
+  "O2O & On-Demand Fulfillment Micro-Sachet Kitting, Vision AI Shared 3PL & Neighborhood Mint Nodes.": {
+    "ko": "O2O 및 온디맨드 풀필먼트 마이크로 사쉐 키팅, Vision AI 공유형 3PL 및 근린 민트(Mint) 노드."
+  },
+  "From Algorithmic BOM & Micro-Sachet Run to Cold-Chain & O2O Neighborhood Pickup": {
+    "ko": "알고리즘 기반 BOM 및 마이크로 사쉐 생산부터 콜드체인 및 O2O 근린 픽업까지"
+  },
+  "Quantized Micro-Sachet Affordability Paired with Cold-Chain & Neighborhood O2O Hubs": {
+    "ko": "콜드체인 및 근린 O2O 허브와 결합된 양자화된 마이크로 사쉐의 가격 접근성"
+  },
+  "Explore All 2 Physical Fulfillment & O2O Store Specifications": {
+    "ko": "피지컬 풀필먼트 및 O2O 매장 세부 규격 2종 상세 분석"
+  },
+  "Conventional Bulk-Only Import 3PL vs. Scarlet-AI On-Demand O2O Infrastructure": {
+    "ko": "기존의 벌크 전용 수입 3PL vs. Scarlet-AI 온디맨드 O2O 인프라"
+  },
+  "Fulfillment on Demand & Shared Cold-Chain": {
+    "ko": "온디맨드 풀필먼트 및 공유형 콜드체인"
+  },
+  "Digital commerce agents cannot sustain high retention without physical last-mile excellence. O2O & Fulfillment anchors Scarlet-AI in the physical world across 8 countries—uniting algorithmic micro-sachet & multi-pack kitting (Rp 1,320 single-dose affordability), Vision AI shared 3PL warehousing (Space Bank), 5-hub CDOB cold-chain fleets (S-Quick), and SISTAR Mint-Colored O2O experience & pickup stores.": {
+    "ko": "디지털 커머스 에이전트는 피지컬 라스트마일의 우수성 없이 높은 리텐션을 유지할 수 없습니다. O2O & Fulfillment는 8개국에 걸쳐 Scarlet-AI를 물리적 세계에 확고히 안착시킵니다. 알고리즘 기반 마이크로 사쉐 및 멀티팩 키팅(1회 복용당 Rp 1,320의 압도적 가격 접근성), Vision AI 기반 공유형 3PL 창고(Space Bank), 5개 거점 CDOB 콜드체인 운송망(S-Quick), 그리고 SISTAR의 민트색 O2O 체험 및 픽업 스토어를 유기적으로 결합합니다."
+  },
+  "Imported $30–$45 healthcare bottles often stall outside top metropolitan districts in Southeast Asia—not because pet owners or clinics lack demand, but because upfront pack size and unrefrigerated 32&deg;C+ parcel transit create affordability and spoilage barriers.": {
+    "ko": "동남아시아에서는 30~45달러 상당의 수입 헬스케어 보틀 제품이 주요 대도시권을 벗어나면 판매 정체에 직면하는 경우가 많습니다. 이는 반려동물 보호자나 클리닉의 수요가 부족해서가 아니라, 초기 구매 단위의 부담과 32°C를 웃도는 비냉장 소포 배송으로 인한 가격 장벽 및 변질 리스크 때문입니다."
+  },
+  "Scarlet-AI O2O & Fulfillment resolves both bottlenecks physically. High-barrier multi-layer foil micro-sachets (e.g., Rp 1,320 single-dose units) protect active potency against tropical humidity while allowing zero-hesitation daily trial. Downstream, shared Space-Bank micro-warehouses across PT. SISTAR Indonesia's 5 regional hubs and neighborhood Mint-Colored pickup stores keep fast-moving stock close to end buyers.": {
+    "ko": "Scarlet-AI O2O & Fulfillment는 이러한 두 가지 병목 현상을 물리적으로 완벽히 해소합니다. 고차단성 다층 포일 마이크로 사쉐(예: 1회 투여당 Rp 1,320 단위)는 열대성 다습 환경으로부터 유효성분의 역가를 보호하는 동시에 즉각적인 일일 시험 구매를 유도합니다. 다운스트림 측면에서는 PT. SISTAR Indonesia의 5개 권역별 허브에 분산된 공유형 Space-Bank 마이크로 물류센터와 근린 민트색 픽업 스토어를 통해 회전율이 높은 재고를 최종 소비자 최인접 지점에 배치합니다."
+  },
+  "Select any Tier-3 module below to review on-demand 3PL fulfillment onboarding or the SISTAR Mint-Colored Shop O2O neighborhood franchise model:": {
+    "ko": "아래의 Tier-3 모듈을 선택하여 온디맨드 3PL 풀필먼트 온보딩 프로세스 또는 SISTAR 민트색 숍 O2O 근린 프랜차이즈 모델을 검토하십시오."
+  },
+  "Small-batch micro-sachet kitting, overhead Vision AI Stock Opname, Space-Bank 3PL slot sharing, and S-Quick +2°C–8°C dispatch.": {
+    "ko": "소량 배치 마이크로 사쉐 키팅, 오버헤드 Vision AI 기반 재고 실사(Stock Opname), Space-Bank 3PL 슬롯 공유, S-Quick +2°C~8°C 정밀 배송 시스템."
+  },
+  "Asset-light 4-in-1 neighborhood pet wellness, self-service spa, zero-waste botanical refill bar, and SisCart click-and-collect franchise hub.": {
+    "ko": "에셋라이트형 4-in-1 근린 펫 웰니스, 셀프 서비스 스파, 제로 웨이스트 보태니컬 리필 바, SisCart 클릭 앤 콜렉트 프랜차이즈 허브."
+  },
+  "On-Demand Micro-Packaging & Trial Kitting: Converting bulk Korean/global formulations into humidity-sealed single-dose sachets and customized clinic/retail starter assortments.": {
+    "ko": "온디맨드 마이크로 패키징 및 트라이얼 키팅: 한국 및 글로벌 벌크 포뮬레이션을 방습 밀폐형 1회 복용 사쉐 및 클리닉/리테일 맞춤형 스타터 세트로 변환."
+  },
+  "Urban Micro-Fulfillment & S-Quick Dispatch: Combining regional CDOB cold hubs with agile electric two-wheelers and insulated vans for target 2–6 hour metro clinic/O2O delivery.": {
+    "ko": "도심형 마이크로 풀필먼트 및 S-Quick 신속 배송: 권역별 CDOB 콜드 허브와 기동성 높은 전기 이륜차 및 보온 밴을 결합하여 대도시 클리닉 및 O2O 거점 대상 2~6시간 목표 배송 실현."
+  },
+  "High-Barrier Sachet Lines: Nitrogen-flushed, foil-laminated single-dose packaging engineered for 45&deg;C equatorial shelf stability.": {
+    "ko": "고차단성 사쉐 생산 라인: 45°C 적도 기후에서도 보존 안정성을 확보하도록 설계된 질소 충진 포일 라미네이트 1회 복용 패키징 엔지니어링."
+  },
+  "Collaborative Space-Share 3PL: Multi-brand bonded and CDOB bays integrated directly with Qubit ERP VAT and FEFO ledgers.": {
+    "ko": "협력형 공간 공유 3PL: Qubit ERP의 VAT 및 FEFO 원장과 직접 연동되는 멀티 브랜드 보세 구역 및 CDOB 전문 베이 운영."
+  },
+  "Cold-Chain Last-Mile Sovereignty: Dedicated temperature-logged vans serving veterinary clinics and regional O2O nodes.": {
+    "ko": "콜드체인 라스트마일 주권: 동물병원 및 권역별 O2O 노드를 전담하는 실시간 온도 로깅 특화 밴 플릿 운용."
+  },
+  "← 03. Demand & Resell Engine": {
+    "ko": "← 03. 수요 창출 및 리셀 엔진"
+  },
+  "Scarlet-AI Master Hub →": {
+    "ko": "Scarlet-AI 마스터 허브 →"
+  },
+  "Explore 2 O2O & 3PL Venues &darr;": {
+    "ko": "O2O 및 3PL 거점 2종 상세 보기 ↓"
+  },
+  "5-Hub CDOB Logistics (SC.ID) ↗": {
+    "ko": "5개 거점 CDOB 로지스틱스 (SC.ID) ↗"
+  },
+  "INFOGRAPHIC 01 // END-TO-END ON-DEMAND FULFILLMENT ARCHITECTURE": {
+    "ko": "인포그래픽 01 // 엔드투엔드 온디맨드 풀필먼트 아키텍처"
+  },
+  "8-HUB LEDGER SYNC": {
+    "ko": "8대 거점 허브 원장 실시간 동기화 (8-HUB LEDGER SYNC)"
+  },
+  "01 • FORMULATE & KIT": {
+    "ko": "01 • 포뮬레이션 및 키팅 (FORMULATE & KIT)"
+  },
+  "Micro-Sachet & ODM": {
+    "ko": "마이크로 사셰(Micro-Sachet) 및 ODM"
+  },
+  "Auto Formulator & GMP/HACCP lines produce Rp 1,320 single-dose sachets, 50g trials, or clinic multi-packs on demand.": {
+    "ko": "자동 배합 시스템(Auto Formulator) 및 GMP/HACCP 라인을 통해 1,320루피아 1회 복용량 사셰, 50g 트라이얼 팩, 클리닉용 멀티팩을 온디맨드로 제조·생산합니다."
+  },
+  "02 • AUDIT & SHARE": {
+    "ko": "02 • 실사 및 공유 (AUDIT & SHARE)"
+  },
+  "Vision AI Shared 3PL": {
+    "ko": "비전 AI 기반 공유형 3PL (Vision AI Shared 3PL)"
+  },
+  "Overhead optical Stock Opname tracks pallet/carton counts while pooling idle warehouse bays via Space Bank.": {
+    "ko": "오버헤드 광학 재고조사(Stock Opname)를 통해 팔레트 및 카톤 수량을 실시간 추적하는 동시에, Space Bank를 통해 유휴 창고 구획을 유동화하여 풀링(Pooling)합니다."
+  },
+  "03 • DISPATCH": {
+    "ko": "03 • 디스패치 및 출하 (DISPATCH)"
+  },
+  "5-Hub Cold & EV Fleet": {
+    "ko": "5개 거점 허브 콜드체인 및 전기차(EV) 플릿"
+  },
+  "Routes temperature-sensitive biologics and pet nutrition via +2&deg;C–8&deg;C S-Quick vans and urban electric cargo scooters.": {
+    "ko": "+2°C~8°C S-Quick 밴 및 도심형 전기 화물 스쿠터를 통해 온도 민감형 바이오 제제 및 펫 뉴트리션 제품군을 최적 라우팅으로 운송합니다."
+  },
+  "04 • ANCHOR": {
+    "ko": "04 • 앵커 거점화 (ANCHOR)"
+  },
+  "Mint-Colored O2O Nodes": {
+    "ko": "민트 컬러 O2O 노드 (Mint-Colored O2O Nodes)"
+  },
+  "Connects online SisCart pickups with offline self-pet-spas, botanical bulk refills, and clinic triage referrals.": {
+    "ko": "온라인 SisCart 픽업 인프라를 오프라인 셀프 펫 스파, 보태니컬 벌크 리필 스테이션, 전문 클리닉 트리아지(예진·분류) 연계 서비스와 직결합니다."
+  },
+  "01 // SOLVING EMERGING-MARKET AFFORDABILITY & EQUATORIAL LAST-MILE FRICTION": {
+    "ko": "01 // 신흥 시장의 가격 수용성 한계 및 적도 지역 라스트마일 마찰 비용 해소"
+  },
+  "INFOGRAPHIC 02 // PHYSICAL FULFILLMENT & PACKAGING EFFICIENCY": {
+    "ko": "인포그래픽 02 // 물리적 풀필먼트 및 패키징 효율성 지표"
+  },
+  "ILLUSTRATIVE OPERATING BENCHMARK": {
+    "ko": "운영 실증 벤치마크 (ILLUSTRATIVE OPERATING BENCHMARK)"
+  },
+  "Entry Pack Affordability": {
+    "ko": "엔트리 팩 가격 접근성(Affordability)"
+  },
+  "Conventional Import: $30–$45 Full-Size Bottles Limiting Mass Trial Velocity": {
+    "ko": "기존 수입 유통 방식: $30–$45 수준의 완제품 보틀 단위 수입으로 대중적 트라이얼 회전율(Trial Velocity) 제한"
+  },
+  "On-Demand Kitting: Rp 1,320 Micro-Sachets + Custom Assortment Trial Boxes": {
+    "ko": "온디맨드 키팅 방식: Rp 1,320 마이크로 사셰 + 맞춤형 어소트먼트 트라이얼 박스 공급"
+  },
+  "Warehouse Lease & Audit": {
+    "ko": "창고 임대차 및 재고 감사"
+  },
+  "Conventional 3PL: Fixed Dedicated Warehouse Burn & Manual Stock Shrinkage": {
+    "ko": "기존 3PL: 고정형 전용 창고 비용 소진 및 수기 재고 감손"
+  },
+  "Shared Vision 3PL: Space-Bank Slot Sharing + Automated Optical Stock Opname": {
+    "ko": "Shared Vision 3PL: 스페이스 뱅크 슬롯 공유 + 광학 자동 재고 실사"
+  },
+  "Last-Mile & O2O Retention": {
+    "ko": "라스트마일 및 O2O 리텐션"
+  },
+  "Conventional Parcel: Ambient Heat Degradation & Zero Offline Brand Experience": {
+    "ko": "기존 택배 물류: 상온 노출 열화 및 오프라인 브랜드 경험 부재"
+  },
+  "S-Quick + Mint Nodes: +2°C–8°C Cold-Chain + Refill/Spa Neighborhood Pickup": {
+    "ko": "S-Quick + Mint Nodes: +2°C–8°C 콜드체인 + 리필/스파 로컬 거점 픽업"
+  },
+  "02 // TIER-3 FULFILLMENT & O2O FRANCHISE SPECIFICATIONS": {
+    "ko": "02 // 티어-3 풀필먼트 및 O2O 프랜차이즈 규격 명세"
+  },
+  "INFRA 01 • ON-DEMAND ODM & VISION 3PL": {
+    "ko": "INFRA 01 • 온디맨드 ODM & VISION 3PL"
+  },
+  "INFRA 02 • O2O NEIGHBORHOOD ANCHOR": {
+    "ko": "INFRA 02 • O2O 근린 앵커 거점"
   }
 };
