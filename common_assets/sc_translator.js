@@ -369,3 +369,139 @@
   }
 })();
 /* === SC_PT_AUTOLINK_END === */
+
+/* === SC_GLOBAL_FOOTER_V20_START === */
+(function () {
+  var GF_I18N = {
+    en: {
+      desc: "One Spark, Infinite Galaxifying — AI-Native Global Commerce, Bio-Health Manufacturing & Venture Holding across 8 Strategic Country Bases.",
+      col1: "Direct Corporations & Live Portals",
+      col2: "12-Domain Architecture Constellation",
+      legal: "Dual-Track Ring-Fenced Governance across KR · ID · VN · SG · CN · JP · US · IN"
+    },
+    kr: {
+      desc: "One Spark, Infinite Galaxifying — 8개국 전략 거점 기반의 AI-Native 글로벌 커머스·바이오헬스 제조·벤처 홀딩스.",
+      col1: "직영 법인 및 독립 라이브 포털",
+      col2: "12개 도메인 아키텍처 성좌",
+      legal: "한 · 인니 · 베트남 · 싱가포르 · 중 · 일 · 미 · 인도 8개 거점 이중 방화벽 거버넌스"
+    },
+    id: {
+      desc: "One Spark, Infinite Galaxifying — Holding Niaga Global AI-Native, Manufaktur Bio-Kesehatan & Ventura di 8 Negara Strategis.",
+      col1: "Korporasi Langsung & Portal Live",
+      col2: "Konstelasi Arsitektur 12-Domain",
+      legal: "Tata Kelola Ring-Fenced Jalur Ganda di KR · ID · VN · SG · CN · JP · US · IN"
+    },
+    vn: {
+      desc: "One Spark, Infinite Galaxifying — Tập đoàn Thương mại Toàn cầu AI-Native, Sản xuất Sinh học & Kiến tạo Dự án tại 8 Quốc gia.",
+      col1: "Pháp nhân Trực thuộc & Cổng Thực thi",
+      col2: "Chòm sao Kiến trúc 12 Tên miền",
+      legal: "Quản trị cách ly pháp lý kép tại KR · ID · VN · SG · CN · JP · US · IN"
+    },
+    cn: {
+      desc: "One Spark, Infinite Galaxifying — 覆盖八大战略国家的 AI 原生跨境贸易、生物健康制造与风险投资控股集团。",
+      col1: "直营法人与独立商业门户",
+      col2: "十二域名生态系统架构",
+      legal: "韩 · 印尼 · 越 · 新 · 中 · 日 · 美 · 印 八大基地双轨隔离治理"
+    },
+    jp: {
+      desc: "One Spark, Infinite Galaxifying — 8カ国戦略拠点を結ぶAIネイティブ国際貿易・バイオヘルス製造・ベンチャーホールディングス。",
+      col1: "直営法人および独立ライブポータル",
+      col2: "12ドメイン・アーキテクチャ星座",
+      legal: "韓・印・越・星・中・日・米・印 8拠点デュアルトラック・ガバナンス"
+    }
+  };
+
+  function getActiveCode() {
+    try {
+      var c = (localStorage.getItem("sc_lang") || "en").toLowerCase();
+      return GF_I18N[c] ? c : "en";
+    } catch (e) { return "en"; }
+  }
+
+  function updateFooterLang(code) {
+    var t = GF_I18N[code] || GF_I18N.en;
+    var elDesc = document.getElementById("sc-gf-desc");
+    var elC1   = document.getElementById("sc-gf-c1");
+    var elC2   = document.getElementById("sc-gf-c2");
+    var elLeg  = document.getElementById("sc-gf-leg");
+    if (elDesc) elDesc.textContent = t.desc;
+    if (elC1)   elC1.textContent   = t.col1;
+    if (elC2)   elC2.textContent   = t.col2;
+    if (elLeg)  elLeg.textContent  = t.legal;
+  }
+
+  function mountGlobalFooter() {
+    if (document.getElementById("sc-global-footer")) return;
+    // Skip compact database app view in biz-directory root
+    if (document.querySelector(".bd-filter-bar") || document.querySelector(".bd-list-box")) return;
+    var main = document.querySelector("main.sc-monograph");
+    if (!main || main.querySelector("footer")) return;
+
+    var t = GF_I18N[getActiveCode()];
+    var ft = document.createElement("footer");
+    ft.id = "sc-global-footer";
+    ft.className = "sc-global-footer notranslate";
+    ft.setAttribute("translate", "no");
+    ft.innerHTML =
+      '<div class="sc-gf-grid">' +
+        '<div>' +
+          '<div class="sc-gf-brand">*sc - sistar company</div>' +
+          '<p id="sc-gf-desc" style="margin:0 0 10px 0 !important;font-size:0.84rem;line-height:1.62;color:#475569;">' + t.desc + '</p>' +
+          '<div style="font-family:'Space Grotesk',monospace;font-size:0.78rem;color:#0f766e;font-weight:600;">' +
+            '<a href="mailto:sc@sistarcompany.com" style="color:#0f766e;text-decoration:none;">sc@sistarcompany.com</a> &bull; ' +
+            '<a href="https://sistarcompany.com/connect/" style="color:#0f172a;text-decoration:none;">connect hub &rarr;</a>' +
+          '</div>' +
+        '</div>' +
+        '<div>' +
+          '<div id="sc-gf-c1" class="sc-gf-col-title">' + t.col1 + '</div>' +
+          '<div class="sc-gf-links">' +
+            '<a href="https://sistarcompany.com/sistar-korea/" target="_blank" rel="noopener">SISTAR Korea &#8599;</a>' +
+            '<a href="https://sistarcompany.com/sistar-bh-korea/" target="_blank" rel="noopener">SISTAR BH Korea &#8599;</a>' +
+            '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia &#8599;</a>' +
+            '<a href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener">CosmoSeed Inc. &#8599;</a>' +
+            '<a href="https://sistar-medix.sistarcompany.com/" target="_blank" rel="noopener">SISTAR MedIX &#8599;</a>' +
+            '<a href="https://sispet.sistarcompany.com/" target="_blank" rel="noopener">sisPet Inc. &#8599;</a>' +
+            '<a href="https://proposal.sistarcompany.com/" target="_blank" rel="noopener">Proposals &#8599;</a>' +
+          '</div>' +
+        '</div>' +
+        '<div>' +
+          '<div id="sc-gf-c2" class="sc-gf-col-title">' + t.col2 + '</div>' +
+          '<div class="sc-gf-links">' +
+            '<a href="https://sistarcompany.com/">sistar company</a>' +
+            '<a href="https://qubit-algorithm.sistarcompany.com/">qubit-algorithm</a>' +
+            '<a href="https://intelligence-core.sistarcompany.com/">intelligence-core</a>' +
+            '<a href="https://scarlet-ai.sistarcompany.com/">scarlet-ai</a>' +
+            '<a href="https://qubit-biz.sistarcompany.com/">qubit-biz</a>' +
+            '<a href="https://biz-galaxy.sistarcompany.com/">biz-galaxy</a>' +
+            '<a href="https://biz-hub.sistarcompany.com/">biz-hub</a>' +
+            '<a href="https://challengers.sistarcompany.com/">challengers</a>' +
+            '<a href="https://partnership.sistarcompany.com/">partnership</a>' +
+            '<a href="https://ir-pitchdeck.sistarcompany.com/">ir-pitchdeck</a>' +
+            '<a href="https://biz-directory.sistarcompany.com/">biz-directory</a>' +
+            '<a href="https://media.sistarcompany.com/">media</a>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="sc-gf-bottom">' +
+        '<span>&copy; 2026 *SC (SISTAR Company / Signal Star Universe). All rights reserved.</span>' +
+        '<span id="sc-gf-leg">' + t.legal + '</span>' +
+      '</div>';
+
+    main.appendChild(ft);
+  }
+
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("[data-sc-lang]") : null;
+    if (btn) {
+      var lang = (btn.getAttribute("data-sc-lang") || "en").toLowerCase();
+      setTimeout(function () { updateFooterLang(lang); }, 20);
+    }
+  });
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mountGlobalFooter);
+  } else {
+    mountGlobalFooter();
+  }
+})();
+/* === SC_GLOBAL_FOOTER_V20_END === */

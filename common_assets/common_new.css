@@ -1222,3 +1222,69 @@ body.sc-nav-folded .sc-nav-bottom-icons {
 }
 /* === SC_V7_CONCEPT_A_LIGHT_EDITORIAL_END === */
 
+/* === SC_STAGE20_FINAL_POLISH_START === */
+/* Unified Concept A Light-Mode Enterprise Footer & L3 Readability Safeguards */
+.sc-global-footer {
+  margin-top: 84px;
+  padding-top: 40px;
+  border-top: 1px solid #cbd5e1;
+  color: #475569;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+.sc-gf-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 28px;
+}
+@media (max-width: 920px) {
+  .sc-gf-grid { grid-template-columns: 1fr; gap: 22px; }
+}
+.sc-gf-brand {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.sc-gf-col-title {
+  font-family: 'Space Grotesk', monospace;
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0f766e;
+  margin-bottom: 10px;
+}
+.sc-gf-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+.sc-gf-links a {
+  color: #334155;
+  text-decoration: none !important;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+.sc-gf-links a:hover {
+  color: #0f766e !important;
+}
+.sc-gf-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.78rem;
+  color: #64748b;
+}
+@media print {
+  .sc-global-footer { margin-top: 36px; page-break-inside: avoid; }
+}
+/* === SC_STAGE20_FINAL_POLISH_END === */
