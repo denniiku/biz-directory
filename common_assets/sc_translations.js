@@ -120412,5 +120412,637 @@ window.SC_TRANSLATIONS = {
   },
   "MODULE 06 • 5-AGENT STATE BUS": {
     "ko": "MODULE 06 • 5-에이전트 상태 버스 (5-AGENT STATE BUS)"
+  },
+  "Let Your AI Work for Direct Cross-Border Trade & Shoppable Commerce.": {
+    "ko": "AI가 24시간 주도하는 크로스보더 직교역 및 쇼퍼블 커머스 거래소.",
+    "id": "Biarkan AI Anda Bekerja untuk Perdagangan Lintas Batas Langsung & Niaga Video.",
+    "vi": "Để AI vận hành Giao dịch Xuyên biên giới Trực tiếp & Thương mại Mua sắm 24/7.",
+    "zh-CN": "让您的 AI 全天候驱动跨境直采贸易与可购物视频商业。",
+    "ja": "AIが24時間主導する越境ダイレクト貿易＆ショッパブルコマース取引所。"
+  },
+  "Multi-Brand FCL Consolidation, FTA Tariff Tunneling & K-SURE BNPL.": {
+    "ko": "다품종 브랜드 FCL 컨테이너 혼적, FTA 관세 터널링 및 K-SURE 연계 후불결제(BNPL).",
+    "id": "Konsolidasi Kontainer FCL Multi-Merek, Optimasi Tarif FTA & K-SURE BNPL.",
+    "vi": "Ghép công-ten-nơ FCL đa thương hiệu, Tối ưu thuế FTA & Tài trợ trả sau K-SURE BNPL.",
+    "zh-CN": "多品牌 FCL 集装箱拼箱、FTA 关税优化通道与 K-SURE 出口信用先买后付。",
+    "ja": "マルチブランドFCLコンテナ混載、FTA関税最適化＆K-SURE連携BNPL貿易金融。"
+  },
+  "70/30 Payment-Spread Rebate & Partner Retention Simulator": {
+    "ko": "70/30 결제 수수료 절감분 환원 및 파트너 재주문 리텐션 시뮬레이터",
+    "id": "Simulator Rabat Biaya Pembayaran 70/30 & Retensi Reorder Mitra",
+    "vi": "Trình mô phỏng hoàn phí thanh toán 70/30 & Giữ chân đối tác đặt hàng lại",
+    "zh-CN": "70/30 支付费率节省返还与合作伙伴复购留存模拟器",
+    "ja": "70/30決済手数料還元＆パートナー再発注リテンション・シミュレーター"
+  },
+  "Enter Trading Venue →": {
+    "ko": "트레이딩 데스크 열기 →",
+    "id": "Masuk ke Meja Dagang →",
+    "vi": "Mở sàn giao dịch →",
+    "zh-CN": "进入交易专席 →",
+    "ja": "トレーディングデスクを開く →"
+  },
+  "Explore Marketplace →": {
+    "ko": "마켓플레이스 열기 →",
+    "id": "Jelajahi Marketplace →",
+    "vi": "Khám phá sàn thương mại →",
+    "zh-CN": "探索交易市场 →",
+    "ja": "マーケットプレイスを開く →"
+  },
+  "ai global trade": {
+    "ko": "🔸 AI 글로벌 무역"
+  },
+  "ai marketplaces": {
+    "ko": "🔸 AI 마켓플레이스"
+  },
+  "demand resell engine": {
+    "ko": "🔸 수요 기반 리셀 엔진"
+  },
+  "o2o fulfillment": {
+    "ko": "🔸 O2O 풀필먼트"
+  },
+  "B2B Proposals ↗": {
+    "ko": "B2B 제안서"
+  },
+  "Open cosmoseed.sistarcompany.com/solutions.html ↗": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기 ↗"
+  },
+  "AI Global Trade Multi-Brand FCL Consolidation, FTA Tariff Tunneling & K-SURE BNPL.": {
+    "ko": "AI 글로벌 무역 멀티 브랜드 FCL 콘솔리데이션, FTA 관세 터널링 및 K-SURE BNPL"
+  },
+  "From 6-Language RFQ to Insured B/L Settlement & Onshore Cold-Chain Delivery": {
+    "ko": "6개 국어 지원 RFQ부터 적하보험 연계 B/L 정산 및 역내 콜드체인 배송까지"
+  },
+  "Why Overseas Distributors & Export Factories Trade Directly Through Scarlet-AI": {
+    "ko": "글로벌 디스트리뷰터와 수출 제조기업이 Scarlet-AI를 통해 직거래하는 이유"
+  },
+  "Specialized Trading Platforms Under AI Global Trade": {
+    "ko": "AI Global Trade 산하 버티컬 특화 무역 플랫폼"
+  },
+  "Conventional Multi-Broker Export Chain vs. Scarlet-AI Direct Global Trade": {
+    "ko": "전통적 다단계 중개 수출 공급망 vs Scarlet-AI 직거래 글로벌 무역"
+  },
+  "Int'l AI Trading Platform": {
+    "ko": "글로벌 AI 무역 플랫폼"
+  },
+  "Tech Trade Int'l": {
+    "ko": "글로벌 테크 무역 (Tech Trade Int'l)"
+  },
+  "Origin-Verified Produce & Green-Bio Trade": {
+    "ko": "원산지 검증 농산물 & 그린바이오 무역"
+  },
+  "Traditional import-export chains leak 35%–60% of value across multi-tier brokers while trapping suppliers and overseas distributors in single-SKU container MOQs and 90-day receivable delays. AI Global Trade connects vetted manufacturers directly to onshore import hubs across 8 countries—combining Ms. Scarlet 24/7 landed-cost RFQ generation, Buyer's FCL Consolidation, K-SURE export credit-backed BNPL, and 4-Way Qubit Offsetting.": {
+    "ko": "기존 수출입 공급망은 다단계 중개 브로커 구조로 인해 35%~60%의 마진 누수가 발생하며, 공급사와 해외 디스트리뷰터를 단일 SKU 컨테이너 단위의 MOQ와 90일 이상의 매출채권 지연 리스크에 종속시킵니다. AI Global Trade는 검증된 제조사를 8개국의 역내 수입 거점으로 직접 연계하며, Ms. Scarlet의 24/7 도착지인도조건(Landed Cost) RFQ 산출, 바이어 중심 FCL 콘솔리데이션, K-SURE 수출신용보증 기반 BNPL, 4-Way Qubit 상계 정산을 통합 제공합니다."
+  },
+  "Pure digital B2B directories leave buyers and factories stranded at the hardest part of international trade: statutory destination import licenses (MAH), Lartas/quarantine clearance, and cross-border credit trust.": {
+    "ko": "단순 디지털 B2B 디렉토리는 국제 무역의 가장 핵심적인 진입장벽인 도착국 법적 수입 인허가(MAH), Lartas(수출입 제한 규제) 및 검역 통관, 크로스보더 신용 거래 보증 문제를 해결하지 못한 채 바이어와 생산 공장을 위험에 노출시킵니다."
+  },
+  "Operated physically by SISTAR Korea Co., Ltd. in coordination with PT. SISTAR Indonesia, SISTAR Vietnam Inc., and our 8-country alliance network, AI Global Trade couples algorithmic dynamic pricing with 20+ years of verified customs execution—proven across 10-container zero-inventory Korean petfood volume deals, dual-shore ISO 13485 medical/IVD exports, and CosmoSeed Inc. sisFarm Verify specialty bio-commodity off-take.": {
+    "ko": "SISTAR Korea Co., Ltd.가 PT. SISTAR Indonesia, SISTAR Vietnam Inc. 및 당사의 8개국 얼라이언스 네트워크와의 공조 하에 실물 운영하는 AI Global Trade는, 알고리즘 기반의 동적 가격 책정(Dynamic Pricing)과 20년 이상 검증된 통관 집행 역량을 결합합니다. 이는 10개 컨테이너 규모의 무재고(zero-inventory) 한국산 펫푸드 대량 거래, 양국 간(dual-shore) ISO 13485 의료/IVD 수출, 그리고 CosmoSeed Inc. sisFarm Verify 특화 바이오 원자재 오프테이크(off-take) 실적으로 입증되었습니다."
+  },
+  "*Comparison reflects typical cross-border healthcare/FMCG workflows; actual duty rates, credit terms, and transit lead times vary by HS classification, buyer underwriting, and destination port.": {
+    "ko": "*본 비교는 전형적인 크로스보더 헬스케어/FMCG 워크플로우를 반영한 것이며, 실제 관세율, 여신 조건 및 운송 리드타임은 HS 코드 분류, 바이어 언더라이팅 및 도착지 항만에 따라 상이할 수 있습니다."
+  },
+  "Select any Tier-3 trading venue below to inspect its dedicated B2B exchange mechanics, technical hardware export specs, or origin-verified bio-commodity off-take model:": {
+    "ko": "아래의 Tier-3 트레이딩 베뉴 중 하나를 선택하여 전용 B2B 거래 메커니즘, 기술 하드웨어 수출 규격 또는 원산지 검증 바이오 원자재 오프테이크 모델을 확인하십시오:"
+  },
+  "Event-driven cross-border B2B procurement matching buyer intent with Korean/global GMP factories, RCEP/CEPA tariff codes, and K-SURE BNPL.": {
+    "ko": "바이어의 인텐트(구매 의도)를 한국 및 글로벌 GMP 제조 시설, RCEP/CEPA 관세 코드, 그리고 K-SURE BNPL과 정합시키는 이벤트 기반 크로스보더 B2B 조달."
+  },
+  "Specialized commercial venue within the *SC Scarlet-AI marketplace ecosystem.": {
+    "ko": "*SC Scarlet-AI 마켓플레이스 생태계 내 전문 커머셜 베뉴."
+  },
+  "Cross-border export and CDMO licensing for OPTIBIO™ FIA analyzers, SafeCell™ pathology devices, and industrial IoT/optical equipment.": {
+    "ko": "OPTIBIO™ FIA 분석기, SafeCell™ 병리 진단 기기 및 산업용 IoT/광학 장비에 대한 크로스보더 수출 및 CDMO 라이선싱."
+  },
+  "Commercial B2B export desk for CosmoSeed Inc. sisFarm Verify Yield-Lock specialty crops, alkaline Spirulina, and pet/aqua bio-inputs.": {
+    "ko": "CosmoSeed Inc. sisFarm Verify Yield-Lock 특화 작물, 알칼리 스피루리나, 펫/수산 양식용 바이오 인풋 전용 커머셜 B2B 수출 데스크."
+  },
+  "1. Container MOQ Flexibility": {
+    "ko": "1. 컨테이너 MOQ 유연성"
+  },
+  "Single-factory full-container MOQ forces buyers into slow-moving overstock or pricey LCL freight.": {
+    "ko": "단일 공장 기준의 FCL(Full Container Load) MOQ는 바이어에게 악성 재고 부담을 강요하거나 고비용 LCL 운임을 초래합니다."
+  },
+  "Multi-Brand Buyer's Consolidation: Mixes VetRx, petfood, IVD, and bio-inputs in one FCL at full-container ocean rates.": {
+    "ko": "멀티 브랜드 바이어 콘솔리데이션(Buyer's Consolidation): VetRx, 펫푸드, IVD 및 바이오 인풋을 단일 FCL로 혼적하여 전액 컨테이너 해상 운임을 적용합니다."
+  },
+  "2. Payment & Credit Terms": {
+    "ko": "2. 결제 및 여신 조건"
+  },
+  "100% T/T cash crunch for importers or 90-day open-account default exposure for factories.": {
+    "ko": "수입자의 100% T/T 현금 유동성 경색, 또는 제조사의 90일 기한 사후송금방식(O/A) 디폴트 익스포저."
+  },
+  "Insured BNPL Balance: 50% deposit + K-SURE export credit underwriting supporting prompt B/L supplier payout & 30–60d buyer terms.": {
+    "ko": "보험 연계 BNPL 잔금 정산: 50% 계약금 + K-SURE 수출신용보증 언더라이팅을 통해 B/L 발행 즉시 공급사 대금 지급 및 30~60일 바이어 여신 지원."
+  },
+  "3. Tariff & MAH Licensing": {
+    "ko": "3. 관세 및 MAH 인허가 라이선싱"
+  },
+  "18–24 month destination license wait and missed FTA codes inflating landed cost by 15%–30%.": {
+    "ko": "목적국 인허가 취득에 18~24개월 소요 및 FTA 코드 미활용으로 인한 인도가치(Landed Cost) 15%~30% 상승."
+  },
+  "Pre-Cleared Onshore Rails: Automated RCEP/IK-CEPA/ATIGA routing + active Kementan/BPOM/MOH MAH hosting.": {
+    "ko": "사전 승인 온쇼어(Onshore) 레일: RCEP/IK-CEPA/ATIGA 자동 라우팅 + Kementan/BPOM/MOH 공식 MAH 호스팅 지원."
+  },
+  "4. FX & Liquidity Options": {
+    "ko": "4. 외환(FX) 및 유동성 옵션"
+  },
+  "Mandatory hard-currency wire transfers incurring double SWIFT conversion spreads.": {
+    "ko": "기축통화(Hard-Currency) 전신환 송금 의무화로 인한 이중 SWIFT 환전 스프레드 발생."
+  },
+  "4-Way Qubit Offsetting: Optional multilateral barter netting across goods, AI SaaS, media, and shared warehouse space.": {
+    "ko": "4원적 Qubit 상계(Offsetting): 현물 상품, AI SaaS, 미디어, 공유 물류창고 공간을 포괄하는 다자간 바터 네팅(Multilateral Barter Netting) 옵션."
+  },
+  "Trade Dimension": {
+    "ko": "무역 평가 차원(Trade Dimension)"
+  },
+  "Conventional Multi-Broker Export Chain": {
+    "ko": "전통적 다단계 브로커 수출 공급망"
+  },
+  "Scarlet-AI Global Trade Protocol": {
+    "ko": "Scarlet-AI 글로벌 무역 프로토콜"
+  },
+  "Multi-Brand Buyer's Consolidation: Pooling veterinary therapeutics, 46+ Korean petfood SKUs, IVD kits, and origin-verified bio-inputs into high-efficiency 20ft/40ft containers.": {
+    "ko": "멀티 브랜드 바이어 콘솔리데이션: 수의학 치료제, 46개 이상의 한국 펫푸드 SKU, 체외진단(IVD) 키트 및 원산지 검증 바이오 원자재를 고효율 20ft/40ft 컨테이너로 통합 풀링"
+  },
+  "Pre-Cleared Documentary & BNPL Discipline: Aligning preferential origin certificates, 16-item COAs, and export credit underwriting prior to vessel departure.": {
+    "ko": "선제적 서류 통관 및 BNPL 규율: 선박 출항 전 특혜 원산지증명서, 16개 항목 분석증명서(COA) 및 수출신용보증 언더라이팅 최적화 정렬"
+  },
+  "Reefer & Dry FCL Corridors: Scheduled container sailings connecting Busan/Incheon with Jakarta, Surabaya, Ho Chi Minh City, and global ports.": {
+    "ko": "리퍼(Reefer) 및 일반 드라이(Dry) FCL 코리더: 부산/인천과 자카르타, 수라바야, 호치민 및 글로벌 기항지를 연결하는 정기 컨테이너 해상 운송 회랑"
+  },
+  "Express Bio-Air Dispatch: Fast ULD air-cargo routing for diagnostic analyzers, biologics, and reference validation kits.": {
+    "ko": "특송 바이오 항공 운송: 진단 분석기, 생물학적 제제 및 표준 검증 키트를 위한 신속 ULD 항공 화물 라우팅"
+  },
+  "Lot-Serialized Export QA: Pre-shipment barcode, COA, and Yield-Lock QR verification preventing grey-market diversion.": {
+    "ko": "로트 시리얼화 기반 수출 QA: 선적 전 바코드, COA 및 Yield-Lock QR 검증을 통한 그레이마켓(비공식 유통) 유출 차단"
+  },
+  "Korea Trade HQ: SISTAR Korea ↗": {
+    "ko": "한국 무역 본부: SISTAR Korea ↗"
+  },
+  "Next: AI Marketplaces →": {
+    "ko": "다음: AI 마켓플레이스 →"
+  },
+  "Explore 4 Trade Venues &darr;": {
+    "ko": "4대 트레이드 베뉴 탐색 &darr;"
+  },
+  "Open B2B Deal Proposals ↗": {
+    "ko": "오픈 B2B 딜 프로포절 ↗"
+  },
+  "INFOGRAPHIC 01 // SYNCHRONIZED CROSS-BORDER B2B EXECUTION FLOW": {
+    "ko": "인포그래픽 01 // 동기화된 크로스보더 B2B 실행 플로우"
+  },
+  "01 • QUOTE &FTA": {
+    "ko": "01 • QUOTE & FTA"
+  },
+  "Conversational Landed RFQ": {
+    "ko": "대화형 양륙비용(Landed Cost) 반영 RFQ"
+  },
+  "Ms. Scarlet maps 10-digit HS codes against RCEP, IK-CEPA, ATIGA, and KORUS treaties (targeting 0%–5% preferential duty).": {
+    "ko": "Ms. Scarlet이 10자리 HS 코드를 RCEP, IK-CEPA, ATIGA, KORUS 협정과 대조 매핑(0%~5% 특혜 관세 타깃팅)"
+  },
+  "Mixed-Brand FCL Pooling": {
+    "ko": "복합 브랜드 FCL 풀링"
+  },
+  "Combines complementary Korean/global factory pallets under one commercial invoice and unified Certificate of Origin.": {
+    "ko": "상호보완적 한국/글로벌 팩토리 팔레트를 단일 상업송장(Commercial Invoice)과 일원화된 원산지증명서로 통합"
+  },
+  "Pairs advance deposits with export credit protection—supporting prompt supplier B/L payout and 30–60d buyer credit or barter netting.": {
+    "ko": "선수금 예치와 수출신용보증을 결합하여, 공급업체 대상 신속한 B/L 대금 정산 및 구매자 대상 30~60일 신용 공여 또는 바터 네팅(상계정산)을 지원합니다."
+  },
+  "04 • CLEAR & LAND": {
+    "ko": "04 • 통관 및 현지 안착 (CLEAR & LAND)"
+  },
+  "Onshore MAH & Cold Hubs": {
+    "ko": "역내 MAH(품목허가권자) 및 콜드체인 허브"
+  },
+  "01 // SOLVING WORKING-CAPITAL, MOQ & LICENSING BARRIERS": {
+    "ko": "01 // 운전자본, 최소주문수량(MOQ) 및 인허가 장벽의 해소"
+  },
+  "INFOGRAPHIC 02 // STRUCTURAL B2B TRADE BENCHMARK": {
+    "ko": "인포그래픽 02 // 구조적 B2B 무역 벤치마크"
+  },
+  "ILLUSTRATIVE CORRIDOR COMPARISON": {
+    "ko": "무역 회랑(Corridor) 비교 예시"
+  },
+  "02 // TIER-3 B2B TRADING VENUES & DESKS": {
+    "ko": "02 // 티어-3 B2B 트레이딩 베뉴 및 데스크"
+  },
+  "VENUE 01 • DIRECT CROSS-BORDER EXCHANGE": {
+    "ko": "베뉴 01 • 다이렉트 크로스보더 거래소"
+  },
+  "PLATFORM 02": {
+    "ko": "플랫폼 02"
+  },
+  "VENUE 03 • MEDICAL & BIO-TECH HARDWARE": {
+    "ko": "베뉴 03 • 메디컬 및 바이오테크 하드웨어"
+  },
+  "VENUE 04 • YIELD-LOCK AG-BIO OFF-TAKE": {
+    "ko": "베뉴 04 • 수확량 확정형(Yield-Lock) 애그리바이오 오프테이크"
+  },
+  "Lands directly through (5 CDOB hubs) and SISTAR Vietnam (63 provinces).": {
+    "ko": "(5대 CDOB 허브) 및 SISTAR Vietnam(63개 성·시) 네트워크를 통해 현지로 직접 인입·안착됩니다."
+  },
+  "Next-Gen AI Marketplaces Conversational Storefronts, mall.sisTV Video QR & Physical AI Robot Market.": {
+    "ko": "차세대 AI 마켓플레이스: 대화형 스토어프론트, mall.sisTV 비디오 QR 및 피지컬 AI 로봇 마켓"
+  },
+  "Three Convergent Marketplaces Built on *SC's CREATE & FinTech Spine": {
+    "ko": "*SC의 CREATE 및 핀테크 코어 스파인 기반 3대 융합 마켓플레이스"
+  },
+  "Robot Market: Leasing & Dropshipping Certified Physical AI Without Factory CapEx Risk": {
+    "ko": "로봇 마켓: 제조 CapEx 리스크 없는 공인 피지컬 AI 리스 및 드롭쉬핑"
+  },
+  "Specialized Storefronts Under AI Marketplaces": {
+    "ko": "AI 마켓플레이스 산하 특화 스토어프론트"
+  },
+  "Conventional Ad-Driven E-Commerce Giant vs. Scarlet-AI Marketplaces": {
+    "ko": "전통적 광고 기반 거대 e커머스 vs. Scarlet-AI 마켓플레이스"
+  },
+  "AI Commerce & Scarlet Marketplaces": {
+    "ko": "AI 커머스 & Scarlet 마켓플레이스"
+  },
+  "mall.sisTV Live & Short-Form Video Mall": {
+    "ko": "mall.sisTV 라이브 & 숏폼 비디오 몰"
+  },
+  "Agri/Aqua RaaS & 5-Tier 3D Spatial Displays": {
+    "ko": "애그리/아쿠아 RaaS & 5티어 3D 공간 디스플레이"
+  },
+  "Legacy e-commerce platforms trap brands in bidding wars where 25%–35% of revenue vanishes into keyword ad tolls and platform commissions. Scarlet-AI Marketplaces replace passive search grids with three high-conversion venues: Ms. Scarlet conversational vertical malls (including our 6 specialized QRIS marketplaces), mall.sisTV shoppable video commerce fueled by SISTAR Studio, and Robot Market for warehouse, clinical, and smart-farming Physical AI hardware.": {
+    "ko": "기존 레거시 이커머스 플랫폼은 브랜드들을 입찰 경쟁의 덫에 가두어 매출의 25%~35%를 키워드 광고 통행세와 플랫폼 수수료로 잠식시킵니다. Scarlet-AI 마켓플레이스는 수동적인 검색 그리드를 세 가지 고전환 플랫폼으로 대체합니다. 즉, Ms. Scarlet 대화형 버티컬 몰(6개 특화 QRIS 마켓플레이스 포함), SISTAR Studio 기반의 mall.sisTV 쇼퍼블 비디오 커머스, 물류창고·임상·스마트팜용 피지컬 AI 하드웨어를 위한 Robot Market입니다."
+  },
+  "Beyond healthcare consumables and companion nutrition, Scarlet-AI Marketplaces house Robot Market—our commercial exchange for Physical AI hardware, universal telemetry kits, and interactive spatial displays.": {
+    "ko": "헬스케어 소모품과 반려동물 뉴트리션을 넘어, Scarlet-AI 마켓플레이스는 피지컬 AI 하드웨어, 범용 텔레메트리 키트, 인터랙티브 공간 디스플레이를 아우르는 당사의 상업용 거래소인 Robot Market을 통합 운영합니다."
+  },
+  "Rather than tying up balance-sheet capital in proprietary hardware factories, *SC certifies third-party robotics, IoT sensor, and optical display manufacturers (including devices validated at CosmoSeed Inc.'s 4-season Cheongdo testbed) and brokers them via Robotics-as-a-Service (RaaS) monthly leases, dropship bundles, or B2G smart-farm pavilion packages—earning a modeled target 20%–30% platform brokerage take-rate bundled with recurring AI OS subscriptions.": {
+    "ko": "*SC는 대차대조표상 자본을 자체 하드웨어 제조 공장에 묶어두는 대신, 서드파티 로보틱스, IoT 센서 및 광학 디스플레이 제조사(CosmoSeed Inc.의 청도 사계절 테스트베드에서 검증된 디바이스 포함)를 인증하고, 이를 서비스형 로봇(RaaS) 월간 리스, 드롭쉽 번들 또는 B2G 스마트팜 파빌리온 패키지 형태로 중개합니다. 이를 통해 반복적인 AI OS 구독과 결합된 모델링 목표치 20%~30%의 플랫폼 중개 테이크레이트(Take-Rate)를 확보합니다."
+  },
+  "Select any Tier-3 marketplace below to explore its conversational shopping engine, live video QR commerce feed, or Physical AI robotics and 3D spatial display catalog:": {
+    "ko": "대화형 쇼핑 엔진, 라이브 비디오 QR 커머스 피드, 피지컬 AI 로보틱스 및 3D 공간 디스플레이 카탈로그를 확인하려면 아래 티어 3 마켓플레이스를 선택하십시오."
+  },
+  "Ms. Scarlet 24/7 conversational procurement across vertical B2B/D2C malls (Sispharm.id, sisPet.id, sisMarket.id) with QRIS & 70/30 PG clearing.": {
+    "ko": "QRIS 및 70/30 PG 정산 기반 버티컬 B2B/D2C 몰(Sispharm.id, sisPet.id, sisMarket.id) 전반의 Ms. Scarlet 24/7 대화형 조달 엔진."
+  },
+  "Zero-ad-tax shoppable media commerce turning daily SISTAR Studio videos into instant QR-to-cart checkouts.": {
+    "ko": "일일 SISTAR Studio 비디오를 즉각적인 QR 장바구니 결제로 전환하는 광고세 제로(Zero-Ad-Tax) 쇼퍼블 미디어 커머스."
+  },
+  "Commercial leasing and dropship exchange for warehouse Stock-Opname vision kits, clinical dispensers, and autonomous mobile robotics.": {
+    "ko": "물류창고 재고조사(Stock-Opname) 비전 키트, 임상용 디스펜서, 자율이동로봇(AMR)을 위한 상업용 리스 및 드롭쉽 거래소."
+  },
+  "Certified hardware-agnostic RaaS robotics, universal sensor kits, and Tier 1–5 3D Living-Twin spatial displays powered by CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc. 기반의 공인 하드웨어 독립형 RaaS 로보틱스, 범용 센서 키트 및 1~5티어 3D 리빙트윈(Living-Twin) 공간 디스플레이."
+  },
+  "mall.sisTV Shoppable Video Funnel: Converting daily localized product demonstrations and clinical education directly into instant mobile QR checkouts without third-party ad-agency burn.": {
+    "ko": "mall.sisTV 쇼퍼블 비디오 퍼널: 서드파티 광고 대행사 비용 소진 없이, 매일 현지화된 제품 시연 및 임상 교육 콘텐츠를 모바일 즉각 QR 결제로 직접 전환."
+  },
+  "Certified Physical AI & RaaS Exchange: Bridging warehouse AMR units, optical Stock-Opname kits, and Cheongdo-validated Works with sisFarm agricultural rovers to global buyers.": {
+    "ko": "공인 피지컬 AI & RaaS 거래소: 물류창고 AMR 유닛, 광학 재고조사(Stock-Opname) 키트, 청도에서 검증된 Works with sisFarm 농업용 로버를 글로벌 바이어와 연결."
+  },
+  "Frictionless QRIS & Mobile Clearing: Native local payment rails across Indonesia and ASEAN paired with instant reorder wallet credits.": {
+    "ko": "마찰 없는 QRIS 및 모바일 정산: 즉각적인 재주문 지갑 크레딧과 결합된 인도네시아 및 아세안(ASEAN) 전역의 네이티브 현지 결제 레일."
+  },
+  "Programmatic Video Commerce: Daily 6-language product clips bridging YouTube/TikTok/Shorts viewers directly into mall.sisTV carts.": {
+    "ko": "프로그래머틱 비디오 커머스: YouTube, TikTok, Shorts 시청자를 mall.sisTV 장바구니로 직접 연결하는 일일 6개 국어 제품 영상 클립."
+  },
+  "Works with sisFarm Hardware: Universal sensor kits, RaaS actuators, and Tier 1–5 3D Living-Twin spatial displays.": {
+    "ko": "Works with sisFarm 하드웨어: 범용 센서 키트, RaaS 액추에이터, 1~5티어 3D 리빙트윈(Living-Twin) 공간 디스플레이."
+  },
+  "← 01. AI Global Trade": {
+    "ko": "← 01. AI 글로벌 무역"
+  },
+  "Next: Demand & Resell Engine →": {
+    "ko": "다음: 디맨드 & 리셀 엔진 →"
+  },
+  "Explore 4 Marketplace Venues &darr;": {
+    "ko": "4개 마켓플레이스 플랫폼 살펴보기 &darr;"
+  },
+  "INFOGRAPHIC 01 // ORGANIC DEMAND & MULTI-VENUE ARCHITECTURE": {
+    "ko": "인포그래픽 01 // 오가닉 수요 및 멀티 베뉴 아키텍처"
+  },
+  "ORGANIC GEO + QR COMMERCE": {
+    "ko": "오가닉 GEO + QR 커머스"
+  },
+  "Direct Bypass": {
+    "ko": "다이렉트 바이패스(Direct Bypass)"
+  },
+  "Avoids Platform Ad Tolls": {
+    "ko": "플랫폼 광고 통행세(Ad Tolls) 원천 배제"
+  },
+  "First-party domain portals + Schema.org GEO discoverability for AI search": {
+    "ko": "퍼스트파티 도메인 포털 + AI 검색을 위한 Schema.org GEO 탐색성 최적화"
+  },
+  "Target Studio Media Assets": {
+    "ko": "타깃 스튜디오 미디어 에셋"
+  },
+  "Localized short-form videos & QR overlays feeding mall.sisTV": {
+    "ko": "mall.sisTV로 연결되는 로컬라이즈드 숏폼 비디오 및 QR 오버레이"
+  },
+  "6 Verticals": {
+    "ko": "6대 버티컬"
+  },
+  "Specialized QRIS & B2B Malls": {
+    "ko": "특화 QRIS 및 B2B 몰"
+  },
+  "Ring-fenced clinic (Sispharm.id) vs. pet retail (sisPet.id) & group-buy venues": {
+    "ko": "링펜스(Ring-fenced) 클리닉(Sispharm.id) vs. 펫 리테일(sisPet.id) 및 공동구매 베뉴"
+  },
+  "Physical AI Robot Market": {
+    "ko": "피지컬 AI 로봇 시장"
+  },
+  "Warehouse vision, farm robotics & 5-Tier 3D Living-Twin spatial displays": {
+    "ko": "물류 비전, 농업 로보틱스 및 5계층(5-Tier) 3D 리빙트윈(Living-Twin) 공간 디스플레이"
+  },
+  "01 // FROM CONSUMABLES TO PHYSICAL AI & 5-TIER SPATIAL HARDWARE": {
+    "ko": "01 // 소비재에서 피지컬 AI 및 5계층 공간 하드웨어로의 진화"
+  },
+  "INFOGRAPHIC 02 // MERCHANT UNIT-ECONOMICS & CONVERSION COMPARISON": {
+    "ko": "인포그래픽 02 // 가맹점 유닛 이코노믹스 및 전환율 비교 분석"
+  },
+  "ILLUSTRATIVE CHANNEL BENCHMARK": {
+    "ko": "채널별 벤치마크 예시"
+  },
+  "Traffic & Ad-Tax Drag": {
+    "ko": "트래픽 및 광고세 마찰 손실(Ad-Tax Drag)"
+  },
+  "Legacy Giant: 25%–35% Lost to Keyword Ad Bidding & Platform Take-Rates": {
+    "ko": "레거시 거대 플랫폼: 키워드 입찰 경쟁 및 플랫폼 테이크레이트(Take-Rate)로 25%–35% 손실"
+  },
+  "Scarlet-AI: Organic Studio Video Funnel + LLM GEO Indexing + 70% Fee Rebate": {
+    "ko": "Scarlet-AI: 오가닉 스튜디오 비디오 퍼널 + LLM GEO 인덱싱 + 70% 수수료 리베이트"
+  },
+  "Buyer Discovery UX": {
+    "ko": "바이어 디스커버리 UX"
+  },
+  "Legacy Giant: Manual Keyword Scrolling Across Thousands of Unverified Listings": {
+    "ko": "레거시 거대 플랫폼: 수천 개의 미검증 리스팅을 대상으로 한 수동 키워드 스크롤링"
+  },
+  "Ms. Scarlet + mall.sisTV: Diagnostic Chat Advising + Instant Video QR Checkout": {
+    "ko": "Ms. Scarlet + mall.sisTV: 진단형 대화 자문 + 즉각형 비디오 QR 체크아웃"
+  },
+  "Channel Price Integrity": {
+    "ko": "유통 채널 가격 무결성"
+  },
+  "Legacy Giant: Grey-Market Discount Dumping Destroying Vet Clinic & Dealer Margins": {
+    "ko": "레거시 거대 플랫폼: 동물병원 및 딜러 마진을 붕괴시키는 그레이마켓 할인 덤핑"
+  },
+  "Scarlet-AI: Strict License-Gated Hospital Portals vs. Authorized Retail Malls": {
+    "ko": "Scarlet-AI: 엄격한 면허 인가형 병원 전용 포털 vs. 공식 승인 리테일 몰"
+  },
+  "02 // TIER-3 CONVERSATIONAL, VIDEO & ROBOTIC VENUES": {
+    "ko": "02 // 티어-3 대화형·비디오 및 로보틱스 거점"
+  },
+  "MARKET 01 • CONVERSATIONAL STOREFRONTS": {
+    "ko": "MARKET 01 • 대화형 스토어프론트"
+  },
+  "MARKET 02 • SHOPPABLE VIDEO QR": {
+    "ko": "MARKET 02 • 쇼퍼블 비디오 QR"
+  },
+  "MARKET 03 • PHYSICAL AI & ROBOTICS": {
+    "ko": "MARKET 03 • 피지컬 AI 및 로보틱스"
+  },
+  "Scarlet-AI Let Your AI Work for Direct Cross-Border Trade & Shoppable Commerce.": {
+    "ko": "Scarlet-AI: 직교역 크로스보더 무역 및 쇼퍼블 커머스를 자율 구동하는 인공지능 솔루션."
+  },
+  "Direct FCL Sourcing & K-SURE BNPL": {
+    "ko": "직도입 FCL 소싱 및 K-SURE BNPL"
+  },
+  "SisCart Group-Buy, sisTV & 70% Rebate": {
+    "ko": "SisCart 공동구매, sisTV 및 70% 리베이트"
+  },
+  "Onshore MAH, Micro-Sachet & RaaS": {
+    "ko": "역내(Onshore) MAH, 마이크로 사셰(Micro-Sachet) 및 RaaS"
+  },
+  "Buyer Intent -> Ms. Scarlet (RAG + Dynamic FCE) -> Pre-Sold FCL & 70/30 PG Webhook": {
+    "ko": "바이어 구매 의향 -> Ms. Scarlet (RAG + Dynamic FCE) -> 사전 판매 완판 FCL 및 70/30 PG 웹훅"
+  },
+  "Anchored by Audited Korean Diagnostics, Hospital VetRx, Pet Nutrition & Origin-Verified Bio-Trade": {
+    "ko": "공인 검증된 한국형 진단, 동물병원 전문의약품(VetRx), 펫 뉴트리션 및 원산지 인증 바이오 무역에 기반"
+  },
+  "Explore All 4 Commercial Engines & Sub-Venues": {
+    "ko": "4대 상업용 엔진 및 세부 거래 인프라 전격 탐색"
+  },
+  "Estimate Monthly Saved Intermediary Spread & 70% Reorder Cashback Credit": {
+    "ko": "월간 절감 중개 스프레드 및 70% 재주문 캐시백 크레딧 추정"
+  },
+  "Direct Gateways to *SC's Active Product, Corporate & Proposal Portals": {
+    "ko": "*SC의 활성 제품, 기업 및 제안 포털 전용 다이렉트 게이트웨이"
+  },
+  "Where Intelligence-Core serves as our 24/7 backend engine room, Scarlet-AI is the live commercial arena where physical products, consolidated FCL containers, clinical diagnostics, and RaaS hardware transact across 8 countries. Powered by Ms. Scarlet (our 24/7 multilingual B2B deal closer), Buy4Me 50% pre-order demand pooling, K-SURE export BNPL, and 70/30 PG fee reorder rebates, Scarlet-AI targets 45%–65% physical trade and clinical gross margins while bypassing big-tech ad tolls.": {
+    "ko": "Intelligence-Core가 연중무휴 백엔드 엔진룸 역할을 수행하는 반면, Scarlet-AI는 실물 제품, 통합 FCL 컨테이너, 임상 진단 솔루션 및 RaaS 하드웨어가 8개국에 걸쳐 거래되는 라이브 커머셜 아레나입니다. 연중무휴 다국어 B2B 딜 클로저 Ms. Scarlet, Buy4Me 50% 사전 주문 수요 풀링, K-SURE 수출 BNPL, 70/30 PG 수수료 재주문 리베이트를 기반으로 구축된 Scarlet-AI는 빅테크의 광고 통행세를 우회하며 45%~65%의 실물 무역 및 임상 부문 매출총이익률을 달성합니다."
+  },
+  "Consolidate multiple Korean/global brands into mixed FCL containers with 0%–5% RCEP/CEPA tariff routing and 30–60d insured B2B credit.": {
+    "ko": "복수의 한국 및 글로벌 브랜드를 혼적 FCL 컨테이너로 통합하여 0%~5% RCEP/CEPA 관세 라우팅과 30~60일 보증 B2B 여신을 제공합니다."
+  },
+  "Join regional reverse-auction volume pools, shop instant QR video streams, and earn 70% of saved payment-gateway spread as reorder credit.": {
+    "ko": "권역별 역경매 볼륨 풀에 참여하고, 즉시 결제 가능한 QR 비디오 스트림을 통해 쇼핑하며, 절감된 결제 게이트웨이(PG) 스프레드의 70%를 재주문 크레딧으로 확보하십시오."
+  },
+  "Plug your factory or robotics hardware into our Indonesian/Vietnamese MAH import licenses, 5 CDOB cold hubs, and O2O Mint pickup nodes.": {
+    "ko": "귀사의 제조 공장 또는 로보틱스 하드웨어를 당사의 인도네시아/베트남 MAH 수입 라이선스, 5개소의 CDOB 콜드체인 허브 및 O2O Mint 픽업 노드에 즉각 연결하십시오."
+  },
+  "Conventional marketplaces extract 15%–30% in platform commissions plus 3%–8% in payment and broker spreads, leaving both manufacturers and regional clinics or resellers squeezed.": {
+    "ko": "기존 마켓플레이스는 15%~30%의 플랫폼 수수료에 더해 3%~8%의 결제 및 중개 스프레드를 편취하여, 제조업체와 권역별 클리닉 및 리셀러 모두의 수익성을 압박합니다."
+  },
+  "Scarlet-AI replaces extractive commissions with constructive fee sharing. By routing transactions over direct B2B/QRIS rails and consolidated FCL logistics, captured intermediary fee savings are split 70% back to participating buyers and resellers as locked reorder credit and 30% as Scarlet-AI's net clearing fee—turning payment efficiency into high-retention repeat volume.": {
+    "ko": "Scarlet-AI는 착취적 수수료 모델을 생산적 수수료 셰어링으로 전면 대체합니다. 다이렉트 B2B/QRIS 결제망과 통합 FCL 물류를 통해 거래를 라우팅함으로써, 내부화된 중개 수수료 절감액의 70%는 참여 바이어와 리셀러에게 귀속 재주문 크레딧으로 환원되고, 30%는 Scarlet-AI의 순정산 수수료로 배분되어 결제 효율성을 높은 리텐션의 반복 주문 볼륨으로 전환합니다."
+  },
+  "*Illustrative simulation based on selected legacy fee spread. Actual clearing rates vary by payment corridor (QRIS, wire, K-SURE BNPL), SKU category, and container tier.": {
+    "ko": "*선별된 기존 레거시 수수료 스프레드를 기반으로 산출된 예시적 시뮬레이션입니다. 실제 정산 요율은 결제 회랑(QRIS, 전신환 송금, K-SURE BNPL), SKU 카테고리 및 컨테이너 티어에 따라 변동될 수 있습니다."
+  },
+  "Unlike empty software marketplaces waiting for third-party listings, Scarlet-AI is anchored by *SC's own clinical, companion, diagnostic, and smart-farming product lines—with channel pricing ring-fenced across veterinary hospitals and wholesale retail (illustrative portfolio scope below; product availability and terms vary by country):": {
+    "ko": "서드파티 입점만을 대기하는 빈 껍데기 소프트웨어 마켓플레이스와 달리, Scarlet-AI는 동물병원과 도소매 리테일 채널 전반에 걸쳐 유통 가격이 보호 격리(ring-fenced)된 *SC 자체 임상, 반려동물, 진단 및 스마트팜 제품 라인업에 확고히 뿌리를 두고 있습니다(이하 포트폴리오 범위는 예시이며, 제품 가용성 및 거래 조건은 국가별로 상이함):"
+  },
+  "Select any Tier-2 commercial hub below to explore its specialized trading desks, shoppable video/robotics marketplaces, reverse-auction group buying, or O2O fulfillment nodes:": {
+    "ko": "특화 트레이딩 데스크, 쇼퍼블 비디오/로보틱스 마켓플레이스, 역경매 공동구매 또는 O2O 풀필먼트 노드를 확인하려면 아래의 티어-2 상업용 허브를 선택하십시오:"
+  },
+  "Ms. Scarlet conversational RFQ, multi-brand FCL consolidation, RCEP/IK-CEPA tariff tunneling, K-SURE BNPL & 4-Way Offsetting.": {
+    "ko": "Ms. Scarlet 대화형 견적 요청(RFQ), 멀티 브랜드 FCL 통합 선적, RCEP/IK-CEPA 관세 터널링, K-SURE BNPL 및 4자간 상계 정산."
+  },
+  "Ad-tax-free conversational storefronts, mall.sisTV QR shoppable video commerce, and Robot Market (RaaS & 5-Tier 3D spatial displays).": {
+    "ko": "광고세가 면제된 대화형 스토어프론트, mall.sisTV QR 쇼퍼블 비디오 커머스, 로봇 마켓(RaaS 및 5-티어 3D 공간 디스플레이)."
+  },
+  "50% pre-deposit WKB demand tunneling (SisCart / Buy4Me), 70% PG fee reorder cashback,Challenger resell & FEFO Zero-Wastage deals.": {
+    "ko": "50% 선납 기반 WKB 수요 터널링(SisCart / Buy4Me), 70% PG 수수료 재주문 캐시백, 챌린저 리셀 및 FEFO 무폐기(Zero-Wastage) 딜."
+  },
+  "Rp 1,320 micro-sachet ODM, Vision AI shared 3PL warehousing, 5-hub cold-chain dispatch, and Mint-Colored O2O neighborhood anchors.": {
+    "ko": "Rp 1,320 마이크로 파우치 소포장 ODM, Vision AI 공유 3PL 물류창고, 5대 거점 콜드체인 디스패치 및 민트 컬러 O2O 로컬 앵커 거점."
+  },
+  "1. Vet Clinic Exclusive": {
+    "ko": "1. 동물병원 독점 공급 라인"
+  },
+  "38 KVGMP SISTAR MedIX SKUs + CHD Medics Rx diets + UroScan litter": {
+    "ko": "38개 KVGMP 인증 SISTAR MedIX SKU + CHD Medics 처방식 + UroScan 검사 매트"
+  },
+  "Licensed vet hospitals only (modeled target 45–65% clinic margin)": {
+    "ko": "인가된 동물병원 전용 (모델링 기준 목표 병원 마진 45~65%)"
+  },
+  "2. Korean Pet Nutrition": {
+    "ko": "2. 한국 프리미엄 펫 뉴트리션"
+  },
+  "DAZZLE Soft, CA KOREA (28 SKUs), Scarlett the Cat (6) & FOREVER-YOUNG Dog (12)": {
+    "ko": "DAZZLE Soft, CA KOREA (28종 SKU), Scarlett the Cat (6종) 및 FOREVER-YOUNG Dog (12종)"
+  },
+  "Protected SRP retail/cattery wholesale + mixed Korean FCL & ODM": {
+    "ko": "권장소비자가격(SRP) 보호 기반 리테일/캐터리 홀세일 + 한국 혼적 FCL 및 ODM 체계"
+  },
+  "3. IVD & Food Safety": {
+    "ko": "3. 체외진단(IVD) 및 식품 안전(Food Safety)"
+  },
+  "19 Vet/Swine POCT kits, OPTIBIO™ FIA readers, SafeCell™ & USDA/AOAC assays": {
+    "ko": "수의/양돈 POCT 진단 키트 19종, OPTIBIO™ 형광면역분석(FIA) 분석기, SafeCell™ 및 USDA/AOAC 공인 분석 체계"
+  },
+  "Dual-shore ISO 13485 (Korea & SHTP Vietnam ATIGA 0% ASEAN duty)": {
+    "ko": "듀얼쇼어 ISO 13485 (한국 본사 및 베트남 SHTP 거점: ATIGA 0% ASEAN 역내 무관세 적용)"
+  },
+  "4. Ag-Bio & RaaS Hardware": {
+    "ko": "4. 애그리바이오(Ag-Bio) 및 RaaS 하드웨어"
+  },
+  "sisFarm Verify Yield-Lock specialty crops, Spirulina, RaaS robots & 5-Tier 3D displays": {
+    "ko": "sisFarm 검증 수확량 보증(Yield-Lock) 특화 작물, 스피룰리나, RaaS 로봇 및 5단 3D 디스플레이"
+  },
+  "Two-track split: CosmoSeed Inc. OS + Scarlet-AI physical brokerage": {
+    "ko": "투트랙 분할 구조: CosmoSeed Inc. OS + Scarlet-AI 실물 중개 인프라"
+  },
+  "5. Onshore ASEAN Clearing": {
+    "ko": "5. 아세안(ASEAN) 역내 결제·청산(Clearing)"
+  },
+  "5 CDOB cold-chain hubs (38 ID provinces), 6 QRIS malls & SISTAR Fair 3-Card deals": {
+    "ko": "5개 CDOB 인증 콜드체인 거점 허브 (인도네시아 38개 주 전역), 6대 QRIS 쇼핑몰 및 SISTAR Fair 3-Card 결제 딜"
+  },
+  "PT. SISTAR Indonesia MAH + SISTAR Korea BNPL": {
+    "ko": "PT. SISTAR Indonesia 품목허가권(MAH) + SISTAR Korea BNPL 파이낸싱"
+  },
+  "Flagship SKUs & Technical Scope": {
+    "ko": "핵심 플래그십 SKU 및 기술 명세(Technical Scope)"
+  },
+  "Channel Governance & Clearing Rail": {
+    "ko": "채널 거버넌스 및 결제·청산 레일(Clearing Rail)"
+  },
+  "Live Standalone Portal": {
+    "ko": "라이브 독립형 포털"
+  },
+  "Conversational Procurement Meets Licensed Supply: Real Korean GMP/HACCP therapeutics, companion nutrition, and IVD kits quoted in 6 languages and cleared across 8 global corridors.": {
+    "ko": "대화형 조달(Conversational Procurement)과 공인 공급망의 결합: 6개 국어 실시간 견적 및 8대 글로벌 코리도 통관을 지원하는 정통 대한민국 GMP/HACCP 인증 치료제, 반려동물 영양제 및 IVD 키트."
+  },
+  "Automated QRIS & Gateway Split: At checkout, webhook clearing allocates supplier settlement while crediting 70% of captured intermediary/PG fee savings directly into the buyer's reorder wallet.": {
+    "ko": "자동화된 QRIS 및 게이트웨이 정산 분할: 결제 시 웹훅 클리어링을 통해 공급사 정산금을 자동 배분하고, 절감된 중간 수수료/PG 수수료의 70%를 바이어의 재주문 월렛에 직접 적립 환급합니다."
+  },
+  "Pre-Sold FCL Consolidation: Combining multi-brand Korean and regional pallets under RCEP, IK-CEPA, and ATIGA tariff optimization.": {
+    "ko": "사전 판매 기반 FCL 콘솔리데이션: RCEP, IK-CEPA 및 ATIGA 관세 최적화 프레임워크 하에 한국 및 권역별 복수 브랜드 팔레트 통합 운송."
+  },
+  "Hospital Channel Sovereignty: Ring-fenced clinical therapeutics and rapid diagnostics shielded from consumer discount marketplaces.": {
+    "ko": "병원 채널 통제 주권(Hospital Channel Sovereignty): 소비자 대상 할인 마켓플레이스로부터 엄격히 격리·보호(Ring-fenced)된 원내 임상 치료제 및 신속 진단 키트 포트폴리오."
+  },
+  "Full Pack-Size Ladder: Spanning Rp 1,320 single-dose micro-sachets to 20kg cattery and pro-kennel wholesale bags.": {
+    "ko": "전 주기 팩 사이즈 래더: Rp 1,320 단일 도즈 마이크로 사셰부터 20kg 전문 캐터리 및 프로 켄넬용 벌크 도매 백까지 전 규격 포괄."
+  },
+  "← Engine Room: Intelligence-Core": {
+    "ko": "← 엔진 룸: 인텔리전스 코어"
+  },
+  "Track B: Qubit-Biz SaaS →": {
+    "ko": "트랙 B: Qubit-Biz SaaS →"
+  },
+  "01. AI Global Trade →": {
+    "ko": "01. AI 글로벌 무역 →"
+  },
+  "02. AI Marketplaces": {
+    "ko": "02. AI 마켓플레이스"
+  },
+  "70/30 Rebate Simulator &darr;": {
+    "ko": "70/30 리베이트 시뮬레이터 &darr;"
+  },
+  "TRACK 01 • FOR GLOBAL B2B BUYERS": {
+    "ko": "트랙 01 • 글로벌 B2B 바이어를 위한 전용 트랙"
+  },
+  "Open Global Trade Desk →": {
+    "ko": "글로벌 트레이드 데스크 열기 →"
+  },
+  "TRACK 02 • FOR CLINICS, RETAILERS & RESELLERS": {
+    "ko": "트랙 02 • 클리닉, 리테일러 및 리셀러를 위한 전용 트랙"
+  },
+  "Explore Demand & Resell →": {
+    "ko": "수요 분석 및 리셀링 시작 →"
+  },
+  "TRACK 03 • FOR MAKERS & HARDWARE VENTURES": {
+    "ko": "트랙 03 • 메이커 및 하드웨어 벤처를 위한 전용 트랙"
+  },
+  "Inspect O2O & Fulfillment →": {
+    "ko": "O2O 및 풀필먼트 인프라 확인 →"
+  },
+  "INFOGRAPHIC 01 // CONVERSATIONAL DEAL CLOSING & CONCURRENT 4-PARTY CLEARING": {
+    "ko": "인포그래픽 01 // 대화형 계약 체결 및 동시 4자 클리어링"
+  },
+  "MODELED TARGET 45%–65% TRADE GM": {
+    "ko": "모델링 목표 무역 매출총이익률(Trade GM): 45%–65%"
+  },
+  "01 // INTERACTIVE COMMERCIAL PROOF TOOL": {
+    "ko": "01 // 인터랙티브 커머셜 실증(Proof) 툴"
+  },
+  "INFOGRAPHIC 02 // INTERACTIVE 70/30 FEE-REBATE & REORDER SIMULATOR": {
+    "ko": "인포그래픽 02 // 인터랙티브 70/30 수수료 리베이트 & 재주문 시뮬레이터"
+  },
+  "ILLUSTRATIVE MODELING ASSUMPTIONS": {
+    "ko": "예시적 재무 모델링 전제조건"
+  },
+  "Monthly Partner / Distributor Order Volume (USD)": {
+    "ko": "월간 파트너 / 총판 발주 규모 (USD)"
+  },
+  "$50,000 / mo": {
+    "ko": "$50,000 / 월"
+  },
+  "SIMULATED MONTHLY FEE-SHARING BREAKDOWN": {
+    "ko": "월간 수수료 분배(Fee-Sharing) 시뮬레이션 내역"
+  },
+  "70% Buyer / Reseller Cashback": {
+    "ko": "70% 바이어 / 리셀러 캐시백"
+  },
+  "Credited to Next Reorder Wallet": {
+    "ko": "차기 재주문 월렛 적립"
+  },
+  "30% Scarlet-AI Clearing Fee": {
+    "ko": "30% Scarlet-AI 청산 수수료"
+  },
+  "Funds 24/7 AI & Webhook Rails": {
+    "ko": "24/7 가동 AI 및 웹훅 레일 인프라 운용 재원"
+  },
+  "Annualized Partner Reorder Credit: $25,200 / yr": {
+    "ko": "연환산 파트너 재주문 크레딧: $25,200 / 연"
+  },
+  "Request Partner Terms ↗": {
+    "ko": "파트너십 계약 조건 요청 ↗"
+  },
+  "02 // LIVE BRANDS & PHYSICAL PORTFOLIOS TRANSACTING TODAY": {
+    "ko": "02 // 현재 실거래 체결 중인 라이브 브랜드 및 실물 포트폴리오"
+  },
+  "INFOGRAPHIC 03 // LIVE COMMERCIAL CATALOGS & B2B DEAL DESKS": {
+    "ko": "인포그래픽 03 // 실시간 커머셜 카탈로그 및 B2B 딜 데스크"
+  },
+  "ZERO PUBLIC WHOLESALE DUMPING": {
+    "ko": "공개 도매 덤핑 완전 차단 (ZERO PUBLIC WHOLESALE DUMPING)"
+  },
+  "03 // SCARLET-AI VALUE-CHAIN DIRECTORY": {
+    "ko": "03 // SCARLET-AI 밸류체인 디렉터리"
+  },
+  "CORE ENGINE 01 • DIRECT B2B TRADE": {
+    "ko": "핵심 엔진 01 • 직접 B2B 무역"
+  },
+  "Enter Commercial Hub (4 Venues) →": {
+    "ko": "커머셜 허브 진입 (4개 베뉴) →"
+  },
+  "CORE ENGINE 02 • SHOPPABLE & ROBOT MARTS": {
+    "ko": "핵심 엔진 02 • 쇼퍼블 및 로봇 마트"
+  },
+  "CORE ENGINE 03 • DEMAND POOL & 70/30 SPLIT": {
+    "ko": "핵심 엔진 03 • 디맨드 풀 및 70/30 수수료 배분"
+  },
+  "Enter Commercial Hub (3 Venues) →": {
+    "ko": "커머셜 허브 진입 (3개 베뉴) →"
+  },
+  "CORE ENGINE 04 • ON-DEMAND ODM & O2O": {
+    "ko": "핵심 엔진 04 • 온디맨드 ODM 및 O2O"
+  },
+  "Enter Commercial Hub (2 Venues) →": {
+    "ko": "커머셜 허브 진입 (2개 거점) →"
+  },
+  "Replaced Legacy PG / Broker Fee Benchmark 6.0% Typical Cross-Border PG + Sub-Broker Spread 4.5% Regional B2B Gateway & FX Handling Spread 8.0% Marketplace Commission + Ad-Toll Benchmark": {
+    "ko": "대체된 레거시 PG / 브로커 수수료 벤치마크 6.0% 전형적 크로스보더 PG + 서브 브로커 스프레드 4.5% 역내 B2B 게이트웨이 및 FX 취급 스프레드 8.0% 마켓플레이스 수수료 + 광고 통행세(Ad-Toll) 벤치마크"
   }
 };
