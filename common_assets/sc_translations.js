@@ -119024,5 +119024,600 @@ window.SC_TRANSLATIONS = {
   },
   "Tiered Credit & Micro-Sachets": {
     "ko": "단계별 여신 및 마이크로 사셰 (Tiered Credit & Micro-Sachets)"
+  },
+  "Where 20+ Years of Global Trade Mastery Meets 24/7 Unmanned AI Execution.": {
+    "ko": "20년 이상의 글로벌 실전 무역 내공과 24/7 무인 AI 실행 엔진이 결합된 중앙신경계.",
+    "id": "Tempat Penguasaan Perdagangan Global 20+ Tahun Bertemu Eksekusi AI Tanpa Awak 24/7.",
+    "vi": "Nơi hơn 20 năm tinh hoa thương mại toàn cầu hội tụ cùng hệ thống thực thi AI tự hành 24/7.",
+    "zh-CN": "20余年全球跨境贸易实战积淀与 24/7 无人化 AI 执行引擎的核心交汇。",
+    "ja": "20年超のグローバル貿易実務ノウハウと24時間365日無人AI実行エンジンが融合する中枢神経系。"
+  },
+  "24/7 Unmanned Global Market Sensing & Overnight Data Factory.": {
+    "ko": "24/7 무인 글로벌 시장 센싱 레이더 & 심야 데이터 팩토리.",
+    "id": "Penginderaan Pasar Global Tanpa Awak 24/7 & Pabrik Data Malam Hari.",
+    "vi": "Hệ thống cảm biến thị trường toàn cầu tự hành 24/7 & Nhà máy dữ liệu ban đêm.",
+    "zh-CN": "24/7 全天候无人化全球市场感知雷达与夜间数据工厂。",
+    "ja": "24時間365日無人グローバル市場センシング＆オーバーナイト・データファクトリー。"
+  },
+  "Institutionalizing 20+ Years of Field Mastery into Citation-Backed Morning Decisions.": {
+    "ko": "20년 이상의 현장 노하우를 자산화하여 매일 아침 8시 출처 기반 전략 의사결정으로 연결.",
+    "id": "Melembagakan 20+ Tahun Penguasaan Lapangan Menjadi Keputusan Pagi Berbasis Sitasi.",
+    "vi": "Thể chế hóa hơn 20 năm kinh nghiệm thực chiến thành quyết định buổi sáng có trích dẫn xác thực.",
+    "zh-CN": "将20余年一线实战智慧制度化为每日早8点有据可查的战略决策简报。",
+    "ja": "20年超の現場知見を組織記憶化し、毎朝8時の根拠付き戦略ブリーフィングへと昇華。"
+  },
+  "Open Sub-Module Spec →": {
+    "ko": "세부 모듈 명세 열기 →",
+    "id": "Buka Spesifikasi Sub-Modul →",
+    "vi": "Mở thông số mô-đun con →",
+    "zh-CN": "打开子模块技术规范 →",
+    "ja": "サブモジュール仕様を開く →"
+  },
+  "exo brain rag": {
+    "ko": "Exo-Brain 및 RAG"
+  },
+  "biz intelligence": {
+    "ko": "▪ 비즈니스 인텔리전스 →"
+  },
+  "scarlet-ai + qubit-biz": {
+    "ko": "스칼렛-AI / qubit-biz"
+  },
+  "biz-galaxy + biz-hub": {
+    "ko": "Biz-Galaxy 및 Biz-Hub"
+  },
+  "Pillar 02: Exo-Brain & RAG": {
+    "ko": "← 필러 02: 엑소-브레인(Exo-Brain) & RAG"
+  },
+  "Data Intelligence 24/7 Unmanned Global Market Sensing & Overnight Data Factory.": {
+    "ko": "Data Intelligence: 24/7 무인 글로벌 마켓 센싱 및 오버나이트 데이터 팩토리(Overnight Data Factory)"
+  },
+  "Four Live Commercial & Physical Streams Harvested Every Night": {
+    "ko": "매일 밤 수집되는 4대 실시간 커머셜 및 피지컬 데이터 스트림"
+  },
+  "Closing the Time Lag (Δt > 0) Between Global Market Shifts and B2B Execution": {
+    "ko": "글로벌 시장 변동과 B2B 실행 간의 시차(Δt > 0) 종식"
+  },
+  "Three Integrated Sub-Modules Powering Data Intelligence": {
+    "ko": "Data Intelligence를 구동하는 3대 통합 서브 모듈"
+  },
+  "Conventional Manual Market Research vs. *SC Unmanned Data Intelligence": {
+    "ko": "기존 수동 시장 조사 vs. *SC 무인 Data Intelligence"
+  },
+  "Overnight Data Factory (22:00–08:00)": {
+    "ko": "오버나이트 데이터 팩토리 (22:00–08:00)"
+  },
+  "Browser Works (Headless Web Execution)": {
+    "ko": "브라우저 웍스 (헤드리스 웹 실행 엔진)"
+  },
+  "AI Centers Data Command": {
+    "ko": "AI 센터 데이터 커맨드"
+  },
+  "Data Intelligence is the sensory nervous system of *SC Intelligence-Core. In cross-border trade and multi-country healthcare distribution, delayed or fragmentary market research leads directly to dead inventory and margin erosion. While human teams sleep from 10:00 PM to 8:00 AM, our headless browser fleets and telemetry hubs harvest wholesale factory unit costs, regional e-commerce SKU rankings, 10-digit customs tariff updates, and physical field sensor streams across 8 countries.": {
+    "ko": "Data Intelligence는 *SC Intelligence-Core의 감각 신경계입니다. 크로스보더 무역 및 다국적 헬스케어 유통에서 지연되거나 단편화된 시장 조사는 악성 재고와 마진 잠식으로 직결됩니다. 인력 조직이 휴식하는 야간(22:00~08:00) 동안, 당사의 헤드리스 브라우저 플릿과 텔레메트리 허브는 8개국 전역의 도매 공장 출하 단가, 권역별 이커머스 SKU 랭킹, 10단위 세번부호(HS Code) 관세 변동분 및 현장 물리 센서 스트림을 전방위적으로 수집합니다."
+  },
+  "Traditional trading houses rely on static spreadsheets, costly third-party industry reports, and slow manual price checks—creating a costly delay between an overseas price movement or regulatory change and actual procurement action.": {
+    "ko": "전통적인 종합상사는 정적 스프레드시트, 고비용 외부 산업 보고서, 지연성이 높은 수동 가격 모니터링에 의존하여, 해외 시장의 가격 변동이나 규제 개정 발생 시점과 실제 조달 실행 간에 치명적인 래그(Lag)를 발생시킵니다."
+  },
+  "We established Data Intelligence as the first pillar of Intelligence-Core so every commercial decision across Scarlet-AI and Qubit-Biz begins from structured, nightly refreshed market evidence. Unattended headless browser agents navigate multi-language B2B portals and customs bulletins, cleansing raw web noise into normalized tables ready for Exo-Brain & RAG and Dynamic Pricing FCE before the business day begins.": {
+    "ko": "당사는 Intelligence-Core의 제1 기둥으로 Data Intelligence를 구축하여 Scarlet-AI 및 Qubit-Biz 전반의 모든 상업적 의사결정이 야간 주기(Nightly)로 갱신된 정형화 마켓 에비던스에 기반하도록 설계했습니다. 무인 헤드리스 브라우저 에이전트는 다국어 B2B 포털과 관세 공보를 자율 탐색하며, 영업 개시 전 원천 웹 노이즈를 정제하여 Exo-Brain, GraphRAG 및 다이내믹 프라이싱 FCE에 즉시 주입 가능한 표준화 테이블로 가공합니다."
+  },
+  "Select any Tier-3 module below to inspect its dedicated harvesting, headless browser automation, or telemetry command specification:": {
+    "ko": "심층 수집, 헤드리스 브라우저 오토메이션 또는 텔레메트리 제어 명세를 점검하려면 아래의 Tier-3 모듈을 선택하십시오:"
+  },
+  "Extracts global wholesale COGS (1688/Alibaba), regional competitor SKU rankings (Shopee/Tokopedia), HS tariff shifts, and regulatory updates overnight.": {
+    "ko": "야간 주기를 통해 글로벌 도매 원가(1688/Alibaba), 권역별 경쟁사 SKU 랭킹(Shopee/Tokopedia), HS 관세율 변동 및 규제 개정 데이터를 자동 추출합니다."
+  },
+  "Playwright and Apify headless browser fleets navigating dynamic multilingual portals, supplier verifications, and compliance lookups.": {
+    "ko": "동적 다국어 포털 탐색, 공급망 검증 및 규제 컴플라이언스 조회를 정밀 수행하는 Playwright 및 Apify 헤드리스 브라우저 플릿(Fleet)."
+  },
+  "Orchestrates scraping cadences, filters outliers and sensor drift, and routes verified streams into Vector RAG and Qubit ERP.": {
+    "ko": "스크래핑 케이던스를 오케스트레이션하고, 이상치(Outlier) 및 센서 드리프트를 필터링하며, 검증된 스트림을 Vector RAG 및 Qubit ERP로 라우팅."
+  },
+  "Dawn Data-Engineering Cluster: Unattended Playwright/Apify headless nodes completing nocturnal wholesale COGS and shipping-schedule extraction before 08:00 AM.": {
+    "ko": "Dawn 데이터 엔지니어링 클러스터: 08:00 AM 이전 야간 도매 매출원가(COGS) 및 운송 스케줄 추출을 완수하는 무인화 Playwright/Apify 헤드리스 노드군."
+  },
+  "Structured Tariff & Regulatory Grounding: Reconciling scraped customs schedules and sample specifications so downstream quotes reflect accurate landed duties.": {
+    "ko": "구조화된 관세 및 규제 그라운딩(Grounding): 다운스트림 견적에 정밀한 도착지 관세(Landed Duties)를 반영하기 위한 수집 관세율표 및 샘플 규격 대조·조정(Reconciliation)."
+  },
+  "24-Hour Global Trade Pulse: Tracking vessel schedules, freight rates, and corridor congestion across time zones while local offices sleep.": {
+    "ko": "24시간 글로벌 트레이드 펄스: 현지 오피스 비가동 시간대에도 전 글로벌 시차를 포괄하여 선박 스케줄, 운임 지표 및 물류 회랑(Corridor) 혼잡도를 추적."
+  },
+  "Upstream COGS Visibility: Monitoring raw-material, bottle/foil packaging, and OEM unit-cost tiers to protect B2B wholesale spreads.": {
+    "ko": "업스트림 COGS 가시성: 원자재, 보틀/포일 패키징 및 OEM 단위 원가 티어를 실시간 모니터링하여 B2B 도매 스프레드(Spread) 방어."
+  },
+  "Physical Telemetry QA: Cleansing nocturnal dissolved-oxygen, pH, and climate probe noise across CosmoSeed Inc. partner slots.": {
+    "ko": "피지컬 텔레메트리 QA: CosmoSeed Inc. 파트너 슬롯 전반의 야간 용존산소량(DO), pH 및 기후 프로브 노이즈 정제·클렌징."
+  },
+  "Next: Exo-Brain & RAG →": {
+    "ko": "다음: Exo-Brain & RAG →"
+  },
+  "Explore 3 Sub-Engines &darr;": {
+    "ko": "3대 서브 엔진 분석 &darr;"
+  },
+  "← Intelligence-Core Overview": {
+    "ko": "← 인텔리전스 코어 개요"
+  },
+  "INFOGRAPHIC 01 // NOCTURNAL SENSORY RADAR SPECIFICATION": {
+    "ko": "인포그래픽 01 // 야간 센서리 레이더 사양 규격"
+  },
+  "FEEDS EXO-BRAIN & DYNAMIC PRICING": {
+    "ko": "Exo-Brain 및 다이내믹 프라이싱으로 데이터 파이프라인 피딩"
+  },
+  "Unattended Night Shift": {
+    "ko": "무인 야간 배치(Unattended Night Shift)"
+  },
+  "Automated crawling, deduplication & ETL normalization prior to morning work": {
+    "ko": "영업 개시 전 자동화된 크롤링, 중복 제거 및 ETL 정규화 파이프라인 완료"
+  },
+  "COGS & SKUs": {
+    "ko": "COGS & SKU"
+  },
+  "Wholesale & Retail Radar": {
+    "ko": "도·소매 마켓 레이더"
+  },
+  "Tracks 1688/Alibaba factory tiers & Shopee/Tokopedia/Amazon category velocity": {
+    "ko": "1688/Alibaba 공장 티어 및 Shopee/Tokopedia/Amazon 카테고리 속도(Velocity) 추적"
+  },
+  "8-Hub RA": {
+    "ko": "8개 거점 허브 RA"
+  },
+  "Tariff & Quarantine Watch": {
+    "ko": "관세 및 검역 감시 체계"
+  },
+  "Monitors HS-code duty shifts, RCEP/CEPA rules & APQA/BPOM/Kementan notices": {
+    "ko": "HS 코드 관세율 변동, RCEP/CEPA 규정 및 APQA/BPOM/Kementan 공시 모니터링"
+  },
+  "Drift QA": {
+    "ko": "드리프트 QA"
+  },
+  "Bio-Field Sensor Cleansing": {
+    "ko": "바이오 필드 센서 클렌징"
+  },
+  "Cross-calibrates low-cost farm/cold-chain probes overnight (CosmoSeed Inc.)": {
+    "ko": "저비용 농가 및 콜드체인 프로브 야간 상호 교정 (CosmoSeed Inc.)"
+  },
+  "01 // WHY UNMANNED MARKET SENSING REPLACES MANUAL SPREADSHEETS": {
+    "ko": "01 // 무인 마켓 센싱이 수작업 스프레드시트를 대체하는 이유"
+  },
+  "INFOGRAPHIC 02 // SENSING LATENCY & RESEARCH OVERHEAD COMPRESSION": {
+    "ko": "인포그래픽 02 // 센싱 지연 시간 및 리서치 오버헤드 압축"
+  },
+  "ILLUSTRATIVE WORKFLOW DELTA": {
+    "ko": "워크플로우 델타(Workflow Delta) 예시"
+  },
+  "8-Country Price & SKU Scan": {
+    "ko": "8개국 가격 및 SKU 스캔"
+  },
+  "Manual Teams: Weeks of Fragmented Spreadsheets & Outdated Agency Reports": {
+    "ko": "수작업 조직: 수주가 소요되는 파편화된 스프레드시트 및 진부화된 대행사 리포트"
+  },
+  "Data Factory + Browser Works: Nightly Headless Extraction Ready by 08:00 AM": {
+    "ko": "데이터 팩토리 + 브라우저 워크스: 오전 08:00까지 완료되는 야간 헤드리스 데이터 추출"
+  },
+  "Tariff & Licensing Alerts": {
+    "ko": "관세 및 인허가 변동 알림"
+  },
+  "Manual Teams: Discovered Post-Shipment During Port Quarantine Holds": {
+    "ko": "수작업 조직: 선적 후 항만 검역 계류 단계에서야 사후 인지"
+  },
+  "AI Centers Radar: Pre-Shipment HS-Code & BPOM/Kementan Change Detection": {
+    "ko": "AI 센터 레이더: 선적 전 HS 코드 및 BPOM/Kementan 규정 변동 선제 감지"
+  },
+  "Field IoT Sensor Reliability": {
+    "ko": "현장 IoT 센서 신뢰성"
+  },
+  "Legacy Smart Farm: Costly Proprietary Probes or Unfiltered Sensor Drift": {
+    "ko": "기존 레거시 스마트팜: 고비용 독점 프로브 의존 또는 미정제 센서 드리프트 방치"
+  },
+  "Nocturnal Drift QA: Neighbor Cross-Calibration Upgrading Commodity Probes": {
+    "ko": "야간 드리프트 QA: 인접 상호 교정을 통한 범용(Commodity) 프로브 정밀도 고도화"
+  },
+  "02 // TIER-3 ARCHITECTURE & SUB-ENGINES": {
+    "ko": "02 // 티어-3 아키텍처 및 서브 엔진"
+  },
+  "MODULE 01 • NOCTURNAL HARVESTING": {
+    "ko": "모듈 01 • 야간 하베스팅"
+  },
+  "MODULE 02 • HEADLESS RPA FLEET": {
+    "ko": "모듈 02 • 헤드리스 RPA 플릿"
+  },
+  "MODULE 03 • TELEMETRY ORCHESTRATION": {
+    "ko": "모듈 03 • 텔레메트리 오케스트레이션"
+  },
+  "Every night, Data Intelligence cleanses raw environmental and dissolved-oxygen probe noise from CosmoSeed Inc. partner farms, preparing cost-weighed 06:30 grower Copilot action briefs.": {
+    "ko": "Data Intelligence는 매일 밤 CosmoSeed Inc. 파트너 농가의 환경 및 용존산소 프로브의 원시 노이즈를 정제하여, 비용 가중치가 산출된 06:30 재배자 코파일럿 액션 브리프를 편성합니다."
+  },
+  "Exo-Brain & RAG Institutionalizing 20+ Years of Field Mastery into Citation-Backed Morning Decisions.": {
+    "ko": "20년 이상의 현장 전문성을 인용 출처 기반의 일일 의사결정 자산으로 제도화하는 Exo-Brain & RAG"
+  },
+  "Fusing Internal 20-Year Know-How with Nightly Market Streams for Citation-Grounded Output": {
+    "ko": "내부 20년 노하우와 야간 시장 데이터 스트림의 결합을 통한 인용 검증 기반 아웃풋 도출"
+  },
+  "Preventing Knowledge Loss & Delivering Actionable 08:00 AM Briefings": {
+    "ko": "조직 지식 자산 손실 방지 및 실행 가능한 08:00 AM 전략 브리핑 제공"
+  },
+  "Three Specialized Engines Comprising Exo-Brain & RAG": {
+    "ko": "Exo-Brain & RAG를 구성하는 3대 특화 엔진"
+  },
+  "Generic Unanchored LLM Chatbots vs. *SC Exo-Brain & Dual-Engine Vector RAG": {
+    "ko": "범용 비앵커링 LLM 챗봇 vs. *SC Exo-Brain 및 듀얼 엔진 벡터 RAG"
+  },
+  "RAG Fine Tuning & Vector Indexing": {
+    "ko": "RAG 파인튜닝 및 벡터 인덱싱"
+  },
+  "Enterprise & Personal Exo-Brain": {
+    "ko": "엔터프라이즈 & 퍼스널 Exo-Brain"
+  },
+  "AI Secretary (c.a.n. Executive Copilot)": {
+    "ko": "AI 비서 (c.a.n. 최고경영진 코파일럿)"
+  },
+  "Exo-Brain & RAG is the cognitive decision-making core (THINK) of *SC Intelligence-Core. Generic public LLMs lack proprietary trade context and risk costly hallucinations on customs codes or clinical formulations. Our Dual-Engine Vector RAG and Exo-Brain architecture anchors every strategic brief and agent quote in verified internal dossiers, historical B2B ledgers, KVGMP/ISO batch records, and nightly Data Factory streams.": {
+    "ko": "Exo-Brain & RAG는 *SC Intelligence-Core의 인지적 의사결정 핵심(THINK) 엔진입니다. 범용 공개 LLM은 독점적 무역 컨텍스트가 부재하여 통관 코드나 임상 처방전에서 막대한 손실을 초래하는 환각(Hallucination) 위험을 내포합니다. 당사의 듀얼 엔진 벡터 RAG 및 Exo-Brain 아키텍처는 모든 전략 브리프와 에이전트 견적을 검증된 사내 문서, 과거 B2B 원장, KVGMP/ISO 배치 기록 및 야간 Data Factory 스트림에 확고히 앵커링(Anchoring)합니다."
+  },
+  "In conventional companies, hard-won operational wisdom—customs clearance workarounds in Jakarta, buyer negotiation history in Ho Chi Minh City, or tropical emulsion stability rules in Korean labs—remains trapped inside individual employees' heads or scattered folders. When personnel change, institutional intelligence erodes.": {
+    "ko": "기존 기업 환경에서는 자카르타 통관 우회 솔루션, 호치민 바이어 협상 이력, 한국 연구소의 열대 에멀전 안정성 규칙과 같이 각고의 노력으로 확보한 운영 노하우가 개별 임직원의 두뇌나 산재된 폴더 속에 파편화되어 머뭅니다. 이는 인력 변동 시 조직 차원의 인텔리전스 유실로 직결됩니다."
+  },
+  "Exo-Brain & RAG permanently institutionalizes leadership's 20+ years of international business development mastery alongside live clinical, veterinary, and agricultural guardrails (including multi-season Field Memory and phytosanitary rules for CosmoSeed Inc.). Every morning at 8:00 AM, AI Secretary synthesizes overnight findings into citation-linked options so executives approve high-leverage directives in minutes.": {
+    "ko": "Exo-Brain & RAG는 경영진의 20년 이상 축적된 글로벌 사업 개발(BD) 전문성을 실시간 임상, 수의학, 농업 가드레일(CosmoSeed Inc.를 위한 다년도 필드 메모리 및 식물위생 규격 포함)과 결합하여 영구적으로 제도화합니다. 매일 오전 8시, AI 비서는 야간 수집 인텔리전스를 출처 인용이 연계된 핵심 옵션으로 종합하여, 최고경영진이 단 수 분 만에 고레버리지 결재 및 지침을 승인할 수 있도록 지원합니다."
+  },
+  "Select any Tier-3 cognitive module below to inspect its vector indexing pipeline, organizational memory structure, or 24/7 executive copilot workflow:": {
+    "ko": "하단의 Tier-3 인지 모듈을 선택하여 벡터 인덱싱 파이프라인, 조직 메모리 구조 및 24/7 경영진 코파일럿 워크플로우를 검토하십시오:"
+  },
+  "Embeds internal Drive archives, clinical/KVGMP BOMs, regulatory dossiers, and nightly market feeds into Supabase (pgvector), NotebookLM, and Dify.": {
+    "ko": "사내 드라이브 아카이브, 임상/KVGMP BOM, 규제 인허가 서류 및 야간 마켓 피드를 Supabase(pgvector), NotebookLM 및 Dify로 임베딩합니다."
+  },
+  "Persistent organizational memory encoding 20+ years of cross-border BD, customs solutions, and biological guardrails across all 15 projects.": {
+    "ko": "15개 전 프로젝트에 걸쳐 20년 이상의 크로스보더 BD, 통관 솔루션 및 바이오 가드레일을 인코딩한 영구적 조직 메모리입니다."
+  },
+  "Synthesizes overnight signals into citation-grounded 08:00 AM morning briefs and translates c.a.n. directives into departmental workflows.": {
+    "ko": "야간 신호를 출처 기반의 오전 8시 모닝 브리프로 합성하고, c.a.n. 지침을 각 부서별 실행 워크플로우로 변환합니다."
+  },
+  "1. Factual Grounding & Citations": {
+    "ko": "1. 사실 기반 접지(Factual Grounding) 및 출처 인용"
+  },
+  "Prone to plausible-sounding fabrication on niche HS codes, BOM ratios, or local statutes.": {
+    "ko": "니치 HS 코드, BOM 배합비 또는 현지 법규에 대해 그럴듯한 허위 정보(Fabrication)를 생성하기 쉬움."
+  },
+  "Citation-Anchored Retrieval: Responses trace back to indexed Drive dossiers, COAs, and timestamped Data Factory records.": {
+    "ko": "출처 앵커링 검색(Citation-Anchored Retrieval): 모든 응답은 인덱싱된 드라이브 문서, COA(시험성적서) 및 타임스탬프가 지정된 Data Factory 기록으로 역추적 검증 가능."
+  },
+  "2. Proprietary Trade Context": {
+    "ko": "2. 독점적 무역 컨텍스트"
+  },
+  "Zero awareness of internal FOB cost sheets, clinic margin tiers, or past buyer credit history.": {
+    "ko": "사내 FOB 원가표, 클리닉 마진 티어 또는 과거 바이어 신용 이력에 대한 인식 전무."
+  },
+  "20+ Yr Operational Context: Grounds quotes and strategies in real historical ledgers across 8 international hubs.": {
+    "ko": "20년 이상의 운영 컨텍스트: 8개 글로벌 거점의 실제 과거 원장 및 거래 내역에 기반하여 견적과 전략을 수립."
+  },
+  "3. Cross-Project Entanglement": {
+    "ko": "3. 프로젝트 간 얽힘(Cross-Project Entanglement)"
+  },
+  "Isolated chat sessions that forget context across departments and subsidiaries.": {
+    "ko": "부서 및 자회사 간의 컨텍스트를 망각하는 고립된 단발성 챗 세션."
+  },
+  "Shared Organizational Brain: One regulatory or clinical update informs MedIX, sisPet, Scarlet-AI, and SISTAR Studio concurrently.": {
+    "ko": "공유 조직 브레인: 단일 규제 또는 임상 업데이트가 MedIX, sisPet, Scarlet-AI 및 SISTAR Studio에 동시 병렬적으로 반영됨."
+  },
+  "4. Biological & Safety Bounds": {
+    "ko": "4. 생물학적 및 안전 임계 경계 (Biological & Safety Bounds)"
+  },
+  "Cannot enforce physical actuator limits in clinics, cleanrooms, or greenhouses.": {
+    "ko": "클리닉, 클린룸 또는 스마트팜 온실 내 물리적 액추에이터 제어 한계를 강제할 수 없음."
+  },
+  "Hard Guardrail Clamps: Enforces clinical active limits and physiological crop/aqua bounds (CosmoSeed Inc.).": {
+    "ko": "하드 가드레일 클램프(Hard Guardrail Clamps): 임상 작동 한계 및 작물/수산 생리학적 임계치를 엄격히 강제 제어 (CosmoSeed Inc.)."
+  },
+  "5. Data Sovereignty & Monetization": {
+    "ko": "5. 데이터 주권 및 수익화 (Data Sovereignty & Monetization)"
+  },
+  "Risk of leaking confidential prompts into external public training pools.": {
+    "ko": "기밀 프롬프트가 외부 퍼블릭 AI 학습 풀로 유출될 치명적 리스크 존재."
+  },
+  "Tenant-Isolated Vaults: Deployed internally and licensed to B2B clients via Qubit-Biz (modeled target 75%–85% SaaS GM).": {
+    "ko": "테넌트 격리형 볼트(Tenant-Isolated Vaults): 온프레미스/내부 구축 완료 및 Qubit-Biz를 통한 B2B 엔터프라이즈 라이선싱 (모델링 목표 매출총이익률 75%–85% SaaS GM 달성)."
+  },
+  "Cognitive Dimension": {
+    "ko": "인지 체계 차원 (Cognitive Dimension)"
+  },
+  "Generic Unanchored Public LLMs": {
+    "ko": "비정형 범용 퍼블릭 LLM (Generic Unanchored Public LLMs)"
+  },
+  "*SC Exo-Brain & Dual-Engine Vector RAG": {
+    "ko": "*SC Exo-Brain 및 듀얼 엔진 벡터 RAG (Dual-Engine Vector RAG)"
+  },
+  "Permanent Institutional Memory: Converting 20+ years of customs workarounds, APQA/BPOM/Kementan dossiers, and clinical formulation logs into searchable vector chunks.": {
+    "ko": "영구적 기관 지식 자산화(Permanent Institutional Memory): 20년 이상의 통관 실무 솔루션, APQA/BPOM/Kementan 인허가 규제 도시에(Dossier), 임상 처방 배합 로그를 고정밀 검색 가능한 벡터 청크로 자산화."
+  },
+  "08:00 AM Executive Decision Desk: AI Secretary delivers a concise citation-backed morning brief to c.a.n., paired with wearable field voice capture (& I).": {
+    "ko": "오전 08:00 경영진 의사결정 데스크(08:00 AM Executive Decision Desk): AI 비서가 웨어러블 필드 보이스 캡처(& I)와 연동하여 출처가 완벽히 검증된 모닝 브리프를 c.a.n.에게 직속 보고."
+  },
+  "Dual Vector Indexing: High-speed pgvector and hybrid local/cloud storage retrieving relevant regulatory and technical chunks in milliseconds.": {
+    "ko": "듀얼 벡터 인덱싱(Dual Vector Indexing): 초고속 pgvector 및 로컬/클라우드 하이브리드 스토리지를 기반으로 밀리초(ms) 단위의 규제 및 기술 청크 검색 실행."
+  },
+  "Audited Clinical & BOM Grounding: Indexing 16-item HPLC COAs, KVGMP compounding specs, and veterinary diagnostic protocols.": {
+    "ko": "감사 추적 기반 임상 및 BOM 그라운딩: 16개 항목 HPLC COA(시험성적서), KVGMP 제조 배합 규격, 수의학 진단 프로토콜 완벽 인덱싱."
+  },
+  "c.a.n. Executive Continuity: Turning concise human insights into structured PRDs and departmental task dispatches without administrative friction.": {
+    "ko": "c.a.n. 경영 영속성(Executive Continuity): 직관적인 휴먼 인사이트를 관리적 마찰 비용 없이 구조화된 PRD 및 부서별 실행 태스크로 즉각 디스패치."
+  },
+  "Next: Biz Intelligence →": {
+    "ko": "다음: 비즈니스 인텔리전스 (Biz Intelligence) →"
+  },
+  "Explore 3 Cognitive Modules &darr;": {
+    "ko": "3대 핵심 인지 모듈 심층 탐색 &darr;"
+  },
+  "B2B Private RAG on Qubit-Biz →": {
+    "ko": "Qubit-Biz 기반 B2B 엔터프라이즈 프라이빗 RAG →"
+  },
+  "INFOGRAPHIC 01 // DUAL-ENGINE VECTOR RAG & 08:00 AM EXECUTIVE BRIEFING PIPELINE": {
+    "ko": "인포그래픽 01 // 듀얼 엔진 벡터 RAG 및 오전 08:00 경영진 브리핑 파이프라인"
+  },
+  "01 // IMMORTAL CORPORATE MEMORY & VIBE WORKING": {
+    "ko": "01 // 불멸의 기업 지식 자산 및 바이브 워킹(IMMORTAL CORPORATE MEMORY & VIBE WORKING)"
+  },
+  "INFOGRAPHIC 02 // COGNITIVE RELIABILITY & ENTERPRISE GOVERNANCE MATRIX": {
+    "ko": "인포그래픽 02 // 인지 신뢰성 및 엔터프라이즈 거버넌스 매트릭스"
+  },
+  "PACKAGED FOR B2B VIA QUBIT-BIZ": {
+    "ko": "QUBIT-BIZ 기반 B2B 패키징"
+  },
+  "02 // TIER-3 COGNITIVE ARCHITECTURE & SUB-MODULES": {
+    "ko": "02 // 티어-3 인지 아키텍처 및 서브모듈"
+  },
+  "MODULE 01 • DUAL-ENGINE VECTOR DB": {
+    "ko": "모듈 01 • 듀얼 엔진 벡터 DB"
+  },
+  "MODULE 02 • INSTITUTIONAL MEMORY": {
+    "ko": "모듈 02 • 인스티튜셔널 메모리"
+  },
+  "MODULE 03 • 08:00 AM COPILOT": {
+    "ko": "모듈 03 • 08:00 AM 코파일럿"
+  },
+  "1. sisFarm Sense Data QA": {
+    "ko": "1. sisFarm 센싱 데이터 QA"
+  },
+  "*SC Intelligence-Core Where 20+ Years of Global Trade Mastery Meets 24/7 Unmanned AI Execution.": {
+    "ko": "*SC Intelligence-Core: 20년 이상의 글로벌 무역 전문 역량과 24/7 무인 AI 실행 엔진의 결합."
+  },
+  "One Backend AI Factory Powering Dual Commercial Monetization Tracks": {
+    "ko": "듀얼 상업화 수익화(Monetization) 트랙을 견인하는 단일 통합 백엔드 AI 팩토리"
+  },
+  "How Intelligence-Core Operates Unmanned: Sense → Think → Govern → Create": {
+    "ko": "Intelligence-Core의 무인 자율 운영 메커니즘: Sense(감지) → Think(사고) → Govern(통제) → Create(생성)"
+  },
+  "One Unified Engine Running 15+ Active Verticals Across 8 Countries": {
+    "ko": "8개국에 걸친 15개 이상의 활성 버티컬을 구동하는 단일 통합 엔진"
+  },
+  "Explore All 6 Specialized Engine Pillars & Sub-Modules": {
+    "ko": "6대 특화 엔진 필라(Pillars) 및 하위 모듈 심층 분석"
+  },
+  "01 Sense (Radar) -> 02 Think (RAG Brain) -> 03 Govern (ERP & Trade) -> 04 Create (Forge)": {
+    "ko": "01 Sense (레이더) -> 02 Think (RAG 브레인) -> 03 Govern (ERP 및 무역 거버넌스) -> 04 Create (포지)"
+  },
+  "Where Intelligence-Core Sits in the *SC Universe (Modeled & Operational Scope)": {
+    "ko": "*SC Universe 내 Intelligence-Core의 위상 (모델링 및 운영 범위)"
+  },
+  "sistar ai centers": {
+    "ko": "SISTAR AI 센터"
+  },
+  "data intelligence": {
+    "ko": "데이터 인텔리전스"
+  },
+  "commerce trade engine": {
+    "ko": "커머스 무역 엔진"
+  },
+  "agent creation forge": {
+    "ko": "에이전트 생성 포지 (Agent Creation Forge)"
+  },
+  "Intelligence-Core is the autonomous central nervous system of the Signal Star Universe. Rather than a loose collection of chatbots, it is the 24/7 backend engine room that codifies more than two decades of frontline cross-border trade, ISO/KVGMP bio-manufacturing, and ASEAN customs know-how into production pipelines—converting a single executive initiative (One Spark) into global physical commerce (Scarlet-AI) and replicable B2B software solutions (Qubit-Biz).": {
+    "ko": "Intelligence-Core는 Signal Star Universe의 자율형 중추신경계(Central Nervous System)입니다. 단순한 챗봇의 결합체가 아닌, 20년 이상 축적된 최전선 크로스보더 무역, ISO/KVGMP 바이오 제조, ASEAN 통관 노하우를 프로덕션 파이프라인으로 체계화한 24/7 백엔드 엔진룸입니다. 단 하나의 경영진 이니셔티브(One Spark)를 글로벌 실물 커머스(Scarlet-AI) 및 확장 가능한 B2B 소프트웨어 솔루션(Qubit-Biz)으로 전환합니다."
+  },
+  "Human leadership focuses on domain relationships and strategic judgment. Every specialized module inside intelligence-core.sistarcompany.com executes through a four-stage closed-loop architecture:": {
+    "ko": "휴먼 리더십은 도메인 파트너십 구축과 전략적 판단에 집중합니다. intelligence-core.sistarcompany.com 내부의 모든 특화 모듈은 4단계 폐루프(Closed-Loop) 아키텍처를 통해 완결적으로 구동됩니다:"
+  },
+  "When supplying Qubit ERP, private Enterprise RAG vaults, or Cosmo Seed™ venture blueprints to external B2B partners, our strongest proof is our own internal dogfooding: *SC operates its veterinary pharmaceutical (SISTAR MedIX), companion nutrition (sisPet), IVD diagnostic (SISTAR BH Korea / DFU), and smart-farming AI (CosmoSeed Inc.) operations on this exact Intelligence-Core stack.": {
+    "ko": "외부 B2B 파트너에게 Qubit ERP, 프라이빗 엔터프라이즈 RAG 볼트, 또는 Cosmo Seed™ 벤처 청사진을 공급함에 있어 우리의 가장 강력한 검증 자산은 자체 내부 도그푸딩(Internal Dogfooding)입니다. *SC는 바로 이 동일한 Intelligence-Core 스택을 기반으로 동물의약품(SISTAR MedIX), 반려동물 영양(sisPet), 체외진단(IVD, SISTAR BH Korea / DFU), 스마트팜 AI(CosmoSeed Inc.) 사업을 직접 운영하고 있습니다."
+  },
+  "By replacing fragmented third-party ERP licenses and manual spreadsheets with Workspace-native multi-agent pipelines, a lean command core coordinates multi-currency ledgers across Korea, PT. SISTAR Indonesia, Vietnam, Singapore, China, Japan, the USA, and India.": {
+    "ko": "파편화된 서드파티 ERP 라이선스와 수기 스프레드시트를 워크스페이스 네이티브(Workspace-native) 멀티 에이전트 파이프라인으로 전면 대체함으로써, 린(Lean) 커맨드 코어는 한국, PT. SISTAR Indonesia, 베트남, 싱가포르, 중국, 일본, 미국, 인도에 걸친 다중 통화 원장을 오차 없이 통합 조율합니다."
+  },
+  "Select any Tier-2 architectural pillar below to inspect its Tier-3 technical modules, routing triggers, and operational specifications:": {
+    "ko": "아래의 Tier-2 아키텍처 필라를 선택하여 세부 Tier-3 기술 모듈, 라우팅 트리거 및 운영 사양을 확인하십시오:"
+  },
+  "Central Command Center (8 Team AIs) plus 8 compartmentalized specialist centers (Analysis, Media, Learning, Community, Data, Browser, Risk, Automation).": {
+    "ko": "중앙 관제 센터(8개 팀 전담 AI) 및 8개 구획화된 전문 센터(분석, 미디어, 학습, 커뮤니티, 데이터, 브라우저, 리스크, 자동화)."
+  },
+  "Unmanned nocturnal market radar harvesting wholesale COGS, regional competitor SKUs, 10-digit HS tariffs, and field sensor drift QA.": {
+    "ko": "도매 매출원가(COGS), 권역별 경쟁사 SKU, HS 10단위 관세율, 현장 센서 드리프트 QA를 야간 자동 수집하는 무인 시장 레이더."
+  },
+  "Dual-Engine Vector RAG and Exo-Brain fusing 20+ years of frontline trade/clinical know-how with nightly streams for 08:00 AM executive briefs.": {
+    "ko": "20년 이상의 실무 무역/임상 노하우와 야간 데이터 스트림을 결합하여 매일 08:00 AM 경영진 브리프를 생성하는 듀얼 엔진 Vector RAG 및 Exo-Brain."
+  },
+  "Workspace-native 8-Team Qubit ERP, Intelligence-on-Tap HR ledger, cross-departmental webhooks, and c.a.n. Project Generator.": {
+    "ko": "워크스페이스 네이티브 8개 팀 Qubit ERP, 인텔리전스 온탭(Intelligence-on-Tap) HR 원장, 부서 간 웹훅, 그리고 c.a.n. 프로젝트 생성기."
+  },
+  "Dynamic Pricing FCE, K-SURE BNPL 70/30 split engine, Open-Account B2B, Space-Share warehousing, Vision Stock Opname, and sisFarm Verify AI.": {
+    "ko": "동적 가격 결정 FCE, K-SURE BNPL 70/30 분할 엔진, 사후송금방식(Open-Account) B2B, 공간 공유형 물류 창고, 비전 재고실사(Vision Stock Opname), sisFarm Verify AI."
+  },
+  "High-speed Agent Builder, 6-language semantic Web Builder, commercial media/design forge, online/AI delights, and 5-Agent Farming State Bus.": {
+    "ko": "초고속 에이전트 빌더, 6개 국어 시맨틱 웹 빌더, 상업용 미디어/디자인 포지(Forge), 온라인/AI 딜라이트, 5-에이전트 파밍 상태 버스(Farming State Bus)."
+  },
+  "8 Global Bases & Legal Ring-Fencing": {
+    "ko": "8대 글로벌 거점 및 법적 링펜싱(Ring-Fencing)"
+  },
+  "4 direct operating entities (KR Trade, KR/VN Bio-Mfg, ID 5-Hub MAH, VN 63-Prov.) + IATA/IADA alliances.": {
+    "ko": "4개 직영 법인(한국 무역, 한/베 바이오 제조, 인니 5대 허브 MAH, 베트남 63개 성 거점) + IATA/IADA 얼라이언스."
+  },
+  "Quantum Business Constitution (Why & Rule)": {
+    "ko": "양자 비즈니스 헌법 (Why & Rule)"
+  },
+  "5 Quantum Business Laws, WKB demand tunneling & universal Cosmo Seed™ venture formulas.": {
+    "ko": "5대 양자 비즈니스 법칙, WKB 수요 터널링 및 범용 Cosmo Seed™ 벤처 포뮬러."
+  },
+  "Layer 3. Engine Room": {
+    "ko": "레이어 3. 엔진 룸"
+  },
+  "intelligence-core (Here)": {
+    "ko": "intelligence-core (현 위치)"
+  },
+  "24/7 Unmanned Cognitive OS (How & Engine)": {
+    "ko": "24/7 상시 무인 인지 OS (How & Engine)"
+  },
+  "9 AI Centers, Overnight Data Factory, Dual Vector RAG, Qubit ERP, Vision Stock Opname & Web/Agent Forges.": {
+    "ko": "9대 AI 센터, 야간 데이터 팩토리, 듀얼 Vector RAG, Qubit ERP, Vision Stock Opname 및 웹/에이전트 포지(Forges)."
+  },
+  "Layer 4. Dual Storefronts": {
+    "ko": "레이어 4. 듀얼 스토어프론트"
+  },
+  "Monetization Arenas (Where & Cashflow)": {
+    "ko": "수익화 아레나 (Where & Cashflow)"
+  },
+  "Physical cross-border trade (modeled target 45–65% GM) & B2B AI SaaS / MCP licensing (target 75–85% GM).": {
+    "ko": "실물 크로스보더 무역(모델링 목표 GM 45~65%) 및 B2B AI SaaS / MCP 라이선싱(목표 GM 75~85%)."
+  },
+  "Layer 5. Live Arenas": {
+    "ko": "레이어 5. 라이브 아레나"
+  },
+  "Active Brands & Physical Bio-Fields": {
+    "ko": "활성 브랜드 및 실물 바이오 필드"
+  },
+  "Ecosystem Layer": {
+    "ko": "에코시스템 레이어"
+  },
+  "Governing Domain(s)": {
+    "ko": "거버넌스 도메인"
+  },
+  "Architectural Role": {
+    "ko": "아키텍처 역할"
+  },
+  "Live Dogfooding & Commercial Deliverable": {
+    "ko": "실전 독푸딩(Dogfooding) 및 상용 딜리버러블"
+  },
+  "22:00 – 08:00 Nocturnal Engine Room: While global competitors pause overnight, Intelligence-Core harvests market signals, updates RAG dossiers, and reconciles multi-hub ledgers.": {
+    "ko": "22:00 – 08:00 야간 엔진룸: 글로벌 경쟁사들이 야간 휴지기에 들어간 동안, Intelligence-Core는 시장 시그널을 수집하고 RAG 도시에(dossier)를 갱신하며 멀티 허브 원장을 대사·정합합니다."
+  },
+  "Physical AI Vision Stock Opname: Overhead optical camera trusses paired with multimodal vision models track real-time pallet and carton inventory across shared regional hubs.": {
+    "ko": "피지컬 AI 비전 재고 실사(Stock Opname): 오버헤드 광학 카메라 트러스와 멀티모달 비전 모델을 결합하여 권역별 공유 허브 전반의 팔레트 및 카톤 단위 재고를 실시간 추적합니다."
+  },
+  "Hybrid Cloud & Local Compute: High-availability vector databases and workflow runners operating continuously with minimal fixed software seat drag.": {
+    "ko": "하이브리드 클라우드 & 로컬 컴퓨트: 고정 소프트웨어 시트(Seat) 라이선스 오버헤드를 최소화하면서 연속 가동되는 고가용성 벡터 데이터베이스 및 워크플로우 러너."
+  },
+  "Physical Trade Synchronization: Connecting algorithmic dynamic pricing and K-SURE BNPL approvals directly to cold-chain warehouse dispatch.": {
+    "ko": "실물 무역 동기화: 알고리즘 기반 동적 가격 책정 및 K-SURE BNPL 승인을 콜드체인 물류센터 출하와 직접 연동."
+  },
+  "Bio-Field Proof (CosmoSeed Inc.): Extending nocturnal sensor drift QA, Field Memory RAG, and 5-Agent state buses into living agriculture and aquaculture.": {
+    "ko": "바이오 필드 실증(CosmoSeed Inc.): 야간 센서 드리프트 QA, Field Memory RAG, 5-Agent 상태 버스를 실제 농업 및 수산업 현장으로 확장 적용."
+  },
+  "Track A: Scarlet-AI →": {
+    "ko": "트랙 A: Scarlet-AI →"
+  },
+  "Track B: Qubit-Biz →": {
+    "ko": "트랙 B: Qubit-Biz →"
+  },
+  "Start Pillar 01: Data Intelligence →": {
+    "ko": "필러 01 착수: 데이터 인텔리전스 →"
+  },
+  "All 6 Engine Pillars &darr;": {
+    "ko": "6대 엔진 필러 전체 &darr;"
+  },
+  "INFOGRAPHIC 01 // ARCHITECTURAL SEPARATION PRINCIPLE (BACKEND ENGINE VS. FRONTEND ARENAS)": {
+    "ko": "인포그래픽 01 // 아키텍처 분리 원칙 (백엔드 엔진 VS 프론트엔드 아레나)"
+  },
+  "HOW IT WORKS → WHERE IT MONETIZES": {
+    "ko": "작동 메커니즘 → 수익화 실현 영역"
+  },
+  "01 // FOUR-STAGE CLOSED-LOOP PIPELINE": {
+    "ko": "01 // 4단계 폐루프(Closed-Loop) 파이프라인"
+  },
+  "INFOGRAPHIC 02 // 24-HOUR AUTONOMOUS EXECUTION LOOP": {
+    "ko": "인포그래픽 02 // 24시간 자율 실행 루프"
+  },
+  "CLOSED-LOOP FEEDBACK": {
+    "ko": "폐루프 피드백(Closed-Loop Feedback)"
+  },
+  "STAGE 01 • SENSE": {
+    "ko": "단계 01 • 센싱(SENSE)"
+  },
+  "Data Intelligence": {
+    "ko": "데이터 인텔리전스"
+  },
+  "Playwright/Apify headless fleets harvest 1688/Alibaba COGS, Shopee/Tokopedia SKUs, HS-code tariffs, and field sensor drift overnight (22:00–08:00).": {
+    "ko": "Playwright/Apify 헤드리스 플릿(Headless Fleets)이 심야(22:00–08:00) 동안 1688/Alibaba COGS, Shopee/Tokopedia SKU, HS-code 관세율 및 현장 센서 드리프트를 자율 하베스팅합니다."
+  },
+  "STAGE 02 • THINK": {
+    "ko": "STAGE 02 • THINK (사고·추론)"
+  },
+  "Exo-Brain & Dual RAG": {
+    "ko": "Exo-Brain 및 Dual RAG"
+  },
+  "Fuses nightly streams with 20+ years of Drive/Keep archives, BOMs, and APQA/BPOM dossiers in Supabase & NotebookLM for 08:00 AM briefs.": {
+    "ko": "야간 데이터 스트림을 20년 이상의 Drive/Keep 아카이브, BOM, APQA/BPOM 인허가 문서(Dossiers)와 융합하여 Supabase 및 NotebookLM 기반의 익일 08:00 AM 전략 브리핑을 도출합니다."
+  },
+  "STAGE 03 • GOVERN": {
+    "ko": "STAGE 03 • GOVERN (통제·거버넌스)"
+  },
+  "Qubit ERP & Trade Core": {
+    "ko": "Qubit ERP 및 무역 코어(Trade Core)"
+  },
+  "Automates 8 back-office teams, dynamic pricing, K-SURE BNPL 70/30 PG clearing, and overhead CCTV Vision AI Stock Opname.": {
+    "ko": "8개 백오피스 부서 업무, 다이내믹 프라이싱, K-SURE BNPL 70/30 PG 정산, 오버헤드 CCTV Vision AI 기반 실사 재고조사(Stock Opname)를 자동화합니다."
+  },
+  "STAGE 04 • CREATE": {
+    "ko": "STAGE 04 • CREATE (창출·실행)"
+  },
+  "Agent & Creation Forge": {
+    "ko": "에이전트 및 크리에이션 포지(Creation Forge)"
+  },
+  "Translates one c.a.n. directive into custom agents, 6-language semantic web portals, target 10 daily media assets, and live O2O delights.": {
+    "ko": "단일 c.a.n. 지침을 맞춤형 에이전트, 6개 언어 시맨틱 웹 포털, 일일 타깃 미디어 자산 10종 및 라이브 O2O 딜라이트 경험으로 변환·실행합니다."
+  },
+  "02 // INTERNAL DOGFOODING PROOF OF EXECUTION": {
+    "ko": "02 // 내부 도그푸딩(DOGFOODING) 기반 실행 증명(PROOF OF EXECUTION)"
+  },
+  "INFOGRAPHIC 03 // 5-LAYER END-TO-END FLYWHEEL & DOGFOODING VERIFICATION": {
+    "ko": "인포그래픽 03 // 5계층 엔드투엔드 플라이휠 및 도그푸딩 검증"
+  },
+  "1 ENGINE → 15+ VERTICALS → 8 HUBS": {
+    "ko": "1개 엔진 → 15개 이상 버티컬 → 8대 글로벌 허브"
+  },
+  "03 // DIRECT ACCESS TO INTELLIGENCE-CORE ENGINE PILLARS": {
+    "ko": "03 // 인텔리전스 코어 엔진 핵심 필러(PILLARS) 직접 액세스"
+  },
+  "9 AI CENTERS • COMMAND & SPECIALISTS": {
+    "ko": "9대 AI 센터 • 커맨드 및 스페셜리스트"
+  },
+  "Explore Pillar (10 Sub-Modules) →": {
+    "ko": "필러 탐색 (10개 하위 모듈) →"
+  },
+  "PILLAR 01 • SENSE (22:00–08:00)": {
+    "ko": "PILLAR 01 • SENSE (감지·수집, 22:00–08:00)"
+  },
+  "Explore Pillar (3 Sub-Modules) →": {
+    "ko": "필러 탐색 (3개 하위 모듈) →"
+  },
+  "PILLAR 02 • THINK (CORPORATE MEMORY)": {
+    "ko": "PILLAR 02 • THINK (기업 메모리)"
+  },
+  "PILLAR 03 • GOVERN (AUTONOMOUS OPS)": {
+    "ko": "PILLAR 03 • 거버넌스 (자율 운영 체계)"
+  },
+  "Explore Pillar (4 Sub-Modules) →": {
+    "ko": "필라 상세 탐색 (4대 서브모듈) →"
+  },
+  "PILLAR 04 • TRANSACT & PHYSICAL AI": {
+    "ko": "PILLAR 04 • 트랜잭션 및 피지컬 AI"
+  },
+  "Explore Pillar (9 Sub-Modules) →": {
+    "ko": "필라 상세 탐색 (9대 서브모듈) →"
+  },
+  "PILLAR 05 • CREATE & GALAXIFY": {
+    "ko": "PILLAR 05 • 생성 및 갤럭시파이(Galaxify)"
+  },
+  "Explore Pillar (6 Sub-Modules) →": {
+    "ko": "필라 상세 탐색 (6대 서브모듈) →"
+  },
+  "Landing Intelligence-Core into Smart Farming, Aquaculture & Yield-Lock Origin Verification": {
+    "ko": "스마트 농업, 수산 양식 및 Yield-Lock 원산지 검증 체계로의 지능형 코어(Intelligence-Core) 산업적 안착"
   }
 };
