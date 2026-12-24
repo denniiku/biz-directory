@@ -124508,5 +124508,936 @@ window.SC_TRANSLATIONS = {
   },
   "ASSET-LIGHT 4-PARTY MESH": {
     "ko": "에셋라이트(Asset-Light) 4자 메시 구조"
+  },
+  "Together Gets Stronger: Shared ODM, Living Testbeds & O2O Solidarity.": {
+    "ko": "함께할수록 강해지는 상생 인프라: 공동 ODM 제조, 4계절 실증 테스트베드 및 O2O 가맹 연대.",
+    "id": "Bersama Lebih Kuat: ODM Kolektif, Testbed Hidup 4-Musim & Solidaritas Waralaba O2O.",
+    "vi": "Cùng nhau vững mạnh: ODM dùng chung, Phòng thử nghiệm thực tế & Liên minh nhượng quyền O2O.",
+    "zh-CN": "合则更强：共享 ODM 制造、四季实证测试平台与轻资产 O2O 联盟。",
+    "ja": "共に強くなる共創基盤：共同ODM製造、4季節リビングテストベッド＆O2Oフランチャイズ連帯。"
+  },
+  "Sharing Korean GMP Cleanrooms, Micro-Sachet Lines & 8-Country Export Rails.": {
+    "ko": "한국 GMP 클린룸, 마이크로 사셰 포장 라인 및 8개국 수출 통관 인프라의 공동 활용.",
+    "id": "Berbagi Cleanroom GMP Korea, Lini Mikro-Sachet & Jalur Ekspor 8-Negara.",
+    "vi": "Chia sẻ phòng sạch GMP Hàn Quốc, dây chuyền gói nhỏ micro-sachet & kênh xuất khẩu 8 quốc gia.",
+    "zh-CN": "共享韩国 GMP 洁净室、微型单次袋产线与八国跨境出口通关通道。",
+    "ja": "韓国GMPクリーンルーム、マイクロサシェ充填ライン＆8カ国輸出網の共同活用。"
+  },
+  "Pooling Living Testbeds, Unified AI Cloud Brains & Global RaaS Distribution.": {
+    "ko": "실제 현장 테스트베드, 통합 AI 클라우드 두뇌 및 글로벌 RaaS 판로를 공유하는 하드웨어 얼라이언스.",
+    "id": "Menyatukan Testbed Lapangan, Otak Cloud AI Terpadu & Distribusi RaaS Global.",
+    "vi": "Hợp nhất bãi thử nghiệm thực địa, nền tảng AI đám mây & mạng lưới phân phối RaaS toàn cầu.",
+    "zh-CN": "汇聚实景测试基地、统一 AI 云端中枢与全球 RaaS 分销渠道的硬件联盟。",
+    "ja": "実証テストベッド、統合AIクラウド頭脳＆グローバルRaaS販路を共有する技術アライアンス。"
+  },
+  "Turning Shelf-Life Friction & Captured Carbon into Profitable Shared Value.": {
+    "ko": "유통기한 재고 부담과 포집 탄소를 수익성 있는 공동 가치로 전환하는 순환 캠페인.",
+    "id": "Mengubah Risiko Kedaluwarsa Stok & Karbon Tertangkap Menjadi Nilai Bersama yang Menguntungkan.",
+    "vi": "Chuyển hóa áp lực hạn sử dụng tồn kho & carbon thu giữ thành giá trị chung bền vững.",
+    "zh-CN": "将效期库存压力与捕获碳源转化为可持续盈利共享价值的循环行动。",
+    "ja": "賞味期限在庫リスクと回収炭素を収益性ある共有価値へと転換する循環キャンペーン。"
+  },
+  "Converting Compact Neighborhood Spaces into Pre-Sold Wellness & Pickup Hubs.": {
+    "ko": "소규모 동네 공간을 선주문 연동 펫 웰니스·리필·픽업 거점으로 전환하는 자산경량 프랜차이즈.",
+    "id": "Mengubah Ruang Lingkungan Kompak Menjadi Hub Kebugaran, Isi Ulang & Pickup Pra-Pesan.",
+    "vi": "Chuyển đổi mặt bằng khu phố nhỏ gọn thành điểm O2O chăm sóc thú cưng, chiết rót & nhận hàng đặt trước.",
+    "zh-CN": "将紧凑社区空间转化为预售联动的宠物健康洗护、环保续装与自提节点。",
+    "ja": "コンパクトな地域店舗を事前注文連動型ウェルネス・リフィル・受取拠点へ転換。"
+  },
+  "Open B2B Deal Proposals, Global Expo Intelligence & Verified Trade Matching.": {
+    "ko": "오픈 B2B 거래 제안서, 글로벌 전시 소싱 인텔리전스 및 검증된 파트너 매칭 레지스트리.",
+    "id": "Proposal Transaksi B2B Terbuka, Intelijen Pameran Global & Pencocokan Mitra Terverifikasi.",
+    "vi": "Đề xuất giao dịch B2B mở, Dữ liệu triển lãm toàn cầu & Kết nối đối tác đã xác thực.",
+    "zh-CN": "开放式 B2B 商业提案库、全球展会情报检索与经认证跨境伙伴匹配名录。",
+    "ja": "オープンB2B取引提案、グローバル展示会インテリジェンス＆認証済みパートナーマッチング。"
+  },
+  "Open Alliance Monograph →": {
+    "ko": "상생 모노그래프 열기 →",
+    "id": "Buka Monograf Aliansi →",
+    "vi": "Mở chuyên khảo liên minh →",
+    "zh-CN": "打开共创专著 →",
+    "ja": "共創モノグラフを開く →"
+  },
+  "Spirulina Circular Bio-ESG — Turning Captured CO 2 into Aqua & Pet Nutrition": {
+    "ko": "스피룰리나 순환형 바이오-ESG — 포집된 CO2를 수산 양식 및 반려동물 영양원으로 전환"
+  },
+  "← Tech Build Int'l": {
+    "ko": "테크 빌드 인터내셔널"
+  },
+  "tech build intl": {
+    "ko": "테크 빌드 인터내셔널"
+  },
+  "biz campaigns": {
+    "ko": "비즈니스 캠페인"
+  },
+  "franchiseship": {
+    "ko": "프랜차이즈십"
+  },
+  "Co-Brand & Pooled ODM Alliance Sharing Korean GMP Cleanrooms, Micro-Sachet Lines & 8-Country Export Rails.": {
+    "ko": "한국 GMP 클린룸, 마이크로 사셰 라인 및 8개국 수출 레일을 공유하는 코브랜딩 & 풀드(Pooled) ODM 얼라이언스"
+  },
+  "Four Barriers Compressed Through Collective ODM Co-Creation": {
+    "ko": "집합적 ODM 공동 창출(Co-Creation)을 통해 압축된 4대 진입 장벽"
+  },
+  "From Algorithmic Recipe Tailoring to Multi-Country Storefront & FCL Dispatch": {
+    "ko": "알고리즘 기반 레시피 맞춤화부터 다국적 스토어프론트 및 FCL 출하까지"
+  },
+  "01 Formula Match -> 02 Pooled GMP Run -> 03 MAH & FTA Clear -> 04 Multi-Channel GTM": {
+    "ko": "01 포뮬러 매칭 -> 02 풀드 GMP 생산 -> 03 MAH & FTA 통관 -> 04 멀티채널 GTM"
+  },
+  "Emerging clinics, regional distributors, and specialty brand founders often struggle against 10,000-unit factory MOQs and 18-month overseas product registrations. Through Biz-Hub Co-Creation, partners pool raw-material procurement and packaging runs across our Korean KVGMP, ISO 13485, and HACCP partner lines—launching co-branded bottles or humidity-sealed single-dose micro-sachets typically within ~50 days from artwork lock.": {
+    "ko": "신흥 클리닉, 지역 디스트리뷰터 및 전문 브랜드 창업자들은 통상 10,000단위 공장 MOQ와 18개월에 달하는 해외 제품 등록 절차라는 장벽에 직면합니다. Biz-Hub Co-Creation을 통해 파트너사들은 한국 KVGMP, ISO 13485 및 HACCP 파트너 라인 전반에서 원자재 조달 및 패키징 공정을 풀링(pooling)하여, 아트워크 확정 후 통상 약 50일 이내에 코브랜디드 보틀 또는 방습 밀봉 1회용 마이크로 사셰를 론칭합니다."
+  },
+  "Co-creating with Biz-Hub goes well beyond contract factory filling: every co-branded SKU automatically taps our 6-language portal cloner, 10-asset/day SISTAR Studio video forge, and mixed-brand FCL export containers:": {
+    "ko": "Biz-Hub와의 공동 창출(Co-creation)은 단순 위탁 공장 충진을 완전히 뛰어넘습니다. 모든 코브랜디드 SKU는 당사의 6개 국어 포털 복제기, 일일 10개 에셋을 제작하는 SISTAR Studio 비디오 포지, 멀티 브랜드 혼적 FCL 수출 컨테이너 레일을 자동으로 활용합니다."
+  },
+  "Shared Multi-Lane Micro-Sachet Lines: Converting high-potency clinical, nutritional, and dermo-cosmetic bulk batches into oxidation-resistant single-dose foil sachets.": {
+    "ko": "공유형 멀티 레인 마이크로 사셰 라인: 고효능 임상, 뉴트리션 및 더마 코스메틱 벌크 배치를 산화 방지 1회용 포일 사셰로 전환."
+  },
+  "Flexible Private-Label Runs: Supporting hospital-exclusive clinical lines, distributor house brands, and regional exclusives.": {
+    "ko": "유연한 프라이빗 라벨 생산: 병원 전용 임상 라인, 디스트리뷰터 자체 브랜드(PB) 및 지역 독점 제품군 지원."
+  },
+  "16-Item COA Release Rigor: Every co-created batch carries analytical verification for smooth customs and clinical acceptance.": {
+    "ko": "16개 항목 COA 릴리스 엄격성: 모든 공동 제작 배치는 원활한 통관 및 임상적 수용성을 보장하는 분석적 검증을 거칩니다."
+  },
+  "Pooled Packaging Economics: Shared foil and bottle tooling lowers unit packaging costs for every participating partner.": {
+    "ko": "풀링 기반 패키징 경제성: 포일 및 보틀 툴링 공유를 통해 모든 참여 파트너의 단위당 패키징 원가를 절감."
+  },
+  "GMP/CDMO Plant: SISTAR BH Korea ↗": {
+    "ko": "GMP/CDMO 플랜트: SISTAR BH Korea ↗"
+  },
+  "Next: Tech Build Int'l →": {
+    "ko": "다음: Tech Build Int'l →"
+  },
+  "INFOGRAPHIC 01 // SHARED MANUFACTURING & REGULATORY LEVERAGE": {
+    "ko": "인포그래픽 01 // 공유 제조 및 규제 레버리지"
+  },
+  "AUTO-FORMULATOR + DUAL-SHORE GMP": {
+    "ko": "AUTO-FORMULATOR + 듀얼 쇼어 GMP"
+  },
+  "~50 Days": {
+    "ko": "약 50일"
+  },
+  "Typical CDMO Turnaround": {
+    "ko": "통상적인 CDMO 턴어라운드"
+  },
+  "Pre-validated master base formulas accelerate private-label release": {
+    "ko": "사전 검증된 마스터 베이스 포뮬러로 프라이빗 라벨 출시 가속화"
+  },
+  "Pooled MOQ": {
+    "ko": "풀드(Pooled) MOQ"
+  },
+  "Shared Raw & Foil Runs": {
+    "ko": "공유 원료 및 포일 생산 런"
+  },
+  "Aggregates bottle, foil-roll & active procurement across alliance brands": {
+    "ko": "얼라이언스 브랜드 전반의 보틀, 포일 롤 및 활성 성분 조달 통합"
+  },
+  "Tropical Sachet Format": {
+    "ko": "열대 기후 맞춤형 사셰(Sachet) 포맷"
+  },
+  "Quantized single-dose affordability proven in ASEAN emerging markets": {
+    "ko": "아세안 신흥 시장에서 입증된 양자화(Quantized) 단일 도즈의 가격 접근성"
+  },
+  "Onshore MAH": {
+    "ko": "온쇼어(Onshore) MAH"
+  },
+  "Turnkey License Hosting": {
+    "ko": "턴키 인허가 호스팅(Turnkey License Hosting)"
+  },
+  "Immediate import & cold-chain access via PT. SISTAR Indonesia & VN": {
+    "ko": "PT. SISTAR Indonesia 및 베트남 법인을 통한 즉각적인 수입 통관 및 콜드체인 액세스"
+  },
+  "01 // END-TO-END CO-BRANDING PIPELINE": {
+    "ko": "01 // 엔드투엔드 코브랜딩 파이프라인"
+  },
+  "INFOGRAPHIC 02 // FOUR-STAGE CO-BRAND LAUNCH PROTOCOL": {
+    "ko": "인포그래픽 02 // 4단계 코브랜드 론칭 프로토콜"
+  },
+  "4-WAY BARTER OFFSET ELIGIBLE": {
+    "ko": "4자간 구상무역 상계거래(Barter Offset) 적격"
+  },
+  "01 • FORMULATE": {
+    "ko": "01 • 포뮬레이션 (FORMULATE)"
+  },
+  "AI Auto-Formulator": {
+    "ko": "AI 오토 포뮬레이터 (AI Auto-Formulator)"
+  },
+  "Adapts proven VetRx, N.B.S. petfood, IVD, or K-Derma base recipes to target country active limits and climate stability.": {
+    "ko": "검증된 VetRx, N.B.S. 펫푸드, IVD 또는 K-Derma 베이스 처방을 타깃 국가의 유효성분 한도 및 기후 안정성에 맞춰 최적화 조정."
+  },
+  "02 • CO-PRODUCE": {
+    "ko": "02 • 코프로덕션 (CO-PRODUCE)"
+  },
+  "Pooled Bottle & Sachet": {
+    "ko": "보틀 및 사셰 통합 풀링(Pooled Bottle & Sachet)"
+  },
+  "Runs flexible batch sizes across Korean KVGMP/HACCP mills or our Saigon Hi-Tech Park (DFU) ISO 13485 cleanroom.": {
+    "ko": "국내 KVGMP/HACCP 인증 제조 시설 및 사이공 하이테크 파크(DFU) ISO 13485 클린룸 전반에 걸친 유연한 배치(Batch) 규모 가동."
+  },
+  "03 • LICENSE & SHIP": {
+    "ko": "03 • 인허가 및 출하 (LICENSE & SHIP)"
+  },
+  "Mixed FCL & MAH Rail": {
+    "ko": "혼적 FCL 및 MAH 레일(MAH Rail)"
+  },
+  "Consolidates pallets under RCEP/IK-CEPA/ATIGA origin tariffs and lands through our licensed onshore ASEAN hubs.": {
+    "ko": "RCEP/IK-CEPA/ATIGA 원산지 특혜 관세 하에 팔레트를 통합 선적하고, 자체 인허가를 보유한 아세안 역내(Onshore) 허브를 통해 현지 반입."
+  },
+  "04 • SELL TOGETHER": {
+    "ko": "04 • 공동 판매 (SELL TOGETHER)"
+  },
+  "6-Lang Portal & Studio": {
+    "ko": "6개 국어 지원 포털 및 스튜디오"
+  },
+  "Clones a dedicated brand storefront in 24–72h and syndicates shoppable videos across Scarlet-AI and mall.sisTV.": {
+    "ko": "24~72시간 내 브랜드 전용 스토어프론트를 복제 구축하고, Scarlet-AI 및 mall.sisTV 전반에 쇼퍼블 비디오(Shoppable Video)를 신디케이션(동시 배포)합니다."
+  },
+  "Tech Build Int'l Pooling Living Testbeds, Unified AI Cloud Brains & Global RaaS Distribution.": {
+    "ko": "리빙 테스트베드, 통합 AI 클라우드 브레인 및 글로벌 RaaS 유통망을 결집하는 Tech Build Int'l."
+  },
+  "Focus on Your Hardware Craft; Share Our AI OS & 8-Country Sales Rails": {
+    "ko": "귀사는 하드웨어 엔지니어링 본연에 집중하십시오. 당사의 AI OS 및 8개국 글로벌 세일즈 레일을 공유합니다."
+  },
+  "Turning Specialized SME Engineers into a Full-Stack Physical AI Consortium": {
+    "ko": "특화 하드웨어 SME 엔지니어링 역량을 풀스택 피지컬 AI(Physical AI) 컨소시엄으로 고도화"
+  },
+  "Explore Tech Build Int'l & Cheongdo Testbed Monographs": {
+    "ko": "Tech Build Int'l 및 청도 테스트베드 모노그래프(Monograph) 심층 분석"
+  },
+  "Isolated Hardware Startup vs. *SC Tech Build Int'l Partner": {
+    "ko": "단독 하드웨어 스타트업 vs. *SC Tech Build Int'l 파트너"
+  },
+  "Capable Korean and global hardware startups build impressive IoT probes, greenhouse/warehouse robots, optical analyzers, and 3D transparent LEDs—yet often stall in the “valley of death” because they lack 4-season field testbeds, multilingual cloud software, and overseas sales offices. Tech Build Int'l invites engineering ventures to validate hardware at CosmoSeed Inc.'s Cheongdo living lab and our ASEAN cold-chain hubs, plug into our standard Task JSON / Drift-QA APIs, and distribute globally via Scarlet-AI Robot Market.": {
+    "ko": "기술력을 갖춘 국내외 유수 하드웨어 스타트업들은 고도화된 IoT 프로브, 온실/물류 로봇, 광학 분석기 및 3D 투명 LED를 구축하고 있으나, 사계절 현장 테스트베드, 다국어 클라우드 소프트웨어 및 해외 세일즈 오피스의 부재로 '죽음의 계곡(Valley of Death)'에 직면하곤 합니다. Tech Build Int'l은 엔지니어링 벤처 기업들이 CosmoSeed Inc.의 청도 리빙랩 및 ASEAN 콜드체인 허브에서 하드웨어를 실증하고, 당사의 표준 Task JSON / Drift-QA API에 연동하여 Scarlet-AI Robot Market을 통해 전 세계로 전개하도록 지원합니다."
+  },
+  "Inspect how third-party sensor, RaaS robotics, and 5-Tier 3D display startups certify their hardware with CosmoSeed Inc. and sell globally without building redundant cloud stacks.": {
+    "ko": "서드파티 센서, RaaS 로보틱스, 5-Tier 3D 디스플레이 스타트업이 중복적인 클라우드 스택 구축 없이 CosmoSeed Inc.를 통해 하드웨어를 공인 인증받고 글로벌 스케일로 상용화하는 메커니즘을 확인하십시오."
+  },
+  "The matrix below compares going to market alone as a single-device hardware startup versus co-validating and bundling inside Tech Build Int'l (illustrative alliance terms; certification scopes and revenue-share ratios vary by device category and maintenance SLA):": {
+    "ko": "하단 매트릭스는 단일 디바이스 하드웨어 스타트업의 독자적 GTM(시장 진출)과 Tech Build Int'l 연합 내 공동 실증 및 번들링 진출 모델을 비교합니다 (예시적 제휴 조건이며, 인증 범위 및 수익 배분율은 디바이스 카테고리 및 유지보수 SLA에 따라 상이함):"
+  },
+  "Together Gets Stronger: CosmoSeed Inc.'s Gyeongsan R&D HQ and Cheongdo 4-season living testbed enabling sensor, robotics, and 3D display startups to validate and export globally.": {
+    "ko": "연합을 통한 스케일업: CosmoSeed Inc.의 경산 R&D 본부 및 청도 사계절 리빙 테스트베드는 센서, 로보틱스, 3D 디스플레이 스타트업의 글로벌 실증 및 해외 수출 파이프라인을 견인합니다."
+  },
+  "1. Field Stress Validation": {
+    "ko": "1. 필드 스트레스 실증 (Field Stress Validation)"
+  },
+  "Lab-only bench tests leading to high rural/tropical failure rates after customer sale.": {
+    "ko": "연구실 단위 벤치 테스트에 국한되어 고객 납품 후 농촌 및 열대 환경에서 높은 필드 장애율 발생."
+  },
+  "Empirical 4-Season & Tropical Proof: Benchmarked on live crops, water tanks, and cold rooms in Korea & ASEAN.": {
+    "ko": "실증 기반 사계절 및 열대 환경 검증: 한국 및 ASEAN 현지의 실제 작물, 수조, 저온 저장고 인프라를 통한 벤치마크 수행."
+  },
+  "2. Cloud AI & Dashboard Stack": {
+    "ko": "2. 클라우드 AI 및 대시보드 스택 (Cloud AI & Dashboard Stack)"
+  },
+  "Must hire full-stack web, mobile, AI, and payment teams just to ship one sensor or robot.": {
+    "ko": "단일 센서 또는 로봇 제품 출하를 위해 풀스택 웹, 모바일, AI, 결제 전문 인력을 전면 채용해야 하는 리소스 비효율."
+  },
+  "Instant Agentic Brain: Connects via standard Task JSON to sisFarm / Intelligence-Core in 6 languages.": {
+    "ko": "즉각적 에이전틱 브레인(Instant Agentic Brain): 표준 Task JSON을 통해 6개 국어로 sisFarm 및 Intelligence-Core와 즉각 연동."
+  },
+  "3. Customer Financing & RaaS": {
+    "ko": "3. 고객 금융 솔루션 및 RaaS"
+  },
+  "Farms and clinics hesitate at high upfront capex purchase prices.": {
+    "ko": "높은 초기 설비투자(CAPEX) 구매 비용 부담으로 인한 농가 및 클리닉의 도입 지연."
+  },
+  "RaaS & 4-Way Offset Leasing: Offered as monthly RaaS subscriptions or offset against forward harvest/ODM off-take.": {
+    "ko": "RaaS 및 4자 상계 리스: 월간 RaaS 구독 모델로 제공되거나 선도 수확물/ODM 오프테이크(Off-take) 계약과 연계 상계 처리."
+  },
+  "4. Overseas Distribution": {
+    "ko": "4. 글로벌 유통 및 해외 전개"
+  },
+  "Fragmented cold outreach to foreign dealers with no local maintenance anchor.": {
+    "ko": "현지 유지보수(A/S) 거점 부재로 인한 파편화된 해외 딜러 대상 콜드 아웃리치(Cold Outreach)의 한계."
+  },
+  "8-Hub Export Representation: Showcased via SISTAR Korea, PT. SISTAR Indonesia, Vietnam & global Challengers.": {
+    "ko": "8대 거점 글로벌 수출 대행: SISTAR Korea, PT. SISTAR Indonesia, 베트남 및 글로벌 Challengers 네트워크를 통해 제품 전개 및 쇼케이스 진행."
+  },
+  "Commercialization Stage": {
+    "ko": "상용화 단계 (Commercialization Stage)"
+  },
+  "Isolated Hardware Venture Alone": {
+    "ko": "단독 하드웨어 벤처의 고립된 개발 방식"
+  },
+  "Tech Build Int'l Consortium Partner": {
+    "ko": "테크 빌드 글로벌 컨소시엄 파트너"
+  },
+  "4-Season Living Field Validation: Stress-testing partner rovers, environmental probes, and optical displays under real humidity, dust, summer heat, and winter frost before global B2B deployment.": {
+    "ko": "4계절 리빙 필드 실증(4-Season Living Field Validation): 글로벌 B2B 배포 전 실제 습도, 분진, 혹서기 고온, 혹한기 서리 환경 하에서 파트너사의 로버, 환경 프로브, 광학 디스플레이 대상 극한 스트레스 테스트 수행."
+  },
+  "Open Driver & Firmware SDK: Rapid RS-485, LoRa, RTSP vision, and REST/MQTT conformance onboarding.": {
+    "ko": "오픈 드라이버 및 펌웨어 SDK: RS-485, LoRa, RTSP 비전, REST/MQTT 표준 적합성 온보딩 신속 지원."
+  },
+  "Guardrailed Closed-Loop Actuation: Biological safety clamps protect partner farms while proving measurable yield lift.": {
+    "ko": "가드레일 기반 폐루프 구동 제어(Guardrailed Closed-Loop Actuation): 생물학적 안전 클램프를 통해 파트너 농가를 보호하는 동시에 정량적 수확량 증대 입증."
+  },
+  "5-Tier Display Preset Certification: Pre-calibrating Acrylic Orbs, 45&deg; IR Holo-Docks, and P3.9 Transparent LEDs.": {
+    "ko": "5계층 디스플레이 프리셋 인증: 아크릴 오브(Acrylic Orbs), 45° IR 홀로도크(45° IR Holo-Docks), P3.9 투명 LED의 정밀 사전 캘리브레이션."
+  },
+  "Living Lab: CosmoSeed Inc. ↗": {
+    "ko": "리빙랩: CosmoSeed Inc. ↗"
+  },
+  "Next: Zero-Wastage & Bio Campaigns →": {
+    "ko": "다음: 제로 웨이스트(Zero-Wastage) 및 바이오 캠페인 →"
+  },
+  "WORKS WITH SISFARM ALLIANCE": {
+    "ko": "WORKS WITH SISFARM 얼라이언스"
+  },
+  "Open Works-with-sisFarm Specs ↗": {
+    "ko": "Works-with-sisFarm 오픈 규격서 ↗"
+  },
+  "INFOGRAPHIC 01 // SHARED DEEP-TECH COMMERCIALIZATION INFRASTRUCTURE": {
+    "ko": "인포그래픽 01 // 딥테크 공유 상용화 인프라"
+  },
+  "OPEN REST / MQTT / MCP SPECS": {
+    "ko": "OPEN REST / MQTT / MCP 표준 규격"
+  },
+  "2 Living Labs": {
+    "ko": "2대 리빙랩(Living Labs) 거점"
+  },
+  "4-Season & Equatorial": {
+    "ko": "사계절 온대 및 적도 열대 기후대"
+  },
+  "Cheongdo 4-season farm lab (KR) + tropical CDOB/aqua stress runs (ID/VN)": {
+    "ko": "청도 4계절 스마트팜 랩(KR) + 열대 CDOB/수산 양식 스트레스 실증(ID/VN)"
+  },
+  "Zero Cloud Burn": {
+    "ko": "클라우드 비용 소진(Cloud Burn) 제로화"
+  },
+  "Plug-In Agentic OS": {
+    "ko": "플러그인형 에이전틱 OS(Plug-In Agentic OS)"
+  },
+  "Inherit 6-language UI, nocturnal Drift-QA, QRIS/BNPL billing & Qubit ERP": {
+    "ko": "6개 국어 UI, 야간 Drift-QA, QRIS/BNPL 결제 정산 및 Qubit ERP 상속 연동"
+  },
+  "Bundled GTM Packaging": {
+    "ko": "번들형 GTM(Go-To-Market) 패키징"
+  },
+  "Listed on Scarlet-AI Robot Market & bundled into school/municipal tenders": {
+    "ko": "Scarlet-AI Robot Market 등재 및 교육기관·지자체 공공 입찰 번들 공급"
+  },
+  "Aligned Brokerage Split": {
+    "ko": "이해관계 일치형 중개 수익 배분(Aligned Brokerage Split)"
+  },
+  "Performance-aligned RaaS/dropship commission with zero upfront listing burn": {
+    "ko": "초기 입점 비용(Listing Burn)이 배제된 성과 연동형 RaaS/드롭쉽 수수료 구조"
+  },
+  "01 // HARDWARE-AGNOSTIC CONSORTIUM ECONOMICS": {
+    "ko": "01 // 하드웨어 애그노스틱(Hardware-Agnostic) 컨소시엄 이코노믹스"
+  },
+  "INFOGRAPHIC 02 // DEEP-TECH GO-TO-MARKET COMPARISON": {
+    "ko": "인포그래픽 02 // 딥테크 시장 진출(GTM) 비교 분석"
+  },
+  "ILLUSTRATIVE ALLIANCE MODEL": {
+    "ko": "전략적 얼라이언스 참조 모델"
+  },
+  "SPECIALIZED L3 CO-CREATION MONOGRAPHS": {
+    "ko": "특화 L3 코크리에이션(Co-Creation) 모노그래프"
+  },
+  "CO-CREATION MODULE 01": {
+    "ko": "코크리에이션 모듈 01"
+  },
+  "Zero-Wastage & Circular Bio Campaigns Turning Shelf-Life Friction & Captured Carbon into Profitable Shared Value.": {
+    "ko": "유통기한 마찰(Shelf-Life Friction)과 포집된 탄소를 고수익 공유가치로 전환하는 제로 웨이스트 및 순환 바이오 캠페인."
+  },
+  "Sustainability Engineered to Generate Cashflow Rather Than Subsidy Burn": {
+    "ko": "보조금 소진이 아닌 독자적 현금흐름을 창출하도록 엔지니어링된 지속가능성"
+  },
+  "The Four-Stage Zero-Wastage & Bio-Circularity Protocol": {
+    "ko": "4단계 제로 웨이스트 & 바이오 순환 프로토콜"
+  },
+  "Explore Zero-Wastage & Spirulina Circular Bio Monographs": {
+    "ko": "제로 웨이스트 & 스피루리나 순환 바이오 모노그래프 탐색"
+  },
+  "01 FEFO Scan -> 02 Sachet / Bundle Re-Format -> 03 Closed-Loop Channel -> 04 Cash & Offset Credit": {
+    "ko": "01 FEFO 스캔 -> 02 사셰/번들 재규격화 -> 03 폐쇄 루프 채널 유통 -> 04 현금화 및 상쇄 크레딧"
+  },
+  "Across global nutrition, cosmetics, and agriculture, billions of dollars of safe, high-quality products are incinerated annually due to rigid wholesale expiry cutoffs—while corporate ESG programs burn cash on unverified paper offsets. Biz-Hub Campaigns unite partner factories, retailers, and municipalities around commercially self-sustaining sustainability: proactive FEFO micro-sachet liquidity rotation, zero-plastic refill bars, and indoor alkaline Spirulina $ ext{CO}_2$-to-nutrition loops.": {
+    "ko": "글로벌 뉴트리션, 코스메틱, 농업 전반에 걸쳐 경직된 도매 유통기한 마감 기준으로 인해 매년 수십억 달러 상당의 안전한 고품질 제품이 소각되고 있으며, 기업의 ESG 프로그램은 검증되지 않은 서류상 상쇄에 자본을 낭비하고 있습니다. Biz-Hub 캠페인은 파트너 제조 공장, 유통사, 지자체를 결집하여 상업적으로 자립 가능한 지속가능성을 실현합니다: 선제적 FEFO 마이크로 사셰 유동성 로테이션, 제로 플라스틱 리필 바, 실내 알칼리성 스피루리나 $\\text{CO}_2$-영양 전환 루프."
+  },
+  "External food, pet-care, and healthcare manufacturers can onboard surplus or mid-shelf-life batches directly into our alliance clearing protocol:": {
+    "ko": "외부 식품, 펫케어 및 헬스케어 제조사는 잉여 재고 또는 유통기한 중간 배치를 당사의 얼라이언스 청산 프로토콜에 직접 온보딩할 수 있습니다:"
+  },
+  "*SC Zero Wastage Movement: PetFood Bank Re:D, NBS Micro-Repacking, Near-Expiry Surplus Rescue, and Circular Animal Welfare Logistics.": {
+    "ko": "*SC 제로 웨이스트 무브먼트: 펫푸드 뱅크 Re:D, NBS 마이크로 리패키징, 유통기한 임박 잉여 재고 구제 및 순환형 동물 복지 물류."
+  },
+  "Proactive FEFO Rotation & Portioning Hub: Identifying mid-shelf-life batches months ahead of expiry to trigger community group-buy pools, micro-sachet repacking, or 4-Way barter credits.": {
+    "ko": "선제적 FEFO 로테이션 & 분할 소포장 허브: 유통기한 만료 수개월 전 중간 잔여 기한 배치를 조기 식별하여 커뮤니티 공동구매 풀, 마이크로 사셰 리패키징 또는 4-Way 바터 크레딧을 트리거."
+  },
+  "Living Carbon Bio-Fixation: Indoor alkaline Spirulina reactors supplying traceable phycocyanin and protein into *SC verticals.": {
+    "ko": "생체 탄소 생물학적 고정화: 추적 가능한 피코시아닌과 단백질을 *SC 버티컬에 공급하는 실내 알칼리성 스피루리나 반응기."
+  },
+  "O2O Refill Circularity: Cutting single-use HDPE bottle waste across neighborhood Mint-Colored refill stations.": {
+    "ko": "O2O 리필 순환 경제: 거점형 민트 컬러 리필 스테이션을 통한 일회용 HDPE 보틀 폐기물 감축."
+  },
+  "Disciplined Lot Rotation: Real-time expiry visibility across 5 Indonesian CDOB hubs and Korean consolidation floors.": {
+    "ko": "규율화된 로트(Lot) 로테이션: 인도네시아 5대 CDOB 거점 및 한국 통합 물류 센터 전반의 실시간 유통기한 가시성 확보."
+  },
+  "Next: O2O Franchiseship →": {
+    "ko": "다음: O2O 프랜차이즈십 →"
+  },
+  "INFOGRAPHIC 01 // PROFITABLE CIRCULARITY & EMPIRICAL PROOF": {
+    "ko": "인포그래픽 01 // 수익형 순환 경제 & 실증적 검증"
+  },
+  "90-Day Proven Cash Turn": {
+    "ko": "90일 검증된 현금 회전 주기(Cash Turn)"
+  },
+  "Historical Indonesian inventory converted to cash via Rp 1,320 NBS micro-sachets": {
+    "ko": "1,320루피아(Rp) 규모 NBS 마이크로 사셰를 통한 인도네시아 기보유 재고의 유동화(현금 전환) 달성"
+  },
+  "FEFO Guard": {
+    "ko": "FEFO(선입선출) 가드"
+  },
+  "180d / 120d / 90d Triggers": {
+    "ko": "180일 / 120일 / 90일 트리거"
+  },
+  "Automated Qubit ERP alerts prevent last-minute fire-sale brand damage": {
+    "ko": "Qubit ERP 자동 경보를 통한 긴급 덤핑(Fire-sale) 리스크 및 브랜드 가치 훼손 사전 차단"
+  },
+  "Spirulina $ ext{CO}_2$ Upcycling": {
+    "ko": "스피루리나 CO₂ 업사이클링"
+  },
+  "CosmoSeed Inc. microalgae converted into Aquasis & sisPet bio-inputs": {
+    "ko": "Cosmo Seed™ 마이크로알게(미세조류)를 Aquasis 및 SISPet 바이오 투입재로 전환"
+  },
+  "Refill & CSR": {
+    "ko": "리필 & CSR"
+  },
+  "Plastic Cut & Shelter Aid": {
+    "ko": "플라스틱 감축 & 유기동물 보호소 지원"
+  },
+  "By-the-gram O2O botanical refills & audited Petfood Bank welfare allocations": {
+    "ko": "그램(g) 단위 O2O 보태니컬 리필 및 외부 감사 기반 Petfood Bank 복지 물량 배분"
+  },
+  "01 // HOW PARTNER BRANDS RECOVER WORKING CAPITAL WITHOUT BRAND DUMPING": {
+    "ko": "01 // 파트너 브랜드가 브랜드 덤핑 없이 운전자본을 회수하는 메커니즘"
+  },
+  "INFOGRAPHIC 02 // ZERO-WASTAGE LIQUIDITY & ESG PIPELINE": {
+    "ko": "인포그래픽 02 // 무폐기 유동성 & ESG 파이프라인"
+  },
+  "PROTECTS FLAGSHIP RETAIL SRP": {
+    "ko": "플래그십 리테일 SRP(권장소비자가격) 방어"
+  },
+  "01 • DETECT EARLY": {
+    "ko": "01 • 선제적 조기 감지"
+  },
+  "FEFO & COA Audit": {
+    "ko": "FEFO 및 COA 정밀 감사"
+  },
+  "Flags slow-turning batches at 6–9 months remaining shelf life and verifies analytical potency & safety.": {
+    "ko": "잔여 유통기한 6~9개월 시점의 저회전 배치를 식별·플래깅하고, 분석적 역가(Potency) 및 안전성을 검증합니다."
+  },
+  "02 • RE-QUANTIZE": {
+    "ko": "02 • 재양자화 (RE-QUANTIZE)"
+  },
+  "Micro-Sachet & Multi-Pack": {
+    "ko": "마이크로 사셰 및 멀티팩"
+  },
+  "Repacks bulk inventory into fast-consumption single-dose trial sachets or breeder/cattery value cases.": {
+    "ko": "벌크 재고를 고회전 단기 소진형 1회 복용 체험용 사셰 또는 브리더/캐터리 특화 밸류 케이스로 재패키징합니다."
+  },
+  "03 • RING-FENCE": {
+    "ko": "03 • 링펜싱 (RING-FENCE)"
+  },
+  "Clears through private neighborhood group-buy pools, 4-Way B2B barter, or audited shelter programs—avoiding public price wars.": {
+    "ko": "폐쇄형 로컬 공동구매 풀, 4자간(4-Way) B2B 바터 거래, 또는 감사를 통과한 동물 보호소 프로그램을 통해 소진하여 공개적인 가격 붕괴 및 출혈 경쟁을 원천 차단합니다."
+  },
+  "04 • REINVEST": {
+    "ko": "04 • 재투자 (REINVEST)"
+  },
+  "Cash + AI SaaS Credits": {
+    "ko": "현금 + AI SaaS 크레딧"
+  },
+  "Returns recovered cashflow and Qubit-Biz marketing/SaaS credits to fund the partner's next fresh production cycle.": {
+    "ko": "회수된 현금 유동성과 Qubit-Biz 마케팅/SaaS 크레딧을 환원하여 파트너사의 차기 신규 생산 사이클 재원을 지원합니다."
+  },
+  "CO-CREATION MODULE 02": {
+    "ko": "CO-CREATION 모듈 02"
+  },
+  "Collaborative O2O Franchiseship Converting Compact Neighborhood Spaces into Pre-Sold Wellness & Pickup Hubs.": {
+    "ko": "근린 소형 공간을 사전 판매 기반의 웰니스 및 픽업 허브로 전환하는 협력형 O2O 프랜차이즈십."
+  },
+  "Scalable Entry Models Matched to Local Space & Operator Expertise": {
+    "ko": "로컬 유휴 공간 및 운영자 전문성에 최적화된 확장형 진입 모델"
+  },
+  "Eliminating Mandatory Overstocking & Aligning Headquarters with Store Profit": {
+    "ko": "강제적 초과 재고 부담의 근원적 제거 및 본사-가맹점 수익 구조의 전략적 일치"
+  },
+  "Explore O2O Franchiseship Sub-Modules": {
+    "ko": "O2O 프랜차이즈십 서브 모듈 탐색"
+  },
+  "Conventional Heavy-CapEx Franchise vs. Biz-Hub O2O Franchiseship": {
+    "ko": "기존 고비용 CapEx 중심 프랜차이즈 vs. Biz-Hub O2O 프랜차이즈십"
+  },
+  "Conventional retail franchises burden local operators with steep upfront interior fees, rigid mandatory inventory quotas, and lonely customer acquisition. Biz-Hub Franchiseship flips the model: local entrepreneurs, certified IPSA pet stylists, and idle shop owners plug modular SISTAR Mint-Colored wellness/refill bars, self-pet-spa bays, and SisCart click-and-collect lockers into compact spaces—backed by online order routing from Scarlet-AI and transparent profit sharing.": {
+    "ko": "기존 리테일 프랜차이즈는 과도한 초기 인테리어 비용, 경직된 필수 사입 쿼터, 운영자에게 전가되는 고객 유치 부담으로 로컬 사업자를 압박합니다. Biz-Hub 프랜차이즈십은 이러한 패러다임을 전면 전환합니다. 로컬 창업가, 공인 IPSA 펫 스타일리스트, 유휴 매장 점주는 모듈형 SISTAR Mint-Colored 웰니스/리필 바, 셀프 펫 스파 베이, SisCart 클릭 앤 콜렉트 보관함을 컴팩트한 공간에 즉각 결합(plug-in)할 수 있으며, 이는 Scarlet-AI 기반의 온라인 주문 라우팅과 투명한 수익 배분 메커니즘을 통해 완벽히 뒷받침됩니다."
+  },
+  "Because *SC earns recurring margin across shared digital clearing and repeat consumable velocity rather than one-time interior construction markups, our franchise structure protects local store cashflow (illustrative structural comparison below; exact fit-out budgets and revenue splits depend on city and store format):": {
+    "ko": "*SC는 일회성 인테리어 시공 마진 대신 공유형 디지털 정산 및 소모품의 반복적 소비 회전율을 통해 지속 가능한 반복 마진을 창출하므로, 당사의 프랜차이즈 구조는 로컬 매장의 현금 흐름을 견고하게 방어합니다 (하단 구조적 비교 예시 참조; 상세 시공 예산 및 수익 배분율은 대상 도시 및 매장 포맷에 따라 상이함):"
+  },
+  "*SC SISTAR Mint Colored Shop: Signature Mint Retail Concept, Omnichannel Store-in-Store Kiosks, Automated Micro-Sachet Dispensers, and Turnkey Franchise Operations.": {
+    "ko": "*SC SISTAR Mint Colored Shop: 시그니처 민트 리테일 콘셉트, 옴니채널 샵인샵(Store-in-Store) 키오스크, 자동화 마이크로 파우치 디스펜서 및 턴키 프랜차이즈 운영 체계."
+  },
+  "*SC Suu: Minimalist Fast-Casual Functional Wellness Kiosk, Micro-Sachet Beverage Infusions, Turnkey Clean-Label Franchise Architecture.": {
+    "ko": "*SC Suu: 미니멀리스트 패스트 캐주얼 기능성 웰니스 키오스크, 마이크로 파우치 인퓨전 음료, 턴키 클린 라벨 프랜차이즈 아키텍처."
+  },
+  "*SC Iruka Is Back: Experiential Pet Wellness, Community Clinic & Grooming Hub, NBS Companion Nutrition, and Turnkey Franchise Operations.": {
+    "ko": "*SC Iruka Is Back: 체험형 펫 웰니스, 커뮤니티 클리닉 및 그루밍 허브, NBS 반려견·반려묘 뉴트리션 및 턴키 프랜차이즈 운영 체계."
+  },
+  "*SC SISTAR LP My Neighbour Lifestyle: Hyperlocal Residential Co-Op Franchise, Community Essentials Pantry, Smart Parcel Lockers, and Neighborhood Services.": {
+    "ko": "*SC SISTAR LP My Neighbour Lifestyle: 하이퍼로컬 주거 밀착형 협동조합 프랜차이즈, 커뮤니티 필수 생활용품 팬트리, 스마트 택배 보관함 및 근린 생활 서비스."
+  },
+  "Modular Sage-Mint & Birch Store Kit: Designed to retrofit existing 25–60 m&sup2; neighborhood shops or veterinary clinic annexes without extravagant remodeling burn.": {
+    "ko": "모듈러 세이지-민트 & 버치 스토어 키트: 과도한 리모델링 자본 소진(burn) 없이 기존 25–60 m&sup2; 규모의 근린 매장이나 동물병원 별관을 레트로핏하도록 정밀 설계."
+  },
+  "High-Margin Service Anchor: Grooming and self-spa bookings provide recurring local service income immune to e-commerce price wars.": {
+    "ko": "고마진 서비스 앵커: 그루밍 및 셀프 스파 예약 시스템을 통해 이커머스 가격 출혈 경쟁으로부터 완벽히 보호되는 반복적 로컬 서비스 수익 창출."
+  },
+  "Lean 1–2 Person Store Operation: Automated booking, pickup QR scanning, and FEFO auto-replenishment keep payroll light.": {
+    "ko": "린(Lean) 1~2인 매장 운영: 자동화 예약, 픽업 QR 스캐닝, FEFO(선입선출) 기반 자동 보충 시스템을 통한 인건비 구조의 극대화된 경량화."
+  },
+  "Exclusive *SC Brand Access: Direct wholesale supply of sisPet, Iruka, Sismii, and UroScan preventive kits.": {
+    "ko": "독점적 *SC 브랜드 접근권: sisPet, Iruka, Sismii 및 UroScan 예방 진단 키트의 직거래 도매 공급."
+  },
+  "← Zero-Wastage Campaigns": {
+    "ko": "← 제로 웨이스트 캠페인"
+  },
+  "Apply as Store Challenger →": {
+    "ko": "스토어 챌린저 지원하기 →"
+  },
+  "INFOGRAPHIC 01 // THREE MODULAR FRANCHISESHIP FORMATS": {
+    "ko": "인포그래픽 01 // 세 가지 모듈형 프랜차이즈십 포맷"
+  },
+  "ONLINE TRAFFIC PRE-WIRED": {
+    "ko": "온라인 트래픽 사전 연동(PRE-WIRED)"
+  },
+  "Format A": {
+    "ko": "포맷 A"
+  },
+  "Shop-in-Shop Corner": {
+    "ko": "샵인샵 코너"
+  },
+  "4–10 m&sup2; SisCart pickup shelf + Rp 1,320 sachet & botanical refill bar inside existing cafes/shops": {
+    "ko": "기존 카페 및 리테일 매장 내 4–10 m&sup2; SisCart 픽업 셸프 + Rp 1,320 소포장 사셰(sachet) 및 보태니컬 리필 바 통합 구축"
+  },
+  "Format B": {
+    "ko": "포맷 B"
+  },
+  "Mint-Colored O2O Node": {
+    "ko": "민트 컬러 O2O 노드"
+  },
+  "25–50 m&sup2; 4-in-1 neighborhood store: self-pet-spa, refill bar, curated sisPet & group-buy pickup": {
+    "ko": "25–50 m&sup2; 4-in-1 근린형 거점 매장: 셀프 펫 스파, 리필 바, 큐레이션 sisPet 및 공동구매 픽업 허브"
+  },
+  "Format C": {
+    "ko": "포맷 C"
+  },
+  "IPSA Pro Salon & Hub": {
+    "ko": "IPSA 프로 살롱 & 허브"
+  },
+  "Full Korean-standard grooming studio + regional micro-fulfillment & clinic triage referral partner": {
+    "ko": "한국 표준 풀스펙 그루밍 스튜디오 + 권역별 마이크로 풀필먼트 및 클리닉 트리아지(Triage) 연계 파트너십"
+  },
+  "Shared Digital Flywheel": {
+    "ko": "공유형 디지털 플라이휠"
+  },
+  "Online district buyers pick up in-store while POS reorders earn 70% saved PG fee credits": {
+    "ko": "권역 내 온라인 바이어의 매장 내 픽업 연계 및 POS 기반 재주문 시 절감된 PG 수수료의 70% 크레딧 리워드 환원"
+  },
+  "01 // OPERATOR-FRIENDLY FRANCHISE ECONOMICS": {
+    "ko": "01 // 운영자 친화적 프랜차이즈 이코노믹스"
+  },
+  "INFOGRAPHIC 02 // FRANCHISE RISK & CAPITAL BENCHMARK": {
+    "ko": "인포그래픽 02 // 프랜차이즈 리스크 및 자본 벤치마크"
+  },
+  "ILLUSTRATIVE STORE ECONOMICS": {
+    "ko": "매장 단위 이코노믹스 시뮬레이션"
+  },
+  "Upfront Fit-Out & Stock": {
+    "ko": "초기 시설 인테리어(Fit-Out) 및 초도 재고"
+  },
+  "Legacy Franchise: High Interior Markup + Mandatory Bulk Shelf Stocking Quota": {
+    "ko": "기존 레거시 프랜차이즈: 과도한 인테리어 마진 부과 + 대량 매대 재고 강제 입고 할당"
+  },
+  "Biz-Hub O2O: Modular Birch/Mint Kit + Lean Trial Stock & Pre-Sold SisCart Drops": {
+    "ko": "Biz-Hub O2O: 모듈러 자작나무/민트 키트 + 린(Lean) 트라이얼 재고 & 사전 수주 기반 SisCart 드롭"
+  },
+  "Daily Foot-Traffic Engine": {
+    "ko": "일일 유동인구(Foot-Traffic) 유입 엔진"
+  },
+  "Legacy Franchise: Operator Left Alone to Pay Expensive Main-Street Rent & Flyers": {
+    "ko": "기존 레거시 프랜차이즈: 고액의 중심 상권 임대료 및 전단지 마케팅 비용을 운영자 단독 부담"
+  },
+  "Biz-Hub O2O: mall.sisTV + District Group-Buy Pickups Route Online Buyers In-Store": {
+    "ko": "Biz-Hub O2O: mall.sisTV + 권역 공동구매 픽업 네트워크를 통한 온라인 바이어의 매장 유입 동선 최적화"
+  },
+  "Training & Back-Office": {
+    "ko": "교육 및 백오피스 운영 체계"
+  },
+  "Legacy Franchise: Manual Inventory Counting & High Staff Turnover": {
+    "ko": "기존 레거시 프랜차이즈: 수기 재고 실사 의존 및 높은 직원 이직률 리스크"
+  },
+  "Biz-Hub O2O: IPSA Certified Training + Automated Qubit ERP / QRIS Tablet POS": {
+    "ko": "Biz-Hub O2O: IPSA 인증 교육 + 자동화 Qubit ERP / QRIS 태블릿 POS"
+  },
+  "CO-CREATION MODULE 03": {
+    "ko": "공동 창작(CO-CREATION) 모듈 03"
+  },
+  "CO-CREATION MODULE 04": {
+    "ko": "공동 창작(CO-CREATION) 모듈 04"
+  },
+  "*SC Biz-Hub Together Gets Stronger: Shared ODM, Living Testbeds & O2O Solidarity.": {
+    "ko": "*SC Biz-Hub의 결속과 시너지: 공유형 ODM, 리빙 테스트베드 및 O2O 연대 인프라."
+  },
+  "Compare Solo Small-Batch Export vs. Biz-Hub Pooled ODM & Mixed-FCL Economics": {
+    "ko": "단독 소량 수출 대(vs) Biz-Hub 통합 풀링 ODM 및 혼적 FCL(Mixed-FCL)의 경제성 비교 분석"
+  },
+  "Why Mid-Sized Makers & Ventures Plug Into Biz-Hub Instead of Building Alone": {
+    "ko": "중견 제조사 및 벤처 기업들이 단독 구축 대신 Biz-Hub에 통합 파이프라인으로 합류하는 이유"
+  },
+  "Explore All 7 Co-Creation & Alliance Hubs": {
+    "ko": "7대 공동 창작(Co-Creation) 및 얼라이언스 허브 전체 탐색"
+  },
+  "Pooled ODM + Living Testbeds + Zero-Wastage Circularity + O2O Franchiseship": {
+    "ko": "풀링 ODM + 리빙 테스트베드 + 제로 웨이스트 순환 경제 + O2O 프랜차이즈십"
+  },
+  "Independent manufacturers, hardware startups, veterinary clinics, and local shop owners rarely lack product passion—they stall because operating cleanroom packaging lines, 4-season R&D testbeds, 8-country customs licenses, and daily video studios alone is capital-prohibitive. Biz-Hub opens *SC's physical and digital infrastructure as a collaborative commons so partner enterprises co-create brands, validate deep-tech hardware, eliminate expiry waste, and scale O2O stores together.": {
+    "ko": "독립 제조사, 하드웨어 스타트업, 동물병원 및 로컬 리테일 사업자에게 결여된 것은 제품에 대한 열정이 아닙니다. 클린룸 패키징 라인, 사계절 R&D 테스트베드, 8개국 통관 인허가 및 데일리 영상 스튜디오를 단독 운용하는 데 따르는 막대한 자본 장벽이 성장을 저해할 뿐입니다. Biz-Hub는 *SC의 물리적·디지털 인프라를 협력적 공유 자산(Collaborative Commons)으로 개방하여, 파트너 기업들이 브랜드를 공동 창작하고 딥테크 하드웨어를 실증하며, 유통기한 만료에 따른 폐기를 원천 차단하고 O2O 매장을 공동 확장할 수 있도록 지원합니다."
+  },
+  "*Illustrative estimate comparing solo LCL air/sea freight + standalone bottle/foil tooling + single-country license agency fees against Biz-Hub pooled master packaging, mixed-brand FCL slots, and existing ASEAN MAH hosting.": {
+    "ko": "*단독 LCL 항공/해상 운송료, 개별 용기/포일 금형비 및 단일 국가 인허가 대행 수수료 지출 구조와, Biz-Hub의 마스터 패키징 통합 풀링, 멀티 브랜드 혼적 FCL 슬롯 배분 및 기확보된 아세안(ASEAN) MAH 호스팅 활용 구조를 대조한 예시적 추정치입니다."
+  },
+  "In today's fragmented global market, building a great product is only 30% of the battle. The remaining 70%—tropical stability packaging, multi-country regulatory MAH permits, daily multilingual video content, cold-chain warehousing, and FEFO expiry management—crushes isolated SMEs.": {
+    "ko": "오늘날 파편화된 글로벌 시장에서 우수한 제품을 제조하는 것은 전체 승부의 30%에 불과합니다. 열대 기후 안정성 패키징, 다국적 규제 MAH 인허가 획득, 매일 생성되는 다국어 비디오 콘텐츠, 콜드체인 물류 및 FEFO(선유통기한 선출고) 폐기 관리라는 나머지 70%의 운영 리스크가 고립된 중소 제조사를 압박합니다."
+  },
+  "Biz-Hub pools all four heavy infrastructure layers across Korea, PT. SISTAR Indonesia, Vietnam, and CosmoSeed Inc. ↗—so every alliance member enjoys conglomerate-grade execution while retaining independent brand pride.": {
+    "ko": "Biz-Hub는 한국, PT. SISTAR Indonesia, 베트남 및 CosmoSeed Inc. ↗에 걸친 4대 고강도 하드 인프라 레이어를 통합 풀링합니다. 이를 통해 모든 얼라이언스 참여사는 독립 브랜드로서의 자부심을 온전히 유지하면서 대기업급의 실행 역량을 확보하게 됩니다."
+  },
+  "Pooled R&D, ~50-day Korean GMP/HACCP private-label ODM, and single-dose micro-sachet co-manufacturing on *SC Biz-Hub—unlocking factory unit costs and ASEAN MAH import rails for partner brands.": {
+    "ko": "*SC Biz-Hub 기반의 공동 R&D, 약 50일 소요 한국 GMP/HACCP 자체 라벨(PB) ODM, 1회용 마이크로 사셰(Micro-Sachet) 공동 생산 인프라 — 파트너 브랜드에 최적화된 공장 단가 및 아세안(ASEAN) MAH 수입 파이프라인 개방."
+  },
+  "*SC Co Brands: Automated ODM Formulator, Rp 1,320 Micro-Sachet Architecture, Shared Logistics and Joint Co-Branded Commerce across the Signal Star Universe.": {
+    "ko": "*SC Co Brands: Signal Star Universe 전반에 걸친 자동화 ODM 제형 설계기, 1,320 루피아 마이크로 사셰(Micro-Sachet) 아키텍처, 공유 물류 및 공동 브랜디드 커머스."
+  },
+  "Tech Build Int'l on *SC Biz-Hub: uniting IoT sensor, agricultural/warehouse robotics, diagnostic reader, and 3D spatial display startups with our Cheongdo 4-season living testbed (CosmoSeed Inc.) and 8-country export rails.": {
+    "ko": "*SC Biz-Hub 기반 Tech Build Int'l: 청도 사계절 리빙 테스트베드(CosmoSeed Inc.) 및 8개국 수출 파이프라인을 IoT 센서, 농업/물류 로보틱스, 진단 리더기, 3D 공간 디스플레이 스타트업과 결합."
+  },
+  "*SC Data Factory Intl: 24/7 Unmanned Global Market Crawlers, Wholesale Arbitrage Data Pool, Dual-Engine RAG, and 8:00 AM Strategic Executive Intelligence.": {
+    "ko": "*SC Data Factory Intl: 24/7 무인 글로벌 마켓 크롤러, 홀세일 차익거래(Arbitrage) 데이터 풀, 듀얼 엔진 RAG 및 오전 8시 C-레벨 전략 인텔리전스 보고."
+  },
+  "Biz Campaigns on *SC Biz-Hub: driving the Zero-Wastage FEFO inventory rotation movement (proven Rp 3.5B 90-day NBS micro-sachet turn), Petfood Bank welfare circularity, and alkaline Spirulina carbon-capture bio-loops.": {
+    "ko": "*SC Biz-Hub 기반 비즈 캠페인: 폐기율 제로(Zero-Wastage) FEFO 재고 회전 이니셔티브(90일간 Rp 35억 규모 NBS 마이크로 파우치 회전 실적 입증), 펫푸드 뱅크 복지 선순환 체계 및 알칼리성 스피루리나 탄소 포집 바이오 루프 견인."
+  },
+  "Asset-light O2O Franchiseship on *SC Biz-Hub: converting compact neighborhood spaces into high-turn SISTAR Mint-Colored pet wellness/refill anchors, IPSA certified grooming salons, and regional B2B micro-hubs.": {
+    "ko": "*SC Biz-Hub 기반 에셋라이트(Asset-light) O2O 프랜차이즈십: 근린 유휴 소형 공간을 고회전 SISTAR 민트 컬러 펫 웰니스/리필 앵커 스토어, IPSA 인증 그루밍 살롱 및 거점 B2B 마이크로 허브로 전환."
+  },
+  "*SC NFQ Solutions: Non-Finite Quantum Enterprise Architecture, Cross-System Data Federation, Distributed Workflow Orchestration, and Partner Systems Optimization.": {
+    "ko": "*SC NFQ 솔루션: 무한 양자 엔터프라이즈 아키텍처(Non-Finite Quantum Enterprise Architecture), 시스템 간 데이터 페더레이션, 분산 워크플로우 오케스트레이션 및 파트너 시스템 최적화."
+  },
+  "Shared R&D & Micro-Sachet ODM Studio: Co-developing localized healthcare, companion-nutrition, and dermo-cosmetic lines without single-brand MOQ lock-up.": {
+    "ko": "공동 R&D 및 마이크로 파우치 ODM 스튜디오: 단일 브랜드 MOQ(최소주문수량) 락인(Lock-up) 없이 현지화된 헬스케어, 반려동물 뉴트리션, 더마코스메틱 라인업 공동 개발."
+  },
+  "Shared Commercial Media Forge: Co-created brands share our in-house cinematography and 6-language SISTAR Studio pipeline—feeding mall.sisTV without solo agency retainers.": {
+    "ko": "공동 커머셜 미디어 포지(Forge): 인하우스 시네마토그래피와 6개 국어 지원 SISTAR Studio 파이프라인을 공유하여 개별 대행사 리테이너 비용 없이 mall.sisTV에 콘텐츠 직송."
+  },
+  "Pooled Export Freight: Combining multiple co-created partner brands into full containers to capture wholesale ocean rates.": {
+    "ko": "공동 수출 물류(Pooled Export Freight): 복수 공동 개발 파트너 브랜드를 풀 컨테이너(FCL)로 통합 적재하여 도매 해상 운임 경쟁력 확보."
+  },
+  "Accredited GMP Backbone: Access to ISO 13485, KVGMP, and HACCP manufacturing without solo factory CapEx.": {
+    "ko": "공인 GMP 백본: 단독 설비 CapEx 투자 없이 ISO 13485, KVGMP 및 HACCP 제조 인프라 활용."
+  },
+  "Collective Expo Firepower: Representing alliance members jointly at SISTAR Fair, MEDICA, and regional veterinary congresses.": {
+    "ko": "글로벌 엑스포 집단 교섭력(Firepower): SISTAR Fair, MEDICA 및 각 지역 수의학 컨퍼런스에서 얼라이언스 회원사 공동 대표 참가."
+  },
+  "← Vertical Stars: Biz-Galaxy": {
+    "ko": "← 버티컬 스타즈: Biz-Galaxy"
+  },
+  "Open B2B Directory →": {
+    "ko": "B2B 디렉토리 열람 →"
+  },
+  "Join Co-Creation Alliance →": {
+    "ko": "코크리에이션 얼라이언스 합류 →"
+  },
+  "Pooled ODM & FCL Simulator &darr;": {
+    "ko": "통합 ODM 및 FCL 시뮬레이터 &darr;"
+  },
+  "Explore 7 Co-Creation Hubs": {
+    "ko": "7대 코크리에이션 허브 탐색"
+  },
+  "INFOGRAPHIC 01 // INTERACTIVE CO-MANUFACTURING & FCL POOLING SIMULATOR": {
+    "ko": "인포그래픽 01 // 인터랙티브 공동 제조 및 FCL 풀링 시뮬레이터"
+  },
+  "ILLUSTRATIVE ALLIANCE ESTIMATES": {
+    "ko": "얼라이언스 추정치 예시(ILLUSTRATIVE ALLIANCE ESTIMATES)"
+  },
+  "Partner Initial Co-Brand Production Budget (USD)": {
+    "ko": "파트너 초기 공동 브랜드 제조 예산 (USD)"
+  },
+  "MODELED CO-CREATION LEVERAGE": {
+    "ko": "모델링된 코크리에이션 레버리지 효익"
+  },
+  "Estimated Landed Cost & Setup Savings": {
+    "ko": "예상 도입 원가(Landed Cost) 및 셋업 비용 절감액"
+  },
+  "Tooling + FCL + MAH Hosting Delta": {
+    "ko": "금형/툴링 + FCL + MAH 호스팅 차감 편익(Delta)"
+  },
+  "Target Time to Export Ready": {
+    "ko": "수출 준비 완료 목표 소요 기간(Target Time to Export Ready)"
+  },
+  "+ 24–72h 6-Lang Storefront Clone": {
+    "ko": "+ 24–72시간 6개 국어 지원 스토어프론트 클론"
+  },
+  "Included GTM Spine: SISTAR Studio Video + Mixed FCL Slot": {
+    "ko": "포함된 GTM 중추(Spine): SISTAR Studio 영상 제작 + 혼적 FCL 슬롯 배정"
+  },
+  "Inspect ODM Protocol →": {
+    "ko": "ODM 프로토콜 정밀 검토 →"
+  },
+  "01 // SHARED STUDIO, SHARED TESTBEDS & SHARED COLD-CHAIN": {
+    "ko": "01 // 공유 스튜디오, 공유 테스트베드 및 공유 콜드체인"
+  },
+  "INFOGRAPHIC 02 // FOUR-PILLAR CO-CREATION COMMONS": {
+    "ko": "인포그래픽 02 // 4대 핵심 축 기반 공동 창작 커먼즈"
+  },
+  "TOGETHER GETS STRONGER": {
+    "ko": "연합을 통한 집단적 역량 극대화 (TOGETHER GETS STRONGER)"
+  },
+  "02 // BIZ-HUB CO-CREATION DIRECTORY": {
+    "ko": "02 // BIZ-HUB 공동 창작 디렉토리"
+  },
+  "HUB 01 • CO-CREATION TRACK": {
+    "ko": "HUB 01 • 공동 창작 트랙"
+  },
+  "Enter Co-Creation Hub →": {
+    "ko": "공동 창작 허브 입장 →"
+  },
+  "HUB 02 • CO-CREATION TRACK": {
+    "ko": "HUB 02 • 공동 창작 트랙"
+  },
+  "HUB 03 • CO-CREATION TRACK": {
+    "ko": "HUB 03 • 공동 창작 트랙"
+  },
+  "Enter Co-Creation Hub (1 L3) →": {
+    "ko": "공동 창작 허브 입장 (1 L3) →"
+  },
+  "HUB 04 • CO-CREATION TRACK": {
+    "ko": "HUB 04 • 공동 창작 트랙"
+  },
+  "HUB 05 • CO-CREATION TRACK": {
+    "ko": "HUB 05 • 공동 창작 트랙"
+  },
+  "Enter Co-Creation Hub (2 L3) →": {
+    "ko": "공동 창작 허브 입장 (2 L3) →"
+  },
+  "HUB 06 • CO-CREATION TRACK": {
+    "ko": "HUB 06 • 공동 창작 트랙"
+  },
+  "Enter Co-Creation Hub (4 L3) →": {
+    "ko": "공동 창작 허브 입장 (4 L3) →"
+  },
+  "HUB 07 • CO-CREATION TRACK": {
+    "ko": "HUB 07 • 공동 창작 트랙"
+  },
+  "Co-Creation Product Archetype Clinical Vet / Pet Care Bottle + Micro-Sachet Trial Line (~24% Pooled Unit Savings) Korean Functional Pet Nutrition / Treat Co-Brand (~27% Pooled Foil & FCL Savings) Clean K-Derma Airless + 7-Day Sachet Strip (~22% Pooled CGMP & MAH Savings)": {
+    "ko": "공동 창작 제품 아키타입: 임상 수의학/펫 케어 바틀 + 마이크로 사셰 트라이얼 라인(풀링 기반 단위당 원가 ~24% 절감) 한국 기능성 펫 뉴트리션 / 간식 공동 브랜드(포일 자재 및 FCL 통합을 통한 ~27% 절감) 클린 K-더마 에어리스 + 7일 사셰 스트립(CGMP 및 MAH 공동 진행을 통한 ~22% 절감)"
+  },
+  "sistar-medix ↗": {
+    "ko": "▸ SISTAR MedIX"
+  },
+  "pt-sistar-indonesia ↗": {
+    "ko": "PT 씨스타 인도네시아"
+  },
+  "*SC Biz-Directory Open B2B Deal Proposals, Global Expo Intelligence & Verified Trade Matching.": {
+    "ko": "*SC Biz-Directory 공개 B2B 딜 프로포절, 글로벌 엑스포 인텔리전스 및 검증된 무역 매칭."
+  },
+  "Search & Filter Active Cross-Border Deal Tracks Across 8 Corridors": {
+    "ko": "8개 전략적 무역 회랑 전반의 활성 크로스보더 딜 트랙 검색 및 필터링"
+  },
+  "How Biz-Directory Connects Global Expo Discoveries Directly to Scarlet-AI Clearing": {
+    "ko": "Biz-Directory가 글로벌 엑스포 발굴 자산을 Scarlet-AI 결제·청산 체계로 직접 연결하는 메커니즘"
+  },
+  "Expo & Partner Intake -> Credential & FTA Grounding -> Gated Proposal & BNPL Execution": {
+    "ko": "엑스포 및 파트너 인테이크 -> 신용 자격 및 FTA 적합성 검증(Grounding) -> 폐쇄형(Gated) 프로포절 및 BNPL 실행"
+  },
+  "Thousands of promising cross-border deals die in forgotten trade-show business cards and static PDF attachments. Biz-Directory serves as *SC's open B2B liquidity and discovery registry—indexing live commercial deal decks (proposal.sistarcompany.com), verified Korean/ASEAN manufacturers, licensed onshore MAH importers, and global exhibition catalogs structured nightly by Intelligence-Core for instant matching via Ms. Scarlet.": {
+    "ko": "수많은 유망 크로스보더 딜이 잊혀진 무역 박람회 명함과 정적인 PDF 첨부파일 속에서 사장됩니다. Biz-Directory는 *SC의 개방형 B2B 유동성 및 발굴 레지스트리 역할을 수행하며, 실시간 상업 거래 덱(proposal.sistarcompany.com), 검증된 한국/ASEAN 제조사, 인허가를 보유한 온쇼어 MAH 수입사, 그리고 Ms. Scarlet을 통한 즉각적인 매칭을 위해 Intelligence-Core가 매일 밤 구조화하는 글로벌 전시 카탈로그를 정밀하게 인덱싱합니다."
+  },
+  "Access ready-to-execute B2B deal proposals—including the SISTAR Fair 3-Card Promotion, 10-Container Volume Deals, K-SURE BNPL credit terms, and regional exclusivity decks—on proposal.sistarcompany.com.": {
+    "ko": "SISTAR Fair 3-Card 프로모션, 10개 컨테이너 대량 거래, K-SURE BNPL 신용 조건 및 지역 독점권 제안 덱을 포함한 즉시 실행 가능한 B2B 딜 프로포절을 proposal.sistarcompany.com에서 확인하십시오."
+  },
+  "Public wholesale directories often degrade into unverified spam lists or trigger destructive price wars by exposing confidential distributor tiers online. Biz-Directory enforces *SC's strict B2B governance: public listings publish verified manufacturing certifications (ISO 13485, KVGMP, HACCP, AOAC), HS-code readiness, and pack architectures, while confidential FOB/CIF price ladders unlock exclusively inside gated proposal briefings (proposal.sistarcompany.com) and verified Ms. Scarlet RFQ sessions.": {
+    "ko": "공개 도매 디렉토리는 검증되지 않은 스팸 리스트로 변질되거나 대외비 유통망 계층을 온라인에 노출하여 파괴적인 가격 경쟁을 촉발하는 한계가 있습니다. Biz-Directory는 *SC의 엄격한 B2B 거버넌스를 관철합니다. 공개 리스팅에는 검증된 제조 인증(ISO 13485, KVGMP, HACCP, AOAC), HS-Code 준비도, 패키지 규격을 공시하는 한편, 기밀 FOB/CIF 가격 레더(Price Ladder)는 보안형 프로포절 브리핑(proposal.sistarcompany.com) 및 검증된 Ms. Scarlet RFQ 세션 내에서만 독점적으로 잠금 해제됩니다."
+  },
+  "Whenever our field Challengers scan promising third-party manufacturers or regional distributors at international trade fairs, our nocturnal Data Factory verifies corporate credentials and indexes them into this living B2B graph.": {
+    "ko": "당사의 현장 챌린저(Challengers)들이 해외 무역 박람회에서 유망 서드파티 제조사나 지역 유통사를 발굴할 때마다, 야간 가동되는 Data Factory가 기업 신용 및 자격을 정밀 검증하여 이 유기적 B2B 그래프에 실시간 색인화합니다."
+  },
+  "01. SISTAR MedIX & CHD Medics Hospital-Exclusive VetRx": {
+    "ko": "01. SISTAR MedIX & CHD Medics 동물병원 전용 처방의약품(VetRx)"
+  },
+  "Korea • KVGMP & APQA CFS": {
+    "ko": "대한민국 • KVGMP & APQA CFS"
+  },
+  "38 clinical dermatology/otic/recovery SKUs, Ayurvedic Therapy;, Rx diets & USPTO UroScan (Tier-A clinic gated).": {
+    "ko": "38종의 임상 피부·이과(otic)·회복용 SKU, 아유르베다 테라피, 처방식 및 USPTO UroScan (Tier-A 동물병원 전용 제한 공급)."
+  },
+  "02. SISTAR BH Korea & DFU IVD Rapid POCT, FIA & CDMO": {
+    "ko": "02. SISTAR BH Korea & DFU IVD 신속 POCT, FIA 및 CDMO"
+  },
+  "19 Vet/Swine POCT kits, OPTIBIO™ FIA readers, SafeCell™ biopsy & USDA/AOAC food safety (~50d OEM/SKD).": {
+    "ko": "19종 수의·양돈 POCT 키트, OPTIBIO™ FIA 리더기, SafeCell™ 생검 및 USDA/AOAC 식품 안전 규격 (~50일 소요 OEM/SKD)."
+  },
+  "03. sisPet Multi-Brand FCL Pool DAZZLE • CA KOREA • Scarlett • FYD": {
+    "ko": "03. sisPet 멀티 브랜드 FCL 풀 DAZZLE • CA KOREA • Scarlett • FYD"
+  },
+  "Korea • HACCP & ISO 9001 Mills": {
+    "ko": "대한민국 • HACCP & ISO 9001 제조 플랜트"
+  },
+  "46+ companion nutrition SKUs (50g/Rp 1,320 sachets to 20kg breeder bags) mixed in single 20ft/40ft containers.": {
+    "ko": "단일 20ft/40ft 컨테이너에 혼적되는 46종 이상의 반려동물 영양식 SKU (50g/Rp 1,320 파우치부터 20kg 브리더용 벌크 백까지)."
+  },
+  "04. PT. SISTAR Indonesia Onshore MAH ASEAN Import & 5 CDOB Hubs": {
+    "ko": "04. PT. SISTAR Indonesia 온쇼어 MAH ASEAN 수입 인허가 및 5대 CDOB 허브"
+  },
+  "Indonesia [SC.ID] • Kementan / BPOM": {
+    "ko": "인도네시아 [SC.ID] • Kementan / BPOM"
+  },
+  "Statutory MAH registration hosting, +2&deg;C–8&deg;C cold-chain fulfillment across 38 provinces & 6 QRIS B2B malls.": {
+    "ko": "법정 품목허가권자(MAH) 등록 호스팅, 38개 주 및 6대 QRIS B2B 몰 전역을 포괄하는 +2°C~8°C 콜드체인 풀필먼트."
+  },
+  "05. SISTAR Korea Export & K-SURE BNPL Multi-Brand Buyer Consolidation": {
+    "ko": "05. SISTAR Korea 수출 및 K-SURE BNPL 멀티 브랜드 바이어 콘솔리데이션"
+  },
+  "Asset-light Korean brand sourcing, preferential FTA origin routing & insured 30–60d B2B credit underwriting.": {
+    "ko": "에셋라이트(Asset-light) 한국 브랜드 소싱, 특혜 FTA 원산지 라우팅 및 보증 연계 30~60일 B2B 신용 인수(언더라이팅)."
+  },
+  "06. SISTAR Fair & 3-Card Volume Deals Official B2B Proposal Deck": {
+    "ko": "06. SISTAR Fair 및 3-Card 볼륨 딜 공식 B2B 제안서 덱"
+  },
+  "8 Global Bases • Scarlet-AI Desk": {
+    "ko": "8대 글로벌 거점 • Scarlet-AI 데스크"
+  },
+  "Rolling Purchasing Forecast (5%–10% RPF rebate), 50% Buy4Me deposit pooling & 70/30 PG reorder cashback terms.": {
+    "ko": "롤링 구매 예측(RPF, 5%~10% 리베이트), 50% Buy4Me 계약금 풀링 및 70/30 PG 재주문 캐시백 조건."
+  },
+  "proposal portal ↗": {
+    "ko": "제안서 포털 ↗"
+  },
+  "07. CosmoSeed Inc. & sisFarm Verify Origin-Locked Produce & Bio-Inputs": {
+    "ko": "07. CosmoSeed Inc. 및 sisFarm 검증 원산지 고정(Origin-Locked) 농산물 & 바이오 투입재"
+  },
+  "Korea R&D / Cheongdo Lab": {
+    "ko": "한국 R&D / 청도 랩"
+  },
+  "CCTV + weigh-scale Yield-Lock QR specialty crops (Yeongyang/Cheongdo), alkaline Spirulina & functional herbs.": {
+    "ko": "CCTV 및 중량계 연동 수확량 고정(Yield-Lock) QR 특화 작물(영양/청도), 알칼리성 스피룰리나 및 기능성 허브."
+  },
+  "cosmoseed solutions ↗": {
+    "ko": "cosmoseed 솔루션 ↗"
+  },
+  "08. Works-with-sisFarm RaaS & 3D Twins Robotics & Spatial Display Brokerage": {
+    "ko": "08. Works-with-sisFarm RaaS 및 3D 트윈 로보틱스 & 공간 디스플레이 브로커리지"
+  },
+  "Cheongdo Validated • Robot Market": {
+    "ko": "청도 검증 완료 • 로봇 마켓"
+  },
+  "Agri/Aqua RaaS robotics, universal sensor kits, Tier 1–5 3D spatial displays & B2G/school STEM smart-farm rooms.": {
+    "ko": "농수산업 RaaS 로보틱스, 범용 센서 키트, Tier 1~5 3D 공간 디스플레이 및 B2G/교육기관 STEM 스마트팜 룸."
+  },
+  "cosmoseed platform ↗": {
+    "ko": "cosmoseed 플랫폼 ↗"
+  },
+  "09. Pooled Micro-Sachet & K-Derma ODM Biz-Hub Co-Manufacturing": {
+    "ko": "09. 풀링 마이크로 샤셰(Micro-Sachet) 및 K-더마 ODM 비즈허브 공동 제조"
+  },
+  "KR CGMP / KVGMP + SC India Actives": {
+    "ko": "KR CGMP / KVGMP + SC India 액티브 유효원료"
+  },
+  "Private-label bottles & single-dose barrier sachets across Vet, Pet, Ayurvedic & Sismii K-Derma (~50d lead time).": {
+    "ko": "수의(Vet), 반려동물(Pet), 아유르베다(Ayurvedic) 및 Sismii K-더마 전반의 PB/PL 보틀 및 1회 분량 배리어 사셰 (리드타임 약 50일 소요)."
+  },
+  "10. Qubit ERP, Private RAG & 4-Way Offset Turnkey Enterprise AI & Barter": {
+    "ko": "10. Qubit ERP, 프라이빗 RAG 및 4방향 오프셋 턴키 엔터프라이즈 AI & 바터 무역"
+  },
+  "24–72h 6-language portal cloning, Workspace-native Qubit ERP & cashless ODM/Space-Bank barter offsetting.": {
+    "ko": "24–72시간 내 6개 국어 포털 복제, 워크스페이스 네이티브 Qubit ERP 및 무현금 ODM/스페이스 뱅크(Space-Bank) 바터 상계 정산."
+  },
+  "Proposal / Entity Track": {
+    "ko": "제안 / 엔티티 트랙"
+  },
+  "Origin & Credentials": {
+    "ko": "원산지 및 인증 자격"
+  },
+  "Commercial Scope & Deal Structure": {
+    "ko": "상업적 범위 및 딜 구조"
+  },
+  "Direct Portal / Action": {
+    "ko": "다이렉트 포털 / 실행"
+  },
+  "Global Expo & Supplier QR Indexing: Structuring exhibition booth catalogs, ISO/GMP credentials, and MOQ specs directly into searchable multilingual B2B deal cards.": {
+    "ko": "글로벌 엑스포 및 공급업체 QR 인덱싱: 박람회 부스 카탈로그, ISO/GMP 인증서, MOQ 사양을 검색 가능한 다국어 B2B 딜 카드로 직접 구조화."
+  },
+  "Structured Proposal & Sample Dossiers: Pairing verified analytical specs, sample sachet kits, and gated B2B pricing decks without exposing wholesale tiers to public scraping.": {
+    "ko": "구조화된 제안서 및 샘플 도시에: 도매 공급가 등급이 공공 웹 스크래핑에 노출되지 않도록 게이트형 B2B 프라이싱 덱, 검증된 분석 사양서 및 샘플 사셰 키트를 페어링."
+  },
+  "8-Corridor Execution Backing: Every directory proposal connects to real FCL consolidation and customs corridors.": {
+    "ko": "8대 회랑 실행 백킹: 디렉터리 내 모든 제안서는 실제 FCL 콘솔리데이션 및 통관 회랑과 직접 연계."
+  },
+  "Credential-First Screening: Prioritizing audited ISO, KVGMP, HACCP, USDA/AOAC, and Yield-Lock origin documentation.": {
+    "ko": "인증 자격 우선 스크리닝: 실사 감사를 거친 ISO, KVGMP, HACCP, USDA/AOAC 및 Yield-Lock 원산지 문서 검증 우선 적용."
+  },
+  "Turnkey Destination Landing: Immediate ASEAN MAH hosting and 5-hub CDOB fulfillment for listed partner brands.": {
+    "ko": "턴키 현지 랜딩: 등록 파트너 브랜드를 위한 즉각적인 아세안(ASEAN) MAH 라이선스 호스팅 및 5대 허브 CDOB 풀필먼트 지원."
+  },
+  "Official Deal Room: proposal.sistarcompany.com ↗": {
+    "ko": "공식 딜 룸(Deal Room): proposal.sistarcompany.com ↗"
+  },
+  "Submit Partner Listing →": {
+    "ko": "파트너 리스팅 제출 →"
+  },
+  "Search Open B2B Proposals &darr;": {
+    "ko": "오픈 B2B 제안서 검색 &darr;"
+  },
+  "Open SISTAR Proposals ↗": {
+    "ko": "SISTAR 공식 제안서 열람 ↗"
+  },
+  "LIVE B2B PROPOSAL PORTAL": {
+    "ko": "라이브 B2B 제안 포털"
+  },
+  "Visit proposal.sistarcompany.com ↗": {
+    "ko": "proposal.sistarcompany.com 바로가기 ↗"
+  },
+  "INFOGRAPHIC 01 // INTERACTIVE B2B PROPOSAL & VERIFIED ENTITY DIRECTORY": {
+    "ko": "인포그래픽 01 // 인터랙티브 B2B 제안서 및 검증된 법인 엔티티 디렉토리"
+  },
+  "VERIFIED LICENSES • NO PUBLIC PRICE DUMPING": {
+    "ko": "검증된 인허가 라이선스 • 공개 가격 덤핑 원천 차단"
+  },
+  "All Deal Tracks (10)": {
+    "ko": "전체 딜 트랙 (10)"
+  },
+  "Vet Clinical & IVD": {
+    "ko": "수의 임상 및 IVD"
+  },
+  "Pet Nutrition & ODM": {
+    "ko": "펫 뉴트리션 및 ODM"
+  },
+  "Ag-AI, Bio & RaaS": {
+    "ko": "Ag-AI, 바이오 및 RaaS"
+  },
+  "MAH, BNPL & Enterprise SaaS": {
+    "ko": "MAH, BNPL 및 엔터프라이즈 SaaS"
+  },
+  "01 // FROM STATIC EXHIBITION BROCHURES TO EXECUTABLE AI DEAL ROOMS": {
+    "ko": "01 // 정적 전시 브로슈어에서 실행 가능한 AI 딜 룸(Deal Room)으로의 진화"
+  },
+  "INFOGRAPHIC 02 // AUTOMATED B2B DISCOVERY-TO-CLEARING PIPELINE": {
+    "ko": "인포그래픽 02 // 자동화된 B2B 디스커버리-투-클리어링 파이프라인"
+  },
+  "SCHEMA.ORG GEO INDEXED": {
+    "ko": "SCHEMA.ORG 지리적 공간 인덱싱 완료"
   }
 };
