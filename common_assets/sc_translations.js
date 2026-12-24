@@ -114271,5 +114271,1455 @@ window.SC_TRANSLATIONS = {
   },
   "Circular bio-economy campaign uniting CosmoSeed Inc. alkaline Spirulina CO2 bio-fixation with Aquasis ornamental aquaculture feed and SISPet functional pet nutrition.": {
     "ko": "CosmoSeed Inc.의 알칼리성 스피룰리나 CO2 생물학적 고정화 기술을 Aquasis 관상어 양식 사료 및 SISPet 기능성 펫 영양학과 통합한 순환형 바이오 경제 캠페인."
+  },
+  "One Task, Multi Outcomes — Full-Stack AI Commerce & International AI Trading Enterprise.": {
+    "ko": "One Task, Multi Outcomes — 풀스택 AI 커머스 & 글로벌 AI 무역 엔터프라이즈.",
+    "id": "One Task, Multi Outcomes — Perusahaan Niaga AI Full-Stack & Perdagangan AI Internasional.",
+    "vi": "One Task, Multi Outcomes — Doanh nghiệp Thương mại AI Toàn diện & Giao dịch AI Quốc tế.",
+    "zh-CN": "One Task, Multi Outcomes — 全栈式 AI 商业与国际 AI 贸易企业集团。",
+    "ja": "One Task, Multi Outcomes — フルスタックAIコマース＆国際AIトレーディング企業。"
+  },
+  "Replacing Fragmented Trade Friction with One Closed-Loop Autonomous Cycle": {
+    "ko": "분절된 무역 마찰을 하나의 자율형 폐쇄 루프 사이클로 전환",
+    "id": "Menggantikan Friksi Perdagangan Terfragmentasi dengan Satu Siklus Otonom Terpadu",
+    "vi": "Thay thế ma sát thương mại phân mảnh bằng một chu trình tự hành khép kín",
+    "zh-CN": "以一体化闭环自主周期取代碎片化跨境贸易摩擦",
+    "ja": "分断された貿易摩擦を単一の自律型クローズドループへ転換"
+  },
+  "To Global Business Partners": {
+    "ko": "글로벌 비즈니스 파트너 여러분께",
+    "id": "Kepada Mitra Bisnis Global",
+    "vi": "Gửi tới các Đối tác Kinh doanh Toàn cầu",
+    "zh-CN": "致全球商业合作伙伴",
+    "ja": "グローバルビジネスパートナーの皆様へ"
+  },
+  "To Institutional Investors": {
+    "ko": "기관 투자자 및 VC 여러분께",
+    "id": "Kepada Investor Institusional & VC",
+    "vi": "Gửi tới các Nhà đầu tư Tổ chức & Quỹ VC",
+    "zh-CN": "致机构投资者与风险投资机构",
+    "ja": "機関投資家・VCの皆様へ"
+  },
+  "▫sistar proposal": {
+    "ko": "시스타 프로포절"
+  },
+  "▫sistar family sites": {
+    "ko": "시스타 패밀리 사이트"
+  },
+  "▫sistar social networks": {
+    "ko": "시스타 소셜 네트워크"
+  },
+  "▫sistar intelligences/ apps": {
+    "ko": "시스타 인텔리전스/ 앱"
+  },
+  "“Not Reckless Diversification, But One Quantum Engine — The New Global Business Standard in the AI Era, *SC (SISTAR Company)”": {
+    "ko": "\"문어발식 확장이 아닌 단 하나의 양자 엔진 — AI 시대의 새로운 글로벌 비즈니스 표준, *SC (SISTAR Company)\""
+  },
+  "Global Partnership": {
+    "ko": "글로벌 파트너십"
+  },
+  "IR Pitchdeck": {
+    "ko": "IR 피치덱"
+  },
+  "SISTAR Vietnam Inc. ↗": {
+    "ko": "SISTAR Vietnam Inc."
+  },
+  "Inventory & Working Capital": {
+    "ko": "재고 운전자본"
+  },
+  "Explore IR Pitchdeck →": {
+    "ko": "IR 피치덱 살펴보기 ->"
+  },
+  "PetCentric PRO": {
+    "ko": "펫센트릭 프로"
+  },
+  "sispet.id": {
+    "ko": "sisPet.id"
+  },
+  "QUBIT ALGORITHM™ • SCARLET AI": {
+    "ko": "Qubit Algorithm™ 및 Scarlet AI"
+  },
+  "PHYSICAL LIFE-INDUSTRY SPIN-OFF • TERMINOLOGY CLARITY": {
+    "ko": "실물 라이프 인더스트리 스핀오프 • 용어 정의 명확화"
+  },
+  "While Cosmo Seed™ denotes *SC's universal quantum business-model framework, CosmoSeed Inc. ( ) is our dedicated smart-farming agent & AI farming intelligence corporation orchestrating farms, RaaS robotics, 3D living twins, and bio-trade.": {
+    "ko": "Cosmo Seed™가 *SC의 보편적 퀀텀 비즈니스 모델 프레임워크를 지칭하는 반면, CosmoSeed Inc. ( )는 스마트 팜 현장, RaaS 로보틱스, 3D 리빙 트윈(Living Twins) 및 바이오 무역 전반을 오케스트레이션하는 당사 산하의 전담 스마트팜 에이전트이자 AI 파밍 인텔리전스 전문 법인입니다."
+  },
+  "(AI Farming Intelligence Corp.) vs. (Business Model Blueprint)": {
+    "ko": "(AI 파밍 인텔리전스 법인) vs. (비즈니스 모델 청사진)"
+  },
+  "Explore the official corporate websites of SISTAR Korea Co., Ltd. (AI & Global Trade HQ) and SISTAR BH Korea Co., Ltd. (IVD, Medical Device & Dual-Shore GMP Manufacturing).": {
+    "ko": "SISTAR Korea Co., Ltd.(AI 및 글로벌 무역 본부) 및 SISTAR BH Korea Co., Ltd.(IVD, 의료기기 및 듀얼 쇼어 GMP 제조)의 공식 기업 웹사이트를 확인하십시오."
+  },
+  "Licensed Operating Anchor via (Kementan / BPOM / NIE)": {
+    "ko": "(Kementan / BPOM / NIE) 인허가 기반 운영 앵커"
+  },
+  "KR, ID (+ ), VN, SG, CN, JP, US & IN Operating Nodes": {
+    "ko": "KR, ID (+ ), VN, SG, CN, JP, US 및 IN 운영 노드"
+  },
+  "sispet inc.": {
+    "ko": "SISPet Inc."
+  },
+  "*SC Holding Telemetry & Direct Operating Corporations": {
+    "ko": "*SC 지주 텔레메트리 및 직접 운영 법인단"
+  },
+  "Why *SC Succeeds Where Pure Software Startups & Legacy Traders Struggle: 20+ Years of Onshore Mastery × Intelligence-Core": {
+    "ko": "순수 소프트웨어 스타트업 및 레거시 무역 기업이 고전하는 시장에서 *SC가 승리하는 이유: 20년 이상의 온쇼어(Onshore) 장악력 × 인텔리전스 코어(Intelligence-Core)"
+  },
+  "A New Window for Independent Market Players to Match Giant Platforms Through Solidarity (Int'l Alliance)": {
+    "ko": "연대(글로벌 얼라이언스)를 통해 거대 플랫폼과 대등한 경쟁을 실현하는 독립 시장 주체들을 위한 전략적 기회의 창"
+  },
+  "Join Us Not as a Spectator, But as a Leading Star of the New Business Galaxy": {
+    "ko": "단순한 관조자가 아닌, 새로운 비즈니스 은하계를 선도하는 주역(Leading Star)으로 동참하십시오"
+  },
+  "01 Spark -> 02 Intelligence -> 03 Execution -> 04 Outcome": {
+    "ko": "01 스파크(Spark) -> 02 인텔리전스(Intelligence) -> 03 실행(Execution) -> 04 성과(Outcome)"
+  },
+  "Pre-Sold Superposition Clearing": {
+    "ko": "선판매 중첩 청산(Pre-Sold Superposition Clearing)"
+  },
+  "Newtonian Sequential Trade vs. *SC Coordinated Execution": {
+    "ko": "뉴턴식 순차 무역(Newtonian Sequential Trade) vs. *SC 정합 실행(Coordinated Execution)"
+  },
+  "1 Strategic Spark -> 6 Functional Layers -> 12 Live Connected Domains": {
+    "ko": "1개의 전략적 스파크 -> 6대 기능 레이어 -> 12개 실시간 연계 도메인"
+  },
+  "*sc - sistar company integrates the global SISTAR family corporations under one unified enterprise architecture. Pioneering practical new ways of working and scaling cross-border commerce, *sc pairs more than 20 years of frontline international trade and bio-health manufacturing with our proprietary Qubit Algorithm™ and 24/7 autonomous Intelligence-Core.": {
+    "ko": "*sc - sistar company는 글로벌 SISTAR 패밀리 법인들을 단일화된 엔터프라이즈 아키텍처 하에 통합합니다. 국경 간 커머스(Cross-border Commerce)의 실증적 작업 방식과 스케일링을 선도하며, *sc는 20년 이상의 최전선 국제무역 및 바이오 헬스 제조 역량을 독자적인 Qubit Algorithm™ 및 24/7 자율 인텔리전스 코어(Intelligence-Core)와 결합합니다."
+  },
+  "In conventional international commerce, every new market or product line multiplies sourcing delays, customs bottlenecks, and settlement risk. *SC connects executive market sensing, institutional AI memory, domain-specific execution, and multi-party financial clearing into one continuous operating loop.": {
+    "ko": "전통적인 국제 통상에서 새로운 시장이나 제품 라인은 소싱 지연, 통관 병목, 결제 리스크를 기하급수적으로 증폭시킵니다. *SC는 경영진 수준의 시장 센싱, 기관급 AI 메모리, 도메인 특화 실행, 다자간 금융 청산을 하나의 연속적인 운영 루프로 통합합니다."
+  },
+  "Welcome to the business ecosystem of *SC (SISTAR Company — Signal Star Universe). Whenever domestic and international business partner presidents or Venture Capital investment committees first encounter our *SC Master Brochure, our 15 core Founder Projects, and our 12-domain Business Galaxy, they inevitably ask one sharp, fundamental question: “How can a single enterprise operate all of these verticals simultaneously?”": {
+    "ko": "*SC(SISTAR Company — Signal Star Universe) 비즈니스 생태계에 오신 것을 환영합니다. 국내외 비즈니스 파트너 총괄 대표나 벤처캐피털(VC) 투자심의위원회가 당사의 *SC 마스터 브로슈어, 15대 핵심 창업 프로젝트, 12대 도메인 비즈니스 갤럭시를 처음 접할 때, 그들은 필연적으로 날카롭고 근본적인 한 가지 질문을 던집니다. “단일 기업이 어떻게 이 모든 버티컬을 동시에 운영할 수 있는가?”"
+  },
+  "We are not running 15 separate, unrelated businesses. We engineered a single mathematical and technological core principle (Qubit Algorithm™ & AI Intelligence-Core) designed so that one unified engine manifests concurrently across multiple industrial coordinates (One Spark, Infinite Galaxifying). Below are the four definitive reasons why this represents a disciplined enterprise standard for the AI era—and why *SC possesses the field-proven capability to execute it in reality.": {
+    "ko": "당사는 15개의 분절되고 무관한 사업을 영위하는 것이 아닙니다. 당사는 단일한 수학적·기술적 핵심 원리(Qubit Algorithm™ 및 AI Intelligence-Core)를 설계하여 하나의 통합 엔진이 다중 산업 좌표 전반에 걸쳐 동시 발현(One Spark, Infinite Galaxifying)되도록 구축했습니다. 다음은 이것이 AI 시대를 위한 엄정하고 규율된 엔터프라이즈 표준인 이유이자, *SC가 이를 실전에서 집행할 수 있는 현장 검증된 역량을 보유하고 있음을 입증하는 4가지 결정적 근거입니다."
+  },
+  "Conventional trade and business remain trapped in sequential friction and time delay (Δt > 0): Capital Injection -> Manufacturing -> Customs -> Distribution -> Settlement. Yet when autonomous AI is integrated directly into enterprise architecture, cross-border commerce transcends linear bottlenecks. Our core Identity & Signatures and proprietary Qubit Algorithm™ translate foundational laws of quantum physics into practical commercial mechanics:": {
+    "ko": "기존의 무역과 비즈니스는 여전히 순차적 마찰과 시차 지연(Δt > 0)에 갇혀 있습니다: 자본 투입 -> 제조 -> 통관 -> 유통 -> 정산. 그러나 자율 AI가 엔터프라이즈 아키텍처에 직접 통합되면, 국경 간 커머스는 선형적 병목을 초월합니다. 당사의 핵심 Identity & Signatures와 독자적인 Qubit Algorithm™은 양자물리학의 기본 법칙을 실전 상업 메커니즘으로 전환합니다."
+  },
+  "Even without heavy speculative factory CapEx or idle warehouse stock (|0>), a focused market insight (One Spark) paired with our AI Data Factory germinates rapidly into structured derivative business models (Cosmo Seed™).": {
+    "ko": "과도한 투기성 공장 설비투자(CapEx)나 유휴 창고 재고(|0>) 없이도, 당사의 AI 데이터 팩토리와 결합된 정밀한 시장 통찰(One Spark)은 구조화된 파생 비즈니스 모델(Cosmo Seed™)로 급속히 발아합니다."
+  },
+  "A single decision or dataset generated in Project A instantaneously updates entangled Project B (regulatory & clinical formulation), Project C (global B2B purchase orders), and Project D (10 daily multilingual marketing assets)—driving redundant admin drag toward zero.": {
+    "ko": "프로젝트 A에서 생성된 단일 의사결정 또는 데이터셋은 얽힘(Entangled) 상태의 프로젝트 B(인허가 및 임상 처방), 프로젝트 C(글로벌 B2B 발주서), 프로젝트 D(일일 10건의 다국어 마케팅 에셋)를 즉각 동기화하여 잉여 관리 비용(Admin Drag)을 제로(0)에 수렴시킵니다."
+  },
+  "By pre-aggregating verified buyer demand (E_intent) via 50% deposits and K-SURE export BNPL, we tunnel through traditional inventory and credit walls so manufacturers, distributors, and buyers realize value concurrently at t = 0.": {
+    "ko": "50%의 계약금과 K-SURE BNPL을 통해 검증된 바이어 수요(E_intent)를 선제적으로 결집함으로써, 당사는 전통적인 재고 및 신용 장벽을 양자 터널링하여 제조사, 유통사, 바이어가 t = 0 시점에서 가치를 동시 실현하도록 합니다."
+  },
+  "Practical Field Solutions First, Mathematical Formalization Second: This is never a contrived buzzword forcing everyday commerce into physics jargon. Across more than 20 years of frontline global field execution, we derived practical real-world solutions to customs, credit, and inventory bottlenecks first—and subsequently codified their mathematical equivalence to quantum mechanics so the same singular engine can scale from 1 project to 15 and beyond.": {
+    "ko": "실무적 현장 솔루션 우선, 수학적 형식화 후행: 이는 일상적인 상거래를 물리학 전문 용어에 억지로 끼워 맞춘 작위적인 버즈워드가 결코 아닙니다. 20년 이상의 글로벌 현장 최전선 실행 경험을 통해, 당사는 통관, 여신, 재고 병목 현상에 대한 실질적인 현실 솔루션을 먼저 도출하였으며, 이후 이를 양자역학과의 수학적 등가성으로 체계화하여 단일 엔진 하나로 1개 프로젝트에서 15개 이상으로 확장할 수 있도록 설계했습니다."
+  },
+  "Pure software startups that only write code rarely understand port quarantine holds, country-specific non-tariff barriers (such as Indonesian Kementan/BPOM licensing), or working-capital crunches among regional distributors. Conversely, traditional trading houses lack the engineering architecture to build autonomous multi-agent AI systems.": {
+    "ko": "단순 코드 작성에만 치중하는 순수 소프트웨어 스타트업은 항만 검역 보류, 국가별 비관세 장벽(예: 인도네시아 Kementan/BPOM 인허가), 현지 유통업체의 운전자본 압박 등을 거의 이해하지 못합니다. 반대로 전통적인 종합상사는 자율형 멀티에이전트 AI 시스템을 구축할 수 있는 엔지니어링 아키텍처 역량이 부재합니다."
+  },
+  "For over 20 years, we have lived and operated directly on the ground across key global corridors (SISTAR Int'l — Korea, Indonesia, Vietnam, Singapore, China, Japan, the USA, and India), establishing licensed onshore import infrastructure including PT. SISTAR Indonesia's 5 cold-chain hubs and our dual-shore ISO 13485 / KVGMP diagnostic and bio-health plants.": {
+    "ko": "당사는 20년 이상 핵심 글로벌 코리도(SISTAR Int'l — 한국, 인도네시아, 베트남, 싱가포르, 중국, 일본, 미국, 인도)의 현장에서 직접 상주하며 사업을 영위해 왔습니다. 이를 통해 PT. SISTAR Indonesia의 5대 콜드체인 허브와 듀얼쇼어 기반 ISO 13485 / KVGMP 인증 진단 및 바이오·헬스 생산 기지를 포함한 정식 인허가 현지 수입 인프라를 확고히 구축했습니다."
+  },
+  "Synthesizing that field foundation with Intelligence-Core enables Vibe Working: humans focus on high-leverage insights via c.a.n. (CEO ActionNote) while Company RAG, Qubit ERP, the Overnight Data Factory (10 PM – 8 AM), and SISTAR Studio automate PRDs, multi-currency settlements, and 10 daily multilingual media assets per project.": {
+    "ko": "이러한 현장 기반과 Intelligence-Core의 융합은 Vibe Working을 실현합니다. 인간은 c.a.n.(CEO ActionNote)을 통해 고부가가치 인사이트에 집중하고, 사내 Company RAG, Qubit ERP, 심야 데이터 팩토리(오후 10시 – 오전 8시), 그리고 SISTAR Studio는 PRD, 다중 통화 정산, 프로젝트당 일일 10건의 다국어 미디어 에셋 생성을 완전 자동화합니다."
+  },
+  "Independent SME manufacturers, veterinary clinics, and regional distributors often struggle alone under steep platform commissions and customer-acquisition costs. Rather than waging a capital-burning war against Big-Tech monopolies, *SC provides a shared 6-Layer, 12-Domain Enterprise Architecture where independent players unite in solidarity (IATA & IADA) to generate global cross-border performance together.": {
+    "ko": "독립 중소 제조사, 동물병원, 지역 유통사는 가파른 플랫폼 수수료와 고객 획득 비용(CAC) 속에서 홀로 고군분투하는 경우가 많습니다. 빅테크 독점 기업에 맞서 자본을 소진하는 소모전을 벌이는 대신, *SC는 공유형 6계층, 12도메인 엔터프라이즈 아키텍처를 제공하여 독립 사업자들이 연대(IATA 및 IADA)를 형성하고 함께 글로벌 크로스보더 실적을 창출할 수 있도록 지원합니다."
+  },
+  "Our answer to “how is all of this possible?” is already operating before your eyes as a living, breathing system. This 12-domain architecture, 6-language static translation infrastructure, licensed onshore manufacturing/distribution network, and overnight AI data factory are empirical proof born from our Qubit Algorithm™ and Vibe Working paradigm.": {
+    "ko": "“이 모든 것이 어떻게 가능한가?”에 대한 당사의 해답은 이미 여러분의 눈앞에서 살아 숨 쉬는 시스템으로 가동되고 있습니다. 본 12개 도메인 아키텍처, 6개 언어 정적 번역 인프라, 인허가를 필한 온쇼어 제조·유통 네트워크, 그리고 심야 AI 데이터 팩토리는 Qubit Algorithm™과 Vibe Working 패러다임이 창출해 낸 실증적 증거입니다."
+  },
+  "We cordially invite you to join this journey—where one focused spark expands into an interconnected global business galaxy—as our most valued commercial partner and family member.": {
+    "ko": "하나의 응집된 불꽃이 초연결된 글로벌 비즈니스 은하로 팽창하는 이 여정에 귀하를 당사의 가장 소중한 상업적 파트너이자 패밀리 멤버로 정중히 초대합니다."
+  },
+  "Stop carrying heavy marketing burn, inventory risk, and 24-month overseas licensing hurdles alone. Step onto *SC's Scarlet-AI and Biz-Hub—where your products meet our AI trade engine, K-SURE BNPL liquidity, and 8 global market corridors simultaneously.": {
+    "ko": "과도한 마케팅 소진 비용, 재고 리스크, 24개월에 달하는 해외 인허가 장벽을 더 이상 홀로 짊어지지 마십시오. 귀사의 제품이 당사의 AI 무역 엔진, K-SURE BNPL 유동성, 그리고 8개 글로벌 시장 코리도와 동시에 결합하는 *SC의 Scarlet-AI 및 Biz-Hub에 합류하십시오."
+  },
+  "Invest not in a single-product startup gamble, but in a resilient Quantum Holding & Spin-Off Architecture designed to compress fixed administrative overhead via 24/7 AI while compounding high-margin B2B AI SaaS (target 75%–85% GM) and licensed physical global trade cashflows (target 45%–65% GM).": {
+    "ko": "단일 제품 스타트업이라는 도박에 베팅하지 마십시오. 24/7 상시 가동되는 AI를 통해 고정 관리비를 압축하는 동시에, 고마진 B2B AI SaaS(목표 매출총이익률 75%~85%)와 인허가 기반 실물 글로벌 무역 현금흐름(목표 매출총이익률 45%~65%)을 복리로 증식하도록 설계된 회복력 있는 Quantum Holding & Spin-Off Architecture에 투자하십시오."
+  },
+  "*SC Signal Star Command: Coordinating 8 international trade hubs, 4 direct operating corporations, and 12 connected public domains from Seoul.": {
+    "ko": "*SC Signal Star Command: 서울 본부에서 8대 글로벌 무역 허브, 4개 직영 법인, 12개 연계 퍼블릭 도메인을 총괄 지휘 및 조율합니다."
+  },
+  "Maritime FCL Consolidation: Direct Korean & regional container corridors pairing 50% pre-order pooling (Buy4Me) with 0%–5% RCEP and IK-CEPA preferential tariffs.": {
+    "ko": "해상 FCL 콘솔리데이션: 50% 사전 주문 풀링(Buy4Me)과 0%~5% RCEP 및 IK-CEPA 특혜관세를 결합한 한국-역내 직통 컨테이너 무역 회랑"
+  },
+  "Express Cold-Air Logistics: Temperature-controlled air freight delivering diagnostic kits, biologics, and high-margin healthcare lines into licensed ASEAN hubs.": {
+    "ko": "초고속 콜드체인 항공 물류: 인가된 ASEAN 허브로 체외진단 키트, 바이오의약품 및 고마진 헬스케어 제품군을 직배송하는 정온 항공 화물 시스템"
+  },
+  "25+ Yr Bio-Health & Vet R&D Spine: High-margin veterinary therapeutics, IVD rapid diagnostics, and GMP formulations anchor immediate physical cashflow and proprietary clinical data.": {
+    "ko": "25년 이상의 바이오헬스 및 수의학 R&D 중추: 고마진 동물용 치료제, 체외진단(IVD) 신속 진단 키트 및 GMP 제형 기술을 통해 즉각적인 실물 현금흐름과 독점적 임상 데이터 확보"
+  },
+  "5-Hub CDOB & FCL Fulfillment: Multi-brand buyer consolidation in Korea connected directly to 38 Indonesian and 63 Vietnamese provinces.": {
+    "ko": "5대 허브 CDOB 및 FCL 풀필먼트: 인도네시아 38개 주 및 베트남 63개 성과 직결된 한국 내 멀티 브랜드 바이어 콘솔리데이션 체계"
+  },
+  "Veterinary & Companion Anchor: Hospital-exclusive SISTAR MedIX, CHD Medics, and sisPet nutrition lines backed by protected clinic margins.": {
+    "ko": "동물의료 및 반려동물 앵커: 병원 보호 마진을 기반으로 안정화된 원내 독점 SISTAR MedIX, CHD Medics 및 SISPet 영양 솔루션 라인"
+  },
+  "Physical Life-Industry Expansion: CosmoSeed Inc. extends agentic AI and Yield-Lock QR verification into smart farming and circular green-bio.": {
+    "ko": "실물 생명산업 확장: CosmoSeed Inc.가 에이전틱 AI와 Yield-Lock QR 검증 메커니즘을 스마트팜 및 순환형 그린바이오 분야로 확장"
+  },
+  "Global Solidarity Across 8 Bases: Aligning manufacturers, hospital directors, regional Challengers, and institutional investors around transparent shared upside.": {
+    "ko": "8대 거점 기반 글로벌 연대: 투명한 공동 업사이드를 중심으로 제조사, 병원장, 지역 챌린저 및 기관투자자의 이해관계를 완벽히 정렬"
+  },
+  "Master Brochure →": {
+    "ko": "마스터 브로슈어 →"
+  },
+  "INFOGRAPHIC 01 // ENTERPRISE SCALE & LIVE OPERATING FOOTPRINT": {
+    "ko": "인포그래픽 01 // 엔터프라이즈 스케일 및 실시간 운영 풋프린트"
+  },
+  "MODELED & VERIFIED HOLDING ARCHITECTURE": {
+    "ko": "모델링 및 검증이 완료된 지주사 아키텍처"
+  },
+  "8 Bases": {
+    "ko": "8대 거점"
+  },
+  "Global Trade Corridors": {
+    "ko": "글로벌 무역 회랑"
+  },
+  "KR • ID • VN • SG • CN • JP • US • IN synchronized B2B rails": {
+    "ko": "KR • ID • VN • SG • CN • JP • US • IN 동기화된 B2B 레일"
+  },
+  "12 Domains": {
+    "ko": "12대 도메인"
+  },
+  "6-Layer Web Constellation": {
+    "ko": "6계층 웹 컨스텔레이션"
+  },
+  "Decentralized commercial portals sharing one AI & constitutional core": {
+    "ko": "단일 AI 및 헌법적 코어를 공유하는 탈중앙화 커머셜 포털"
+  },
+  "15 Projects": {
+    "ko": "15대 프로젝트"
+  },
+  "Entangled Capability Engine": {
+    "ko": "양자얽힘형 역량 엔진"
+  },
+  "Enterprise AI OS, Vet/Bio-Health, Cross-Border FinTech & GTM": {
+    "ko": "엔터프라이즈 AI OS, 수의학/바이오헬스, 크로스보더 핀테크 및 GTM"
+  },
+  "Unmanned Intelligence-Core": {
+    "ko": "무인 지능 코어"
+  },
+  "22:00–08:00 Overnight Data Factory, Company RAG & Qubit ERP": {
+    "ko": "22:00–08:00 오버나이트 데이터 팩토리, Company RAG & Qubit ERP"
+  },
+  "Dual-Track Target GM": {
+    "ko": "듀얼 트랙 목표 매출총이익률(Target GM)"
+  },
+  "45–65% physical trade target GM & 75–85% B2B AI SaaS target GM": {
+    "ko": "실물 무역 목표 GM 45–65% 및 B2B AI SaaS 목표 GM 75–85%"
+  },
+  "01 • SC.KR TRADE HQ": {
+    "ko": "01 • SC.KR 무역 본사(TRADE HQ)"
+  },
+  "Asset-light AI global trading, brand origination & K-SURE BNPL": {
+    "ko": "에셋라이트(Asset-light) AI 글로벌 트레이딩, 브랜드 오리지네이션 및 K-SURE BNPL"
+  },
+  "25+ yr IVD diagnostics, medical analyzers & dual-shore GMP plants": {
+    "ko": "25년 이상의 체외진단(IVD), 의료 분석 장비 및 듀얼 쇼어(Dual-shore) GMP 제조 기지"
+  },
+  "03 • SC.ID ONSHORE MAH": {
+    "ko": "03 • SC.ID 온쇼어 MAH"
+  },
+  "13+ yr Kementan/BPOM importer, 5 CDOB cold-chain hubs & 9 divisions": {
+    "ko": "13년 이상의 Kementan/BPOM 수입 인허가, 5대 CDOB 콜드체인 허브 및 9개 사업부"
+  },
+  "04 • SC.VN 63 PROVINCES": {
+    "ko": "04 • SC.VN 63개 성(PROVINCES)"
+  },
+  "15+ yr HCMC & Hanoi hospital, diagnostic & biosecurity network": {
+    "ko": "15년 이상의 호치민·하노이 병원, 진단 및 바이오시큐리티 네트워크"
+  },
+  "OPERATIONAL MECHANISM // FROM ONE SPARK TO SIMULTANEOUS EXECUTION": {
+    "ko": "운영 메커니즘 // 단일 스파크(ONE SPARK)에서 동시적 실행으로"
+  },
+  "INFOGRAPHIC 02 // CLOSED-LOOP EXECUTION PIPELINE": {
+    "ko": "인포그래픽 02 // 클로즈드 루프 실행 파이프라인"
+  },
+  "24/7 FEEDBACK -> COMPANY RAG -> NEXT CYCLE": {
+    "ko": "24/7 피드백 -> Company RAG -> 차기 사이클"
+  },
+  "Executive Signal & Intent": {
+    "ko": "경영진 시그널 및 전략적 의도(Executive Signal & Intent)"
+  },
+  "A focused executive directive via c.a.n. or verified cross-border buyer demand initiates the cycle without heavy upfront CapEx.": {
+    "ko": "c.a.n. 기반의 정밀한 경영진 지침 또는 검증된 크로스보더 바이어 수요를 통해 대규모 선제적 CapEx 없이 즉각 사이클을 가동합니다."
+  },
+  "AI Core & Company RAG": {
+    "ko": "AI 코어 & Company RAG"
+  },
+  "24/7 Intelligence-Core aligns 20+ years of BOMs, FTA tariff rules, APQA/BPOM dossiers, and live regional pricing.": {
+    "ko": "24/7 인텔리전스 코어가 20년 이상의 BOM, FTA 관세 규정, APQA/BPOM 인허가 문서 및 현지 실시간 가격 데이터를 정밀하게 통합 정합합니다."
+  },
+  "Multi-Domain Deployment": {
+    "ko": "멀티 도메인 전개(Multi-Domain Deployment)"
+  },
+  "Shared infrastructure manifests concurrently across Scarlet-AI trade, Biz-Galaxy verticals, and 10 daily media assets.": {
+    "ko": "단일 공유 인프라를 바탕으로 Scarlet-AI 트레이딩, Biz-Galaxy 버티컬, 일간 10개 미디어 에셋 전반에 걸쳐 동시적 실행을 구현합니다."
+  },
+  "t = 0 Clearing & Memory": {
+    "ko": "t = 0 청산 및 메모리"
+  },
+  "Qubit ERP settles supplier B/L payouts and 70/30 PG cashback splits while feeding live sell-through back into RAG.": {
+    "ko": "Qubit ERP는 공급사 B/L 대금 정산 및 70/30 PG 캐시백 분할을 처리하는 동시에, 실시간 판매(Sell-through) 데이터를 RAG에 즉각 피드백·동기화합니다."
+  },
+  "INFOGRAPHIC 03 // OPERATIONAL FRICTION COMPRESSION": {
+    "ko": "인포그래픽 03 // 운영 마찰의 압축"
+  },
+  "ILLUSTRATIVE WORKFLOW BENCHMARK": {
+    "ko": "실증적 워크플로우 벤치마크"
+  },
+  "Legacy: 60–120d Speculative Stock & Receivable Lock-Up": {
+    "ko": "레거시: 60~120일 소요되는 투기적 재고 및 미수채권 자금 동결(Lock-Up)"
+  },
+  "*SC: 50% Pre-Deposit Pooling + K-SURE B/L Payout": {
+    "ko": "*SC: 50% 사전 계약금 풀링 + K-SURE B/L 정산 지급"
+  },
+  "Multi-Country GTM Launch": {
+    "ko": "다국가 GTM 론칭"
+  },
+  "Legacy: 6–18 Months per Country Agency & Portal Setup": {
+    "ko": "레거시: 국가별 현지 에이전시 계약 및 포털 구축에 6~18개월 소요"
+  },
+  "*SC: 24h 6-Language Portal Clone + Onshore MAH Rails": {
+    "ko": "*SC: 24시간 내 6개 국어 포털 복제 + 온쇼어(Onshore) MAH 인프라 레일"
+  },
+  "Back-Office Admin Overhead": {
+    "ko": "백오피스 행정·관리 오버헤드"
+  },
+  "Legacy: Linear Headcount Addition for Every New Vertical": {
+    "ko": "레거시: 신규 버티컬 확장 시마다 선형적으로 증가하는 인력 투입"
+  },
+  "*SC: 1 Unified AI/ERP Engine Powering 15+ Projects 24/7": {
+    "ko": "*SC: 단일 통합 AI/ERP 엔진으로 15개 이상의 프로젝트를 24/7 상시 구동"
+  },
+  "REASON 02 // PHYSICAL SOVEREIGNTY MEETS 24/7 AUTONOMOUS AI": {
+    "ko": "핵심 근거 02 // 물리적 주권과 24/7 자율형 AI의 융합"
+  },
+  "REASON 03 // FEDERATED SOLIDARITY & 6-LAYER ENTERPRISE TOPOLOGY": {
+    "ko": "핵심 근거 03 // 연합적 연대 및 6계층 엔터프라이즈 토폴로지"
+  },
+  "INFOGRAPHIC 04 // SIX-LAYER, TWELVE-DOMAIN SIGNAL STAR TOPOLOGY": {
+    "ko": "인포그래픽 04 // 6계층·12도메인 Signal Star 토폴로지"
+  },
+  "CLICK ANY DOMAIN TO EXPLORE": {
+    "ko": "탐색할 도메인을 클릭하십시오"
+  },
+  "LAYER 01 • ROOT IDENTITY & LAW": {
+    "ko": "LAYER 01 • 루트 아이덴티티 및 거버넌스 법률"
+  },
+  " sc-sistarcompany (8 Bases & Alliances)": {
+    "ko": " sc-sistarcompany (8대 거점 및 얼라이언스)"
+  },
+  " qubit-algorithm (Quantum Business Law)": {
+    "ko": " qubit-algorithm (양자 비즈니스 법칙)"
+  },
+  "LAYER 02 • AI ASSET VAULT": {
+    "ko": "LAYER 02 • AI 자산 볼트"
+  },
+  " intelligence-core (AI Centers, RAG, Qubit ERP & Data Factory)": {
+    "ko": " intelligence-core (AI 센터, RAG, Qubit ERP & 데이터 팩토리)"
+  },
+  "LAYER 03 • COMMERCIAL STAGES": {
+    "ko": "LAYER 03 • 커머셜 스테이지"
+  },
+  " scarlet-ai (Volume Deals, Buy4Me, K-SURE BNPL & 70/30 PG)": {
+    "ko": " scarlet-ai (볼륨 딜, Buy4Me, K-SURE BNPL & 70/30 PG)"
+  },
+  " qubit-biz (Cosmo Seed™ Models, Space Bank & Offsetting)": {
+    "ko": " qubit-biz (Cosmo Seed™ 모델, 스페이스 뱅크 & 오프세팅)"
+  },
+  "LAYER 04 • ECOSYSTEM ARENAS": {
+    "ko": "LAYER 04 • 에코시스템 아레나"
+  },
+  " biz-galaxy (MedIX, sisPet, Aquasis, CosmoSeed Inc. & Verticals)": {
+    "ko": " biz-galaxy (MedIX, sisPet, Aquasis, CosmoSeed Inc. & 버티컬 부문)"
+  },
+  " biz-hub (“Together Gets Stronger” Joint ODM & Franchises)": {
+    "ko": " biz-hub (“Together Gets Stronger” 공동 ODM & 프랜차이즈)"
+  },
+  "LAYER 05 • PARTICIPANT PILLARS": {
+    "ko": "LAYER 05 • 참여자 필라"
+  },
+  " challengers (Vibe Working & 30% Profit-Share)": {
+    "ko": " challengers (Vibe Working & 30% 수익 배분)"
+  },
+  " partnership (B2B Brand & Clinic Gateway)": {
+    "ko": " partnership (B2B 브랜드 & 클리닉 게이트웨이)"
+  },
+  " ir-pitchdeck (Holding, SPV & JV Conviction)": {
+    "ko": " ir-pitchdeck (지주회사, SPV & JV 컨빅션)"
+  },
+  "LAYER 06 • LIQUIDITY & MEDIA": {
+    "ko": "LAYER 06 • 유동성 & 미디어"
+  },
+  "▫ biz-directory (Open B2B Proposals)": {
+    "ko": "▫ biz-directory (오픈 B2B 제안)"
+  },
+  "■ connect (Live Family Sites & Proposals)": {
+    "ko": "■ connect (라이브 패밀리 사이트 & 사업 제안서)"
+  },
+  "REASON 04 // LIVING PROOF OF EXECUTION": {
+    "ko": "REASON 04 // 실행력의 실체적 증명"
+  },
+  "FOR MANUFACTURERS, BRANDS & DISTRIBUTORS": {
+    "ko": "제조사, 브랜드사 및 유통사 대상"
+  },
+  "Explore Partnership Gateway →": {
+    "ko": "파트너십 게이트웨이 탐색 →"
+  },
+  "FOR VCs, PE & STRATEGIC CO-INVESTORS": {
+    "ko": "VC, PE 및 전략적 공동 투자자 대상"
+  },
+  "Live Family Portals & Proposals →": {
+    "ko": "라이브 패밀리 포털 & 제안서 확인 →"
+  },
+  "Supreme Command & Math": {
+    "ko": "최고 지휘통제 및 수리과학"
+  },
+  "24/7 Unmanned Engine Room": {
+    "ko": "24/7 무인 자율 구동 엔진룸"
+  },
+  "AI Trade & Model Showcase": {
+    "ko": "AI 무역 및 모델 쇼케이스"
+  },
+  "Vertical Stars & Co-Creation": {
+    "ko": "버티컬 스타 및 공동 창출 생태계"
+  },
+  "Family, Partners & Capital": {
+    "ko": "패밀리, 파트너 및 자본 네트워크"
+  },
+  "Open Directory & Content Forge": {
+    "ko": "오픈 디렉토리 및 콘텐츠 포지"
+  },
+  "Founder & Chief Executive Officer •": {
+    "ko": "설립자 겸 최고경영자(CEO) •"
+  },
+  "Dua Dekade Eksekusi Nyata di Indonesia, Kini Melompat Maju Memimpin Era AI Commerce & Perdagangan Global Two Decades of Proven Ground Mastery in Indonesia, Reborn to Lead AI Commerce & Global Trade": {
+    "ko": "인도네시아 현지에서 검증된 20년의 실행력을 바탕으로, AI 커머스 및 글로벌 무역 시대를 선도하기 위한 도약"
+  },
+  "Dari Fondasi Kepercayaan 20 Tahun Menuju Kepemimpinan Baru sebagai a SISTAR Company From a 20-Year Foundation of Trust to Proactive Leadership as a SISTAR Company": {
+    "ko": "20년간 구축된 신뢰의 토대 위에서 SISTAR Company로서의 선제적 리더십으로 도약"
+  },
+  "Perbandingan Pendekatan: Importir Konvensional vs. Model Progresif PT. SISTAR Indonesia Paradigm Comparison: Conventional Import Agencies vs. PT. SISTAR Indonesia's Progressive Model": {
+    "ko": "패러다임 비교 분석: 전통적 수입 에이전시 vs. PT. SISTAR Indonesia의 진보적 비즈니스 모델"
+  },
+  "Biondi Indonesia (Brand-New Online Delights): Wujud Nyata Transformasi AI & Bisnis Baru *SC di Indonesia Biondi Indonesia (Brand-New Online Delights): The Vanguard Organization Embodying *SC's AI & Digital Future": {
+    "ko": "Biondi Indonesia (Brand-New Online Delights): *SC의 AI 및 디지털 미래를 구현하는 선구적 조직"
+  },
+  "6 Pilar Bisnis Utama PT. SISTAR Indonesia 6 Specialized Business Divisions of PT. SISTAR Indonesia": {
+    "ko": "PT. SISTAR Indonesia의 6대 특화 사업 부문"
+  },
+  "Arsitektur Terpadu 4 Tahap untuk Mewujudkan Ekspansi Mitra Global di Indonesia 4-Stage Integrated Architecture Turning Global Partner Ambitions into Indonesian Market Reality": {
+    "ko": "글로벌 파트너의 비전을 인도네시아 시장에서 실현하는 4단계 통합 실행 아키텍처"
+  },
+  "Panduan Kemitraan Strategis bersama PT. SISTAR Indonesia Strategic Due-Diligence FAQ for Korean & Global B2B Partners": {
+    "ko": "한국 및 글로벌 B2B 파트너를 위한 PT. SISTAR Indonesia 전략적 실사(Due-Diligence) 가이드"
+  },
+  "Wujudkan Ekspansi Bisnis Anda di Indonesia dengan Cara yang Lebih Segar, Progresif & Tepercaya Realize Your Business in Indonesia Through Progressive, Trusted & Future-Ready Execution": {
+    "ko": "진보적이고 신뢰할 수 있으며 미래 대응력을 갖춘 실행력을 통해 인도네시아 비즈니스 확장을 실현하십시오"
+  },
+  "1. Kelahiran Kembali (Rebirth): Melampaui Distributor Lokal Menjadi SISTAR Company (*SC) 1. Strategic Rebirth: Evolving Beyond Local Distribution into SISTAR Company (*SC)": {
+    "ko": "1. 전략적 재탄생: 단순 현지 유통사를 넘어 SISTAR Company (*SC)로의 진화"
+  },
+  "2. Memimpin Pergeseran Paradigma AI Commerce & Perdagangan Internasional 2. Proactively Leading the AI Commerce & Cross-Border Trade Paradigm Shift": {
+    "ko": "2. AI 커머스 및 크로스보더 무역의 패러다임 전환 선도"
+  },
+  "Biondi & Platform AI DigitalBiondi & AI Digital Platforms": {
+    "ko": "Biondi 및 AI 디지털 플랫폼"
+  },
+  "Kesehatan Ternak & Biologis (SISPharm)Livestock Health & Biologicals (SISPharm)": {
+    "ko": "가축 헬스케어 및 바이오로직스 (SISPharm)"
+  },
+  "Diagnostik & Klinis Veteriner (SISTAR MedIX)Veterinary Diagnostics & Clinical (SISTAR MedIX)": {
+    "ko": "수의 진단 및 임상 솔루션 (SISTAR MedIX)"
+  },
+  "Solusi Akuakultur Modern (SISTAR Aqua)Smart Aquaculture Solutions (SISTAR Aqua)": {
+    "ko": "첨단 스마트 양식 솔루션 (SISTAR Aqua)"
+  },
+  "Nutrisi & Distribusi Hewan Kesayangan (SISPet)Pet Nutrition & Omnichannel Supply (SISPet)": {
+    "ko": "반려동물 뉴트리션 & 옴니채널 공급망 (SISPet)"
+  },
+  "Waralaba Pet Aesthetic & Akademi (IRUKA & Suu)Pet Aesthetic Franchise & Academy (IRUKA & Suu)": {
+    "ko": "펫 에스테틱 프랜차이즈 & 아카데미 (IRUKA & Suu)"
+  },
+  "01. AI Business Model & IT Solution Providing01. AI Business Model & IT Solution Providing": {
+    "ko": "01. AI 비즈니스 모델링 및 엔터프라이즈 IT 솔루션 프로바이딩"
+  },
+  "02. SaaS Vertikal Klinik & Agribisnis (PetCentric Suite)02. Clinical & Ag-Tech Vertical SaaS (PetCentric Suite)": {
+    "ko": "02. 임상 메디컬 & 애그리테크(Ag-Tech) 버티컬 SaaS (PetCentric Suite)"
+  },
+  "03. Ekosistem Marketplace B2B & O2O Terkoneksi03. Connected B2B & O2O Commerce Platforms": {
+    "ko": "03. 초연결형 B2B 및 O2O 커머스 플랫폼 생태계"
+  },
+  "04. Creative Content, Studio Butter & sisTV.id04. Creative Content, Studio Butter & sisTV.id": {
+    "ko": "04. 크리에이티브 콘텐츠, Studio Butter & sisTV.id"
+  },
+  "Perizinan Resmi & Perlindungan RegulasiRegulatory Hosting & License Stewardship": {
+    "ko": "인허가 대행(Regulatory Hosting) 및 라이선스 스튜어드십"
+  },
+  "Kepabeanan & Logistik CDOB 2°C–8°CCustoms Clearance & CDOB Cold-Chain": {
+    "ko": "통관 및 2°C–8°C CDOB 의약품 콜드체인 물류"
+  },
+  "Penetrasi Klinis, Peternakan & GrosirClinical, Farm & Wholesale Penetration": {
+    "ko": "임상 병원, 축산 인프라 및 도매 유통망 침투"
+  },
+  "Akselerasi Digital Biondi & Edukasi IlmiahBiondi AI Commerce & Scientific Branding": {
+    "ko": "Biondi AI 커머스 가속화 및 사이언티픽 브랜딩"
+  },
+  "1. Bagaimana hubungan antara PT. SISTAR Indonesia, SISTAR Company (*SC), dan Biondi Indonesia? 1. How do PT. SISTAR Indonesia, SISTAR Company (*SC), and Biondi Indonesia work together?": {
+    "ko": "1. PT. SISTAR Indonesia, SISTAR Company (*SC), 그리고 Biondi Indonesia 간의 전략적 협력 구조는 어떻게 유기적으로 연계되어 작동합니까?"
+  },
+  "2. Perusahaan kami di Korea/luar negeri belum memiliki badan hukum lokal di Indonesia. Apakah kami dapat langsung mengekspor dan memasarkan produk melalui PT. SISTAR Indonesia? 2. Our company does not yet have a local legal entity in Indonesia. Can we enter the Indonesian market directly through PT. SISTAR Indonesia?": {
+    "ko": "2. 한국 및 해외 본사 기준으로 인도네시아 현지 법인이 부재한 상태입니다. PT. SISTAR Indonesia를 통해 현지 시장 진출 및 직수출·유통을 즉각 전개할 수 있습니까?"
+  },
+  "3. Sektor industri apa saja yang dapat berkolaborasi dengan PT. SISTAR Indonesia saat ini? 3. Which industry sectors are best aligned for collaboration with PT. SISTAR Indonesia?": {
+    "ko": "3. 현재 PT. SISTAR Indonesia와의 파트너십 구축 및 전략적 시너지 창출에 최적화된 산업 섹터는 무엇입니까?"
+  },
+  "4. Bagaimana PT. SISTAR Indonesia membangun kepercayaan jangka panjang bagi merek baru di pasar lokal? 4. How does PT. SISTAR Indonesia build enduring local market trust for newly introduced international brands?": {
+    "ko": "4. PT. SISTAR Indonesia는 신규 진입하는 글로벌 브랜드의 지속 가능한 현지 시장 신뢰도를 어떻게 구축합니까?"
+  },
+  "Selama lebih dari 20 tahun, PT. SISTAR Indonesia telah mewujudkan nilai, kepercayaan, dan standar keunggulan di pasar kesehatan hewan, bio-veteriner, peternakan, dan gaya hidup hewan kesayangan di seluruh kepulauan Indonesia. Kini, berlandaskan fondasi lapangan yang kokoh tersebut, kami bertransformasi secara menyeluruh sebagai bagian inti dari SISTAR Company (*SC)—mengusung panji kecerdasan buatan (AI) dan globalisasi lintas negara. For over 20 years, PT. SISTAR Indonesia has faithfully realized enduring commercial trust and operational excellence across Indonesia's animal health, bio-veterinary, livestock, and companion-animal sectors. Building upon that hard-earned local foundation, we are now re-emerging under the global banner of SISTAR Company (*SC)—spearheading AI-driven commerce and cross-border globalization.": {
+    "ko": "지난 20여 년간, PT. SISTAR Indonesia는 인도네시아 전역의 동물 보건, 바이오 수의학, 축산 및 반려동물 라이프스타일 섹터 전반에 걸쳐 확고한 상업적 신뢰와 탁월한 운영 역량을 입증해 왔습니다. 현장에서 축적된 독보적인 인프라를 기반으로, 당사는 이제 SISTAR Company (*SC)의 글로벌 기치 아래 AI 기반 커머스 혁신과 크로스보더 세계화를 주도하며 전면적인 전략적 도약을 전개하고 있습니다."
+  },
+  "Bagi perusahaan Korea dan mitra global yang ingin menembus pasar Indonesia, kami bukan sekadar distributor konvensional. Di tengah pergeseran paradigma perdagangan dunia, PT. SISTAR Indonesia menghadirkan cara yang segar, progresif, dan terintegrasi untuk mewujudkan keberhasilan bisnis Anda di Indonesia. For Korean innovators and international enterprises seeking expansion into Southeast Asia's largest economy, we offer far more than conventional agency distribution. At a decisive paradigm shift in global trade, PT. SISTAR Indonesia materializes your business in Indonesia through fresh, progressive, and deeply trusted execution.": {
+    "ko": "동남아시아 최대 경제 대국인 인도네시아 시장 진출을 모색하는 대한민국 혁신 기업 및 글로벌 파트너들에게, 당사는 단순한 기존 유통 대리점을 뛰어넘는 독보적인 가치를 제안합니다. 글로벌 무역의 결정적인 패러다임 전환기 속에서, PT. SISTAR Indonesia는 혁신적이고 진취적이며 신뢰도 높은 실행력을 바탕으로 귀사의 인도네시아 비즈니스 성공을 완벽히 실현(materialize)합니다."
+  },
+  "Mengapa perusahaan teknologi murni sering tersendat saat memasuki regulasi fisik Indonesia, sementara importir tradisional tertinggal oleh kecepatan era AI? Jawabannya terletak pada kemampuan menyatukan eksekusi lapangan puluhan tahun dengan arsitektur bisnis masa depan. Why do pure software startups struggle against Indonesia's physical regulatory walls, while traditional importers fall behind in the digital era? True market leadership requires uniting two decades of local ground execution with next-generation AI commerce architecture.": {
+    "ko": "순수 소프트웨어 스타트업들은 어째서 인도네시아의 실물 규제 장벽 앞에서 고전하고, 전통적인 수입 유통사들은 왜 급변하는 AI 시대의 속도에 뒤처지는가? 진정한 시장 리더십은 지난 20년에 걸쳐 축적된 현장 실행 역량과 차세대 AI 커머스 아키텍처를 유기적으로 결합하는 역량에서 비롯됩니다."
+  },
+  "Keberhasilan bertahan dan bertumbuh selama kurang lebih dua dekade di pasar yang dinamis seperti Indonesia bukanlah sebuah kebetulan. Sejak awal kehadirannya, PT. SISTAR Indonesia membangun reputasinya langkah demi langkah di garis depan—mengurus registrasi produk biologis dan nutrisi yang kompleks, menjaga stabilitas rantai dingin dari pelabuhan hingga klinik dan peternakan terpencil, serta menyelenggarakan edukasi ilmiah bersama komunitas dokter hewan dan akademisi nasional. Thriving for roughly two decades in a market as vast and complex as Indonesia is never accidental. From the very beginning, PT. SISTAR Indonesia built its reputation step by step on the front lines—navigating intricate biological and nutritional product registrations, safeguarding cold-chain integrity from seaport terminals to clinics and farms across the archipelago, and advancing clinical education alongside Indonesia's veterinary and academic communities.": {
+    "ko": "인도네시아처럼 광대하고 복합적인 시장에서 지난 20여 년간 생존을 넘어 지속적인 성장을 구가해 온 것은 결코 우연이 아닙니다. 설립 초기부터 PT. SISTAR Indonesia는 비즈니스 최전선에서 입지를 다져왔습니다. 복잡다단한 생물학적 제제 및 영양 제품의 인허가 등록을 성공적으로 관철하고, 주요 항만 터미널부터 군도 전역의 클리닉 및 오지 농장에 이르기까지 콜드체인의 무결성을 완벽히 사수하며, 인도네시아 수의학계 및 학술 커뮤니티와 협력하여 임상 교육을 선도해 왔습니다."
+  },
+  "Namun bagi kami, pencapaian 20 tahun bukanlah titik akhir untuk berpuas diri, melainkan landasan peluncuran baru. Hari ini, PT. SISTAR Indonesia sedang menjalani transformasi korporat yang fundamental: lahir kembali sebagai pilar strategis dari SISTAR Company (*SC — Success In Shared Talent, AI-Driven Relationships). Transformasi ini menyatukan seluruh akumulasi pengetahuan lapangan, lisensi resmi, dan jaringan distribusi fisik kami ke dalam mesin induk global yang digerakkan oleh kecerdasan buatan (AI) dan kolaborasi lintas batas negara. Yet we view twenty years of achievement not as a comfortable resting place, but as a decisive launchpad. Today, PT. SISTAR Indonesia is undergoing a foundational corporate evolution: reborn as an integral pillar of SISTAR Company (*SC — Success In Shared Talent, AI-Driven Relationships). This rebirth integrates our accumulated local domain knowledge, active regulatory licenses, and physical distribution infrastructure directly into an AI-driven global holding architecture.": {
+    "ko": "그러나 당사에게 지난 20년의 성취는 안주하기 위한 쉼터가 아닌, 새로운 도약을 위한 결정적 발판(launchpad)입니다. 오늘날 PT. SISTAR Indonesia는 근본적인 기업 진화를 단행하고 있습니다. 바로 SISTAR Company(*SC — Success In Shared Talent, AI-Driven Relationships)의 핵심 전략적 기둥으로 재탄생하는 것입니다. 이러한 재탄생은 현장에서 축적된 도메인 지식, 유효한 인허가 라이선스, 물리적 유통 인프라를 AI 기반의 글로벌 홀딩 아키텍처에 직접 통합하는 대전환을 의미합니다."
+  },
+  "Dalam arsitektur besar SISTAR Company (*SC), organisasi yang paling merepresentasikan kapabilitas bisnis baru berbasis AI, transformasi platform digital, dan akselerasi perdagangan kreatif di Indonesia adalah Biondi Indonesia. Within the overarching vision of SISTAR Company (*SC), the pioneering organization that most vividly embodies our AI-driven new business initiatives, digital platform engineering, and creative commerce acceleration in Indonesia is Biondi Indonesia.": {
+    "ko": "SISTAR Company(*SC)의 거시적 엔터프라이즈 아키텍처 및 총괄적 비전 체계 하에서, 인도네시아 현지의 AI 기반 신규 사업 이니셔티브, 디지털 플랫폼 엔지니어링 및 크리에이티브 커머스 엑셀러레이션을 가장 선도적으로 구현하는 핵심 조직은 Biondi Indonesia입니다."
+  },
+  "Nama Biondi terinspirasi dari ungkapan bahasa Korea \"비온뒤\" (Bi-On-Dwi — Setelah Hujan): sebuah filosofi bahwa setelah hujan reda, langit biru yang jernih akan terbentang dan matahari kembali bersinar lebih indah bagi tanah yang subur. Sebagai anak perusahaan dari Biondi Company Korea sekaligus perusahaan saudari (sister company) dari PT. SISTAR Indonesia yang beroperasi di pusat bisnis BSD Serpong (Roseville SOHO, Sunburst CBD), Biondi bertindak sebagai Business Enabler Ekosistem Tertutup (Closed-Loop Digital & AI Enabler) bagi merek Korea, Indonesia, dan global yang ingin tumbuh pesat. Phonetically inspired by the Korean phrase \"비온뒤\" (Bi-On-Dwi — After Rain), Biondi reflects our conviction that after the rain clears, a brighter sky and revitalized earth empower fresh growth and deep institutional trust. Operating as a subsidiary of Biondi Company Korea and sister company of PT. SISTAR Indonesia (anchored in Yongin/Seoul and Roseville SOHO, Sunburst CBD BSD Serpong), Biondi serves as a Closed-Loop AI & Digital Business Enabler scaling Korean, Indonesian, and global brands.": {
+    "ko": "Biondi라는 사명은 한국어 '비온뒤(Bi-On-Dwi)'에서 음성학적 및 철학적 영감을 얻었으며, 비가 갠 후 맑고 푸른 하늘이 펼쳐지고 대지가 비옥해져 태양이 더욱 찬란히 비추듯 새로운 성장 동력과 견고한 기관 수준의 신뢰를 구축한다는 신념을 투영하고 있습니다. Biondi Company Korea의 자회사이자 인도네시아 BSD Serpong(Roseville SOHO, Sunburst CBD) 핵심 상업 지구에 거점을 둔 PT. SISTAR Indonesia의 자매회사(Sister Company)로서, Biondi는 한국, 인도네시아 및 글로벌 브랜드의 초고속 스케일업을 지원하는 폐쇄형 디지털 & AI 에코시스템 비즈니스 인에이블러(Closed-Loop AI & Digital Business Enabler) 역할을 수행합니다."
+  },
+  "Mulai dari perumusan ide bisnis, riset pasar berbasis AI, dan prototipe platform hingga pengembangan aplikasi vertikal, produksi konten video live-commerce, optimasi alur kerja (workflow automation), serta akselerasi kemitraan waralaba—Biondi menghubungkan infrastruktur fisik PT. SISTAR Indonesia langsung ke ekonomi AI global *SC. Spanning AI-assisted market research, business model optimization, and rapid platform prototyping to vertical SaaS applications, live-commerce video studios, workflow automation, and franchise scaling—Biondi connects PT. SISTAR Indonesia's physical distribution spine directly into *SC's global AI commerce universe.": {
+    "ko": "AI 기반 시장 리서치 및 비즈니스 모델 최적화, 신속한 플랫폼 프로토타이핑부터 버티컬 SaaS 애플리케이션 개발, 라이브 커머스 비디오 스튜디오 프로덕션, 전사적 워크플로우 자동화, 프랜차이즈 파트너십 스케일링에 이르기까지—Biondi는 PT. SISTAR Indonesia의 오프라인 물류·유통 인프라 축을 *SC의 글로벌 AI 커머스 유니버스에 직접 연결 및 동기화합니다."
+  },
+  "Pengembangan model bisnis berbasis AI, otomasi alur kerja perusahaan, pembangunan portal web multi-bahasa berkecepatan tinggi, serta integrasi data pasar lintas koridor Korea–Indonesia–ASEAN bersama *SC Intelligence-Core. AI-assisted business model engineering, enterprise workflow optimization, rapid multilingual web/app deployment, and cross-border market intelligence aligned with *SC Intelligence-Core.": {
+    "ko": "AI 기반 비즈니스 모델 엔지니어링, 엔터프라이즈 워크플로우 최적화, 초고속 다국어 웹·앱 포털 구축, 그리고 *SC Intelligence-Core와 연계한 한-인도네시아-아세안(ASEAN) 크로스보더 시장 인텔리전스 데이터 통합을 포괄합니다."
+  },
+  "Mengoperasikan ekosistem aplikasi PetCentric (booking layanan, rekam kesehatan, Lifetime Care membership), PetCentric PRO (e-Catalog B2B, live chat dokter hewan–pemasok, POS klinik), serta pengembangan sistem FarmCentric. Operates the PetCentric consumer mobile app (service booking, lifetime care loyalty), PetCentric PRO B2B clinical procurement & live vet-supplier chat platform, and FarmCentric agricultural management systems.": {
+    "ko": "B2C 대상 PetCentric 모바일 앱 생태계(서비스 예약, 헬스케어 레코드, 평생 케어 로열티 멤버십)와 B2B 클리닉 조달 플랫폼 PetCentric PRO(B2B e-카탈로그, 수의사-공급사 실시간 기술 상담 및 발주 챗, 동물병원 POS), 그리고 농업 관리 솔루션 FarmCentric 시스템 엔지니어링을 총괄 운영합니다."
+  },
+  "Menghubungkan rantai pasok dari hulu ke hilir melalui grosir digital sisMarket.id, belanja cepat sispet.id, jaringan toko sekitar sisCart NearBuy, serta gerbang perdagangan cerdas Scarlet AI. Integrates upstream and downstream commerce through digital wholesale (sisMarket.id), express retail (sispet.id), hyper-local neighborhood fulfillment (sisCart), and Scarlet AI intelligent commerce.": {
+    "ko": "디지털 도매 플랫폼(sisMarket.id), 익스프레스 리테일(sispet.id), 초밀착형 근거리 풀필먼트 네트워크(sisCart NearBuy), 지능형 커머스 게이트웨이인 Scarlet AI를 연계하여 업스트림부터 다운스트림까지의 밸류체인 커머스를 유기적으로 통합합니다."
+  },
+  "Produksi konten kreatif berdampak tinggi melalui Studio Butter dan kanal penyiaran sisTV.id—mencakup live streaming produk, webinar ilmiah (SISFARMINAR), optimasi media sosial, dan kampanye storytelling merek mitra. High-impact digital storytelling and live-commerce broadcasting via Studio Butter and sisTV.id—powering interactive product launches, clinical webinars (SISFARMINAR), and social brand growth.": {
+    "ko": "Studio Butter 및 자체 방송 채널 sisTV.id 기반의 고임팩트 디지털 스토리텔링 및 라이브 커머스 방송 솔루션—인터랙티브 제품 론칭, 전문 학술·임상 웨비나(SISFARMINAR), 소셜 미디어 최적화 및 파트너 브랜드의 전략적 그로스 캠페인을 총체적으로 주도합니다."
+  },
+  "Setiap unit bisnis di bawah naungan PT. SISTAR Indonesia memiliki spesialisasi domain, tim teknis, dan saluran distribusi tersendiri, namun bergerak secara harmonis dalam satu ekosistem One Health & AI Commerce. Klik masing-masing kategori untuk menjelajahi halaman detailnya. Each division operates with specialized technical leadership, regulatory credentials, and targeted distribution channels while working in concert across one unified One Health & AI Commerce ecosystem. Select any division to explore its dedicated page.": {
+    "ko": "PT. SISTAR Indonesia 산하의 각 사업 부문은 고유의 전문 기술 리더십, 규제 인허가 자격, 타깃 유통 채널을 독자적으로 운용하는 동시에 단일화된 One Health & AI Commerce 생태계 내에서 긴밀히 공조합니다. 세부 내역을 확인하려면 각 사업 부문을 선택하십시오."
+  },
+  "Organisasi penggerak inovasi AI & digital *SC di Indonesia: pengembangan platform B2B/O2O, SaaS manajemen klinik & peternakan, produksi media live-commerce, serta akselerasi model bisnis digital mitra global. Flagship *SC digital and AI business enabler in Indonesia—delivering B2B/O2O marketplaces, veterinary clinic & farm SaaS, live-commerce studio production, and cross-border digital brand scaling.": {
+    "ko": "인도네시아 시장 내 *SC 디지털 및 AI 혁신을 견인하는 플래그십 비즈니스 이네이블러: B2B/O2O 마켓플레이스 구축, 동물병원 및 축산 농가 전용 SaaS 공급, 라이브 커머스 스튜디오 미디어 제작, 글로벌 파트너사의 크로스보더 디지털 브랜드 스케일업을 지원합니다."
+  },
+  "Penyediaan vaksin strategis (termasuk PMK/FMD, unggas IBV/NDV, dan babi), obat hewan, aditif pakan, serta disinfektan biosekuriti—didukung kolaborasi riset vaksin, lokalisasi teknologi, dan tender pemerintah. Importation, technical field support, and national supply of strategic livestock & poultry vaccines (FMD, IBV/NDV, swine), pharmaceuticals, feed additives, biosecurity, and joint vaccine R&D localization.": {
+    "ko": "전략적 가축 및 가금류 백신(구제역/FMD, IBV/NDV, 양돈 질환), 동물용 의약품, 기능성 사료 첨가제, 바이오시큐리티 솔루션의 수입·현장 기술 지원 및 국가 단위 공급망 구축—백신 공동 R&D 기술 현지화와 정부 조달 입찰을 포괄적으로 전개합니다."
+  },
+  "Mitra tepercaya ratusan klinik dan rumah sakit hewan di Indonesia untuk kit diagnostik cepat POCT, penggolongan darah Alvedia, peralatan analisis in-house, serta rangkaian sampo medis & dermatologi resep dokter hewan. Trusted clinical partner to veterinary hospitals across Indonesia—supplying rapid POCT diagnostic kits, Alvedia blood-typing solutions, benchtop analyzers, and prescription veterinary dermatology care.": {
+    "ko": "인도네시아 전역 수백여 개 동물병원 및 임상 기관의 공인된 메디컬 파트너: 신속 현장 진단(POCT) 키트, Alvedia 혈액형 판정 솔루션, 원내 거치형(Benchtop) 분석 장비, 수의사 처방용 메디컬 더마톨로지 케어 라인업을 공급합니다."
+  },
+  "Mendukung visi ekonomi biru dan modernisasi budidaya perikanan Indonesia (udang vannamei, ikan, dan komoditas unggulan pesisir) melalui pengendalian penyakit akuatik, probiotik nutrisi, dan kemitraan teknologi Korea–Indonesia. Supporting Indonesia's blue-economy modernization across vannamei shrimp and marine commodities through aquatic disease control, functional nutrition, biosecurity labs, and Korea–Indonesia R&D cooperation.": {
+    "ko": "수산 질병 통제, 기능성 영양 프로바이오틱스, 바이오시큐리티 랩 역량 및 한-인도네시아 기술 R&D 협력을 통해 흰다리새우(vannamei)를 비롯한 핵심 연안 양식 수산물의 현대화와 인도네시아 블루 이코노미(Blue Economy) 비전 실현에 기여합니다."
+  },
+  "Importir resmi dan distributor omnichannel untuk merek makanan hewan kesayangan premium asal Korea, camilan fungsional, pasir kucing ramah lingkungan, dan perlengkapan perawatan ke pet shop, klinik, dan e-commerce nasional. Authorized importer and nationwide omnichannel distributor of flagship Korean holistic pet nutrition, functional treats, eco cat litter, and pet lifestyle goods across specialty pet shops, clinics, and major marketplaces.": {
+    "ko": "대한민국 프리미엄 홀리스틱 반려동물 뉴트리션, 기능성 간식, 친환경 모래 및 펫 라이프스타일 브랜드의 공식 수입원이자, 전국 단위 전문 펫숍, 동물병원·클리닉, 주요 이커머스 마켓플레이스를 아우르는 옴니채널 총판."
+  },
+  "Pelopor Therapeutic Grooming dan gaya perawatan Korea di Indonesia: jaringan salon & Vet Corner IRUKA, pusat gaya hidup Suu (The K-Hub), akademi sertifikasi groomer standar Korea, program Lifetime Care, dan relokasi Pet Travel. Pioneer of Korean Therapeutic Grooming in Indonesia—operating IRUKA Pet Aesthetic salons & Vet Corners, Suu (The K-Hub) lifestyle centers, certified Korean grooming school curriculums, and one-stop Pet Travel relocation.": {
+    "ko": "인도네시아 K-테라퓨틱 그루밍(Therapeutic Grooming)의 선구자: IRUKA 펫 에스테틱 살롱 및 Vet Corner 네트워크, Suu (The K-Hub) 라이프스타일 센터, 한국 표준 인증 프로 미용 아카데미 커리큘럼, 라이프타임 케어 프로그램 및 원스톱 Pet Travel 해외 이주 서비스 총괄 운영."
+  },
+  "Mengadopsi standar tata kelola terbaik dari ekosistem distribusi farmasi nasional, platform B2B komersial modern, serta inovasi ag-tech dan vet-care terkemuka di Indonesia, PT. SISTAR Indonesia menyediakan jalur masuk pasar satu pintu (All-in-One Market Entry) yang transparan dan terukur. Synthesizing best-practice institutional standards from Indonesia's leading healthcare cold-chain distributors, modern B2B market-entry platforms, and vertical ag-tech/vet-care innovators, PT. SISTAR Indonesia delivers a cohesive, single-window market-entry architecture.": {
+    "ko": "인도네시아 선도 헬스케어 콜드체인 유통사, 첨단 B2B 시장 진입 플랫폼, 버티컬 애그테크(Ag-tech) 및 수의 케어 혁신 기업의 제도적 베스트 프랙티스를 융합하여, PT. SISTAR Indonesia는 투명하고 정량화된 단일 창구(Single-Window) 통합 시장 진입 아키텍처를 제공합니다."
+  },
+  "Evaluasi kelayakan dokumen teknis, pendaftaran Nomor Izin Edar (NIE) Kementan RI maupun BPOM, kepatuhan label lokal, serta fasilitasi izin impor resmi sehingga prinsipal global terlindungi secara hukum sejak hari pertama. End-to-end technical dossier evaluation, Kementan RI and BPOM product registration (NIE), compliant Indonesian labeling, and official import permit hosting that safeguards foreign principals from regulatory friction.": {
+    "ko": "기술 문서 타당성 검토부터 인도네시아 농무부(Kementan RI) 및 식약청(BPOM) 품목허가(NIE) 취득, 현지 규제 라벨링 준수, 공식 수입 허가권 호스팅에 이르는 엔드투엔드 규제 대응을 통해 글로벌 원청사(Principal)의 법적·제도적 리스크를 원천적으로 방어합니다."
+  },
+  "Penanganan kontainer berpendingin (reefer) di pelabuhan utama, pergudangan berstandar CDOB dengan pencatatan suhu digital untuk vaksin dan biologis, serta manajemen inventaris terintegrasi lintas hub regional. Seamless port reefer customs clearance, CDOB-aligned 2°C–8°C cold-room warehousing for sensitive biologicals, and barcode-verified inventory management across our Greater Jakarta/BSD and Bandung hubs.": {
+    "ko": "주요 항만 리퍼(Reefer) 냉동·냉장 컨테이너의 원활한 통관, 백신 및 민감 생물학적 제제에 특화된 CDOB 표준 2°C–8°C 콜드룸 보관, 자카르타 수도권/BSD 및 반둥 거점 허브 전역의 바코드 검증 기반 통합 재고 관리를 구현합니다."
+  },
+  "Eksekusi penjualan lapangan langsung ke jaringan rumah sakit hewan, peternakan unggas/sapi/babi komersial, tambak akuakultur, grosir provinsi, hingga partisipasi pengadaan e-Catalogue pemerintah dan pameran industri nasional. Direct field deployment across veterinary hospitals, commercial poultry and livestock operations, coastal aquaculture estates, regional wholesalers, public-sector e-Catalogue tenders, and major trade exhibitions.": {
+    "ko": "동물병원 네트워크, 대규모 상업용 양계·축우·양돈 단지, 연안 수산 양식장, 주(Provincial) 단위 도매 유통망 대상 직판 필드 전개는 물론, 공공 부문 e-Catalogue 입찰 조달 및 국가급 산업 박람회 참가를 전방위적으로 집행합니다."
+  },
+  "Integrasi produk ke e-Catalog B2B PetCentric PRO & sisMarket.id, orkestrasi toko resmi marketplace, produksi kampanye live-commerce Studio Butter / sisTV.id, serta seminar ilmiah berkelanjutan bersama KOL veteriner. Onboarding onto PetCentric PRO and sisMarket.id digital B2B portals, flagship marketplace orchestration, Studio Butter / sisTV.id live video campaigns, and continuous KOL clinical seminars.": {
+    "ko": "PetCentric PRO 및 sisMarket.id 디지털 B2B 포털 온보딩, 마켓플레이스 플래그십 스토어 통합 오케스트레이션, Studio Butter / sisTV.id 라이브 비디오 커머스 캠페인 실행, 수의학 전문 KOL과의 지속적인 임상 학술 세미나를 포괄적으로 연계합니다."
+  },
+  "Jawaban lugas atas pertanyaan utama yang sering diajukan oleh produsen, pemilik merek, dan institusi riset internasional ketika merencanakan ekspansi ke Indonesia bersama PT. SISTAR Indonesia. Clear answers to key questions raised by international manufacturers, brand owners, and R&D institutions evaluating market entry and scale-up in Indonesia with PT. SISTAR Indonesia.": {
+    "ko": "PT. SISTAR Indonesia와의 협력을 통해 인도네시아 시장 진입 및 스케일업(Scale-up)을 추진하는 글로벌 제조사, 브랜드 오너 및 연구개발(R&D) 기관이 제기하는 핵심 질의에 대한 명확한 해답입니다."
+  },
+  "PT. SISTAR Indonesia adalah entitas operasional resmi di Indonesia yang telah membangun lisensi impor, jaringan distribusi fisik, cold-chain, dan kepercayaan klinis selama lebih dari 20 tahun. Kini kami bertransformasi di bawah payung induk global SISTAR Company (*SC) yang menghubungkan 8 negara dengan arsitektur AI Commerce. Sementara itu, Biondi Indonesia (Brand-New Online Delights)—anak perusahaan Biondi Company Korea dan perusahaan saudari PT. SISTAR Indonesia—berperan sebagai mesin penggerak bisnis baru AI, platform SaaS (PetCentric PRO), marketplace digital, dan studio konten kreatif (Studio Butter / sisTV.id). PT. SISTAR Indonesia is our established Indonesian operating corporation holding over 20 years of local import licensing, cold-chain logistics, and nationwide B2B distribution authority. It now operates as a core regional pillar of SISTAR Company (*SC), our AI-driven global trade holding connecting 8 countries. Alongside it, Biondi Indonesia (Brand-New Online Delights)—a subsidiary of Biondi Company Korea and sister company of PT. SISTAR Indonesia—serves as our dedicated AI & digital business enabler powering vertical SaaS (PetCentric PRO), digital marketplaces, and live-commerce media (Studio Butter / sisTV.id).": {
+    "ko": "PT. SISTAR Indonesia는 20년 이상 축적된 현지 수입 인허가 라이선스, 콜드체인 물류 및 전국 단위 B2B 유통 권한을 보유한 인도네시아 현지 공식 운영 법인입니다. 당사는 현재 8개국을 유기적으로 연결하는 AI 기반 글로벌 무역 지주사 SISTAR Company (*SC)의 핵심 리전 필러(Regional Pillar)로 기능하고 있습니다. 아울러 Biondi Company Korea의 자회사이자 PT. SISTAR Indonesia의 자매회사인 Biondi Indonesia (Brand-New Online Delights)는 버티컬 SaaS(PetCentric PRO), 디지털 마켓플레이스, 라이브 커머스 미디어(Studio Butter / sisTV.id)를 총괄 구동하는 차세대 AI 및 디지털 비즈니스 인에이블러(Enabler) 역할을 전담하고 있습니다."
+  },
+  "Ya. Mendirikan badan hukum asing baru dan mengurus izin edar produk kesehatan hewan, pakan, atau bioteknologi dari nol di Indonesia umumnya memakan waktu panjang dan kompleksitas administratif tinggi. Melalui skema kemitraan eksklusif atau penunjukan distributor resmi, PT. SISTAR Indonesia bertindak sebagai pemegang registrasi lokal, importir terdaftar, pengelola kepabeanan, sekaligus penggerak komersial omnichannel Anda di Indonesia. Yes. Establishing a standalone foreign-owned pharmaceutical or animal-health entity and securing distribution licenses from scratch in Indonesia typically involves substantial regulatory lead times. Through an authorized distribution or strategic market-entry partnership, PT. SISTAR Indonesia serves as your local license holder, registered importer, customs & cold-chain operator, and omnichannel commercial partner.": {
+    "ko": "그렇습니다. 인도네시아에서 독자적인 외국계 제약·동물보건 법인을 신설하고 제품 유통 라이선스를 원점부터 확보하는 절차는 통상 막대한 규제 리드타임과 고도의 행정적 복잡성을 수반합니다. 공인 독점 유통 계약 또는 전략적 시장 진입 파트너십을 바탕으로, PT. SISTAR Indonesia는 파트너사의 현지 인허가 보유권자(License Holder), 공식 등록 수입자, 통관 및 콜드체인 물류 오퍼레이터, 그리고 옴니채널 상업화 실행 파트너로서 기능합니다."
+  },
+  "Ekosistem kami mencakup enam vertikal yang saling memperkuat: (1) Vaksin, Obat Hewan & Nutrisi Ternak/Unggas melalui SISPharm, (2) Alat Diagnostik Veteriner (POCT/IVD) & Produk Klinis Rumah Sakit Hewan melalui SISTAR MedIX, (3) Kesehatan & Modernisasi Akuakultur (Udang/Perikanan) melalui SISTAR Aqua, (4) Makanan & Perlengkapan Hewan Kesayangan Premium melalui SISPet, (5) Waralaba Grooming, Akademi & Gaya Hidup K-Pet melalui IRUKA & Suu K-Hub, serta (6) Platform AI Commerce, Aplikasi SaaS & Kampanye Digital Lintas Negara melalui Biondi Indonesia. Our ecosystem spans six mutually reinforcing verticals: (1) Livestock & Poultry Vaccines, Pharmaceuticals & Biosecurity via SISPharm, (2) Veterinary Point-of-Care Diagnostics & Hospital Clinical Products via SISTAR MedIX, (3) Aquaculture Health, Nutrition & Marine Modernization via SISTAR Aqua, (4) Premium Pet Food & Companion Supplies via SISPet, (5) Korean Pet Aesthetic Franchises, Grooming Education & Pet Lifestyle Hubs via IRUKA & Suu, and (6) AI Commerce Platforms, Vertical SaaS & Digital Brand Scaling via Biondi Indonesia.": {
+    "ko": "당사의 에코시스템은 상호 시너지를 극대화하는 6대 핵심 버티컬을 포괄합니다: (1) SISPharm을 통한 가축·가금류 백신, 동물의약품, 사료 영양 및 바이오시큐리티 솔루션, (2) SISTAR MedIX를 통한 수의학 현장진단(POCT/IVD) 및 동물병원 임상 제품, (3) SISTAR Aqua를 통한 양식(새우/수산) 헬스케어, 영양 및 해양 수산 현대화, (4) SISPet을 통한 프리미엄 펫푸드 및 반려동물 용품, (5) IRUKA 및 Suu(Suu K-Hub)를 통한 K-펫 에스테틱 프랜차이즈, 그루밍 아카데미 및 펫 라이프스타일 허브, (6) Biondi Indonesia를 통한 AI 커머스 플랫폼, 버티컬 SaaS 및 크로스보더 디지털 브랜드 스케일링."
+  },
+  "Kami memadukan kredibilitas ilmiah dengan inovasi pemasaran modern: menyelenggarakan webinar dan simposium teknis bersama Perhimpunan Dokter Hewan Indonesia (PDHI) dan akademisi universitas, melakukan uji lapangan (field trials) yang terukur di peternakan dan klinik mitra, menghadirkan paviliun resmi di pameran internasional Jakarta, serta menggerakkan edukasi digital harian melalui studio produksi Studio Butter dan sisTV.id. We pair scientific credibility with modern digital velocity: co-hosting clinical symposia and continuing-education webinars with veterinary associations (PDHI) and university specialists, conducting structured field trials across partner clinics and commercial farms, showcasing brands at premier Jakarta trade exhibitions, and producing continuous educational and shoppable video content through Studio Butter and sisTV.id.": {
+    "ko": "당사는 과학적 신뢰성과 현대적 디지털 속도감을 결합합니다. 인도네시아 수의사회(PDHI) 및 대학 전문 학계와의 공동 임상 심포지엄 및 보수교육 웨비나 개최, 파트너 클리닉 및 상업 농가 전반에 걸친 체계적 필드 트라이얼(field trials) 수행, 자카르타 주요 국제 무역 박람회 공식 파빌리온 참가, 그리고 Studio Butter 및 sisTV.id 제작 스튜디오를 통한 지속적인 교육 및 쇼퍼블 비디오 콘텐츠 확산 체계를 가동하고 있습니다."
+  },
+  "Hubungi tim kepemimpinan kami di Jakarta/Tangerang Selatan, Bandung, atau Korea Desk untuk mendiskusikan peluang distribusi eksklusif, registrasi produk, kolaborasi R&D, maupun akselerasi digital berbasis AI bersama PT. SISTAR Indonesia dan Biondi Indonesia. Connect directly with our executive leadership across Greater Jakarta (BSD Serpong), Bandung, or our Korea Desk to discuss strategic market entry, regulatory registration, clinical/farm distribution, or AI-driven digital commerce collaboration.": {
+    "ko": "전략적 시장 진입, 규제 인허가 등록, 임상 및 농가 유통, R&D 협업, 또는 PT. SISTAR Indonesia 및 Biondi Indonesia와의 AI 기반 디지털 커머스 가속화를 논의하시려면, 그레이터 자카르타(BSD 세르퐁), 반둥 또는 코리아 데스크(Korea Desk)의 최고경영진 리더십 팀에 직접 문의하십시오."
+  },
+  "Intelijen Pasar & Validasi PermintaanMarket Intelligence & Demand Sensing": {
+    "ko": "시장 인텔리전스 및 수요 센싱(Market Intelligence & Demand Sensing)"
+  },
+  "Mengandalkan intuisi manual dan laporan pasar statis yang sering terlambat membaca perubahan tren konsumen lokal.Relies on manual guesswork and static reports that often lag behind shifting local clinical and consumer trends.": {
+    "ko": "수작업 기반의 추측과 정적 시장 보고서에 의존하여, 현지 임상 및 소비자 트렌드의 동적 변화에 지속적으로 후행함."
+  },
+  "Didukung arsitektur riset data *SC Intelligence-Core & Biondi untuk memetakan tren kategori, kepatuhan HS-Code/regulasi, dan kebutuhan nyata pasar Indonesia secara proaktif.Backed by *SC Intelligence-Core and Biondi market analytics to map category demand, regulatory classifications, and channel fit proactively before scaling.": {
+    "ko": "본격적인 스케일업에 앞서, *SC Intelligence-Core 및 Biondi 시장 분석 아키텍처를 기반으로 카테고리 수요, HS 코드 및 규제 적합성, 채널 최적화 구조를 선제적으로 정밀 매핑함."
+  },
+  "Tata Kelola Lisensi & Regulasi (RA)Regulatory Licensing & Governance": {
+    "ko": "인허가 라이선싱 및 규제 거버넌스(Regulatory Licensing & Governance)"
+  },
+  "Bergantung pada biro jasa pihak ketiga yang terpisah dari strategi komersial, berisiko memperlambat peluncuran produk.Outsourced to disconnected third-party brokers, frequently resulting in compliance bottlenecks and delayed market entry.": {
+    "ko": "상업 전략과 단절된 제3자 대행 브로커 의존으로 인한 규제 컴플라이언스 병목 현상 및 시장 진입(Time-to-Market) 지연 빈발."
+  },
+  "Tim In-House Regulatory Affairs berpengalaman 20+ tahun mengelola registrasi resmi Kementan RI / BPOM (NIE), kepabeanan, hingga akses pengadaan e-Catalogue pemerintah.Dedicated In-House Regulatory Affairs team with 20+ years of experience managing Kementan RI / BPOM registrations, customs clearance, and public e-Catalogue readiness.": {
+    "ko": "인도네시아 농무부(Kementan RI) 및 식약청(BPOM) 인허가(NIE), 통관, 정부 전자조달(e-Catalogue) 등록을 전담 관리하는 20년 이상의 실무 역량을 보유한 인하우스 규제대응(Regulatory Affairs) 전담 조직."
+  },
+  "Infrastruktur Cold-Chain & LogistikCold-Chain & Archipelago Logistics": {
+    "ko": "콜드체인 및 군도(Archipelago) 물류 인프라"
+  },
+  "Gudang kargo umum tanpa pemantauan suhu presisi, rentan menurunkan kualitas produk biologis dan nutrisi sensitif.General ambient cargo handling with limited temperature visibility across Indonesia's tropical island geography.": {
+    "ko": "인도네시아 열대 도서 지형 전반에 걸친 온도 가시성 결여 및 일반 상온 화물 취급으로 인한 바이오 제제 및 온도 민감 영양 제품의 품질 저하 위험 노출."
+  },
+  "Fasilitas Cold Room 2°C–8°C berstandar CDOB, pemantauan suhu berkesinambungan, serta jaringan pengiriman multi-hub (Jakarta/BSD, Bandung, dan koridor provinsi utama).CDOB-aligned 2°C–8°C Cold Room infrastructure, continuous temperature telemetry, and multi-hub dispatch connecting Greater Jakarta/BSD, Bandung, and major islands.": {
+    "ko": "의약품 유통관리기준(CDOB) 준수 2°C–8°C 콜드룸 인프라, 실시간 연속 온도 원격 측정(Telemetry), 자카르타 대도시권/BSD·반둥 및 주요 도서 권역을 연결하는 멀티 허브 출하 네트워크."
+  },
+  "Arsitektur Kanal PenjualanOmnichannel Commercial Reach": {
+    "ko": "옴니채널 영업 아키텍처 및 커머셜 도달 범위"
+  },
+  "Terbatas pada satu jalur grosir luring (offline) tanpa visibilitas ke pengguna akhir, klinik, maupun ekosistem digital.Confined to a single offline wholesale tier with minimal visibility into veterinary clinics, farms, or digital buyers.": {
+    "ko": "동물병원, 축산 농가 및 디지털 바이어에 대한 가시성이 결여된 단일 오프라인 도매 계층에 국한된 유통 구조."
+  },
+  "Omnichannel Terpadu: Penjualan langsung B2B ke klinik dokter hewan & peternakan + grosir digital (sisMarket.id, PetCentric PRO) + ritel O2O (sispet.id, Shopee, Tokopedia).Unified Omnichannel Engine: Direct B2B clinical & farm sales forces paired with digital wholesale (sisMarket.id, PetCentric PRO) and O2O retail marketplaces.": {
+    "ko": "통합 옴니채널 엔진: 전문 수의 임상 병원 및 농가 직판 B2B 영업 조직과 디지털 도매(sisMarket.id, PetCentric PRO) 및 O2O 리테일 마켓플레이스 결합 체계."
+  },
+  "Edukasi Pasar & Penguatan MerekClinical Authority & Brand Building": {
+    "ko": "임상 전문성 기반 권위 구축 및 브랜드 빌딩"
+  },
+  "Sekadar mendistribusikan barang tanpa edukasi teknis, sehingga merek sulit membangun loyalitas jangka panjang.Passive product catalog listing without scientific education or localized brand storytelling.": {
+    "ko": "학술·기술적 교육 및 현지화된 브랜드 스토리텔링 부재로 장기적 고객 로열티 창출이 불가능한 수동적 상품 카탈로그 등재 방식."
+  },
+  "Pembangunan otoritas merek menyeluruh melalui simposium ilmiah bersama PDHI, pelatihan akademi grooming IRUKA, pameran industri, dan studio Studio Butter / sisTV.id.End-to-end brand building via PDHI veterinary symposia, IRUKA Korean grooming academy training, major industry expos, and Studio Butter / sisTV.id live media.": {
+    "ko": "인도네시아 수의사회(PDHI) 학술 심포지엄, IRUKA 한국 애견미용 아카데미 교육, 주요 산업 엑스포, Studio Butter / sisTV.id 라이브 미디어를 아우르는 엔드투엔드(End-to-End) 브랜드 권위 구축 체계."
+  },
+  "Dimensi StrategisStrategic Dimension": {
+    "ko": "전략적 평가 차원(Strategic Dimension)"
+  },
+  "Pola Distribusi & Perdagangan KonvensionalConventional Linear Trade & Distribution": {
+    "ko": "기존 선형적 무역 및 유통 모델(Conventional Linear Trade & Distribution)"
+  },
+  "Sinergi Eksekutif Lintas Negara: Kolaborasi langsung antara tim kepemimpinan Korea dan spesialis komersial Indonesia dalam merancang strategi ekspansi pasar B2B yang presisi. Cross-Border Executive Alignment: Direct collaboration between Korean leadership and Indonesian commercial specialists crafting high-trust B2B market-entry roadmaps.": {
+    "ko": "국경을 초월한 최고경영진 전략 정렬(Cross-Border Executive Alignment): 한국 본사 리더십과 인도네시아 커머셜 스페셜리스트 간의 직속 협업을 통한 고신뢰 기반의 정밀 B2B 시장 진입 로드맵 수립."
+  },
+  "Pusat Operasi Data & AI Commerce: Pemantauan tren permintaan pasar, kepatuhan regulasi, serta pergerakan distribusi lintas provinsi di kepulauan Indonesia. AI Commerce & Archipelago Operations Desk: Continuous analysis of regional demand signals, regulatory updates, and multi-province supply chain performance.": {
+    "ko": "AI 커머스 & 도서 지역 운영 데스크: 인도네시아 군도 전역의 권역별 수요 시그널, 규제 준수 업데이트 및 다주(Multi-province) 공급망 성과에 대한 지속적인 심층 분석 파이프라인 가동."
+  },
+  "Visi One Health & Jaringan Global *SC: Menghubungkan inovasi bioteknologi, nutrisi, dan teknologi digital antara Seoul, Singapura, Jakarta, dan Bandung. One Health Vision & *SC Global Corridor: Connecting bio-healthcare, nutrition, and digital platform innovation across Seoul, Singapore, Jakarta, and Bandung.": {
+    "ko": "원헬스(One Health) 비전 및 *SC 글로벌 코리도: 서울, 싱가포르, 자카르타, 반둥을 연결하는 바이오 헬스케어, 뉴트리션 및 디지털 플랫폼 혁신의 전략적 통합."
+  },
+  "Tim Regulasi & Dokumen NIE ResmiIn-House Kementan & BPOM Regulatory Desk": {
+    "ko": "사내 Kementan 및 BPOM 규제 대응 데스크: 공식 인허가(NIE) 및 규제 컴플라이언스 전담 본부"
+  },
+  "Cold Room 2°C–8°C Berstandar CDOBCDOB 2°C–8°C Biological Cold Room": {
+    "ko": "CDOB 기준 충족 2°C–8°C 바이오 콜드룸(Cold Room)"
+  },
+  "Paviliun Pameran B2B & Branding NasionalNational B2B Trade Expo & Clinical Branding": {
+    "ko": "국가 단위 B2B 무역 엑스포 및 클리니컬 브랜딩 관"
+  },
+  "Aliansi Strategis Prinsipal Korea & GlobalKorea–Indonesia Strategic Principal Alliances": {
+    "ko": "한-인니 전략적 원개발사(Principal) 얼라이언스"
+  },
+  "20+ TAHUN LEGACY INDONESIA • REBORN AS A SISTAR COMPANY (*SC)": {
+    "ko": "20년 이상의 인도네시아 레거시 • SISTAR Company(*SC)로의 재탄생"
+  },
+  "20+ YEARS INDONESIAN LEGACY • REBORN AS A SISTAR COMPANY (*SC)": {
+    "ko": "20년 이상의 인도네시아 레거시 • SISTAR Company(*SC)로의 재탄생"
+  },
+  "Mulai Kemitraan Strategis B2B →": {
+    "ko": "B2B 전략적 파트너십 구축 →"
+  },
+  "Explore B2B Strategic Partnership →": {
+    "ko": "B2B 전략적 파트너십 모색 →"
+  },
+  "Lihat Mesin AI Biondi & *SC": {
+    "ko": "Biondi 및 *SC AI 엔진 살펴보기"
+  },
+  "Discover Biondi & *SC AI Engine": {
+    "ko": "Biondi 및 *SC AI 엔진 도입 확인"
+  },
+  "Jelajahi 6 Unit Bisnis": {
+    "ko": "6대 핵심 비즈니스 유닛 살펴보기"
+  },
+  "Browse 6 Business Units": {
+    "ko": "6대 핵심 비즈니스 유닛 둘러보기"
+  },
+  "Jembatan Strategis Korea–Indonesia–Global: Sinergi kepatuhan lokal 20+ tahun dengan arsitektur perdagangan AI *SC.": {
+    "ko": "한국–인도네시아–글로벌 전략적 가교: 20년 이상의 현지 규제 전문성과 *SC AI 무역 아키텍처의 결합 시너지."
+  },
+  "Strategic Korea–Indonesia–Global Bridge: Combining 20+ years of local regulatory mastery with *SC AI trade architecture.": {
+    "ko": "한국–인도네시아–글로벌 전략적 가교: 20년 이상의 현지 규제 컴플라이언스 역량과 *SC AI 무역 아키텍처의 결합."
+  },
+  "Hub Korporat Indonesia (BSD Tangerang & Bandung)": {
+    "ko": "인도네시아 코퍼레이트 거점 허브 (BSD 땅그랑 및 반둥)"
+  },
+  "Indonesia Corporate Hubs (BSD Tangerang & Bandung)": {
+    "ko": "인도네시아 코퍼레이트 거점 허브 (BSD 땅그랑 및 반둥)"
+  },
+  "Biondi Indonesia — Penggerak Bisnis Baru AI & Digital": {
+    "ko": "Biondi Indonesia — 차세대 AI 및 디지털 신사업 추진 엔진"
+  },
+  "Biondi Indonesia — Flagship AI & Digital Enabler": {
+    "ko": "Biondi Indonesia — 플래그십 AI 및 디지털 이네이블러(Enabler)"
+  },
+  "20+ Yrs": {
+    "ko": "20년 이상의 검증된 업력 (20+ Yrs)"
+  },
+  "Warisan Eksekusi Lapangan": {
+    "ko": "현장 실행의 헤리티지"
+  },
+  "Proven Ground Heritage": {
+    "ko": "검증된 필드 실행 헤리티지 (Proven Ground Heritage)"
+  },
+  "Pengalaman nyata perizinan impor, distribusi klinis, peternakan, dan pengembangan pasar di Indonesia.": {
+    "ko": "인도네시아 수입 인허가 라이선싱, 임상 유통, 축산 및 시장 개척 전반에 걸친 실질적 현장 실행 전문성."
+  },
+  "Deep hands-on mastery in Indonesian import licensing, clinical supply, livestock projects, and brand building.": {
+    "ko": "인도네시아 수입 인허가 규제 대응, 임상 공급망, 축산 프로젝트 및 브랜드 빌딩에 대한 심층적 실무 역량."
+  },
+  "33+ Prov": {
+    "ko": "33개 이상의 주 전역 커버리지 (33+ Prov)"
+  },
+  "Jangkauan Distribusi Kepulauan": {
+    "ko": "군도 전역 유통망 커버리지"
+  },
+  "Archipelago Distribution Reach": {
+    "ko": "군도(도서) 전역을 아우르는 유통망 도달력"
+  },
+  "Jaringan B2B yang melayani ratusan klinik dokter hewan, peternakan komersial, grosir daerah, dan ritel modern.": {
+    "ko": "수백 개의 동물병원, 기업형 상업 농가, 권역별 도매상 및 현대식 리테일 채널을 관통하는 B2B 네트워크."
+  },
+  "Multi-island B2B corridors serving hundreds of vet clinics, commercial farms, regional wholesalers, and modern retail.": {
+    "ko": "수백여 수의 클리닉, 대형 상업 농장, 지역 거점 도매상 및 현대적 유통 채널을 포괄하는 다도해(Multi-island) B2B 코리더."
+  },
+  "Tata Kelola Regulasi & Cold-Chain": {
+    "ko": "규제 거버넌스 및 콜드체인 무결성"
+  },
+  "Regulatory & Cold-Chain Rigor": {
+    "ko": "규제 컴플라이언스 및 엄격한 콜드체인 통제"
+  },
+  "Registrasi Kementan RI / BPOM (NIE), kesiapan e-Catalogue pemerintah, dan infrastruktur penyimpanan berstandar CDOB.": {
+    "ko": "인도네시아 농림부(Kementan RI) 및 식약청(BPOM) 등록(NIE), 정부 공공 e-Catalogue 조달 즉응력, CDOB 기준의 저온 보관 인프라 완비."
+  },
+  "In-house Kementan RI / BPOM dossier management, public tender readiness, and CDOB temperature-monitored storage.": {
+    "ko": "자체 Kementan RI / BPOM 인허가 도시에(Dossier) 거버넌스, 정부 공공 조달 입찰 대응 태세 및 CDOB 규격의 온습도 모니터링 저장 인프라."
+  },
+  "8 Hubs": {
+    "ko": "8대 전략 허브 (8 Hubs)"
+  },
+  "Konektivitas Global *SC & AI": {
+    "ko": "*SC 글로벌 연결성 및 AI 인프라"
+  },
+  "*SC Global & AI Connectivity": {
+    "ko": "*SC 글로벌 네트워크 및 AI 연결성"
+  },
+  "Terhubung langsung dengan koridor *SC di Korea, Singapura, Vietnam, Jepang, Tiongkok, India, dan Amerika Serikat.": {
+    "ko": "한국, 싱가포르, 베트남, 일본, 중국, 인도, 미국을 관통하는 *SC 전략 코리더와의 직결 연계."
+  },
+  "Directly synchronized with *SC operational corridors across Korea, Singapore, Vietnam, Japan, China, India, and the USA.": {
+    "ko": "한국, 싱가포르, 베트남, 일본, 중국, 인도 및 미국 전역의 *SC 운영 코리더와 실시간 동기화."
+  },
+  "EXECUTIVE MANIFESTO • MISI & TRANSFORMASI": {
+    "ko": "EXECUTIVE MANIFESTO • 미션 & 트랜스포메이션"
+  },
+  "Komitmen Kami kepada Mitra Korea & Global: \"Bisnis Anda Diwujudkan dengan Cara Baru & Progresif\"": {
+    "ko": "한국 및 글로벌 파트너를 향한 당사의 서약: \"혁신적이고 진취적인 방식으로 귀사의 비즈니스를 실현합니다\""
+  },
+  "Our Pledge to Korean & Global Partners: \"Realizing Your Business in Fresh, Progressive Ways\"": {
+    "ko": "한국 및 글로벌 파트너를 향한 당사의 서약: \"새롭고 진보적인 방식으로 귀사의 비즈니스를 구현합니다\""
+  },
+  "PARADIGM SHIFT FRAMEWORK • MENGAPA PT. SISTAR INDONESIA": {
+    "ko": "패러다임 전환 프레임워크(PARADIGM SHIFT FRAMEWORK) • 왜 PT. SISTAR INDONESIA인가"
+  },
+  "★ CORE AI & NEW-BUSINESS VANGUARD • BIONDI INDONESIA": {
+    "ko": "★ 핵심 AI 및 신사업 선봉(CORE AI & NEW-BUSINESS VANGUARD) • BIONDI INDONESIA"
+  },
+  "Jembatan Ideasi & Strategi Lintas Negara Korea–Indonesia": {
+    "ko": "한국–인도네시아 크로스보더 아이데이션 및 전략 브리지"
+  },
+  "Korea–Indonesia Cross-Border Ideation & Strategy Hub": {
+    "ko": "한국–인도네시아 크로스보더 아이데이션 및 전략 허브"
+  },
+  "Rekayasa Platform AI Commerce & Solusi IT Terpadu": {
+    "ko": "AI 커머스 플랫폼 엔지니어링 및 통합 IT 솔루션"
+  },
+  "Closed-Loop AI Commerce & Platform Engineering": {
+    "ko": "폐루프(Closed-Loop) AI 커머스 및 플랫폼 엔지니어링"
+  },
+  "Biondi Studio & sisTV.id Digital Content / Live Commerce": {
+    "ko": "Biondi Studio & sisTV.id 디지털 콘텐츠 / 라이브 커머스"
+  },
+  "Biondi Studio & sisTV.id Live-Commerce Broadcast Lab": {
+    "ko": "Biondi Studio & sisTV.id 라이브 커머스 방송 랩"
+  },
+  "Akselerasi Kemitraan Merek, O2O & Waralaba Nasional": {
+    "ko": "브랜드 파트너십 가속화, O2O 및 전국 단위 프랜차이즈 확장"
+  },
+  "Brand Scaling, O2O Marketplace & Franchise Enablement": {
+    "ko": "브랜드 스케일링, O2O 마켓플레이스 및 프랜차이즈 이네이블먼트"
+  },
+  "Pusat Operasi Performa Digital & Analitik Mitra B2B": {
+    "ko": "디지털 퍼포먼스 운영 및 B2B 파트너 애널리틱스 센터"
+  },
+  "AI Commerce Operations & Partner Performance Hub": {
+    "ko": "AI 커머스 운영 및 파트너 퍼포먼스 허브"
+  },
+  "Pelajari Selengkapnya tentang Biondi & Platform AI →": {
+    "ko": "Biondi 및 AI 플랫폼 부문 자세히 알아보기 →"
+  },
+  "Explore Full Biondi & AI Platforms Division →": {
+    "ko": "Biondi 및 AI 플랫폼 사업부 총람 →"
+  },
+  "KATEGORISASI BISNIS TERPADU • MPA ARCHITECTURE": {
+    "ko": "통합 비즈니스 분류 체계 • MPA ARCHITECTURE"
+  },
+  "01 • AI & Digital Enabler": {
+    "ko": "01 • AI & 디지털 이네이블러"
+  },
+  "Buka Halaman Divisi →": {
+    "ko": "사업 부문 페이지 바로가기 →"
+  },
+  "Explore Division Page →": {
+    "ko": "사업 부문 상세 안내 →"
+  },
+  "02 • Livestock & Biologicals": {
+    "ko": "02 • 축산 및 바이오로직스"
+  },
+  "Vaksin & Biologis": {
+    "ko": "백신 및 생물학적 제제"
+  },
+  "Biosekuriti Peternakan": {
+    "ko": "축산 바이오시큐리티"
+  },
+  "e-Catalogue / Tender": {
+    "ko": "e-카탈로그 및 입찰 조달"
+  },
+  "Joint R&D": {
+    "ko": "공동 연구개발 (Joint R&D)"
+  },
+  "03 • Clinical Diagnostics": {
+    "ko": "03 • 임상 진단 (Clinical Diagnostics)"
+  },
+  "Rapid POCT Kits": {
+    "ko": "신속 현장진단(POCT) 키트"
+  },
+  "Alvedia Blood Typing": {
+    "ko": "Alvedia 혈액형 판정 시스템"
+  },
+  "Rx Vet Dermatology": {
+    "ko": "수의 피부질환 전문 처방의약품 (Rx)"
+  },
+  "PDHI Symposia": {
+    "ko": "PDHI 학술 심포지엄"
+  },
+  "04 • Blue Economy": {
+    "ko": "04 • 블루 이코노미 (Blue Economy)"
+  },
+  "Kesehatan Udang & Ikan": {
+    "ko": "수산(새우·어류) 헬스케어"
+  },
+  "Biosekuriti Tambak": {
+    "ko": "양식장 바이오시큐리티"
+  },
+  "Nutrisi Akuatik": {
+    "ko": "수산 기능성 영양 솔루션"
+  },
+  "Korea–ID R&D": {
+    "ko": "한-인니 공동 R&D"
+  },
+  "05 • Pet Nutrition & Retail": {
+    "ko": "05 • 반려동물 영양 및 리테일"
+  },
+  "K-Pet Food Premium": {
+    "ko": "프리미엄 K-펫푸드"
+  },
+  "Distribusi Grosir B2B": {
+    "ko": "B2B 도매 유통"
+  },
+  "06 • Franchise & Academy": {
+    "ko": "06 • 프랜차이즈 & 아카데미"
+  },
+  "Korean Grooming School": {
+    "ko": "코리안 그루밍 아카데미"
+  },
+  "Pet Travel Relocation": {
+    "ko": "반려동물 글로벌 리로케이션 솔루션"
+  },
+  "INDONESIA B2B MARKET-ENTRY ARCHITECTURE • END-TO-END EXECUTION": {
+    "ko": "인도네시아 B2B 시장 진입 아키텍처 • 엔드투엔드 실행"
+  },
+  "STAGE 01 • COMPLIANCE": {
+    "ko": "STAGE 01 • 컴플라이언스"
+  },
+  "STAGE 02 • COLD-CHAIN": {
+    "ko": "STAGE 02 • 콜드체인"
+  },
+  "STAGE 03 • B2B CHANNELS": {
+    "ko": "STAGE 03 • B2B 채널"
+  },
+  "STAGE 04 • AI & MEDIA": {
+    "ko": "STAGE 04 • AI & 미디어"
+  },
+  "EXECUTIVE DUE DILIGENCE • PERTANYAAN MITRA B2B": {
+    "ko": "익스큐티브 듀 딜리전스(Due Diligence) • B2B 파트너십 문의"
+  },
+  "PARTNER WITH PT. SISTAR INDONESIA • A SISTAR COMPANY": {
+    "ko": "PT. SISTAR INDONESIA 파트너십 협약 • A SISTAR COMPANY"
+  },
+  "Buka Halaman Kemitraan B2B →": {
+    "ko": "B2B 파트너십 페이지 이동 →"
+  },
+  "Go to B2B Partnership Hub →": {
+    "ko": "B2B 파트너십 허브 바로가기 →"
+  },
+  "Pelajari Profil & Warisan 20 Tahun": {
+    "ko": "20년 헤리티지 및 기업 프로파일 검토"
+  },
+  "Read 20-Year Corporate Profile": {
+    "ko": "20개년 기업 프로파일 열람"
+  },
+  "Kontak Langsung Eksekutif B2B": {
+    "ko": "B2B 최고경영진 직통 채널"
+  },
+  "Direct Executive B2B Desk": {
+    "ko": "익스큐티브 B2B 다이렉트 데스크"
+  },
+  "Bahasa Layanan: Bahasa Indonesia • English • 한국어": {
+    "ko": "지원 언어: 인도네시아어 • 영어 • 한국어"
+  },
+  "Languages Supported: Bahasa Indonesia • English • Korean": {
+    "ko": "지원 언어: 인도네시아어 • 영어 • 한국어"
+  },
+  "Email Korporat:": {
+    "ko": "공식 기업 이메일:"
+  },
+  "Indonesia Executive Desk (WhatsApp):": {
+    "ko": "인도네시아 전담 임원 데스크 (WhatsApp):"
+  },
+  "Korea & Global Alliance Desk:": {
+    "ko": "한국 및 글로벌 얼라이언스 데스크:"
+  },
+  "SISTAR BH Korea Co., Ltd. Precision In-Vitro Diagnostics, Medical Analyzers & KVGMP Veterinary Manufacturing.": {
+    "ko": "(주)씨스타비에이치코리아 (SISTAR BH Korea Co., Ltd.) 초정밀 체외진단(IVD), 의료용 분석기기 및 KVGMP 동물용의약품 제조."
+  },
+  "Full-Spectrum One Health Manufacturing: From 10-Minute Clinic Assays & Optical Readers to KVGMP Therapeutics.": {
+    "ko": "원헬스(One Health) 전주기 제조: 10분 현장진단 키트 및 광학 리더기부터 KVGMP 의약품 생산까지."
+  },
+  "Korean Core IP & Master Formulation Paired with Tariff-Advantaged Saigon Hi-Tech Park Cleanroom Scale.": {
+    "ko": "한국 본원의 핵심 원천 IP 및 마스터 포뮬레이션과 사이공 하이테크 파크(SHTP) 관세 혜택 기반 클린룸 대량 양산 역량의 결합."
+  },
+  "19 Vet & Swine POCT Kits": {
+    "ko": "반려동물 및 양돈용 POCT 키트 19종"
+  },
+  "OPTIBIO™ FIA Readers": {
+    "ko": "OPTIBIO™ 형광면역분석(FIA) 리더기"
+  },
+  "SafeCell™ & Human IVD": {
+    "ko": "SafeCell™ 및 인체용 체외진단(IVD)"
+  },
+  "38-SKU Hospital-Exclusive Veterinary Dermatology, Ayurvedic & VetRx Production": {
+    "ko": "동물병원 전용 반려동물 피부질환·아유르베다·VetRx 38개 SKU 생산 체계"
+  },
+  "Heritage & Certifications": {
+    "ko": "기업 헤리티지 및 글로벌 규제 인증"
+  },
+  "IVD & Medical Portfolio": {
+    "ko": "IVD 및 메디컬 포트폴리오"
+  },
+  "Dual Plants & Quality": {
+    "ko": "이원화 생산 인프라 및 품질 경영"
+  },
+  "Global CDMO & Investors": {
+    "ko": "글로벌 CDMO 및 기관 투자자(IR)"
+  },
+  "Serving as the dedicated bio-manufacturing and R&D corporation of *SC (sistarcompany.com), SISTAR BH Korea Co., Ltd. (SISTAR Bio Health Korea) brings over 25 years of regulated diagnostic and pharmaceutical engineering to global animal health, clinical hospitals, and food biosecurity. We unite our Korea Mother Factory & 4 Central R&D Labs with our 1,300 m² Class 10,000 Cleanroom Plant in Saigon Hi-Tech Park (DFU) under TÜV Rheinland ISO 13485, ISO/IEC 17025, KVGMP, and USDA/AOAC standards.": {
+    "ko": "*SC (sistarcompany.com)의 바이오 제조 및 R&D 전담 법인인 (주)씨스타비에이치코리아(SISTAR Bio Health Korea)는 25년 이상의 규제 적격 진단 및 제약 엔지니어링 역량을 바탕으로 글로벌 동물의료, 임상병원 및 식품 바이오시큐리티 분야를 선도합니다. 당사는 한국 마더 팩토리 및 4대 중앙 R&D 랩과 TÜV Rheinland ISO 13485, ISO/IEC 17025, KVGMP, USDA/AOAC 기준을 충족하는 사이공 하이테크 파크(DFU) 내 1,300m² 규모의 Class 10,000 클린룸 생산시설을 통합 운용하고 있습니다."
+  },
+  "Modeled on global veterinary and biosecurity leaders, SISTAR BH Korea Co., Ltd. integrates high-margin recurring diagnostic consumables, proprietary clinic analyzers, molecular PCR reagents, and hospital-exclusive veterinary pharmaceuticals under one unified ISO/GMP quality management system:": {
+    "ko": "글로벌 수의학 및 바이오시큐리티 선도 기업의 아키텍처를 벤치마킹한 (주)씨스타비에이치코리아는 고마진의 반복 매출 진단 소모품, 독자 개발 클리닉 분석기기, 분자진단 PCR 시약, 동물병원 전용 수의약품을 하나의 통합 ISO/GMP 품질경영시스템으로 구축하였습니다:"
+  },
+  "10–15 min lateral-flow cassettes for Canine (CPV, CDV, CHW, E.canis), Feline (FPV, FCoV, FIV/FeLV) & Swine ASFV.": {
+    "ko": "반려견(CPV, CDV, CHW, E.canis), 반려묘(FPV, FCoV, FIV/FeLV) 및 양돈 아프리카돼지열병(ASFV) 신속진단을 위한 10~15분 래피드 래터럴 플로우(LFA) 카세트."
+  },
+  "Quantitative optical immunofluorescence analyzers delivering numerical biomarker readouts & clinic EMR/LIS connectivity.": {
+    "ko": "수치화된 바이오마커 판독값 산출 및 원내 EMR/LIS 연동 인터페이스를 제공하는 정량 광학 형광면역분석기."
+  },
+  "96-well serological ELISA, nucleic acid extraction & multiplex qPCR assays for reference labs and herd biosecurity.": {
+    "ko": "표준 분석 기관(Reference Labs) 및 집단 생물안전성(Herd Biosecurity) 확보를 위한 96-well 혈청학적 ELISA, 핵산 추출 및 멀티플렉스 qPCR 어세이."
+  },
+  "Formalin-shielded zero-leak biopsy containers, H. pylori urease, reproductive hormones & multi-drug DOA panels.": {
+    "ko": "포르말린 차폐 누출 방지(Zero-Leak) 생검 용기, H. pylori 유레아제, 생식 호르몬 및 다제 남용약물(DOA) 스크리닝 패널."
+  },
+  "USDA/FGIS mycotoxin assays, AOAC PTM (#082502) seafood histamine, antibiotic residue & ATP hygiene swabs.": {
+    "ko": "USDA/FGIS 공인 곰팡이독소(Mycotoxin) 어세이, AOAC PTM (#082502) 수산물 히스타민, 항생제 잔류물 분석 및 ATP 위생 스왑."
+  },
+  "Beyond diagnostics, our Korean KVGMP / CGMP compounding reactors and blister lines manufacture the complete 38-SKU hospital-exclusive portfolio of SISTAR MedIX (4% Chlorhexidine stabilization, Miconazole synergy, Botanical & Ayurvedic dermatology, and VetRx tablets/liquids)—allowing global distributors to source both Diagnostics (Dx) and Therapeutics (Rx) from one manufacturer.": {
+    "ko": "진단(Dx) 영역을 넘어, 국내 KVGMP/CGMP 배합 리액터 및 블리스터 포장 라인을 통해 SISTAR MedIX의 38개 병원 전용 SKU 포트폴리오 전반(4% 클로르헥시딘 안정화, 미코나졸 시너지 제형, 보태니컬 & 아유르베다 피부과학 처방, VetRx 정제/액제)을 직접 제조함으로써, 글로벌 디스트리뷰터가 단일 제조사를 통해 진단(Dx) 및 치료제(Rx) 파이프라인을 원스톱으로 조달할 수 있도록 지원합니다."
+  },
+  "Single-site diagnostic factories expose importers to supply disruptions and high tariff walls. SISTAR BH Korea Co., Ltd. originates monoclonal antibody conjugation, core reagent concentrates, and KVGMP batches in South Korea while operating our Korean-transferred 1,300 m² Class 10,000 Cleanroom (DFU) in Ho Chi Minh City for high-yield ASEAN and global CDMO fulfillment:": {
+    "ko": "단일 생산 거점에 국한된 진단 제조 인프라는 수입업체에 치명적인 공급망 차질과 높은 관세 장벽 리스크를 초래합니다. SISTAR BH Korea Co., Ltd.는 대한민국 본사에서 단클론 항체 접합, 핵심 시약 농축액 합성 및 KVGMP 배치를 총괄 기획·제조하는 한편, 베트남 호치민에 한국 기술을 이관한 1,300m² 규모의 Class 10,000 클린룸(DFU)을 가동하여 아세안(ASEAN) 및 글로벌 CDMO 수요에 최적화된 고수율 생산 능력을 제공합니다:"
+  },
+  "Coordinates multi-brand FCL consolidation, K-SURE 30–60d export BNPL, and 24/7 Scarlet AI B2B trade clearing across 8 global bases.": {
+    "ko": "글로벌 8대 거점을 기반으로 한 멀티 브랜드 FCL 통합 선적, K-SURE 30–60일 수출 BNPL(선구매 후지불), 24/7 연중무휴 Scarlet AI B2B 무역 정산 및 통관 조정을 총괄 지원합니다."
+  },
+  "13+ year licensed Kementan/BPOM importer operating 5 archipelago CDOB hubs and S-Quick cold-chain fleets across 38 Indonesian provinces.": {
+    "ko": "인도네시아 Kementan/BPOM 인허가를 보유한 13년 이상의 공인 수입사로서, 38개 주 전역을 포괄하는 5개 군도 CDOB 거점 및 S-Quick 콜드체인 운송 플릿을 직영 운영합니다."
+  },
+  "15+ year medical device, OPTIBIO FIA, veterinary biologics, and AOAC seafood safety distribution network from HCMC and Hanoi offices.": {
+    "ko": "호치민 및 하노이 오피스를 거점으로 15년 이상 구축해 온 의료기기, OPTIBIO FIA, 동물용 생물학적 제제 및 AOAC 수산물 안전 진단 전문 유통 네트워크."
+  },
+  "1996–2026 milestones, TÜV ISO 13485/17025 vault & MEDICA Düsseldorf track record.": {
+    "ko": "1996–2026 핵심 연혁, TÜV ISO 13485/17025 글로벌 인증 자산 및 MEDICA 뒤셀도르프 트랙 레코드."
+  },
+  "19 Vet POCT clinical specs, OPTIBIO FIA, qPCR, SafeCell™ biopsy & USDA/AOAC assays.": {
+    "ko": "19종 동물용 POCT 임상 규격, OPTIBIO FIA, qPCR, SafeCell™ 생검 및 USDA/AOAC 공인 어세이."
+  },
+  "Korea 4 R&D labs, Vietnam SHTP cleanroom, KVGMP reactors & 16-item HPLC COA release.": {
+    "ko": "국내 4대 R&D 랩, 베트남 SHTP 클린룸, KVGMP 리액터 인프라 및 16개 항목 HPLC COA 출하 승인 체계."
+  },
+  "6-step OEM/ODM workflow, APQA CFS export files, consumable moat & IR contact desk.": {
+    "ko": "6단계 OEM/ODM 표준 워크플로우, APQA CFS 수출 인허가 도큐먼트, 소모품 락인 해자(Consumable Moat) 및 IR 전용 소통 데스크."
+  },
+  "1. IP & Reagent Sovereignty": {
+    "ko": "1. IP & 시약 주권(Reagent Sovereignty)"
+  },
+  "Relies on off-the-shelf bulk bases with minimal differentiation or clinical assay validation.": {
+    "ko": "독자적 차별화나 임상 어세이 유효성 검증이 전무한 범용 기성(Off-the-shelf) 벌크 베이스에 의존."
+  },
+  "Korea Central R&D Hub: Proprietary antibody pair screening, gold/fluorescent conjugation, qPCR primer design & HPLC active stabilization.": {
+    "ko": "한국 중앙 R&D 허브: 독점적 항체 페어 스크리닝, 골드/형광 나노 접합, qPCR 프라이머 디자인 및 HPLC 기반 유효 활성 안정화 기술 내재화."
+  },
+  "2. Cleanroom & Humidity Control": {
+    "ko": "2. 클린룸 환경 및 온·습도 정밀 제어(Humidity Control)"
+  },
+  "Ambient assembly prone to tropical moisture degradation and false-positive strip drift.": {
+    "ko": "일반 대기 노출 조립 방식으로 인한 열대성 수분 침투 변성 및 스트립 위양성(False-Positive) 편차 발생 위험."
+  },
+  "Low-RH (<20% RH) Class 10,000 Cleanrooms in both Korea & Vietnam SHTP, ensuring 18–24 month 2°C–30°C equatorial stability.": {
+    "ko": "한국 본사 및 베트남 SHTP 내 초저습(<20% RH) Class 10,000 클린룸 구축: 적도권 열대 기후 조건(2°C–30°C)에서도 18–24개월 유통 안정성 보장."
+  },
+  "3. Third-Party Quality Audits": {
+    "ko": "3. 공인 제3자 품질 감사(Third-Party Quality Audits)"
+  },
+  "Self-declared factory QC without accredited ISO 17025 testing laboratory competence.": {
+    "ko": "공인 ISO 17025 시험기관 적격성이 결여된 공장 자체 선언형 QC"
+  },
+  "TÜV Rheinland ISO 13485:2016 + ISO/IEC 17025:2017 accredited batch release + 16-parameter quantitative COA on every lot.": {
+    "ko": "TÜV Rheinland ISO 13485:2016 + ISO/IEC 17025:2017 공인 배치 릴리스 + 전 로트 대상 16개 항목 정량적 COA 발행"
+  },
+  "4. Tariff & Supply Continuity": {
+    "ko": "4. 관세 최적화 및 공급 연속성"
+  },
+  "Single-port bottleneck and full MFN import duties across emerging markets.": {
+    "ko": "단일 항만 병목 현상 및 신흥 시장 전반의 MFN(최혜국대우) 관세 전액 부과 리스크"
+  },
+  "Dual-Origin Flexibility: Ship Made-in-Korea (KORUS / IK-CEPA / RCEP) or Made-in-Vietnam SHTP (ATIGA 0% ASEAN duty) seamlessly.": {
+    "ko": "듀얼 오리진(Dual-Origin) 유연성: Made-in-Korea(한미 FTA / IK-CEPA / RCEP) 및 베트남 SHTP산(ATIGA 0% 아세안 특혜관세) 제품의 단절 없는 글로벌 선적 지원"
+  },
+  "Manufacturing Dimension": {
+    "ko": "제조 역량 및 거버넌스 차원"
+  },
+  "Typical Single-Plant Cosmetic / Generic OEM": {
+    "ko": "통상적인 단일 공장 기반 화장품 / 제네릭 OEM"
+  },
+  "SISTAR BH Korea Co., Ltd. Dual-Shore GMP Architecture": {
+    "ko": "SISTAR BH Korea Co., Ltd. 듀얼 쇼어(Dual-Shore) GMP 아키텍처"
+  },
+  "SISTAR BIO HEALTH KOREA • 25+ YEARS IVD, MEDICAL DEVICE & DUAL-SHORE GMP MANUFACTURING": {
+    "ko": "SISTAR BIO HEALTH KOREA • 25년 이상의 체외진단(IVD), 의료기기 및 듀얼 쇼어 GMP 제조 전문성"
+  },
+  "Explore IVD & Device Specs ->": {
+    "ko": "체외진단(IVD) 및 의료기기 세부 규격 탐색 ->"
+  },
+  "Dual Plants & 16-Item QA ->": {
+    "ko": "듀얼 플랜트 인프라 및 16개 핵심 품질보증(QA) 지표 ->"
+  },
+  "ISO & GMP Registry Vault": {
+    "ko": "ISO & GMP 글로벌 인증 레지스트리 볼트"
+  },
+  "Global CDMO & IR Desk": {
+    "ko": "글로벌 CDMO & IR 데스크"
+  },
+  "KOREA MOTHER PLANT + VIETNAM SHTP (DFU)": {
+    "ko": "한국 마더 플랜트 + 베트남 SHTP (DFU)"
+  },
+  "IVD Diagnostics, Medical Device & GMP Export": {
+    "ko": "체외진단(IVD), 의료기기 및 GMP 글로벌 수출 거점"
+  },
+  "Korea Mother Plant + Vietnam SHTP 1,300 m²": {
+    "ko": "한국 마더 플랜트 + 베트남 SHTP 1,300m²"
+  },
+  "19 Rapid POCT Kits + 38 Vet Clinical/Rx SKUs": {
+    "ko": "19종 신속 현장진단(POCT) 키트 + 38종 동물용 임상/처방(Rx) SKU"
+  },
+  "Certified Mycotoxin & Histamine (#082502)": {
+    "ko": "공인 곰팡이독소(Mycotoxin) 및 히스타민(Histamine) 검출 규격 (#082502)"
+  },
+  "Global OEM/CDMO & Onshore Subsidiary Supply": {
+    "ko": "글로벌 OEM/CDMO 및 온쇼어(Onshore) 법인 공급망"
+  },
+  "SBH-01 // FIVE REGULATED DIAGNOSTIC, INSTRUMENT & BIO-HEALTH DIVISIONS": {
+    "ko": "SBH-01 // 5대 규제 승인 진단·정밀기기 및 바이오헬스 사업 부문"
+  },
+  "View Full Clinical Spec Matrices ->": {
+    "ko": "전체 임상 규격 매트릭스 확인 ->"
+  },
+  "19-Assay Spec Table ->": {
+    "ko": "19종 어세이 규격표 ->"
+  },
+  "Instrument Specs ->": {
+    "ko": "정밀 분석 기기 규격 ->"
+  },
+  "DIV 03 • ELISA & qPCR": {
+    "ko": "DIV 03 • ELISA 및 qPCR"
+  },
+  "Molecular Lineup ->": {
+    "ko": "분자진단 라인업 ->"
+  },
+  "Medical Devices ->": {
+    "ko": "의료기기 ->"
+  },
+  "DIV 05 • FOOD & FEED QA": {
+    "ko": "DIV 05 • 식품 및 사료 QA"
+  },
+  "Food Safety Specs ->": {
+    "ko": "식품 안전 규격 ->"
+  },
+  "INTEGRATED Dx + Rx SYNERGY // OFFICIAL KVGMP MANUFACTURER OF SISTAR MEDIX": {
+    "ko": "통합 Dx + Rx 시너지 // SISTAR MedIX 공식 KVGMP 인증 제조사"
+  },
+  "KVGMP Lines & 16-Item COA ->": {
+    "ko": "KVGMP 제조 라인 및 16개 품목 COA ->"
+  },
+  "Visit SISTAR MedIX Clinical Portal ->": {
+    "ko": "SISTAR MedIX 임상 포털 바로가기 ->"
+  },
+  "SBH-02 // DUAL-SHORE MANUFACTURING TOPOLOGY (KOREA MOTHER PLANT + VIETNAM SHTP)": {
+    "ko": "SBH-02 // 듀얼 쇼어 제조 토폴로지 (한국 마더 플랜트 + 베트남 SHTP)"
+  },
+  "SISTER TRADING HQ // [SC.KR]": {
+    "ko": "SISTER 무역 본부 // [SC.KR]"
+  },
+  "Open SISTAR Korea Trade Portal ->": {
+    "ko": "SISTAR 한국 무역 포털 바로가기 ->"
+  },
+  "INDONESIA ONSHORE MAH // [SC.ID]": {
+    "ko": "인도네시아 온쇼어 MAH // [SC.ID]"
+  },
+  "Open PT SISTAR Indonesia Portal ->": {
+    "ko": "PT SISTAR Indonesia 포털 바로가기 ->"
+  },
+  "VIETNAM 63-PROVINCE RAIL // [SC.VN]": {
+    "ko": "베트남 63개 성 유통·공급망(RAIL) // [SC.VN]"
+  },
+  "Open Official sistar.com.vn ->": {
+    "ko": "공식 sistar.com.vn 바로가기 ->"
+  },
+  "DOSSIER 01 • HERITAGE": {
+    "ko": "DOSSIER 01 • 헤리티지 (HERITAGE)"
+  },
+  "Open Dossier ->": {
+    "ko": "Dossier 열람 ->"
+  },
+  "DOSSIER 02 • SPECIFICATIONS": {
+    "ko": "DOSSIER 02 • 기술 및 플랫폼 사양"
+  },
+  "DOSSIER 03 • INFRASTRUCTURE": {
+    "ko": "DOSSIER 03 • 인프라스트럭처"
+  },
+  "DOSSIER 04 • CDMO & IR": {
+    "ko": "DOSSIER 04 • CDMO 및 IR"
+  },
+  "SISTAR Korea Co., Ltd. The AI-Driven Platform Coordinating Korean Export Trade from Factory Floor to Global Door.": {
+    "ko": "SISTAR Korea Co., Ltd. 제조 현장(Factory Floor)부터 글로벌 시장(Global Door)까지 한국의 수출 무역 전 과정을 총괄 조율하는 AI 기반 오케스트레이션 플랫폼."
+  },
+  "Why Global Buyers & Korean Manufacturers Choose an AI Trade Operating System Over Traditional Export Brokers.": {
+    "ko": "글로벌 바이어와 국내 제조사가 전통적 수출 중개인 대신 AI 무역 운영체제를 선택하는 전략적 이유."
+  },
+  "Proven Real-World Trade Execution Backed by 20+ Years of Operating Infrastructure.": {
+    "ko": "20년 이상의 실물 운영 인프라로 입증된 독보적 무역 실행력."
+  },
+  "Korean Brand Origination": {
+    "ko": "한국 브랜드 오리지네이션 (Origination)"
+  },
+  "K-SURE BNPL & Offsetting": {
+    "ko": "K-SURE BNPL 및 상계 정산 (Offsetting)"
+  },
+  "Buy4Me FCL Pooling": {
+    "ko": "Buy4Me FCL 풀링 (Pooling)"
+  },
+  "24/7 Intelligence-Core": {
+    "ko": "24/7 상시 가동 인텔리전스 코어"
+  },
+  "10-Container Korean Petfood Volume Commitment & Dazzle Export": {
+    "ko": "10개 컨테이너 규모 한국 펫푸드 물량 확약(Volume Commitment) 및 Dazzle 수출"
+  },
+  "38-SKU Vet Clinical & Prescription Diet Export Corridor": {
+    "ko": "38개 SKU 수의 임상 및 처방식 전용 수출 코리도어(Corridor)"
+  },
+  "Clinical K-Beauty, Bio-Proteins & QR Video Commerce": {
+    "ko": "클리니컬 K-뷰티, 바이오 프로틴 및 QR 비디오 커머스"
+  },
+  "Origin-Verified Crops, Spirulina Bio-Inputs & RaaS Export": {
+    "ko": "원산지 검증 농작물, 스피룰리나 바이오 인풋(Bio-Inputs) 및 RaaS 수출"
+  },
+  "Company & Milestones": {
+    "ko": "기업 개요 및 주요 마일스톤"
+  },
+  "Trade Finance & Verticals": {
+    "ko": "무역 금융 및 핵심 버티컬 부문"
+  },
+  "Investors & B2B Deal": {
+    "ko": "투자자 및 B2B 딜(Investors & B2B Deal)"
+  },
+  "Serving as the primary Korean international trading and AI commerce headquarters of *SC (sistarcompany.com — Signal Star Universe), SISTAR Korea Co., Ltd. unites SKU-level supply chain visibility, automated FTA customs compliance, multi-brand container consolidation, and K-SURE export trade finance on one autonomous operating system. Deliberately separated from heavy factory ownership, we scale category-leading Korean healthcare, pet nutrition, K-beauty, and ag-tech brands directly into our licensed onshore subsidiaries across 8 global hubs at t = 0.": {
+    "ko": "*SC(sistarcompany.com — Signal Star Universe)의 한국 글로벌 무역 및 AI 커머스 총괄 본부인 (주)씨스타코리아(SISTAR Korea Co., Ltd.)는 SKU 단위 공급망 가시성, 자동화된 FTA 통관 컴플라이언스, 멀티 브랜드 컨테이너 통합(Consolidation), 그리고 K-SURE 수출무역금융을 단일 자율 운영체제 상에 결합합니다. 자본 집약적인 공장 직접 소유를 전략적으로 배제(Asset-light)하여, 한국을 선도하는 헬스케어, 펫 뉴트리션, K-뷰티 및 애그테크 브랜드를 8대 글로벌 거점 내 기확보된 라이선스 기반 온쇼어(Onshore) 현지 법인으로 t = 0 시점에 즉각 스케일업합니다."
+  },
+  "Modeled on next-generation US technology-driven global trade platforms and fortified by *SC's own licensed onshore import corporations in Southeast Asia, SISTAR Korea Co., Ltd. eliminates fragmented freight forwarders, opaque sub-broker markups, and 90-day working-capital traps.": {
+    "ko": "미국 차세대 기술 기반 글로벌 무역 플랫폼 모델을 벤치마크하고 동남아시아 전역에 걸친 *SC 자체 인허가 온쇼어 수입 법인을 통해 견고히 뒷받침되는 (주)씨스타코리아는 파편화된 포워더, 불투명한 중개 수수료 마진, 90일 주기의 운전자본 고착 리스크를 원천적으로 제거합니다."
+  },
+  "24/7 multilingual B2B negotiation via Ms. Scarlet, SKU-level PO management, and container milestone telemetry.": {
+    "ko": "Ms. Scarlet 기반의 24/7 다국어 B2B 협상, SKU 단위 발주서(PO) 관리 및 컨테이너 마일스톤 텔레메트리."
+  },
+  "Exclusive export mandates with top Korean vet, petfood, K-beauty & green-bio makers with zero factory CapEx burden.": {
+    "ko": "공장 설비투자(CapEx) 부담 제로 기반의 국내 최정상 수의학, 펫푸드, K-뷰티 및 그린바이오 제조사 독점 수출 권한(Export Mandates) 확보."
+  },
+  "100% upfront payout to Korean factories upon B/L verification while vetted overseas buyers enjoy 30–60d credit terms.": {
+    "ko": "B/L 검증 즉시 국내 공장에 대한 100% 선지급 정산 집행 및 사전 검증된 해외 바이어 대상 30~60일 신용 공여(Credit Terms) 제공."
+  },
+  "Pools multi-brand Korean SKUs into single FCL containers backed by 50% advance deposits—slashing freight & MOQ barriers.": {
+    "ko": "50% 선수금을 기반으로 복수 한국 브랜드 SKU를 단일 FCL 컨테이너로 통합 풀링하여 운임 및 MOQ 장벽 획기적 감축."
+  },
+  "Overnight Data Factory, Exo-Brain RAG, and Qubit ERP running autonomous global trade & 75–85% GM SaaS.": {
+    "ko": "자율 무역 및 75~85% 매출총이익률(GM)의 SaaS를 구동하는 Overnight Data Factory, Exo-Brain RAG 및 Qubit ERP 연동 체계."
+  },
+  "For B2B principals and institutional investors, SISTAR Korea Co., Ltd. is not a conceptual startup—it is the AI-upgraded Korean trading engine executing concrete container volume commitments, clinical hospital supply, and digital commerce clearing today:": {
+    "ko": "B2B 발주처 및 기관 투자자에게 (주)씨스타코리아는 개념 검증 단계의 스타트업이 아닙니다. 실물 컨테이너 볼륨 약정, 임상 병원 공급, 디지털 커머스 정산을 현재 실시간 집행 중인 AI 고도화 기반 한국형 무역 엔진입니다."
+  },
+  "Structured multi-container direct manufacturer volume deals (SISPet / Dazzle 2nd-Gen 23%-moisture soft diets & Korean HACCP kibble) connecting Korean plants to Vietnam & Indonesia under zero-inventory pre-sold terms and RCEP preferential tariffs.": {
+    "ko": "무재고 사전 완판(Pre-sold) 조건 및 RCEP 특혜관세를 적용해 한국 제조 공장과 베트남 및 인도네시아를 직결하는 구조화된 멀티 컨테이너 제조사 직거래 볼륨 딜(SISPet / Dazzle 2세대 23% 수분 소프트 다이어트 및 국내 HACCP 건식 사료)."
+  },
+  "Originates Korean veterinary prescription nutrition (CHD Medics: Dr. Healmedix, ACAN, Anoredix) and clinical dermatology (SISTAR MedIX, Prunus) with APQA Free Sales documentation and strict 45%–65% hospital margin protection.": {
+    "ko": "APQA(농림축산검역본부) 자유판매증명(Free Sales) 공증 및 45%~65% 수준의 엄격한 병원 마진 보호 정책을 수반한 국내 동물병원 처방식 영양제(씨에이치디메딕스: 닥터힐메딕스, ACAN, 아노레딕스) 및 임상 더마톨로지(SISTAR MedIX, 프루너스) 소싱 및 딜 오리지네이션."
+  },
+  "Pairs Korean dermo-cosmetic and bioactive protein lines (Sismii, SisProteins, Forever Young) with SISTAR Studio's 10-asset/day AI video engine and QR-payment live commerce on mall.sisTV.": {
+    "ko": "국내 더모코스메틱 및 생리활성 단백질 라인(Sismii, SisProteins, Forever Young)과 SISTAR Studio의 일일 10개 에셋 제작 AI 비디오 엔진 및 mall.sisTV의 QR 결제 연동 라이브 커머스의 결합 체계."
+  },
+  "Acts as the exclusive international B2B off-take and hardware export arm for CosmoSeed—trading sisFarm Verify QR-authenticated specialty crops, Spirulina raw materials, and 5-Tier 3D spatial cultivation units.": {
+    "ko": "CosmoSeed의 독점적 글로벌 B2B 오프테이크(Off-take) 및 하드웨어 수출 창구 역할 수행 — sisFarm Verify QR 인증 특용작물, 스피루리나 원료, 5단 3D 공간 재배 유닛 무역 집행."
+  },
+  "2001–2026 corporate timeline, dual-entity governance split, and 8-hub leadership.": {
+    "ko": "2001–2026 기업 타임라인, 이원화된 법인 거버넌스 분할, 8대 글로벌 거점 리더십."
+  },
+  "Scarlet AI Control Tower, RCEP/CEPA customs engine, 24/7 RAG & Buy4Me FCL pooling.": {
+    "ko": "Scarlet AI 컨트롤 타워, RCEP/CEPA 관세 엔진, 24/7 RAG 및 Buy4Me FCL 풀링 체계."
+  },
+  "K-SURE export BNPL, 4-Way Qubit Offsetting, 5 Korean verticals & executed case studies.": {
+    "ko": "K-SURE 수출 BNPL, 4방향 Qubit 상계(4-Way Qubit Offsetting), 한국 5대 버티컬 및 기집행 케이스 스터디."
+  },
+  "Asset-light unit economics, margin architecture, brand onboarding & IR deal desk.": {
+    "ko": "에셋라이트(Asset-light) 유닛 이코노믹스, 마진 아키텍처, 브랜드 온보딩 및 IR 딜 데스크."
+  },
+  "1. Demand & MOQ Origination": {
+    "ko": "1. 수요 및 MOQ 오리지네이션(Demand & MOQ Origination)"
+  },
+  "Speculative bulk purchasing or rigid single-factory MOQs that lock out mid-sized overseas distributors.": {
+    "ko": "해외 중견 유통사의 시장 진입을 원천 차단하는 투기적 대량 매입 또는 단일 공장의 경직된 MOQ 구조."
+  },
+  "Buy4Me Demand Aggregation: Pre-locks 50% buyer deposits across 8 hubs and pools multi-factory Korean SKUs before production begins.": {
+    "ko": "Buy4Me 수요 집적(Demand Aggregation): 8대 글로벌 거점 전반에서 바이어 선수금 50%를 사전 확보(Pre-lock)하고 생산 개시 전 복수 한국 제조사의 SKU를 사전에 통합 풀링."
+  },
+  "2. Customs, HS & FTA Tariffs": {
+    "ko": "2. 통관, HS 코드 및 FTA 관세 최적화"
+  },
+  "Manual spreadsheet HS classification; frequent Lartas/quarantine holds and missed preferential FTA duty savings.": {
+    "ko": "수작업 스프레드시트 기반 HS 분류; 빈번한 수입제한(Lartas) 및 검역 계류, FTA 특혜 관세 절감 기회 실기(失機)."
+  },
+  "Exo-Brain Customs Engine: Automated 10-digit HS mapping, APQA/MFDS dossier pairing, and 0%–5% RCEP / IK-CEPA / AKFTA tariff tunneling.": {
+    "ko": "Exo-Brain 통관 엔진: 10단위 HS 자동 매핑, APQA/MFDS 인허가 도시에(Dossier) 페어링, RCEP / IK-CEPA / AKFTA 0%~5% 관세 터널링 구현."
+  },
+  "3. Working Capital & Credit Risk": {
+    "ko": "3. 운전자본 및 신용 리스크 관리"
+  },
+  "60-to-120-day receivable delays or costly letters of credit (L/C) straining both Korean makers and importers.": {
+    "ko": "60~120일에 달하는 매출채권 회수 지연 또는 고비용 신용장(L/C) 개설로 인한 국내 제조사 및 수입사 쌍방의 유동성 압박."
+  },
+  "K-SURE Export BNPL & 4-Way Offsetting: 100% upfront supplier settlement upon B/L while vetted overseas buyers receive 30–60d credit terms.": {
+    "ko": "K-SURE 수출 BNPL 및 4자간 상계 정산: B/L 발행 즉시 공급사 앞 100% 선지급 정산 집행, 검증된 해외 바이어 대상 30~60일 신용 공여 제공."
+  },
+  "4. Destination Control & Sell-Through": {
+    "ko": "4. 현지 유통 통제 및 최종 소진율(Sell-Through)"
+  },
+  "Visibility ends at CIF port unloading; zero control over local pricing, grey-market leakage, or clinic adoption.": {
+    "ko": "CIF 양하항 시점에서 가시성 단절; 현지 가격 정책, 그레이마켓 유출, 클리닉 침투율에 대한 통제력 부재."
+  },
+  "Direct Onshore Subsidiary Handoff: Ships directly into PT SISTAR Indonesia (5 hubs) & SISTAR Vietnam (63 provinces) with live QRIS/ERP sell-through telemetry.": {
+    "ko": "현지 자회사 직영 핸드오프: PT SISTAR Indonesia(5개 거점 허브) 및 SISTAR Vietnam(63개 성) 직납 체제, QRIS/ERP 기반 실시간 실판매 원격 측정(Telemetry)."
+  },
+  "Value Chain Stage": {
+    "ko": "밸류체인 단계"
+  },
+  "Conventional Export Broker / Trading House": {
+    "ko": "기존 수출 에이전시 / 종합상사 모델"
+  },
+  "SISTAR Korea Co., Ltd. [SC.KR] Autonomous Platform": {
+    "ko": "SISTAR Korea Co., Ltd. [SC.KR] 자율형 플랫폼"
+  },
+  "KOREA FLAGSHIP BASE • [SC.KR / SCK] • ASSET-LIGHT AI GLOBAL TRADE & ORIGINATION HQ": {
+    "ko": "한국 플래그십 베이스 • [SC.KR / SCK] • 에셋라이트 AI 글로벌 무역 & 오리지네이션 본부"
+  },
+  "Explore AI Trade OS ->": {
+    "ko": "AI Trade OS 탐색 ->"
+  },
+  "K-SURE Finance & Verticals ->": {
+    "ko": "K-SURE 파이낸싱 및 버티컬 솔루션 ->"
+  },
+  "25-Yr Lineage & Milestones": {
+    "ko": "25년의 역사적 계보 및 마일스톤"
+  },
+  "Investor & B2B Deal Desk": {
+    "ko": "투자자 및 B2B 딜 데스크"
+  },
+  "SEOUL / YONGIN HQ • BUSAN & INCHEON RAILS": {
+    "ko": "서울 / 용인 본사 • 부산 및 인천 물류 레일"
+  },
+  "Lived Overseas B2B Trade & Customs Mastery": {
+    "ko": "현장 검증된 해외 B2B 무역 및 통관 전문성"
+  },
+  "Simultaneous Demand, Supply & PG Clearing": {
+    "ko": "수요, 공급 및 PG 결제 동시 클리어링"
+  },
+  "RCEP & IK-CEPA Preferential Duty Tunneling": {
+    "ko": "RCEP 및 IK-CEPA 특혜관세 터널링"
+  },
+  "Upfront Korean Supplier Payout via K-SURE BNPL": {
+    "ko": "K-SURE BNPL 기반 국내 공급사 대금 선지급"
+  },
+  "Target Cross-Border B2B Trade Gross Margin": {
+    "ko": "목표 크로스보더 B2B 무역 매출총이익률"
+  },
+  "KR Origination to ID, VN, SG, CN, JP, US & IN": {
+    "ko": "KR 오리지네이션 기반 ID, VN, SG, CN, JP, US & IN 전개"
+  },
+  "SK-01 // FULL-STACK SUPPLY CHAIN CONTROL TOWER & ORIGINATION ARCHITECTURE": {
+    "ko": "SK-01 // 풀스택 공급망 컨트롤 타워 및 오리지네이션 아키텍처"
+  },
+  "Deep-Dive: Scarlet AI Control Tower ->": {
+    "ko": "심층 분석: Scarlet AI 컨트롤 타워 ->"
+  },
+  "DIV 01 • CONTROL TOWER": {
+    "ko": "DIV 01 • 컨트롤 타워"
+  },
+  "Open Control Tower ->": {
+    "ko": "컨트롤 타워 열람 ->"
+  },
+  "DIV 02 • BRAND SOURCING": {
+    "ko": "DIV 02 • 브랜드 소싱"
+  },
+  "View 5 Export Verticals ->": {
+    "ko": "5대 수출 버티컬 보기 ->"
+  },
+  "DIV 03 • TRADE CAPITAL": {
+    "ko": "DIV 03 • 트레이드 캐피털"
+  },
+  "Explore Trade Finance ->": {
+    "ko": "무역금융 솔루션 살펴보기 ->"
+  },
+  "DIV 04 • CONSOLIDATION": {
+    "ko": "DIV 04 • 콘솔리데이션"
+  },
+  "See Consolidation Model ->": {
+    "ko": "콘솔리데이션 모델 확인 ->"
+  },
+  "DIV 05 • UNMANNED AI OS": {
+    "ko": "DIV 05 • 무인 AI OS"
+  },
+  "Inspect 4 AI Engines ->": {
+    "ko": "4대 AI 엔진 검증 ->"
+  },
+  "STRUCTURAL BENCHMARK // LEGACY SEQUENTIAL EXPORT BROKERS VS. SISTAR KOREA AI TRADE OS": {
+    "ko": "구조적 벤치마크 // 레거시 순차형 수출 브로커 vs. SISTAR KOREA AI 무역 OS"
+  },
+  "ZERO DEAD-STOCK • END-TO-END VISIBILITY": {
+    "ko": "제로 데드스톡 • 엔드투엔드 가시성"
+  },
+  "SK-02 // VERIFIED COMMERCIAL EXECUTION & ACTIVE CROSS-BORDER MANDATES": {
+    "ko": "SK-02 // 검증된 상업적 실행력 및 액티브 크로스보더 맨데이트"
+  },
+  "View Full Deal Case Studies ->": {
+    "ko": "전체 딜 케이스 스터디 열람 ->"
+  },
+  "ACTIVE DEAL 01 • ZERO-INVENTORY VOLUME TRADE": {
+    "ko": "액티브 딜 01 • 무재고 볼륨 무역"
+  },
+  "10-FCL VOLUME PIPELINE": {
+    "ko": "10-FCL 볼륨 파이프라인"
+  },
+  "Deal Structure ->": {
+    "ko": "딜 구조 ->"
+  },
+  "ACTIVE DEAL 02 • HOSPITAL-EXCLUSIVE VET ORIGINATION": {
+    "ko": "액티브 딜 02 • 병원 독점 수의 오리지네이션"
+  },
+  "APQA CFS • 45–65% CLINIC GM": {
+    "ko": "APQA CFS • 45–65% 클리닉 GM"
+  },
+  "Vertical Specs ->": {
+    "ko": "버티컬 스펙 ->"
+  },
+  "ACTIVE DEAL 03 • K-BEAUTY & SHOPPABLE LIVE COMMERCE": {
+    "ko": "액티브 딜 03 • K-뷰티 및 쇼퍼블 라이브 커머스"
+  },
+  "70/30 PG CASHBACK ENGINE": {
+    "ko": "70/30 PG 캐시백 엔진"
+  },
+  "PG Mechanics ->": {
+    "ko": "PG 메커니즘 ->"
+  },
+  "ACTIVE DEAL 04 • AGENTIC AG-TECH & BIO-INPUT EXPORT": {
+    "ko": "액티브 딜 04 • 에이전틱 애그테크 및 바이오 인풋 수출"
+  },
+  "YIELD-LOCK QR VERIFIED": {
+    "ko": "YIELD-LOCK QR 검증 완료"
+  },
+  "Partner Track ->": {
+    "ko": "파트너 트랙 ->"
+  },
+  "CHAPTER 01 • CORPORATE": {
+    "ko": "챕터 01 • 코퍼레이트"
+  },
+  "Open Page ->": {
+    "ko": "페이지 열기 ->"
+  },
+  "CHAPTER 02 • TECHNOLOGY": {
+    "ko": "챕터 02 • 테크놀로지"
+  },
+  "CHAPTER 03 • CAPITAL & DEALS": {
+    "ko": "챕터 03 • 캐피털 & 딜"
+  },
+  "CHAPTER 04 • DILIGENCE": {
+    "ko": "챕터 04 • 딜리전스"
+  },
+  "Redirecting to https://sistar.com.vn/...": {
+    "ko": "https://sistar.com.vn/(으)로 리다이렉션 중..."
   }
 };
