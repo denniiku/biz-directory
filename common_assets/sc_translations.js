@@ -122804,5 +122804,899 @@ window.SC_TRANSLATIONS = {
   },
   "Surplus Enterprise Asset Deposited into 4-Way Clearing Pool Off-Peak GMP / HACCP Factory ODM Capacity (92% Credit Valuation Ratio) Vacant 3PL Warehouse, Cold-Room, or Farmland Slots — Space Bank (88% Ratio) COA-Verified Botanical, Bio-Input, or Nutrition Stock — Commodity Bank (90% Ratio) Regional Media Reach or Specialist Engineering/RA Hours — Time Bank (85% Ratio)": {
     "ko": "4자 청산 풀에 예치된 기업 잉여 자산: 비수기 GMP / HACCP 제조 공장 ODM 캐파 (92% 크레딧 평가 비율), 유휴 3PL 물류창고·저온저장고 또는 농경지 슬롯 — 공간 뱅크 (88% 비율), COA 검증 식물성 원료·바이오 원자재 또는 뉴트리션 재고 — 원자재 뱅크 (90% 비율), 권역별 미디어 리치 또는 전문 엔지니어링/RA 공수 — 타임 뱅크 (85% 비율)"
+  },
+  "Entangled Vertical Brands Powered by One Cognitive & Manufacturing Spine.": {
+    "ko": "단일 AI 인지 두뇌와 제조·통관 인프라 위에서 유기적으로 맞물려 성장하는 버티컬 브랜드 성좌.",
+    "id": "Konstelasi Merek Vertikal Terkait yang Ditenagai Satu Tulang Punggung AI & Manufaktur.",
+    "vi": "Chòm sao thương hiệu chuyên ngành gắn kết trên cùng một trục AI & sản xuất.",
+    "zh-CN": "由统一 AI 认知中枢与制造通关脊梁驱动的协同垂直品牌星座。",
+    "ja": "単一のAIコグニティブ基盤と製造・通関インフラ上で連動成長する垂直ブランド星座。"
+  },
+  "38 KVGMP Veterinary Therapeutics Engineered to Protect Hospital Margins.": {
+    "ko": "동물병원 처방 주권과 수익성을 보호하도록 설계된 38종 KVGMP 수의 임상 전문 라인업.",
+    "id": "38 Terapeutik Veteriner KVGMP yang Dirancang untuk Melindungi Margin Rumah Sakit Hewan.",
+    "vi": "38 chế phẩm thú y lâm sàng KVGMP được thiết kế nhằm bảo vệ biên lợi nhuận bệnh viện thú y.",
+    "zh-CN": "专为守护动物医院处方主权与利润空间打造的 38 款 KVGMP 临床兽药系列。",
+    "ja": "動物病院の処方主権と収益性を守るために設計された38種KVGMP動物用臨床製品群。"
+  },
+  "46+ Korean-Extruded Companion Diets Across Four Specialized Sub-Brands.": {
+    "ko": "4대 전문 서브브랜드로 구성된 46종 이상의 한국산 반려동물 기능성 뉴트리션 포트폴리오.",
+    "id": "46+ Nutrisi Hewan Kesayangan Ekstrusi Korea di Empat Sub-Merek Spesialis.",
+    "vi": "Hơn 46 dòng dinh dưỡng thú cưng sản xuất tại Hàn Quốc thuộc bốn thương hiệu chuyên biệt.",
+    "zh-CN": "涵盖四大专业子品牌的 46+ 款韩国精制伴侣动物功能营养产品矩阵。",
+    "ja": "4つの専門サブブランドにわたる46種以上の韓国製ペット機能性ニュートリション群。"
+  },
+  "Precision Water-Chemistry AI, Spirulina Live Nutrition & 3D Living Aquariums.": {
+    "ko": "정밀 수질·병원체 AI, 알칼리 스피룰리나 생먹이 영양 및 3D 라이브 데스크탑 아쿠아리움.",
+    "id": "AI Kimia Air Presisi, Nutrisi Hidup Spirulina & Akuarium Hidup 3D.",
+    "vi": "AI kiểm soát chất lượng nước chính xác, Dinh dưỡng tươi Spirulina & Thủy cung sống 3D.",
+    "zh-CN": "精密水质与病原 AI 监测、螺旋藻鲜活营养及 3D 桌面活体水族馆。",
+    "ja": "精密水質AIモニタリング、スピルリナ生餌栄養＆3Dリビング・デスクトップアクアリウム。"
+  },
+  "Protecting Tropical Poultry, Swine & Ruminant Integrators From Port to Farm-Gate.": {
+    "ko": "항만 통관부터 농장 현장까지 열대 가금·양돈·축우 계열화 농가를 지키는 콜드체인 방역 솔루션.",
+    "id": "Melindungi Integrator Unggas, Babi & Ruminansia Tropis dari Pelabuhan hingga Gerbang Peternakan.",
+    "vi": "Bảo vệ các trang trại gia cầm, heo & gia súc nhiệt đới từ cảng nhập khẩu đến tận trại.",
+    "zh-CN": "从港口清关直达牧场一线，全方位守护热带家禽、生猪与反刍畜牧集团生物安全。",
+    "ja": "港湾通関から農場現場まで熱帯地域の養鶏・養豚・畜産インテグレーターを守るコールドチェーン防疫。"
+  },
+  "Open Sub-Monograph →": {
+    "ko": "세부 모노그래프 열기 →",
+    "id": "Buka Sub-Monograf →",
+    "vi": "Mở chuyên khảo con →",
+    "zh-CN": "打开子专题报告 →",
+    "ja": "サブモノグラフを開く →"
+  },
+  "scarlett the cat": {
+    "ko": "스칼렛 더 캣 (Scarlett The Cat)"
+  },
+  "forever young dog": {
+    "ko": "포에버 영 독 (Forever Young Dog)"
+  },
+  "dazzle": {
+    "ko": "대즐 (Dazzle)"
+  },
+  "DAZZLE ↗": {
+    "ko": "대즐 (Dazzle)"
+  },
+  "sistar edu: education": {
+    "ko": "SISTAR Edu 교육"
+  },
+  "sismii: beauty": {
+    "ko": "시스미 뷰티"
+  },
+  "sistar dx: diagnostics": {
+    "ko": "SISTAR Dx 진단 솔루션"
+  },
+  "sispharm: livestock": {
+    "ko": "SISPharm 축산"
+  },
+  "sisloa: apparel": {
+    "ko": "Sisloa 어패럴"
+  },
+  "Open Dossier →": {
+    "ko": "Dossier 열람 ->"
+  },
+  "sisPet Inc. 46+ Korean-Extruded Companion Diets Across Four Specialized Sub-Brands.": {
+    "ko": "sisPet Inc. 4대 특화 서브 브랜드를 아우르는 46종 이상의 한국산 익스트루전(압출 성형) 반려동물 포뮬러 포트폴리오."
+  },
+  "Full-Spectrum Price, Species & Pack-Size Coverage in One FCL Container": {
+    "ko": "단일 FCL 컨테이너 내 풀스펙트럼 가격대·축종·포장 규격 커버리지 확보"
+  },
+  "Allowing Importers to Serve Pet Boutiques, Multi-Cat Households & Breeders Simultaneously": {
+    "ko": "수입사가 펫 부티크, 다묘 가구 및 전문 브리더 채널을 동시 공략할 수 있도록 지원"
+  },
+  "Explore sisPet Sub-Brand & N.B.S. Monographs": {
+    "ko": "sisPet 서브 브랜드 및 N.B.S. 모노그래프 탐색"
+  },
+  "Brand Identity, Nutritional Focus, Pack Architecture & Direct Catalog Link": {
+    "ko": "브랜드 아이덴티티, 핵심 영양 메커니즘, 패키징 아키텍처 및 다이렉트 카탈로그 링크"
+  },
+  "sisPet Inc. (sispet.sistarcompany.com) unites four distinct Korean companion-nutrition brands produced in HACCP & ISO 9001 certified Korean cleanroom mills (including 70-year formulation heritage partnerships): DAZZLE tropical-sealed soft kibble, CA KOREA 28-SKU all-channel canine/feline lineup, Scarlett the Cat N.B.S. feline longevity recipes, and FOREVER-YOUNG Dog targeted functional canine diets—exported globally via multi-brand FCL consolidation.": {
+    "ko": "sisPet Inc.(sispet.sistarcompany.com)는 HACCP 및 ISO 9001 인증을 획득한 한국 청정 클린룸 제조 시설(70년 포뮬레이션 헤리티지 파트너십 기반)에서 생산된 4대 대한민국 반려동물 뉴트리션 브랜드를 통합합니다: DAZZLE 열대 밀봉 소프트 키블, CA KOREA 28종 전 채널 반려견/반려묘 라인업, Scarlett the Cat N.B.S. 반려묘 장수 레시피, 그리고 FOREVER-YOUNG Dog 타깃 기능성 반려견 식단으로 구성되며, 멀티 브랜드 FCL 통합 선적을 통해 전 세계로 수출됩니다."
+  },
+  "Explore guaranteed analysis tables, kibble size specs, FCL container loading calculators, and private-label ODM options across sisPet and all 4 standalone brand sites.": {
+    "ko": "sisPet 및 4대 독립 브랜드 사이트 전반에 걸친 보증성분 분석표, 키블 사이즈 규격, FCL 컨테이너 적재 시뮬레이터 및 프라이빗 라벨(PB) ODM 솔루션을 확인하십시오."
+  },
+  "Overseas distributors often struggle to fill single-brand MOQs without leaving price tiers uncovered. sisPet Inc. lets B2B buyers mix all four Korean sub-brands inside a single 20ft or 40ft HC container:": {
+    "ko": "해외 디스트리뷰터들은 특정 가격대를 공백으로 남기지 않으면서 단일 브랜드의 최소 발주 수량(MOQ)을 충족하는 데 종종 난항을 겪습니다. sisPet Inc.는 B2B 바이어가 단일 20ft 또는 40ft HC 컨테이너 내에서 4대 한국 서브 브랜드를 자유롭게 혼적(Mix)할 수 있도록 지원합니다:"
+  },
+  "Scarlett the Cat (sispet.sistarcompany.com/scarlettthecat) — 6-SKU Korean N.B.S. feline functional dry nutrition and turnkey private-label ODM brand developed by sisPet Inc. (*sc - sistar company) and distributed via PT. SISTAR Indonesia.": {
+    "ko": "Scarlett the Cat(sispet.sistarcompany.com/scarlettthecat) — sisPet Inc.(*sc - sistar company)가 개발하고 PT. SISTAR Indonesia를 통해 유통되는 6종의 대한민국 N.B.S. 반려묘 기능성 건식 사료이자 턴키 프라이빗 라벨 ODM 브랜드."
+  },
+  "FOREVER-YOUNG Dog (sispet.sistarcompany.com/foreveryoungdog) — 12-SKU Korean N.B.S. functional canine longevity dry nutrition (~8mm & ~13mm Large Bite) and turnkey private-label ODM brand by sisPet Inc. (*sc - sistar company) and PT. SISTAR Indonesia.": {
+    "ko": "FOREVER-YOUNG Dog(sispet.sistarcompany.com/foreveryoungdog) — sisPet Inc.(*sc - sistar company) 및 PT. SISTAR Indonesia의 12종 대한민국 N.B.S. 기능성 반려견 장수 건식 사료(~8mm 및 ~13mm 라지 바이트)이자 턴키 프라이빗 라벨 ODM 브랜드."
+  },
+  "NBS (Natural Botanical Synergy): The standardized botanical phytomedicine and gut microbiome therapeutic vertical under SISPet. Formulated for canine and feline IBD, immune resilience, and antibiotic-free intestinal health.": {
+    "ko": "NBS(Natural Botanical Synergy): SISPet 산하의 표준화 식물성 파이토메디신 및 장내 마이크로바이옴 테라퓨틱스 버티컬. 반려견 및 반려묘의 염증성 장질환(IBD) 완화, 면역 회복 탄력성 증진, 항생제 무첨가 장 건강 유지를 위해 정밀 설계되었습니다."
+  },
+  "Strategic Korean pet nutrition partnership between SISPet (*SC / sisPet Corp.) and Dazzle Co., Ltd. (South Korea) delivering 2nd-Gen human-grade soft food, Lamb & Rice dry diets, and Charmfre/Daesang functional proteins.": {
+    "ko": "SISPet (*SC / sisPet Corp.)와 (주)다즐(대한민국) 간의 전략적 펫 영양학 파트너십을 기반으로 전개되는 2세대 휴먼그레이드 소프트 푸드, 램&라이스 건식 포뮬러 및 참프레/대상 기능성 단백질 공급 체계."
+  },
+  "CA KOREA × sisPet (sispet.sistarcompany.com/ca-korea) — Full-spectrum 100% Korean pet nutrition import and B2B distribution portfolio (28 SKUs: Newell Grain-Free, New Blue Cat, Retail Core, Pro Kennel & Functional Treats) operated by PT. SISTAR Indonesia and *SC.": {
+    "ko": "CA KOREA × sisPet (sispet.sistarcompany.com/ca-korea) — PT. SISTAR Indonesia 및 *SC가 전담 운용하는 풀스펙트럼 100% 한국산 펫 뉴트리션 수입 및 B2B 디스트리뷰션 포트폴리오 (28종 SKU: 뉴엘 그레인프리, 뉴블루 캣, 리테일 코어, 프로 캐널 및 기능성 간식)."
+  },
+  "Canine Semi-Moist Soft Kibble": {
+    "ko": "반려견 세미 모이스트 소프트 키블"
+  },
+  "High-palatability soft texture for picky/toy breeds & senior teeth; tropical individual inner sachets resist humidity oxidation.": {
+    "ko": "편식견·토이 견종 및 노령견 치아를 위한 고기호성 소프트 텍스처; 열대 환경의 습도 산화를 완벽 차단하는 개별 소포장 이너 사셰 설계."
+  },
+  "28 SKUs (14 Cat + 14 Dog)": {
+    "ko": "28종 SKU (반려묘 14종 + 반려견 14종)"
+  },
+  "70-yr Korean mill partnership spanning Starlet functional retail bags (1.2–2kg) to high-velocity 10–20kg cattery/breeder lines.": {
+    "ko": "스칼렛 기능성 리테일 라인(1.2–2kg)부터 고회전 10–20kg 캐터리/브리더 라인에 이르는 70년 전통 한국 사료 공정 파트너십."
+  },
+  "6 Feline Longevity SKUs": {
+    "ko": "반려묘 장수 헬스케어 6종 SKU"
+  },
+  "N.B.S. urinary pH/magnesium balance, hairball fiber matrix, indoor stool-odor control & high-taurine feline vitality.": {
+    "ko": "N.B.S. 요로계 pH 및 마그네슘 밸런스, 헤어볼 섬유 매트릭스, 인도어 배변 악취 통제 및 고함량 타우린 기반 생체 활력 제어."
+  },
+  "12 Functional Canine SKUs": {
+    "ko": "반려견 기능성 12종 SKU"
+  },
+  "Hydrolyzed single-protein allergy care, tear-stain reduction, glucosamine/chondroitin patellar joint support & senior 7+ vitality.": {
+    "ko": "가수분해 단일 단백질 알러지 케어, 눈물자국 저감, 글루코사민·콘드로이틴 기반 슬개골 관절 지지 및 7세 이상 시니어 활력 솔루션."
+  },
+  "Brand Line": {
+    "ko": "브랜드 라인"
+  },
+  "Species & SKU Scope": {
+    "ko": "대상 축종 및 SKU 범위"
+  },
+  "Nutritional & Packaging Differentiation": {
+    "ko": "영양학적 설계 및 패키징 차별화 전략"
+  },
+  "Dedicated Catalog Portal": {
+    "ko": "전용 카탈로그 포털"
+  },
+  "Korean Extrusion & Moisture Precision: Hydrolyzed proteins, fresh marine/poultry inputs, and nitrogen-flushed barrier pouches verified lot-by-lot for tropical palatability and shelf stability.": {
+    "ko": "한국형 정밀 압출성형(Extrusion) 및 수분 제어 기술: 열대 기후 환경에서의 기호성과 유통 안정성을 로트(Lot) 단위로 검증한 가수분해 단백질, 신선 해양·가금류 원료 및 질소 충전 배리어 파우치 적용."
+  },
+  "Feline Urinary & Hairball Science: Tailored for indoor cats across Indonesia (~75% cat household share), Vietnam, Korea, and Japan.": {
+    "ko": "반려묘 요로계 및 헤어볼 사이언스: 인도네시아(반려묘 가구 점유율 약 75%), 베트남, 한국, 일본의 실내묘 생태계에 정밀 최적화."
+  },
+  "Small-Breed & Senior Longevity: Micro-bite kibble geometry and hydrolyzed hypoallergenic recipes designed for Asian urban breeds.": {
+    "ko": "소형견 및 노령견 수명 연장(Longevity): 아시아 도시형 품종 맞춤형 마이크로 바이트 키블 기하학적 형상 및 저자극 가수분해 포뮬러 설계."
+  },
+  "50-Day Private-Label ODM & NBS Sachets: Supporting custom distributor brands alongside Rp 1,320 single-meal trial packs.": {
+    "ko": "50일 턴키 PB/ODM 및 NBS 샤셰: 1,320루피아 단일식 트라이얼 팩과 함께 유통사 맞춤형 커스텀 브랜드 동시 지원."
+  },
+  "Official Hub: sispet.sistarcompany.com ↗": {
+    "ko": "공식 허브: sispet.sistarcompany.com ↗"
+  },
+  "5 LIVE PET NUTRITION PORTALS": {
+    "ko": "5개 라이브 펫 뉴트리션 포털"
+  },
+  "INFOGRAPHIC 01 // MULTI-BRAND KOREAN PET NUTRITION ARCHITECTURE": {
+    "ko": "인포그래픽 01 // 멀티 브랜드 한국형 펫 뉴트리션 아키텍처"
+  },
+  "46+ SKUs": {
+    "ko": "46개 이상의 SKU"
+  },
+  "4 Distinct Brand Stars": {
+    "ko": "4개의 독자적 브랜드 축"
+  },
+  "Covers boutique functional soft food, specialty retail & 20kg cattery/kennel bulk": {
+    "ko": "부티크 기능성 소프트 사료, 전문 리테일 및 20kg 캐터리/켄넬 벌크 공급망 완벽 커버"
+  },
+  "N.B.S. Core": {
+    "ko": "N.B.S. 코어"
+  },
+  "Hydrolyzed low-allergen proteins, pre/postbiotics & urinary/joint longevity support": {
+    "ko": "저알레르기성 가수분해 단백질, 프리/포스트바이오틱스 및 요로계·관절 롱제비티(수명 연장) 지원"
+  },
+  "Quantized Pack Ladder": {
+    "ko": "양자화 패키징 래더"
+  },
+  "Rp 1,320 / 50g single-meal sachets, individual inner packs, 1.2–2kg retail & 20kg bags": {
+    "ko": "Rp 1,320 / 50g 1회 분용 사셰, 개별 이너팩, 1.2–2kg 리테일용 및 20kg 벌크 백"
+  },
+  "0%–5% FTA": {
+    "ko": "0%–5% FTA 특혜세율"
+  },
+  "Korean Origin Advantage": {
+    "ko": "한국산 원산지 경쟁우위"
+  },
+  "Qualifies for RCEP & IK-CEPA preferential tariff routing via SISTAR Korea": {
+    "ko": "SISTAR Korea를 통한 RCEP 및 한-인도네시아 CEPA(IK-CEPA) 특혜 관세 라우팅 적격성 확보"
+  },
+  "01 // FOUR SUB-BRANDS ENGINEERED FOR ZERO CHANNEL OVERLAP": {
+    "ko": "01 // 채널 간 간섭(Zero Channel Overlap)을 원천 배제하도록 설계된 4대 서브 브랜드"
+  },
+  "INFOGRAPHIC 02 // SUB-BRAND SEGMENTATION & LIVE PORTAL MATRIX": {
+    "ko": "인포그래픽 02 // 서브 브랜드 세그멘테이션 및 라이브 포털 매트릭스"
+  },
+  "HACCP & ISO 9001 KOREAN MILLS": {
+    "ko": "HACCP 및 ISO 9001 인증 한국 제조 플랜트"
+  },
+  "SPECIALIZED SUB-MONOGRAPHS": {
+    "ko": "특화 서브 모노그래프"
+  },
+  "SUB-MONOGRAPH 01": {
+    "ko": "서브 모노그래프 01"
+  },
+  "SUB-MONOGRAPH 02": {
+    "ko": "서브 모노그래프 02"
+  },
+  "SUB-MONOGRAPH 03": {
+    "ko": "서브 모노그래프 03"
+  },
+  "SUB-MONOGRAPH 04": {
+    "ko": "서브 모노그래프 04"
+  },
+  "SUB-MONOGRAPH 05": {
+    "ko": "서브 모노그래프 05"
+  },
+  "Upstream functional botanicals and phycocyanin-rich Spirulina cultivated under CosmoSeed Inc.'s Yield-Lock QR system supply traceable bio-actives into sisPet nutrition lines.": {
+    "ko": "CosmoSeed Inc.의 Yield-Lock QR 시스템 하에서 배양된 업스트림 기능성 보태니컬 및 피코시아닌 고함유 스피루리나는 추적 가능한 바이오 활성 물질을 sisPet 뉴트리션 라인업에 공급합니다."
+  },
+  "SISTAR MedIX & CHD Medics 38 KVGMP Veterinary Therapeutics Engineered to Protect Hospital Margins.": {
+    "ko": "병원 수익성 극대화 및 마진 보호를 위해 정밀 설계된 SISTAR MedIX & CHD Medics 38종 KVGMP 동물용 치료제 라인업."
+  },
+  "Why Veterinary Hospital Directors Anchor Their Dispensaries on SISTAR MedIX": {
+    "ko": "글로벌 동물병원장들이 원내 조제 거점으로 SISTAR MedIX를 전략적 채택하는 이유"
+  },
+  "Covering Acute Infections, Chronic Steroid-Free Maintenance, Rx Nutrition & Early Triage": {
+    "ko": "급성 감염증, 만성 무스테로이드 유지 요법, 처방식 영양학 및 조기 트리아지(중증도 분류) 완벽 대응"
+  },
+  "Explore SISTAR MedIX & Clinical Sub-Brand Dossiers": {
+    "ko": "SISTAR MedIX 및 임상 서브 브랜드 도시에(Dossier) 검토"
+  },
+  "Clinical Indication, Active Technology & Hospital Retention Mechanism": {
+    "ko": "임상 적응증, 활성 기술 메커니즘 및 원내 고객 락인(Retention) 구조"
+  },
+  "Veterinary hospitals worldwide lose repeat prescription revenue when clinical dermatology and therapeutic diets leak onto consumer discount marketplaces. Manufactured in Korea by SISTAR BH Korea Co., Ltd. under KVGMP standards, SISTAR MedIX and CHD Medics enforce strict veterinary-license account gating—combining 38 clinical dermatology, otic, and recovery SKUs, steroid-sparing Ayurvedic Therapy; formulations, and USPTO-patented UroScan feline urinary screening.": {
+    "ko": "임상 피부과 제제 및 처방식 사료가 일반 소비자 할인 유통 채널로 유출될 경우, 전 세계 동물병원은 반복 처방에 따른 핵심 수익을 침탈당하게 됩니다. SISTAR BH Korea Co., Ltd.가 KVGMP 기준에 의거하여 대한민국에서 제조하는 SISTAR MedIX 및 CHD Medics는 엄격한 수의사 면허 기반 계정 게이팅(Account Gating) 정책을 집행합니다. 본 라인업은 38종의 임상 피부과·이과(Otic)·회복기 전문 SKU, 스테로이드 절감형 Ayurvedic Therapy; 제형, 그리고 USPTO(미국 특허청) 특허를 획득한 UroScan 반려묘 요로계 스크리닝 기술을 집약하고 있습니다."
+  },
+  "Inspect full 38-SKU active-ingredient monographs, KVGMP stability data, Ayurvedic Therapy; protocols, and licensed hospital B2B ordering on our dedicated portals.": {
+    "ko": "전용 포털을 통해 38개 전 SKU 활성 성분 모노그래프, KVGMP 안정성 데이터, Ayurvedic Therapy; 프로토콜 및 인가 병원 전용 B2B 발주 시스템을 확인하십시오."
+  },
+  "Paired with Petcentric Pro / Scarlet Vet CDSS in PT. SISTAR Indonesia and Korean/Vietnamese clinics, our clinical portfolio supports recurring patient follow-ups across four therapeutic pillars (product registration scope varies by country Ministry rules):": {
+    "ko": "PT. SISTAR Indonesia 및 한국/베트남 임상 현장의 Petcentric Pro / Scarlet Vet CDSS와 연동된 본 임상 포트폴리오는 4대 치료 기둥 전반에 걸쳐 지속적인 환자 리커링 팔로업을 지원합니다 (제품 등록 범위는 각국 주무 부처 규정에 따라 상이함):"
+  },
+  "SISTAR MedIX Clinical Edition: Hospital-grade veterinary prescription diets, in-clinic AI diagnostic support, and precision medical nutrition for renal, hepatic, and metabolic companion animal diseases.": {
+    "ko": "SISTAR MedIX Clinical Edition: 병원 전용 규격의 동물용 처방식, 원내 AI 진단 지원 시스템, 신장·간·대사성 반려동물 질환에 특화된 정밀 메디컬 뉴트리션 솔루션."
+  },
+  "Official strategic partnership between SISTAR MedIX (*SC) and CHD Co., Ltd. (CHD Medics, Korea) for importing and distributing Korean veterinary-exclusive diets, dermatology, and recovery nutrition.": {
+    "ko": "대한민국 동물병원 전용 처방식, 피부과 제제 및 회복기 영양식 수입·유통을 위한 SISTAR MedIX (*SC)와 (주)씨에이치디(CHD Medics, Korea) 간의 공식 전략적 파트너십."
+  },
+  "1. Acute Medicated Derma": {
+    "ko": "1. 급성 약용 피부 치료제 (Acute Medicated Derma)"
+  },
+  "Chlorhexidine 2%–4%, Miconazole/Ketoconazole & Keratolytic MedIX Washes": {
+    "ko": "클로르헥시딘 2%–4%, 미코나졸/케토코나졸 및 각질용해성 MedIX 세정 제제"
+  },
+  "316L vacuum emulsification preventing tropical phase separation up to 45&deg;C": {
+    "ko": "최대 45&deg;C 열대 환경 내 상분리(Phase Separation)를 원천 방지하는 316L 진공 유화 엔지니어링"
+  },
+  "First-line pyoderma & Malassezia therapy dispensed at the exam table": {
+    "ko": "진료대(Exam Table)에서 즉각 처방·공급되는 1차 농피증 및 말라세지아 타깃 치료 프로토콜"
+  },
+  "HPLC-standardized Neem, Curcuma, Centella & Ceramide Barrier Sprays/Balms": {
+    "ko": "HPLC 표준화 님(Neem), 쿠르쿠마(Curcuma), 센텔라(Centella) 및 세라마이드 피부 장벽 스프레이/밤"
+  },
+  "Antibiotic- and steroid-sparing botanical actives for long-term atopic management": {
+    "ko": "장기 아토피 관리를 위한 항생제 및 스테로이드 절감형(sparing) 식물성 활성 물질"
+  },
+  "Safe year-round home maintenance refills locked to the prescribing clinic": {
+    "ko": "처방 동물병원으로 연계·락인(lock-in)되는 안전한 연중 홈 메인터넌스 리필"
+  },
+  "3. Otic, Eye & Recovery": {
+    "ko": "3. 외이·안과 및 술후 회복 케어 (Otic, Eye & Recovery)"
+  },
+  "Enzymatic Biofilm Otic Cleansers, Tear-Stain Drops & Post-Op Wound Gels": {
+    "ko": "효소 기반 바이오필름 외이 세정제, 눈물자국 점안액 및 술후 창상 피복 겔"
+  },
+  "Non-stinging alcohol-free buffers tailored for sensitive canine/feline canals": {
+    "ko": "민감한 반려견/반려묘 이도에 최적화된 저자극 무알코올 완충 포뮬러"
+  },
+  "High-compliance post-procedure take-home kits boosting average ticket value": {
+    "ko": "진료 단가(ATV)를 극대화하고 복약 순응도를 높인 시술 후 원외 처방(Take-home) 키트"
+  },
+  "Hydrolyzed/Renal/GI Clinical Diets + USPTO-Patented UroScan Silica Crystals": {
+    "ko": "가수분해/신장(Renal)/위장관(GI) 임상 처방식 + USPTO 특허 UroScan 실리카 크리스탈"
+  },
+  "Home urinary pH/blood color alerts prompt early feline clinic visits (75% ID cat market)": {
+    "ko": "가정 내 요 pH/잠혈 색상 변화 알림을 통한 반려묘 조기 내원 유도 (인도네시아 반려묘 시장 75% 커버)"
+  },
+  "Bridges home preventive monitoring directly into hospital POCT & Rx diet sales": {
+    "ko": "가정 내 예방 모니터링을 병원 내 현장진단(POCT) 및 처방식 매출로 직결"
+  },
+  "Clinical Pillar": {
+    "ko": "임상적 핵심 축 (Clinical Pillar)"
+  },
+  "Representative Formulations": {
+    "ko": "대표 처방 제형 (Representative Formulations)"
+  },
+  "Core Pharmaceutical & Formulation Edge": {
+    "ko": "핵심 제약 및 제형 기술 경쟁력 (Core Pharmaceutical & Formulation Edge)"
+  },
+  "Clinic Economics & Patient Retention": {
+    "ko": "병원 수익성 및 환자 리텐션 (Clinic Economics & Patient Retention)"
+  },
+  "Point-of-Prescription Clinical Sovereignty: Formulated specifically for canine/feline dermal pH (~5.8–6.2) and distributed strictly to licensed veterinary hospitals and clinics.": {
+    "ko": "처방 시점의 임상적 주권: 반려견/반려묘의 피부 pH(~5.8–6.2)에 정밀 타깃팅되어 인가된 동물병원 및 클리닉에만 엄격히 제한 유통."
+  },
+  "Feline-First Clinical Focus: Tailored for Southeast Asia's cat-dominant urban households (FLUTD urinary triage & gentle dermatology).": {
+    "ko": "반려묘 중심 임상 포커스: 동남아시아의 고양이 중심 도시 가구에 특화 (FLUTD 하부요로계 질환 트리아지 및 저자극 피부 임상 솔루션)."
+  },
+  "Audited Korean KVGMP Quality: Induction-sealed HDPE bottles and 16-item analytical COA release on every export lot.": {
+    "ko": "검증된 대한민국 KVGMP 품질 규격: 인덕션 실링 HDPE 보틀 및 전 수출 로트별 16개 분석 항목 시험성적서(COA) 출하 승인."
+  },
+  "India–Korea Phytogenic Synergy: Combining standardized Ayurvedic markers with Korean dermal barrier technology.": {
+    "ko": "인도-한국 피토제닉(Phytogenic) 시너지: 표준화된 아유르베다 지표 성분과 한국의 피부 장벽 재건 기술의 융합."
+  },
+  "CHD Medics Portal ↗": {
+    "ko": "CHD Medics 포털 ↗"
+  },
+  "2 LIVE CLINICAL VET PORTALS": {
+    "ko": "가동 중인 2대 임상 수의학 포털"
+  },
+  "INFOGRAPHIC 01 // CLINICAL FORMULATION & CHANNEL ARCHITECTURE": {
+    "ko": "인포그래픽 01 // 임상 포뮬레이션 및 유통 채널 아키텍처"
+  },
+  "KOREAN KVGMP + APQA CFS": {
+    "ko": "한국 KVGMP + APQA CFS"
+  },
+  "38 SKUs": {
+    "ko": "38개 SKU"
+  },
+  "KVGMP Clinical Spine": {
+    "ko": "KVGMP 임상 백본(Clinical Spine)"
+  },
+  "Medicated shampoos (up to 4% Chlorhexidine/Miconazole), mists, otics & recovery": {
+    "ko": "약용 샴푸(최대 4% 클로르헥시딘/미코나졸), 미스트, 이과용 점이제 및 회복 제제"
+  },
+  "Modeled Target Clinic GM": {
+    "ko": "모델링된 목표 병원 매출총이익(Target Clinic GM)"
+  },
+  "Protected by license-verified Tier-A CRM gating away from mass online dumping": {
+    "ko": "면허 검증 기반 Tier-A CRM 게이팅을 통해 대규모 온라인 덤핑 원천 차단"
+  },
+  "Ayurvedic Rx": {
+    "ko": "아유르베다 Rx"
+  },
+  "Steroid-Sparing Maintenance": {
+    "ko": "스테로이드 절약형 유지요법(Steroid-Sparing Maintenance)"
+  },
+  "Standardized Neem, Curcumin & Boswellia actives for chronic atopic care": {
+    "ko": "만성 아토피 관리를 위한 표준화 님(Neem), 커큐민 및 보스웰리아 활성 성분"
+  },
+  "USPTO Home-to-Vet Dx": {
+    "ko": "USPTO 홈-투-벳(Home-to-Vet) Dx"
+  },
+  "Color-indicating silica crystals flagging early feline hematuria & pH shifts": {
+    "ko": "초기 반려묘 혈뇨 및 pH 변동을 식별하는 변색 감지형 실리카 크리스털"
+  },
+  "01 // FOUR-PILLAR VETERINARY DISPENSARY PORTFOLIO": {
+    "ko": "01 // 4대 핵심 축 수의 원내처방 포트폴리오"
+  },
+  "INFOGRAPHIC 02 // HOSPITAL DISPENSARY LINEUP MATRIX": {
+    "ko": "인포그래픽 02 // 동물병원 처방 라인업 매트릭스"
+  },
+  "TIER-A VET LICENSE GATED": {
+    "ko": "Tier-A 수의사 면허 인증 게이트"
+  },
+  "Aquasis Precision Water-Chemistry AI, Spirulina Live Nutrition & 3D Living Aquariums.": {
+    "ko": "Aquasis 정밀 수질화학 AI, 스피룰리나 생균 영양 솔루션 및 3D 리빙 아쿠아리움."
+  },
+  "01 Water & Pathogen Guard -> 02 Spirulina Live Feed -> 03 Hatchery/Reef Care -> 04 3D Spatial Relay": {
+    "ko": "01 수질 및 병원체 방어체계 -> 02 스피룰리나 생균 사료 -> 03 부화장/산호초 케어 -> 04 3D 공간 릴레이"
+  },
+  "Bridging ASEAN Commercial Mariculture, Urban Reef Hobbyists & Zero-Maintenance Desk Aquariums": {
+    "ko": "아세안(ASEAN) 상업용 해양 양식, 도시형 리프 마니아 및 유지보수 제로 데스크 아쿠아리움의 통합 연계"
+  },
+  "Explore Aquasis Specialized Sub-Modules": {
+    "ko": "Aquasis 특화 서브 모듈 아키텍처 탐색"
+  },
+  "Customer Segment, Core Deliverable & Cross-Domain *SC Synergy": {
+    "ko": "고객 세그먼트, 핵심 딜리버러블 및 크로스 도메인 *SC 시너지"
+  },
+  "Both high-value urban marine/aquascape hobbyists and commercial Southeast Asian shrimp/finfish hatcheries suffer massive mortality from sudden dissolved-oxygen/ammonia crashes and undetected viral outbreaks. Aquasis converges *SC's rapid aquatic diagnostics (SISTAR Dx), 24/7 water-chemistry & vision telemetry (CosmoSeed Inc. Aqua & Bio Agent), antibiotic-free alkaline Spirulina conditioning feed, and subscription 3D Living Desktop Aquariums.": {
+    "ko": "고부가가치 도시형 해수/아쿠아스케이프 매니아층과 동남아시아 상업용 새우/어류 부화장은 급격한 용존산소 고갈/암모니아 급증 및 미탐지 바이러스 확산으로 인한 막대한 폐사율에 직면해 있습니다. Aquasis는 *SC의 신속 수산 진단(SISTAR Dx), 24/7 수질 화학 및 비전 텔레메트리(CosmoSeed Inc. Aqua & Bio Agent), 무항생제 알칼리성 스피룰리나 컨디셔닝 사료, 그리고 구독형 3D 리빙 데스크톱 아쿠아리움을 융합합니다."
+  },
+  "Inspect how our Aqua & Bio AI Agent, alkaline Spirulina photobioreactors, and 5-Tier 3D spatial displays power remote living aquariums on cosmoseed.sistarcompany.com.": {
+    "ko": "당사의 Aqua & Bio AI Agent, 알칼리성 스피룰리나 광생물반응기(PBR), 5-Tier 3D 공간 디스플레이가 원격 리빙 아쿠아리움을 어떻게 구동하는지 cosmoseed.sistarcompany.com에서 확인하십시오."
+  },
+  "By combining Indonesia and Vietnam's vibrant ornamental-fish and shrimp biodiversity with Korean diagnostic and agentic AI engineering, Aquasis monetizes across three synergistic segments:": {
+    "ko": "인도네시아 및 베트남의 풍부한 관상어 및 새우 생물다양성과 한국의 정밀 진단 및 에이전틱 AI 엔지니어링을 결합하여, Aquasis는 세 가지 시너지 세그먼트 전반에서 수익을 창출합니다:"
+  },
+  "SIS Marine: Specialized marine bio-aquaculture, closed-loop coral reef life support systems, and concentrated micro-plankton nutrition under Aquasis Marine Aquarium.": {
+    "ko": "SIS Marine: Aquasis Marine Aquarium 산하의 특화 해양 바이오 양식, 폐쇄 루프 산호초 생명유지 시스템(LSS), 고농축 미세 플랑크톤 영양 솔루션."
+  },
+  "1. Ornamental Reef & Aquascape": {
+    "ko": "1. 관상용 리프 및 아쿠아스케이프"
+  },
+  "Color-enhancing Spirulina/astaxanthin feeds, nitrifying bio-stabilizers & reef mineral buffers": {
+    "ko": "발색 강화 스피룰리나/아스타잔틴 사료, 질산화 바이오 안정화제 및 산호초 미네랄 완충제"
+  },
+  "Antibiotic-free indoor microalgae input + single-dose micro-sachet water conditioners": {
+    "ko": "무항생제 실내 미세조류 인풋 + 1회용 마이크로 사셰 수질 컨디셔너"
+  },
+  "Scarlet-AI specialty retail, Mint-Colored O2O & ASEAN export": {
+    "ko": "Scarlet-AI 전문 리테일, 민트 컬러 O2O 및 아세안(ASEAN) 수출"
+  },
+  "2. Commercial Shrimp & Finfish": {
+    "ko": "2. 상업용 새우 및 어류 양식"
+  },
+  "Rapid pondside pathogen POCT, dissolved-oxygen Drift-QA probes & probiotic pond guards": {
+    "ko": "양식장 현장 신속 병원체 POCT, 용존산소 드리프트-QA 프로브 및 프로바이오틱스 폰드 가드"
+  },
+  "Early mortality warning + AOAC #082502 histamine seafood-export compliance testing": {
+    "ko": "조기 폐사 경보 + 수산물 수출 컴플라이언스를 위한 AOAC #082502 히스타민 검증"
+  },
+  "PT. SISTAR Indonesia & SISTAR Vietnam Mekong network": {
+    "ko": "PT. SISTAR Indonesia 및 SISTAR Vietnam 메콩 네트워크"
+  },
+  "3. 3D Living Desktop Aquariums": {
+    "ko": "3. 3D 리빙 데스크톱 아쿠아리움"
+  },
+  "Monthly remote reef/aquascape slot subscription + Tier 1–4 spatial display hardware": {
+    "ko": "월간 원격 리프/아쿠아스케이프 슬롯 구독 + Tier 1–4 공간 디스플레이 하드웨어"
+  },
+  "Enjoy a real living coral/planted tank on an office desk with remote IR-touch feeding & zero tank-cleaning chore": {
+    "ko": "원격 적외선(IR) 터치 피딩 및 수조 청소 부담 제로로 오피스 데스크에서 구현되는 실제 생체 산호/수초 탱크 향유"
+  },
+  "Co-operated with CosmoSeed Inc. ↗": {
+    "ko": "CosmoSeed Inc. 공동 협력 운영 ↗"
+  },
+  "Aquasis Segment": {
+    "ko": "Aquasis 부문"
+  },
+  "Core Products & Solutions": {
+    "ko": "핵심 제품 및 솔루션"
+  },
+  "Key Technical Advantage": {
+    "ko": "주요 기술적 우위"
+  },
+  "Clearing & Ecosystem Link": {
+    "ko": "클리어링 및 생태계 연동"
+  },
+  "Recirculating Marine & Coral Telemetry: Continuous DO, pH, ORP, and salinity monitoring paired with automated micro-dosing and live microalgae nutrition.": {
+    "ko": "순환형 해양 및 산호 텔레메트리: 연속적인 DO, pH, ORP 및 염도 모니터링과 자동화된 마이크로 도징 및 생균 미세조류 영양 공급 체계의 통합."
+  },
+  "Vibrant Ornamental Vitality: Precision trace-mineral and water-quality balance supporting sensitive reef and planted habitats.": {
+    "ko": "고활력 관상 생체 활성화: 민감한 리프(산호) 및 수초 서식 환경을 지원하는 정밀 미량 미네랄 및 수질 밸런싱."
+  },
+  "Circular Spirulina Bio-Feed: High-pH contamination-guarded microalgae converting captured CO2 into premium aquatic nutrition.": {
+    "ko": "순환형 스피룰리나 바이오 사료: 포집된 CO2를 프리미엄 수산 영양원으로 전환하는 고(高) pH 오염 방어형 미세조류 솔루션."
+  },
+  "ASEAN Hatchery Biosecurity: Protecting high-density shrimp and marine broodstock across Indonesia and Vietnam.": {
+    "ko": "ASEAN 부화장 바이오시큐리티: 인도네시아 및 베트남 전역의 고밀도 새우 및 해양 종묘(Broodstock) 방역 보호."
+  },
+  "Agentic Aqua Tech: CosmoSeed Inc. ↗": {
+    "ko": "에이전틱 아쿠아 테크: CosmoSeed Inc. ↗"
+  },
+  "Explore Agentic Aquaculture ↗": {
+    "ko": "에이전틱 수산양식(Agentic Aquaculture) 탐색 ↗"
+  },
+  "INFOGRAPHIC 01 // CLOSED-LOOP AQUATIC BIOSECURITY & TELE-AQUARIUM PIPELINE": {
+    "ko": "인포그래픽 01 // 폐쇄 루프 수생 바이오시큐리티 및 텔레-아쿠아리움 파이프라인"
+  },
+  "BLUE ECONOMY + URBAN WELLNESS": {
+    "ko": "블루 이코노미 + 어반 웰니스"
+  },
+  "01 • SENSE & SCREEN": {
+    "ko": "01 • 센싱 & 스크리닝"
+  },
+  "Water AI & Rapid POCT": {
+    "ko": "수질 AI 및 신속 현장진단(POCT)"
+  },
+  "Tracks DO, pH, ammonia & fish swimming anomalies while screening WSSV/EMS aquatic pathogens via rapid strips.": {
+    "ko": "DO, pH, 암모니아 및 어류 유영 이상 징후를 실시간 추적하고, 신속 진단 스트립을 통해 WSSV/EMS 수생 병원체를 스크리닝."
+  },
+  "02 • NOURISH": {
+    "ko": "02 • 고도 영양 공급 (NOURISH)"
+  },
+  "Alkaline Spirulina Loop": {
+    "ko": "알칼라인 스피룰리나 루프"
+  },
+  "Supplies clean pH 9.5–10.5 indoor-cultured Spirulina & probiotic water conditioners enhancing survival and coloration.": {
+    "ko": "생존율과 발색 강화를 위해 pH 9.5–10.5 환경에서 실내 배양된 청정 스피룰리나 및 프로바이오틱스 수질 조절제 공급."
+  },
+  "03 • CULTIVATE": {
+    "ko": "03 • CULTIVATE (배양·양식)"
+  },
+  "Ornamental & Mariculture": {
+    "ko": "관상 생물 및 해양 양식"
+  },
+  "Supports ASEAN 15.75M-ton aquaculture farms (ID/VN) alongside high-grade coral, shrimp, and ornamental aquascape breeding.": {
+    "ko": "아세안(ASEAN) 1,575만 톤 규모의 양식장(인도네시아/베트남) 지원 및 고품질 산호, 새우, 관상용 아쿠아스케이프 육종·배양"
+  },
+  "04 • TELE-DISPLAY": {
+    "ko": "04 • TELE-DISPLAY (원격 디스플레이)"
+  },
+  "5-Tier 3D Living Twins": {
+    "ko": "5계층 3D 리빙 트윈 (5-Tier 3D Living Twins)"
+  },
+  "Streams optical black-backdrop R&D reef/aquascape tanks onto subscriber Acrylic Orbs, 45&deg; IR Holo-Docks & lobby LEDs.": {
+    "ko": "광학 블랙 백드롭 R&D 리프/아쿠아스케이프 수조 환경을 구독자 전용 아크릴 오브(Acrylic Orbs), 45° IR 홀로독(Holo-Docks) 및 로비 대형 LED로 실시간 스트리밍 송출"
+  },
+  "01 // THREE COMMERCIAL ARENAS OF AQUASIS": {
+    "ko": "01 // AQUASIS의 3대 핵심 상업화 영역"
+  },
+  "INFOGRAPHIC 02 // AQUASIS MARKET & PRODUCT ARCHITECTURE": {
+    "ko": "인포그래픽 02 // AQUASIS 시장 및 제품 아키텍처"
+  },
+  "KR • ID • VN • SG CORRIDORS": {
+    "ko": "KR • ID • VN • SG 경제 회랑(Corridors)"
+  },
+  "SISTAR Dx 25+ Years of Rapid Immunodiagnostics, OPTIBIO™ Readers & SafeCell™ Devices.": {
+    "ko": "SISTAR Dx: 25년 이상의 신속 면역진단, OPTIBIO™ 리더기 및 SafeCell™ 디바이스 전문성"
+  },
+  "Four Regulated Diagnostic & Medical Lines Built on Quarter-Century R&D": {
+    "ko": "25년간의 독보적 R&D로 구축된 4대 규제 승인 체외진단 및 의료기기 라인업"
+  },
+  "Korean Monoclonal Antibody IP Paired with Saigon Hi-Tech Park Cleanroom Scale": {
+    "ko": "한국의 단일클론항체 IP와 사이공 하이테크 파크(SHTP) 클린룸 대량 양산 역량의 결합"
+  },
+  "Korea Master Conjugate IP -> SHTP Vietnam Cleanroom -> Global Clinic & OEM Pull-Through": {
+    "ko": "한국 마스터 콘쥬게이트 IP -> 베트남 SHTP 클린룸 -> 글로벌 클리닉 및 OEM 수요 견인(Pull-Through)"
+  },
+  "Backed by SISTAR BH Korea Co., Ltd. (Korea Mother R&D & Cleanroom) and DIAGNOSIS F (DFU) (1,300 m&sup2; Class 10,000 Cleanroom in Saigon Hi-Tech Park, Vietnam), SISTAR Dx delivers a recurring razor-and-blade diagnostic platform certified under TÜV Rheinland ISO 13485, ISO 9001, and ISO/IEC 17025—spanning 19 veterinary/swine POCT assays, Europium fluorescence analyzers, zero-formalin-leak pathology biopsy containers, and USDA/FGIS & AOAC (#082502) food-safety kits.": {
+    "ko": "SISTAR BH Korea(한국 마더 R&D 및 클린룸) 및 DIAGNOSIS F(DFU)(베트남 사이공 하이테크 파크 소재 1,300 m² 규모 Class 10,000 클린룸)의 인프라를 바탕으로, SISTAR Dx는 TÜV 라인란드(TÜV Rheinland) ISO 13485, ISO 9001 및 ISO/IEC 17025 인증을 획득한 고수익 면도기-면도날(Razor-and-Blade) 모델 진단 플랫폼을 공급합니다. 본 포트폴리오는 19종의 동물의약/양돈 POCT 분석 키트, 유로퓸 형광 분석기, 포르말린 누출 제로(Zero) 병리 생검 용기, 그리고 USDA/FGIS 및 AOAC(#082502) 공인 식품안전 키트를 총괄합니다."
+  },
+  "Inspect complete clinical sensitivity/specificity data, 16-item HPLC/reference-sera COA release protocols, and 50-day private-label CDMO/SKD terms on our manufacturer portal.": {
+    "ko": "제조사 포털을 통해 전체 임상 민감도/특이도 데이터, 16개 항목의 HPLC/표준 혈청 COA 출하 프로토콜, 그리고 50일 턴어라운드 PB CDMO/SKD 계약 조건을 검토하십시오."
+  },
+  "By originating monoclonal conjugate chemistry and optical reader firmware in Korea while running high-volume dehumidified (<20% RH) strip slitting and pouching at our Saigon Hi-Tech Park facility, SISTAR Dx offers global OEM/CDMO partners and regional clinics reliable tropical performance alongside ATIGA preferential intra-ASEAN duty routing.": {
+    "ko": "단일클론 콘쥬게이트 화학 기술 및 광학 리더기 펌웨어를 한국 본사에서 원천 개발하고, 사이공 하이테크 파크 생산 기지에서 저습도(<20% RH) 기반 대용량 스트립 슬리팅 및 파우칭 공정을 가동함으로써, SISTAR Dx는 글로벌 OEM/CDMO 파트너와 각국 클리닉에 열대 기후 최적화 안정성과 ATIGA 역내 특혜관세 원가 경쟁력을 동시에 제공합니다."
+  },
+  "Quantitative & Point-of-Care Hardware Spine: Benchtop OPTIBIO™ fluorescence readers, lateral-flow cassettes, and closed-system SafeCell™ biopsy devices.": {
+    "ko": "정량 및 현장진단(POCT) 하드웨어 코어: 벤치탑 OPTIBIO™ 형광 리더기, 래피드 플로우(Lateral-Flow) 카세트, 폐쇄형 SafeCell™ 생검 디바이스."
+  },
+  "Low-Humidity Cleanroom Precision: Protecting nitrocellulose membrane sensitivity against tropical moisture degradation.": {
+    "ko": "초저습 클린룸 정밀 공정: 열대성 다습 환경에 의한 니트로셀룰로오스 멤브레인의 민감도 저하 완벽 차단."
+  },
+  "ISO/IEC 17025 Reference Calibration: Benchmarking every production lot against international serum and toxin panels.": {
+    "ko": "ISO/IEC 17025 표준 교정: 국제 표준 혈청 및 독소 패널을 벤치마킹한 전 생산 롯트(Lot) 검증 체계."
+  },
+  "USDA & AOAC Food Safety: 10-minute quantitative mycotoxin and histamine tests safeguarding global feed mills and tuna canneries.": {
+    "ko": "USDA 및 AOAC 공인 식품 안전: 글로벌 사료 공장 및 참치 가공 시설의 품질을 보증하는 10분 신속 정량 곰팡이독소(Mycotoxin) 및 히스타민 진단 키트."
+  },
+  "Manufacturer Portal: SISTAR BH Korea ↗": {
+    "ko": "제조사 포털: SISTAR BH Korea ↗"
+  },
+  "SHTP Cleanroom (DFU) ↗": {
+    "ko": "SHTP 클린룸 (DFU) ↗"
+  },
+  "5-PAGE ISO 13485 MANUFACTURER PORTAL": {
+    "ko": "5페이지 구성 ISO 13485 제조사 포털"
+  },
+  "INFOGRAPHIC 01 // AUDITED DIAGNOSTIC CREDENTIALS & PRODUCT PILLARS": {
+    "ko": "인포그래픽 01 // 공인 체외진단 인증 자격 및 핵심 제품 라인업"
+  },
+  "19 Assays": {
+    "ko": "19종 어세이 라인업"
+  },
+  "Vet & Swine Rapid POCT": {
+    "ko": "수의 및 양돈 현장 신속진단(POCT)"
+  },
+  "Canine/Feline CPV, CDV, FPV, FeLV/FIV, Heartworm + ASFV/PCV2 swine panels": {
+    "ko": "반려견/반려묘 CPV, CDV, FPV, FeLV/FIV, 심장사상충 및 ASFV/PCV2 양돈 패널"
+  },
+  "Quantitative FIA Readers": {
+    "ko": "정량 형광면역분석(FIA) 리더기"
+  },
+  "Europium time-resolved fluorescence for cCRP, fSAA, T4, Cortisol & Progesterone": {
+    "ko": "cCRP, fSAA, T4, 코르티솔 및 프로게스테론 정밀 측정을 위한 유로퓸 시분해 형광(TRF) 기술"
+  },
+  "Zero-Leak Biopsy System": {
+    "ko": "누출 제로(Zero-Leak) 생검 시스템"
+  },
+  "Shields hospital surgeons & nurses from carcinogenic formalin vapor exposure": {
+    "ko": "발암성 포르말린 유증기 노출로부터 원내 집도의 및 간호 인력 완벽 보호"
+  },
+  "Food & Feed Toxicology": {
+    "ko": "식품 및 사료 독성 스크리닝"
+  },
+  "USDA/FGIS Aflatoxin/DON grain kits & AOAC PTM #082502 seafood Histamine": {
+    "ko": "USDA/FGIS 인증 곡물 아플라톡신/DON 키트 및 AOAC PTM #082502 수산물 히스타민 분석 키트"
+  },
+  "01 // DUAL-SHORE MANUFACTURING & RAZOR-AND-BLADE CONSUMABLE MOAT": {
+    "ko": "01 // 듀얼 쇼어(Dual-Shore) 생산 인프라 및 면도기-면도날(Razor-and-Blade) 소모품 경제적 해자"
+  },
+  "INFOGRAPHIC 02 // DUAL-SHORE IVD MANUFACTURING & 50-DAY CDMO PIPELINE": {
+    "ko": "인포그래픽 02 // 듀얼 쇼어 IVD 제조 체계 및 50일 턴키 CDMO 파이프라인"
+  },
+  "UNCUT REELS • SKD • TURNKEY OEM": {
+    "ko": "미절단 롤(Uncut Reels) • SKD 반조립 • 턴키 OEM"
+  },
+  "SISPharm Protecting Tropical Poultry, Swine & Ruminant Integrators From Port to Farm-Gate.": {
+    "ko": "SISPharm: 항만 통관부터 농장 진입로까지 열대 지역 양계, 양돈 및 반추동물 계열화 사업체(Integrators) 완벽 보호"
+  },
+  "Four Defensible Pillars Backing SISPharm's B2B & Integrator Reach": {
+    "ko": "SISPharm의 B2B 및 대형 계열화 사업체 침투력을 뒷받침하는 4대 방어 기둥"
+  },
+  "Integrating Rapid Barn Diagnostics, Cold-Chain Vaccines & Feed Mill Toxicology": {
+    "ko": "축사 현장 신속진단, 콜드체인 백신 공급 및 사료 공장 독소 분석의 통합"
+  },
+  "01 Feed & Viral Screen -> 02 Cold-Chain Immunization -> 03 Gut/Metabolic Guard -> 04 FarmCentric ERP": {
+    "ko": "01 사료 및 바이러스 스크리닝 -> 02 콜드체인 면역화 -> 03 장내 미생물/대사 방어 -> 04 팜센트릭(FarmCentric) ERP"
+  },
+  "In commercial poultry, swine, and dairy/beef production across Southeast Asia, a single cold-chain excursion or delayed outbreak diagnosis can wipe out an entire flock or herd cycle. Operated on the ground by PT. SISTAR Indonesia (Divisi 01 Biopharm & Divisi 02 Sispharm / Sispharm.id) and SISTAR Vietnam Inc., SISPharm combines 10-year Kementan RI / DAH biologics registrations, 5 CDOB cold-chain hubs (+2&deg;C to +8&deg;C), rapid farm-gate pathogen POCT, and antibiotic-sparing phytogenic feed premixes.": {
+    "ko": "동남아시아 전역의 상업용 양계, 양돈 및 낙농/육우 생산 환경에서, 단 한 번의 콜드체인 이탈이나 발병 진단 지연은 전체 가금류 무리 또는 가축 사육 사이클 전체를 궤멸시킬 수 있습니다. PT. SISTAR Indonesia (Divisi 01 Biopharm & Divisi 02 Sispharm / Sispharm.id) 및 SISTAR Vietnam Inc.를 통해 현지에서 직접 운영되는 SISPharm은 10년 만기의 인도네시아 농무부(Kementan RI) / 베트남 동물보건국(DAH) 생물학적 제제 인허가, 5대 CDOB 인증 콜드체인 허브(+2&deg;C ~ +8&deg;C), 농장 진입로 병원체 신속 POCT, 항생제 절감형 파이토제닉 사료 프리믹스를 결합하여 독보적인 엔드투엔드 솔루션을 공급합니다."
+  },
+  "Review Kementan Ditjen PKH registration hosting, 5-hub archipelago cold-chain coverage (38 Indonesian provinces), and Sispharm.id B2B ordering on our Indonesian corporate portal.": {
+    "ko": "당사 인도네시아 법인 포털에서 Kementan Ditjen PKH 등록 호스팅, 38개 인도네시아 주 전역을 아우르는 5대 도서 군도 콜드체인 커버리지 및 Sispharm.id B2B 발주 인프라를 확인하십시오."
+  },
+  "Commercial poultry integrators, swine farms, and dairy cooperatives rarely want piecemeal product vendors—they need an integrated biosecurity partner that links feed mycotoxin screening, rapid disease triage, vaccine potency, and digital restock scheduling (FarmCentric / Sispharm.id):": {
+    "ko": "상업용 가금류 인티그레이터, 양돈 농가 및 낙농 협동조합은 단순한 단품 공급업체를 지양합니다. 사료 곰팡이독소 스크리닝, 신속 질병 선별(Triage), 백신 역가 보존 및 디지털 재고 보충 스케줄링(FarmCentric / Sispharm.id)을 긴밀히 연계하는 통합 바이오시큐리티 파트너를 필요로 합니다:"
+  },
+  "Unbroken +2&deg;C–8&deg;C Farm-Gate Biologics: Validated phase-change cold boxes and GPS-logged S-Quick refrigerated fleets preserving vaccine titer across equatorial transit.": {
+    "ko": "단절 없는 +2°C~8°C 농장 직송 생물학적 제제 공급: 검증된 상변화물질(PCM) 쿨박스와 GPS 추적 기반 S-Quick 냉장 운송 플릿을 통해 적도권 운송 전 구간에서 백신 역가를 완벽하게 보존합니다."
+  },
+  "BPOM / CDOB Cold-Room Discipline: Continuous 24/7 digital thermal telemetry safeguarding sensitive live and inactivated vaccines.": {
+    "ko": "BPOM / CDOB 콜드룸 규율: 24/7 무중단 디지털 온도 텔레메트리로 열에 취약한 생백신 및 사백신을 안전하게 보호합니다."
+  },
+  "Poultry, Swine & Ruminant Coverage: Serving commercial integrators, regional co-ops, and public veterinary tender programs.": {
+    "ko": "가금류, 양돈 및 반추동물 전 주기 커버리지: 상업용 인티그레이터, 지역 협동조합 및 공공 수의 방역 조달 프로그램을 완벽 지원합니다."
+  },
+  "Feed-Mill Premix & Toxin Control: Pairing rapid Aflatoxin/DON screening kits with high-stability nutritional premixes.": {
+    "ko": "사료공장용 프리믹스 및 독소 제어 솔루션: 아플라톡신(Aflatoxin)/DON 신속 스크리닝 키트와 고안정성 기능성 프리믹스를 정밀 결합합니다."
+  },
+  "ASEAN Cold-Chain Anchor: PT. SISTAR Indonesia ↗": {
+    "ko": "아세안 콜드체인 앵커: PT. SISTAR Indonesia ↗"
+  },
+  "ONSHORE MAH & 5 CDOB COLD HUBS": {
+    "ko": "현지 품목허가권(MAH) 및 5대 CDOB 콜드체인 허브"
+  },
+  "Open PT. SISTAR Indonesia ↗": {
+    "ko": "PT. SISTAR Indonesia 바로가기 ↗"
+  },
+  "INFOGRAPHIC 01 // TROPICAL LIVESTOCK & BIOLOGICS INFRASTRUCTURE": {
+    "ko": "인포그래픽 01 // 열대 축산 및 바이오로직스 인프라"
+  },
+  "KEMENTAN PKH + CDOB CERTIFIED": {
+    "ko": "KEMENTAN PKH 및 CDOB 공인 인증"
+  },
+  "5 CDOB Cold-Chain Hubs": {
+    "ko": "5대 CDOB 콜드체인 허브"
+  },
+  "Jakarta, Bandung, Surabaya, Medan & Bali/Makassar with continuous thermal logs": {
+    "ko": "자카르타, 반둥, 수라바야, 메단, 발리/마카사르 전역 실시간 연속 온도 로깅 완비"
+  },
+  "10-Yr MAH": {
+    "ko": "10년 보장 품목허가권(MAH)"
+  },
+  "Statutory Import Permits": {
+    "ko": "법정 수입 허가(Statutory Import Permits)"
+  },
+  "Active Kementan RI & Vietnam DAH registrations shielding foreign vaccine partners": {
+    "ko": "글로벌 백신 파트너사를 안전하게 보호하는 유효 인도네시아 Kementan RI 및 베트남 DAH 인허가 라이선스"
+  },
+  "15 Min": {
+    "ko": "15분"
+  },
+  "Barn-Side Pathogen POCT": {
+    "ko": "축사 현장형 병원체 현장진단(POCT)"
+  },
+  "Rapid ASFV, PCV2, Avian Influenza & FMD/PMK screening paired with SISTAR Dx": {
+    "ko": "SISTAR Dx 기반 아프리카돼지열병(ASFV), 돼지써코바이러스 2형(PCV2), 조류인플루엔자 및 구제역(FMD/PMK) 신속 스크리닝"
+  },
+  "AGP-Free": {
+    "ko": "AGP-Free (항생제 성장촉진제 무첨가)"
+  },
+  "Phytogenic Feed Premixes": {
+    "ko": "파이토제닉 사료 프리믹스"
+  },
+  "Essential-oil, organic-acid & toxin-binder premixes replacing antibiotic growth promoters": {
+    "ko": "항생제 성장촉진제(AGP)를 대체하는 에센셜 오일, 유기산 및 곰팡이 독소 흡착 프리믹스"
+  },
+  "01 // CLOSED-LOOP INTEGRATOR & CO-OP BIOSECURITY PROTOCOL": {
+    "ko": "01 // 폐쇄형 계열화 사업자 및 협동조합 차단방역 프로토콜"
+  },
+  "INFOGRAPHIC 02 // END-TO-END HERD & FLOCK PROTECTION LOOP": {
+    "ko": "인포그래픽 02 // 엔드투엔드 가축 집단 및 가금군 보호 루프"
+  },
+  "38 ID + 63 VN PROVINCES": {
+    "ko": "38개 ID 주 + 63개 VN 성"
+  },
+  "01 • DIAGNOSE": {
+    "ko": "01 • 진단 (DIAGNOSE)"
+  },
+  "Feed & Barn-Side Triage": {
+    "ko": "사료 및 축사 현장 선별 스크리닝(Triage)"
+  },
+  "Screens incoming corn/soy feed for USDA-validated mycotoxins and tests herds on-site for ASFV, avian, or ruminant pathogens.": {
+    "ko": "반입 옥수수·대두박 사료 대상 USDA 공인 곰팡이 독소 스크리닝 및 축군 현장 ASFV, 가금류·반추동물 병원체 신속 진단"
+  },
+  "02 • IMMUNIZE": {
+    "ko": "02 • 면역 (IMMUNIZE)"
+  },
+  "CDOB Vaccine Delivery": {
+    "ko": "CDOB 인증 백신 공급 체계"
+  },
+  "Dispatches temperature-logged poultry, swine, and FMD/PMK vaccines from regional cold hubs with serialized FEFO lot tracking.": {
+    "ko": "시리얼화된 FEFO(선한미선출) 로트 추적 기반으로 실시간 온도가 기록되는 가금류, 양돈 및 FMD/PMK 백신을 지역 콜드 허브에서 출하"
+  },
+  "03 • FORTIFY": {
+    "ko": "03 • 방어력 강화 (FORTIFY)"
+  },
+  "Phytogenic & Disinfectant": {
+    "ko": "파이토제닉 및 방역 소독 솔루션"
+  },
+  "Deploys antibiotic-free Indian/Korean phytogenic premixes, mycotoxin binders, and hospital-grade biosecurity disinfectants.": {
+    "ko": "무항생제 인도·한국산 파이토제닉 프리믹스, 마이코톡신 바인더 및 병원급 차단방역 소독제 배치"
+  },
+  "04 • SCHEDULE": {
+    "ko": "04 • 스케줄링 (SCHEDULE)"
+  },
+  "Automates vaccination calendar restocks via FarmCentric with K-SURE backed B2B credit and 70% PG reorder rebates.": {
+    "ko": "K-SURE 보증 B2B 크레딧 및 70% PG 재발주 리베이트가 연동된 FarmCentric 기반 백신 접종 캘린더 자동 재고 보충"
+  },
+  "Open cosmoseed.sistarcompany.com/solutions.html#esg ↗": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기 ↗"
+  },
+  "*SC Biz-Galaxy Entangled Vertical Brands Powered by One Cognitive & Manufacturing Spine.": {
+    "ko": "단일 인지 및 제조 스파인(Spine) 기반으로 얽힘(Entangled) 결합된 *SC Biz-Galaxy 버티컬 브랜드군."
+  },
+  "Filter 11 Active Vertical Stars by Industry Cluster": {
+    "ko": "산업 클러스터별 11개 활성 버티컬 스타 필터링"
+  },
+  "How Upstream Bio-Inputs & Diagnostics Compound Downstream Brand Margins": {
+    "ko": "업스트림 바이오 원료(Bio-Inputs) 및 진단 자산이 다운스트림 브랜드 마진을 복리 증폭시키는 메커니즘"
+  },
+  "sispet: petfood general": {
+    "ko": "sispet: 종합 펫푸드"
+  },
+  "sistar medix: petclinic": {
+    "ko": "sistar medix: 동물병원 전문 클리닉"
+  },
+  "aquasis: marine aquarium": {
+    "ko": "aquasis: 해양 아쿠아리움"
+  },
+  "sisayurvedic: ayurveda": {
+    "ko": "sisayurvedic: 아유르베다"
+  },
+  "cosmoseed: agentic farm": {
+    "ko": "cosmoseed: 에이전틱 팜"
+  },
+  "Upstream Bio-Inputs & IVD IP -> Ring-Fenced Vertical Brands -> 8-Hub Clearing": {
+    "ko": "업스트림 바이오 원료 및 IVD IP -> 링펜싱(Ring-Fenced) 버티컬 브랜드 -> 8대 글로벌 허브 클리어링"
+  },
+  "Biz-Galaxy showcases the real-world industry verticals and standalone commercial brands operating inside the Signal Star Universe. Rather than disconnected consumer bets competing for separate back-office budgets, every brand star—from hospital-exclusive SISTAR MedIX and 46-SKU sisPet nutrition to SISTAR Dx diagnostics, SISPharm livestock biosecurity, Aquasis, and CosmoSeed Inc.—shares our 24/7 Intelligence-Core, 8-country trade licenses, and dual-shore ISO/KVGMP manufacturing heritage.": {
+    "ko": "Biz-Galaxy는 Signal Star Universe 내에서 운용되는 실물 산업 버티컬 및 독립 상용 브랜드를 포괄합니다. 개별 백오피스 예산을 두고 소모적으로 경쟁하는 파편화된 B2C 베팅과 달리, 병원 전용 SISTAR MedIX와 46-SKU 규격의 sisPet 뉴트리션부터 SISTAR Dx 진단, SISPharm 가축 방역·생물보안, Aquasis, CosmoSeed Inc.에 이르는 모든 브랜드 스타는 24/7 인텔리전스 코어(Intelligence-Core), 8개국 무역 인허가권, 듀얼 쇼어(Dual-Shore) 기반의 ISO/KVGMP 제조 인프라 자산을 완전하게 공유합니다."
+  },
+  "AI-era cognitive assessment, Vibe Working certification, and global S1–S6 Challenger incubation.": {
+    "ko": "AI 시대 인지 역량 평가, Vibe Working 공인 인증 및 글로벌 S1–S6 챌린저 인큐베이션."
+  },
+  "Korean-extruded functional companion nutrition spanning DAZZLE, CA KOREA (28 SKUs), Scarlett the Cat, and FOREVER-YOUNG Dog.": {
+    "ko": "DAZZLE, CA KOREA (28개 SKU), Scarlett the Cat, FOREVER-YOUNG Dog을 아우르는 한국 익스트루전 압출 기반 기능성 반려동물 영양 솔루션."
+  },
+  "Hospital-exclusive veterinary dermatology, otic, recovery, CHD Medics Rx diets, and USPTO-patented UroScan diagnostics.": {
+    "ko": "병원 전용 수의 피부과, 외이염, 회복기 케어, CHD Medics 처방식(Rx Diets) 및 미국 특허청(USPTO) 등록 UroScan 진단 솔루션."
+  },
+  "Ornamental reef care, recirculating aquaculture pathogen/water AI, Spirulina live feed, and 3D living desktop aquariums.": {
+    "ko": "관상용 리프 케어, 순환여과식 양식(RAS) 병원체/수질 AI 분석, 스피루리나 생먹이 및 3D 리빙 데스크톱 아쿠아리움."
+  },
+  "HPLC-standardized Indian Ayurvedic botanical actives paired with Korean KVGMP stabilization.": {
+    "ko": "HPLC 표준화 인도산 아유르베다 보태니컬 유효성분과 한국 KVGMP 안정화 기술의 결합."
+  },
+  "Professional veterinary CE workshops, IPSA grooming certification academy, and STEM smart-farm curricula.": {
+    "ko": "전문 수의학 보수교육(CE) 워크숍, IPSA 그루밍 자격 인증 아카데미 및 STEM 스마트팜 커리큘럼."
+  },
+  "Clean Korean dermo-cosmetics, barrier-repair formulations, and single-dose travel/tropical sachets.": {
+    "ko": "클린 K-더마 코스메슈티컬, 피부 장벽 재건 포뮬러, 및 트래블/열대 기후 특화 단회용 사셰(Single-dose Sachet)."
+  },
+  "Dual-shore ISO 13485 rapid POCT (19 vet/swine assays), OPTIBIO™ FIA readers, SafeCell™ biopsy containers, and USDA/AOAC food safety.": {
+    "ko": "이원화 체계(Dual-shore) ISO 13485 신속 POCT(수의/양돈 19종 진단 에세이), OPTIBIO™ 형광면역분석(FIA) 리더기, SafeCell™ 조직 생검 컨테이너, 및 USDA/AOAC 식품 안전성 진단 솔루션."
+  },
+  "Commercial poultry, swine, and ruminant vaccines, biosecurity diagnostics, and 5-hub CDOB cold-chain distribution.": {
+    "ko": "가금·양돈·반추동물용 상업 백신, 바이오시큐리티 진단 프로토콜, 및 5개 거점 CDOB 기반 콜드체인 물류 유통 인프라."
+  },
+  "Sustainable companion-and-human home wellness, zero-waste botanical refills, and mindful daily living.": {
+    "ko": "반려동물 및 인간 공존형 지속 가능 홈 웰니스, 제로 웨이스트 식물성 리필 시스템, 그리고 마인드풀 데일리 라이프스타일."
+  },
+  "CosmoSeed Inc. — standalone AI Farming Intelligence company operating sisFarm the Agentic, Yield-Lock QR, and 5-Tier 3D Twins.": {
+    "ko": "CosmoSeed Inc. — 에이전틱 플랫폼 sisFarm, Yield-Lock QR, 및 5계층(5-Tier) 3D 디지털 트윈을 구동하는 독립형 AI 농업 인텔리전스 기업."
+  },
+  "Inside Biz-Galaxy, one vertical's output frequently becomes another vertical's proprietary moat. Clean alkaline Spirulina and Yield-Lock verified botanicals cultivated on CosmoSeed Inc.'s agentic platform supply bioactive inputs into sisPet and Aquasis; point-of-care biomarkers from SISTAR Dx guide clinical prescriptions for SISTAR MedIX; and all physical export clearing executes over Scarlet-AI and Qubit ERP.": {
+    "ko": "Biz-Galaxy 내부에서 단일 버티컬의 산출물은 즉각 타 버티컬의 독점적 기술 해자(Moat)로 전환됩니다. CosmoSeed Inc.의 에이전틱 플랫폼에서 배양된 고순도 알칼리성 스피루리나 및 Yield-Lock 검증 식물성 원료는 sisPet과 Aquasis에 고기능성 생체 활성 성분으로 공급되며, SISTAR Dx의 현장진단 바이오마커는 SISTAR MedIX의 임상 처방 가이드를 정밀하게 도출합니다. 아울러 모든 실물 수출 통관은 Scarlet-AI 및 Qubit ERP 상에서 완결 실행됩니다."
+  },
+  "Multi-Vertical Product Sovereignty: Cohesive clinical, companion, diagnostic, and green-bio brands engineered in Korea and distributed across 8 international corridors.": {
+    "ko": "다각화 버티컬 제품 주권(Product Sovereignty): 한국에서 엔지니어링되어 8개 글로벌 통상 회랑을 통해 유통되는 고결속 임상·반려동물·체외진단·그린바이오 브랜드군."
+  },
+  "KVGMP & ISO 13485 Manufacturing Spine: Shared cleanroom and analytical QA discipline elevating every healthcare brand in the galaxy.": {
+    "ko": "KVGMP & ISO 13485 제조 중추: 전사 클린룸 및 고도화된 분석 QA 규율을 공유하여 은하계 내 모든 헬스케어 브랜드의 밸류에이션을 극대화."
+  },
+  "Multi-Brand Container Synergy: Overseas importers combine complementary galaxy brands in a single FCL under unified FTA origin documents.": {
+    "ko": "멀티 브랜드 컨테이너 시너지: 해외 수입사는 통합 FTA 원산지 증명 체계 하에 생태계 내 상호보완적 브랜드들을 단일 FCL(Full Container Load)로 집약 선적."
+  },
+  "Channel Integrity First: Clear boundaries between hospital-only therapeutics and specialty retail nutrition build lasting practitioner loyalty.": {
+    "ko": "유통 채널 무결성 최우선주의: 원내 전용 전문 치료제와 전문 리테일 영양 테라피 간의 엄격한 유통 경계 설정을 통해 의료진의 확고한 신뢰 구축."
+  },
+  "← Trade Arena: Scarlet-AI": {
+    "ko": "← 무역 아레나: Scarlet-AI"
+  },
+  "Co-Creation: Biz-Hub →": {
+    "ko": "공동 창출: Biz-Hub →"
+  },
+  "Explore All 11 Vertical Stars &darr;": {
+    "ko": "11개 버티컬 스타 전 부문 탐색 &darr;"
+  },
+  "Live Family Sites Directory →": {
+    "ko": "실시간 패밀리 사이트 디렉토리 →"
+  },
+  "INFOGRAPHIC 01 // INTERACTIVE BRAND CONSTELLATION EXPLORER": {
+    "ko": "인포그래픽 01 // 인터랙티브 브랜드 성좌 익스플로러"
+  },
+  "MONOGRAPHS + LIVE SUBDOMAINS": {
+    "ko": "모노그래프 + 라이브 서브도메인"
+  },
+  "All Stars (11)": {
+    "ko": "전체 스타 (11)"
+  },
+  "Clinical, IVD & Bio-Pharma": {
+    "ko": "임상, 체외진단(IVD) 및 바이오파마"
+  },
+  "Companion Pet & Marine": {
+    "ko": "반려동물 및 해양 바이오"
+  },
+  "Smart Ag-AI, Edu & Lifestyle": {
+    "ko": "스마트 농업 AI, 에듀케이션 및 라이프스타일"
+  },
+  "HUMAN-AI PSYCHOMETRICS • TALENT": {
+    "ko": "인간-AI 심리측정학 • 핵심 인재"
+  },
+  "Open Dossier (4 L3) →": {
+    "ko": "도시에 열람 (4 L3) →"
+  },
+  "COMPANION NUTRITION • 46+ SKUS": {
+    "ko": "반려동물 기능성 영양 • 46+ SKU"
+  },
+  "Open Dossier (5 L3) →": {
+    "ko": "도시에 열람 (5 L3) →"
+  },
+  "Live Site ↗": {
+    "ko": "라이브 사이트 바로가기 ↗"
+  },
+  "CLINICAL VETRX • 38 KVGMP SKUS": {
+    "ko": "임상 수의처방(VetRx) • 38 KVGMP SKU"
+  },
+  "Open Dossier (2 L3) →": {
+    "ko": "도시에 열람 (2 L3) →"
+  },
+  "MARINE & AQUACULTURE • BIO-AI": {
+    "ko": "해양 및 수산양식 • 바이오-AI"
+  },
+  "Open Dossier (1 L3) →": {
+    "ko": "도시에 열람 (1 L3) →"
+  },
+  "PHYTOGENIC WELLNESS • INDIA-KR": {
+    "ko": "식물유래 웰니스 • 인도-한국"
+  },
+  "ACADEMY & CLINICAL ED • IPSA": {
+    "ko": "아카데미 및 임상 교육 • IPSA"
+  },
+  "K-BEAUTY & DERMA • BIO-CARE": {
+    "ko": "K-뷰티 및 더마톨로지 • 바이오 케어"
+  },
+  "IVD & MEDICAL • TRIPLE ISO": {
+    "ko": "체외진단(IVD) 및 메디컬 • 트리플 ISO"
+  },
+  "LIVESTOCK & COLD-CHAIN • 5 HUBS": {
+    "ko": "축산 및 콜드체인 • 5대 거점 허브"
+  },
+  "HOLISTIC LIFESTYLE • O2O LIVING": {
+    "ko": "홀리스틱 라이프스타일 • O2O 리빙"
+  },
+  "SMART FARMING AI CORP • SISFARM": {
+    "ko": "스마트팜 AI 법인 • SISFARM"
+  },
+  "Open Dossier (3 L3) →": {
+    "ko": "도시에 열람 (3 L3) →"
+  },
+  "01 // QUANTUM VALUE ENTANGLEMENT ACROSS VERTICALS": {
+    "ko": "01 // 버티컬 전반의 양자 가치 얽힘(Quantum Value Entanglement)"
+  },
+  "INFOGRAPHIC 02 // CROSS-VERTICAL SUPPLY-CHAIN & CLINICAL ENTANGLEMENT": {
+    "ko": "인포그래픽 02 // 크로스 버티컬 공급망 및 임상적 얽힘"
+  },
+  "SHARED INFRASTRUCTURE • RING-FENCED CHANNELS": {
+    "ko": "공유 인프라 • 링펜스(독립 격리) 채널"
   }
 };
