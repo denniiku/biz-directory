@@ -119619,5 +119619,798 @@ window.SC_TRANSLATIONS = {
   },
   "Landing Intelligence-Core into Smart Farming, Aquaculture & Yield-Lock Origin Verification": {
     "ko": "스마트 농업, 수산 양식 및 Yield-Lock 원산지 검증 체계로의 지능형 코어(Intelligence-Core) 산업적 안착"
+  },
+  "Governing 15+ Global Ventures on One Self-Running Workspace-Native Ledger.": {
+    "ko": "단일 Google Workspace 네이티브 자율 원장 위에서 15개 이상의 글로벌 벤처를 통합 운영.",
+    "id": "Mengelola 15+ Ventura Global di Atas Satu Buku Besar Otonom Berbasis Workspace.",
+    "vi": "Quản trị hơn 15 dự án toàn cầu trên một sổ cái tự vận hành nền tảng Workspace.",
+    "zh-CN": "基于单一 Workspace 原生自主账本统筹治理 15+ 全球业务矩阵。",
+    "ja": "単一のWorkspaceネイティブ自律台帳上で15以上のグローバル事業を統合ガバナンス。"
+  },
+  "Algorithmic Pricing, K-SURE Trade Finance & Vision-Guided Physical Logistics.": {
+    "ko": "알고리즘 다이내믹 프라이싱, K-SURE 연계 무역금융 및 비전 AI 기반 스마트 물류 코어.",
+    "id": "Penetapan Harga Algoritmik, Pembiayaan Dagang K-SURE & Logistik Fisik Berپandu Visi AI.",
+    "vi": "Định giá thuật toán, Tài trợ thương mại K-SURE & Logistics vật lý dẫn đường bằng Vision AI.",
+    "zh-CN": "算法动态定价、K-SURE 贸易金融与视觉 AI 驱动的实体智能物流核心。",
+    "ja": "アルゴリズム動的価格設定、K-SURE貿易金融＆ビジョンAI誘導フィジカル物流コア。"
+  },
+  "Minting Autonomous Agents, 6-Language Portals & Daily Shoppable Media In-House.": {
+    "ko": "자율 AI 에이전트, 6개 국어 시맨틱 웹 포털 및 일일 쇼퍼블 미디어를 인하우스에서 즉시 생성.",
+    "id": "Mencetak Agen Otonom, Portal 6-Bahasa & Media Niaga Harian Secara In-House.",
+    "vi": "Kiến tạo Tác tử tự hành, Cổng web 6 ngôn ngữ & Truyền thông mua sắm mỗi ngày ngay nội bộ.",
+    "zh-CN": "内部自主锻造 AI 智能体、六语种语义门户与每日可购物商业媒体资产。",
+    "ja": "自律型AIエージェント、6言語セマンティックWebポータル＆日次ショッパブルメディアを内製生成。"
+  },
+  "Nine Compartmentalized AI Centers Governed by Explicit Exclusion Boundaries.": {
+    "ko": "명확한 배타적 권한 경계(Exclusion Boundaries)로 구획된 9대 엔터프라이즈 AI 센터.",
+    "id": "Sembilan Pusat AI Terkompartemenisasi dengan Batas Eksklusi Wewenang yang Tegas.",
+    "vi": "Chín Trung tâm AI chuyên biệt vận hành theo ranh giới phân권 loại trừ nghiêm ngặt.",
+    "zh-CN": "由明确排他性权限边界严密划分的九大企业级 AI 中心。",
+    "ja": "明確な排他的権限境界（Exclusion Boundaries）で区画された9つのエンタープライズAIセンター。"
+  },
+  "MODULE 01": {
+    "ko": "모듈-01"
+  },
+  "Brand New Online Delights": {
+    "ko": "▪ 혁신적 온라인 고객 경험(Online Delights) →"
+  },
+  "Brand New AI Delights": {
+    "ko": "▪ 차세대 AI 고객 경험(AI Delights) →"
+  },
+  "*SC AI Centers Nine Compartmentalized AI Centers Governed by Explicit Exclusion Boundaries.": {
+    "ko": "*SC AI Centers: 명시적 배타적 경계(Exclusion Boundaries)로 통제되는 9개의 구획화된 AI 센터."
+  },
+  "Executive Cockpit -> Center 01 (8 Functional Team AIs) <-> Centers 02–09 (8 Specialist Engines)": {
+    "ko": "Executive Cockpit -> Center 01 (8개 기능별 팀 AI) <-> Centers 02–09 (8개 전문 실행 엔진)"
+  },
+  "Why Strict Exclusion Boundaries Make Enterprise AI Auditable & Safe": {
+    "ko": "엄격한 배타적 경계(Strict Exclusion Boundaries)가 엔터프라이즈 AI의 감사 가능성(Auditability)과 안전성을 보장하는 이유"
+  },
+  "Inspect Dedicated Specifications for All 10 AI Centers": {
+    "ko": "총 10개 AI 센터의 전용 세부 명세서 검토"
+  },
+  "Center ID, Core Routing Scope, Trigger Signals & Hard Exclusion Boundary": {
+    "ko": "센터 ID, 핵심 라우팅 범위, 트리거 시그널 및 하드 배타적 경계(Hard Exclusion Boundary)"
+  },
+  "Analysis Center (Quantitative ROI Lab)": {
+    "ko": "Analysis Center (정량적 ROI 랩)"
+  },
+  "Media Center (Autonomous Creative Forge)": {
+    "ko": "Media Center (자율형 크리에이티브 포지)"
+  },
+  "Learning Center (SOP & Academy)": {
+    "ko": "Learning Center (SOP 및 아카데미)"
+  },
+  "Community Center (Social & KOL Ops)": {
+    "ko": "Community Center (소셜 및 KOL 오퍼레이션)"
+  },
+  "Data Center (SQL, ETL & Vector Vault)": {
+    "ko": "Data Center (SQL, ETL 및 벡터 볼트)"
+  },
+  "Browser Work Center (External Web & SEO)": {
+    "ko": "Browser Work Center (외부 웹 및 SEO)"
+  },
+  "Risk Management Center (FX & Credit Shield)": {
+    "ko": "Risk Management Center (FX 및 신용 쉴드)"
+  },
+  "Automation Center (Webhook & API Core)": {
+    "ko": "Automation Center (웹훅 및 API 코어)"
+  },
+  "Enterprise multi-agent deployments fail when overlapping bots collide—when a creative copywriting agent alters pricing tables or a web-scraping bot corrupts master accounting records. *SC AI Centers International structures our virtual workforce like a disciplined institutional headquarters: Center 01 (Command Center + 8 Functional Team AIs) plus Centers 02–09 (8 Specialist Execution Engines), each bound by explicit Routing Triggers and non-overlapping Exclusion Boundaries.": {
+    "ko": "엔터프라이즈 멀티 에이전트 배포의 실패는 중복된 봇 간의 충돌에서 비롯됩니다. 크리에이티브 카피라이팅 에이전트가 가격 정책 테이블을 임의로 수정하거나, 웹 스크래핑 봇이 회계 마스터 레코드를 훼손하는 식입니다. *SC AI Centers International은 가상 인력을 고도로 규율화된 기관 헤드쿼터 구조로 조직화합니다. Center 01(커맨드 센터 + 8개 기능별 팀 AI)과 Centers 02–09(8개 전문 실행 엔진)로 구성되며, 각 센터는 명시적 라우팅 트리거와 상호 배타적인 비중복 경계에 의해 엄격히 통제됩니다."
+  },
+  "Just as an institutional bank separates front-office trading, risk management, and accounting audit, *SC AI Centers enforces strict Separation of Duties across all nine centers.": {
+    "ko": "기관 금융사가 프론트 오피스 트레이딩, 리스크 관리, 회계 감사를 철저히 분리하는 것과 마찬가지로, *SC AI Centers는 9개 센터 전반에 걸쳐 엄격한 직무 분리(Separation of Duties) 원칙을 집행합니다."
+  },
+  "For example, DATA_CENTER (Center 06) cleanses SQL/pgvector schemas and maintains ETL integrity, yet is explicitly prohibited from live external web scraping (executed solely by WEB_CENTER, Center 07) or ROI feasibility interpretation (executed solely by ANALYSIS_CENTER, Center 02). Similarly, AUTO_CENTER (Center 09) engineers webhook pipes and system prompts, while functional rules inside those pipes remain governed by the owning Team AI under CMD_CENTER (Center 01).": {
+    "ko": "예를 들어, DATA_CENTER(Center 06)는 SQL/pgvector 스키마 정제 및 ETL 무결성을 유지하되, 라이브 외부 웹 스크래핑(Center 07의 WEB_CENTER 전담)이나 ROI 타당성 해석(Center 02의 ANALYSIS_CENTER 전담)은 명시적으로 금지됩니다. 마찬가지로, AUTO_CENTER(Center 09)는 웹훅 파이프 및 시스템 프롬프트를 엔지니어링하지만, 해당 파이프 내부의 기능적 규칙은 CMD_CENTER(Center 01) 산하 소관 팀 AI의 거버넌스 하에 유지됩니다."
+  },
+  "Select any center below to read its unabridged Level-3 operational charter, trigger keywords, daily/weekly cadences, and strict exclusion boundaries:": {
+    "ko": "아래에서 센터를 선택하여 전문(Unabridged) Level-3 운영 헌장, 트리거 키워드, 일간/주간 케이던스 및 엄격한 배타적 경계를 확인하십시오."
+  },
+  "Specialized Tier-3 execution module within *SC Intelligence-Core.": {
+    "ko": "*SC Intelligence-Core 내의 특화된 Tier-3 실행 모듈."
+  },
+  "Central orchestration hub routing executive directives across Sales, BD, Marketing, SCM, Finance, HR, RA, and IT/Security.": {
+    "ko": "영업, BD, 마케팅, SCM, 재무, HR, RA, IT/보안 전반에 걸쳐 경영진 지침을 라우팅하는 중앙 오케스트레이션 허브."
+  },
+  "Break-even simulations, pricing elasticity, and venture feasibility audits—strictly isolated from raw DB storage or daily tax bookkeeping.": {
+    "ko": "손익분기점(BEP) 시뮬레이션, 가격 탄력성 및 벤처 타당성 감사—로우(Raw) DB 스토리지 또는 일일 세무 기장 업무로부터 엄격히 격리."
+  },
+  "Renders product visuals, multilingual videos, and localized copy—strictly isolated from ad-budget planning or social DMs.": {
+    "ko": "제품 비주얼, 다국어 영상 및 현지화 카피를 렌더링하되, 광고 예산 편성 및 소셜 DM 대응 업무와는 엄격히 격리 통제됩니다."
+  },
+  "Crystallizes field wins into SOP playbooks and onboarding curricula—strictly isolated from HR hiring or payroll.": {
+    "ko": "현장 성과를 SOP 플레이북 및 온보딩 커리큘럼으로 정형화하되, 인사 채용 및 급여 정산 업무와는 엄격히 격리 통제됩니다."
+  },
+  "Manages global social engagement, DMs, and trend listening—strictly isolated from marketplace SKU uploads.": {
+    "ko": "글로벌 소셜 인게이지먼트, DM 대응 및 트렌드 리스닝을 총괄하되, 마켓플레이스 SKU 업로드 프로세스와는 엄격히 격리 통제됩니다."
+  },
+  "Maintains master schemas, deduplication, and pgvector RAG indexing—strictly isolated from live external web scraping.": {
+    "ko": "마스터 스키마 유지관리, 데이터 중복 제거 및 pgvector RAG 인덱싱을 전담하되, 실시간 외부 웹 스크래핑 프로세스와는 엄격히 격리 통제됩니다."
+  },
+  "Executes headless marketplace management, competitor scraping, and on-page SEO—strictly isolated from internal DB admin.": {
+    "ko": "헤드리스 마켓플레이스 운영, 경쟁사 데이터 스크래핑 및 온페이지 SEO를 실행하되, 내부 DB 관리 권한과는 엄격히 격리 통제됩니다."
+  },
+  "Monitors supply disruptions, FX volatility, and buyer credit warnings—strictly isolated from routine legal/RA filings.": {
+    "ko": "공급망 교란, 외환(FX) 변동성 및 바이어 신용 리스크 조기 경보를 모니터링하되, 일상적 법무/RA 신고 업무와는 엄격히 격리 통제됩니다."
+  },
+  "Engineers n8n/Python pipelines, webhooks, and system prompts—owning the pipes while functional teams own business rules.": {
+    "ko": "n8n/Python 파이프라인, 웹훅 및 시스템 프롬프트를 엔지니어링함 — 기능 조직이 비즈니스 룰을 관할하는 동안 데이터 파이프라인의 오너십을 전담."
+  },
+  "01. Command Center CMD_CENTER": {
+    "ko": "01. 커맨드 센터 CMD_CENTER"
+  },
+  "Central directive routing & coordination of 8 functional Team AIs (Sales, BD, Mkt, SCM, Finance, HR, RA, IT).": {
+    "ko": "8대 기능별 팀 AI(영업, BD, 마케팅, SCM, 재무, 인사, RA, IT)의 중앙 지휘 라우팅 및 통합 오케스트레이션."
+  },
+  "c.a.n. dispatch, cross-team task, daily cadence": {
+    "ko": "c.a.n. 디스패치, 교차 기능 태스크 오케스트레이션, 데일리 케이던스"
+  },
+  "Does not bypass human executive gates on capital allocation or legal entity contracts.": {
+    "ko": "자본 배분 및 법인 계약 체결에 대한 경영진의 휴먼 거버넌스 승인 게이트를 결코 우회하지 않습니다."
+  },
+  "02. Analysis Center ANALYSIS_CENTER": {
+    "ko": "02. 분석 센터 ANALYSIS_CENTER"
+  },
+  "Quantitative ROI modeling, break-even simulation, pricing elasticity & post-mortem venture audits.": {
+    "ko": "정량적 ROI 모델링, 손익분기점(BEP) 시뮬레이션, 가격 탄력성 분석 및 벤처 사후 감사(Post-mortem Audit)."
+  },
+  "simulate ROI, break-even, elasticity": {
+    "ko": "ROI, 손익분기점, 탄력성 시뮬레이션"
+  },
+  "Does not maintain raw DB schemas (DATA_CENTER) or official tax books (TEAM_FINANCE).": {
+    "ko": "원천 DB 스키마 유지관리(DATA_CENTER) 및 공식 세무 회계 결산(TEAM_FINANCE)을 직접 수행하지 않습니다."
+  },
+  "03. Media Center MEDIA_CENTER": {
+    "ko": "03. 미디어 센터 MEDIA_CENTER"
+  },
+  "Rendering product imagery, promotional videos, 3D assets, localized copy & multi-format resizing.": {
+    "ko": "제품 이미지, 프로모션 영상, 3D 에셋 렌더링, 로컬라이즈드 카피라이팅 및 멀티 포맷 리사이징."
+  },
+  "render video, banner design, translate script": {
+    "ko": "비디오 렌더링, 배너 디자인, 스크립트 번역"
+  },
+  "Does not set paid ad budgets (TEAM_MKT) or reply to social DMs (COMM_CENTER).": {
+    "ko": "유료 광고 예산 책정(TEAM_MKT) 및 소셜 DM 응대(COMM_CENTER)를 직접 수행하지 않습니다."
+  },
+  "04. Learning Center LEARN_CENTER": {
+    "ko": "04. 러닝 센터 LEARN_CENTER"
+  },
+  "Documenting Standard Operating Procedures (SOPs), operational playbooks & Challenger training curricula.": {
+    "ko": "표준운영절차(SOP), 운영 플레이북 및 Challenger 트레이닝 커리큘럼 문서화."
+  },
+  "write SOP, onboarding manual, curriculum": {
+    "ko": "SOP 작성, 온보딩 매뉴얼 및 커리큘럼 기안"
+  },
+  "Does not screen hires, evaluate staff, or run payroll (TEAM_HR).": {
+    "ko": "신규 채용 스크리닝, 임직원 인사 평가 및 급여 정산 업무는 제외됨 (TEAM_HR 관할)."
+  },
+  "05. Community Center COMM_CENTER": {
+    "ko": "05. 커뮤니티 센터 COMM_CENTER"
+  },
+  "Social channel publishing (IG, YouTube, X, LinkedIn, TikTok), DM/comment replies, KOL outreach & trend listening.": {
+    "ko": "소셜 채널 퍼블리싱(IG, YouTube, X, LinkedIn, TikTok), DM/댓글 인터랙션, KOL 아웃리치 및 트렌드 리스닝."
+  },
+  "post schedule, KOL outreach, social listening": {
+    "ko": "포스팅 스케줄링, KOL 아웃리치, 소셜 리스닝"
+  },
+  "Does not operate e-commerce SKU listings on Amazon/Shopee (WEB_CENTER).": {
+    "ko": "Amazon/Shopee 내 이커머스 SKU 리스팅 운영 업무는 제외됨 (WEB_CENTER 관할)."
+  },
+  "06. Data Center DATA_CENTER": {
+    "ko": "06. 데이터 센터 DATA_CENTER"
+  },
+  "SQL/NoSQL administration, ETL cleansing, record deduplication & pgvector RAG indexing.": {
+    "ko": "SQL/NoSQL 데이터베이스 관리, ETL 클렌징, 레코드 중복 제거 및 pgvector 기반 RAG 인덱싱."
+  },
+  "SQL schema, ETL clean, RAG index": {
+    "ko": "SQL 스키마 설계, ETL 클렌징, RAG 인덱스 구축"
+  },
+  "Does not scrape external websites (WEB_CENTER) or interpret business ROI (ANALYSIS_CENTER).": {
+    "ko": "외부 웹사이트 스크래핑(WEB_CENTER 관할) 및 비즈니스 ROI 분석·해석(ANALYSIS_CENTER 관할) 업무는 제외됨."
+  },
+  "07. Browser Center WEB_CENTER": {
+    "ko": "07. 브라우저 센터 WEB_CENTER"
+  },
+  "External headless browser RPA, marketplace store uploads (Shopee/Amazon/Alibaba), price scraping & on-page SEO.": {
+    "ko": "외부 헤드리스 브라우저 RPA, 마켓플레이스 스토어 업로드(Shopee/Amazon/Alibaba), 가격 스크래핑 및 온페이지(On-page) SEO."
+  },
+  "browser agent, scrape price, upload SKU": {
+    "ko": "브라우저 에이전트 구동, 가격 스크래핑, SKU 업로드"
+  },
+  "Does not manage social influencer DMs (COMM_CENTER) or internal DB storage (DATA_CENTER).": {
+    "ko": "소셜 인플루언서 DM 관리(COMM_CENTER 관할) 및 사내 DB 스토리지 관리(DATA_CENTER 관할) 업무는 제외됨."
+  },
+  "08. Risk Center RISK_CENTER": {
+    "ko": "08. 리스크 센터 RISK_CENTER"
+  },
+  "Supply-chain disruption radar, FX volatility alerts, B2B buyer credit checks & BCP/PR crisis protocols.": {
+    "ko": "공급망 단절 리스크 감지 레이다, 외환(FX) 변동성 경보, B2B 바이어 신용 평가 및 BCP/PR 위기 관리 프로토콜."
+  },
+  "FX exposure, credit warning, BCP alert": {
+    "ko": "FX 익스포저 관리, 신용 리스크 경보, BCP 알림"
+  },
+  "Does not file routine product licenses (TEAM_RA) or daily accounting (TEAM_FINANCE).": {
+    "ko": "정상 제품 인허가 등록(TEAM_RA 관할) 및 일상적 회계 결산(TEAM_FINANCE 관할) 업무는 제외됨."
+  },
+  "09. Automation Center AUTO_CENTER": {
+    "ko": "09. 오토메이션 센터 AUTO_CENTER"
+  },
+  "Engineering n8n/Make/Python workflows, REST/MCP webhooks, cron schedules & system prompt refinement.": {
+    "ko": "n8n/Make/Python 워크플로우 엔지니어링, REST/MCP 웹훅 연동, Cron 스케줄링 및 시스템 프롬프트 정밀 고도화."
+  },
+  "build webhook, n8n pipe, prompt tune": {
+    "ko": "웹훅 구축, n8n 파이프라인 개발, 프롬프트 최적화"
+  },
+  "Builds the automation pipe only; functional teams dictate the financial/tax/RA rules inside it.": {
+    "ko": "자동화 파이프라인 구축에 국한하며, 내부의 재무·세무·RA(규제 승인) 규정은 해당 기능 조직(Functional Teams)이 전속 통제함."
+  },
+  "Authorized Routing Scope": {
+    "ko": "공인 라우팅 관할 범위 (Authorized Routing Scope)"
+  },
+  "Representative Triggers": {
+    "ko": "대표 트리거 요건 (Representative Triggers)"
+  },
+  "Strict Exclusion Boundary (Never Does)": {
+    "ko": "엄격한 직무 배제 경계 (수행 금지 영역)"
+  },
+  "Compartmentalized Enterprise AI Routing: Human-in-the-loop reliability oversight ensuring every executive spark dispatches to the exact authorized center without scope collision.": {
+    "ko": "구획화된 엔터프라이즈 AI 라우팅: 스코프 충돌(Scope Collision) 없이 최고경영진의 모든 전략적 발의(Spark)를 인가된 전담 센터로 정확히 배치하는 Human-in-the-loop 신뢰도 검증 거버넌스."
+  },
+  "Separation of Duties (Risk vs. SOPs vs. Accounting): RISK_CENTER monitors FX and supplier early warnings, LEARN_CENTER codifies SOP manuals, and TEAM_FINANCE owns official tax books.": {
+    "ko": "직무 분리 원칙(SoD: 리스크 vs SOP vs 회계): RISK_CENTER는 외환(FX) 및 공급망 조기 경보를 모니터링하고, LEARN_CENTER는 표준운영절차(SOP) 매뉴얼을 코드화하며, TEAM_FINANCE가 공식 세무 회계 장부를 배타적으로 관장함."
+  },
+  "Data & Automation Backbone (C06 & C09): Pristine master schemas and deterministic webhook pipes connecting all 12 domains.": {
+    "ko": "데이터 & 자동화 백본 (C06 & C09): 12개 전 도메인을 결속하는 무결점 마스터 스키마 및 결정론적 웹훅 파이프라인."
+  },
+  "Quantitative & Risk Guardrails (C02 & C08): Pre-launch break-even modeling paired with continuous FX and buyer-credit radar.": {
+    "ko": "정량적 리스크 가드레일 (C02 & C08): 론칭 전 손익분기(BEP) 모델링 및 상시 가동되는 외환(FX)·바이어 신용 리스크 레이더의 결합."
+  },
+  "Institutionalized SOP Memory (C04): Crystallizing field wins across 8 global hubs into repeatable Challenger playbooks.": {
+    "ko": "제도화된 SOP 메모리 (C04): 전 세계 8개 글로벌 거점의 현장 승리 자산을 재현 가능한 챌린저 플레이북으로 체계적 결정화(Crystallization)."
+  },
+  "Open All 10 Center Specs &darr;": {
+    "ko": "10대 센터 전체 규격 열람 &darr;"
+  },
+  "INFOGRAPHIC 01 // MECE ROUTING & COMPARTMENTALIZATION ARCHITECTURE": {
+    "ko": "INFOGRAPHIC 01 // MECE 라우팅 & 구획화 아키텍처"
+  },
+  "ZERO SCOPE COLLISION": {
+    "ko": "영역 충돌 제로 (ZERO SCOPE COLLISION)"
+  },
+  "01 // INSTITUTIONAL SEPARATION OF DUTIES IN AUTONOMOUS AI": {
+    "ko": "01 // 자율형 AI 체제 내 제도적 직무 분리(Separation of Duties)"
+  },
+  "INFOGRAPHIC 02 // MASTER 9 AI CENTERS ROUTING & EXCLUSION CHARTER": {
+    "ko": "INFOGRAPHIC 02 // 9대 핵심 AI 센터 라우팅 & 직무 배제 헌장"
+  },
+  "MECE GOVERNANCE MANUAL": {
+    "ko": "MECE 거버넌스 매뉴얼"
+  },
+  "02 // INDIVIDUAL LEVEL-3 AI CENTER SPECIFICATIONS": {
+    "ko": "02 // 개별 LEVEL-3 AI 센터 상세 규격(Specifications)"
+  },
+  "Biz Intelligence Governing 15+ Global Ventures on One Self-Running Workspace-Native Ledger.": {
+    "ko": "단일 자율 운영 워크스페이스 네이티브 원장(Ledger) 기반으로 15개 이상의 글로벌 벤처를 총괄 통제하는 Biz Intelligence."
+  },
+  "Scaling Ventures Without Proportional Administrative Headcount": {
+    "ko": "관리 인력의 비례적 증원 없는 벤처 스케일링"
+  },
+  "From a Single c.a.n. Executive Spark to Reconciled Departmental Execution": {
+    "ko": "단 하나의 c.a.n. 최고경영진 스파크(Spark)에서 전 부서 정합 실행까지"
+  },
+  "Core Back-Office Engines Inside Biz Intelligence": {
+    "ko": "Biz Intelligence 내부 핵심 백오피스 엔진"
+  },
+  "c.a.n. Directive / Trade Event -> 8-Department Webhook Bus -> Audited Ledger & B2B SaaS": {
+    "ko": "c.a.n. 지시 / 무역 이벤트 -> 8개 부서 웹훅 버스 -> 감사 원장 및 B2B SaaS"
+  },
+  "Cross-Departmental Work Automation": {
+    "ko": "전사 부서 간 업무 자동화"
+  },
+  "The primary reason multi-country holding groups stall is administrative bloat: every new business line typically demands extra accountants, HR coordinators, project managers, and costly per-seat enterprise ERP licenses. Biz Intelligence breaks that linear overhead trap by automating Finance, VAT/Taxation, Procurement, CRM, Regulatory Affairs, Challenger HR, and Venture PRD generation on a unified, Google Workspace-native Qubit ERP spine.": {
+    "ko": "다국적 지주사 그룹의 확장이 정체되는 핵심 원인은 행정적 비대화(administrative bloat)입니다. 통상적으로 신규 사업 라인이 추가될 때마다 회계사, HR 코디네이터, 프로젝트 매니저의 증원 및 막대한 사용자당(per-seat) 엔터프라이즈 ERP 라이선스 비용이 요구되기 때문입니다. Biz Intelligence는 Google Workspace 네이티브 Qubit ERP 척추망(spine) 위에서 재무, 부가세/세무, 조달, CRM, RA(규제 대응), Challenger HR, 벤처 PRD 생성을 자동화하여 이러한 선형적 간접비의 덫을 근본적으로 제거합니다."
+  },
+  "In conventional organizations, a single B2B export order gets re-typed four or five times across sales spreadsheets, warehouse picking slips, customs broker emails, and accounting software—introducing costly clerical delays and human errors.": {
+    "ko": "전통적인 조직에서는 단 한 건의 B2B 수출 주문도 영업 스프레드시트, 물류창고 피킹 전표, 관세사 이메일, 회계 소프트웨어 전반에 걸쳐 네다섯 번씩 중복 입력되며, 이는 치명적인 행정적 지연과 휴먼 에러를 유발합니다."
+  },
+  "Inside Biz Intelligence, every commercial or executive trigger travels across a deterministic webhook pipeline. When leadership logs a new venture concept in c.a.n. (CEO ActionNote), Project Generator compiles a structured PRD, P&L simulation, and RA compliance checklist; when a buyer settles an invoice in Korea or PT. SISTAR Indonesia, Qubit ERP updates inventory, VAT ledgers, and Challenger commission attributions concurrently.": {
+    "ko": "Biz Intelligence 체계 내에서는 모든 커머셜 및 경영진 트리거가 결정론적 웹훅 파이프라인을 따라 구동됩니다. 경영진이 c.a.n.(CEO ActionNote)에 신규 벤처 콘셉트를 기록하면 Project Generator가 구조화된 PRD, 손익(P&L) 시뮬레이션, RA 컴플라이언스 체크리스트를 즉각 컴파일하며, 바이어가 한국 또는 PT. SISTAR Indonesia에서 인보이스 대금을 결제하면 Qubit ERP가 재고, 부가세 원장, Challenger 커미션 귀속을 동시에 갱신합니다."
+  },
+  "Select any Tier-3 module below to inspect its dedicated ERP ledger schema, Challenger HR settlement logic, workflow webhook architecture, or automatic PRD generator:": {
+    "ko": "전용 ERP 원장 스키마, Challenger HR 정산 로직, 워크플로우 웹훅 아키텍처 또는 자동 PRD 생성기를 검토하려면 아래의 Tier-3 모듈을 선택하십시오:"
+  },
+  "Manages global Challenger onboarding, TTP task-module attribution, and automated 25th monthly profit-share & payout schedules.": {
+    "ko": "글로벌 Challenger 온보딩, TTP 태스크 모듈 귀속, 매월 25일 자동화된 수익 분배(profit-share) 및 지급(payout) 일정을 총괄 관리합니다."
+  },
+  "Event-driven webhook bus linking sales, customs, inventory, and accounting with minimal manual re-entry.": {
+    "ko": "수기 재입력을 최소화하며 영업, 통관, 재고 및 회계를 유기적으로 연동하는 이벤트 기반(Event-driven) 웹훅 버스."
+  },
+  "Converts a single CEO ActionNote directive into structured PRDs, financial simulations, compliance checklists, and launch tasks.": {
+    "ko": "단일 CEO ActionNote 지시 사항을 구조화된 PRD, 재무 시뮬레이션, 컴플라이언스 체크리스트 및 론칭 태스크로 변환."
+  },
+  "Multi-Entity Single-Ledger Governance: Real-time trial-balance, VAT/withholding tax, and customs invoice reconciliation across 8 international hubs without legacy ERP seat drag.": {
+    "ko": "다법인 단일 원장 거버넌스(Multi-Entity Single-Ledger Governance): 레거시 ERP의 라이선스 비용 비효율(Seat Drag) 없이 8개 글로벌 거점 전반의 실시간 합계잔액시산표, VAT/원천징수세 및 통관 인보이스 대사(Reconciliation) 실행."
+  },
+  "Zero Dropped Handoffs: Event-driven webhooks connect purchase orders, customs declarations, warehouse scans, and accounting entries automatically.": {
+    "ko": "인계 누락 제로(Zero Dropped Handoffs): 이벤트 기반 웹훅을 통해 구매 발주서(PO), 통관 신고, 물류창고 스캔 데이터 및 회계 분개를 완전 자동 연동."
+  },
+  "Automated Multi-Jurisdiction Tax & Ledger: Keeps parent holding IP cleanly separated from subsidiary trade books.": {
+    "ko": "다국적 조세 및 원장 자동화(Automated Multi-Jurisdiction Tax & Ledger): 모회사 지주 IP와 자회사 무역 장부를 엄격히 격리·계상."
+  },
+  "Intelligence-on-Tap HR: Transparent milestone tracking and 30% net-profit-share settlements for global Challengers.": {
+    "ko": "온디맨드 인텔리전스 HR(Intelligence-on-Tap HR): 글로벌 챌린저를 위한 투명한 마일스톤 추적 및 30% 순이익 배분(Net-Profit-Share) 정산 집행."
+  },
+  "One-Spark PRD Generation: Turning morning executive memos into actionable launch roadmaps overnight.": {
+    "ko": "One-Spark PRD 생성: 경영진의 모닝 메모를 익일 즉각 실행 가능한 론칭 로드맵으로 신속 변환."
+  },
+  "Next: Commerce & Trade Engine →": {
+    "ko": "다음: 커머스 & 무역 엔진 →"
+  },
+  "Explore 4 Governance Modules &darr;": {
+    "ko": "4대 거버넌스 모듈 살펴보기 &darr;"
+  },
+  "INFOGRAPHIC 01 // AUTONOMOUS BACK-OFFICE OPERATING TELEMETRY": {
+    "ko": "인포그래픽 01 // 자율형 백오피스 운영 텔레메트리 (AUTONOMOUS BACK-OFFICE OPERATING TELEMETRY)"
+  },
+  "WORKSPACE-NATIVE + SUPABASE": {
+    "ko": "워크스페이스 네이티브 + SUPABASE"
+  },
+  "8 Teams": {
+    "ko": "8개 팀"
+  },
+  "Automated Admin Core": {
+    "ko": "자동화 어드민 코어(Automated Admin Core)"
+  },
+  "Finance, Tax/VAT, SCM, RA, HR, CRM, Marketing & Cloud Security": {
+    "ko": "재무, 세무/VAT, SCM, RA, HR, CRM, 마케팅 & 클라우드 보안"
+  },
+  "Multi-Currency Sync": {
+    "ko": "다중 통화 동기화(Multi-Currency Sync)"
+  },
+  "Ring-fenced legal entity books across KR, ID, VN, SG, CN, JP, US & IN": {
+    "ko": "KR, ID, VN, SG, CN, JP, US & IN 전반의 법인별 링펜싱(Ring-fenced) 독립 회계 장부"
+  },
+  "25th Cycle": {
+    "ko": "매월 25일 정산 주기(25th Cycle)"
+  },
+  "Automated TTP task attribution & monthly Challenger profit-share settlement": {
+    "ko": "TTP 태스크 기여도 자동 어트리뷰션 및 월간 챌린저(Challenger) 수익 배분 정산"
+  },
+  "Modeled SaaS Target GM": {
+    "ko": "모델링된 SaaS 목표 매출총이익률(Target GM)"
+  },
+  "Packaged externally via Qubit-Biz as turnkey SME Qubit ERP": {
+    "ko": "Qubit-Biz를 통해 턴키형 중소기업(SME) Qubit ERP로 대외 패키징 배포"
+  },
+  "01 // EVENT-DRIVEN WORKFLOW AUTOMATION & VENTURE PRD FORGE": {
+    "ko": "01 // 이벤트 기반 워크플로우 자동화 및 벤처 PRD 포지(Forge)"
+  },
+  "INFOGRAPHIC 02 // QUBIT 8-TEAM AI ERP & VENTURE GOVERNANCE ARCHITECTURE": {
+    "ko": "인포그래픽 02 // QUBIT 8개 팀 AI ERP 및 벤처 거버넌스 아키텍처"
+  },
+  "02 // TIER-3 GOVERNANCE ARCHITECTURE & SUB-MODULES": {
+    "ko": "02 // 티어-3 거버넌스 아키텍처 및 서브 모듈"
+  },
+  "MODULE 02 • AUTONOMOUS HR LEDGER": {
+    "ko": "모듈 02 • 자율형 HR 원장(Ledger)"
+  },
+  "MODULE 03 • CROSS-DEPT WEBHOOKS": {
+    "ko": "모듈 03 • 부서 간 연계 웹훅(Cross-Dept Webhooks)"
+  },
+  "MODULE 04 • 1-SPARK PRD ENGINE": {
+    "ko": "모듈 04 • 1-Spark PRD 엔진"
+  },
+  "Commerce & Trade Engine Algorithmic Pricing, K-SURE Trade Finance & Vision-Guided Physical Logistics.": {
+    "ko": "커머스 & 무역 엔진의 알고리즘 가격 산정, K-SURE 무역금융 및 비전 기반 물리 물류"
+  },
+  "From Landed-Cost Dynamic Quote to Insured Settlement & Vision-Verified Delivery": {
+    "ko": "도착원가(Landed-Cost) 동적 견적 산출부터 부보 결제 정산 및 비전 검증 인도까지"
+  },
+  "Eliminating Inventory Discrepancy, Receivable Friction & Origin Fraud": {
+    "ko": "재고 불일치(Inventory Discrepancy), 외상매출채권 마찰(Receivable Friction) 및 원산지 부정 유통(Origin Fraud)의 원천적 척결"
+  },
+  "Explore All 9 Commerce, FinTech & Physical AI Specifications": {
+    "ko": "커머스, 핀테크 및 피지컬 AI(Physical AI)를 아우르는 9대 핵심 기술 규격 탐색"
+  },
+  "How Each Technical Sub-Engine Translates into Live Commercial Margin": {
+    "ko": "각 기술 서브 엔진이 실질적 상업 마진(Live Commercial Margin)으로 직결되는 메커니즘"
+  },
+  "AI Commerce Core Engine": {
+    "ko": "AI 커머스 코어 엔진 (AI Commerce Core Engine)"
+  },
+  "AI Trade Int'l Engine": {
+    "ko": "AI 국제 무역 엔진 (AI Trade Int'l Engine)"
+  },
+  "K-SURE BNPL & 70/30 PG Split": {
+    "ko": "K-SURE BNPL 및 70/30 PG 분할 정산(PG Split)"
+  },
+  "Open-Account B2B Sales Engine": {
+    "ko": "외상거래(Open-Account) B2B 영업 엔진"
+  },
+  "Smart Logistics Automation": {
+    "ko": "스마트 물류 자동화 (Smart Logistics Automation)"
+  },
+  "Space-Share Warehousing": {
+    "ko": "공간 공유형 창고 관리(Space-Share Warehousing)"
+  },
+  "Physical AI Robotics & Stock Opname": {
+    "ko": "피지컬 AI 로보틱스 및 재고 실사(Stock Opname)"
+  },
+  "Bio-Field Telemetry & Yield-Lock Vision": {
+    "ko": "바이오 필드 원격 측정(Bio-Field Telemetry) 및 수율 고정 비전(Yield-Lock Vision)"
+  },
+  "Commerce & Trade Engine is the heavy-duty transactional and physical-world execution spine behind Scarlet-AI and CosmoSeed Inc. It unites real-time landed-cost dynamic pricing, K-SURE export credit-backed BNPL, 70/30 PG fee reorder splits, shared Space Bank warehousing, overhead optical Stock Opname audits, and Yield-Lock origin computer vision across 8 international corridors.": {
+    "ko": "Commerce & Trade Engine은 Scarlet-AI 및 CosmoSeed Inc.의 배후에서 대규모 고빈도 트랜잭션과 물리적 세계의 실행을 지탱하는 강력한 백본(Spine)입니다. 이는 8개 글로벌 회랑에 걸쳐 실시간 양륙비용(Landed-Cost) 동적 가격 책정, K-SURE 수출신용보증 기반 K-SURE BNPL, 70/30 PG 수수료 재주문 분할 정산, Space Bank 공유 창고 인프라, 오버헤드 광학 Stock Opname 실사 감사, 그리고 Yield-Lock 원산지 컴퓨터 비전을 유기적으로 결합합니다."
+  },
+  "E-commerce software that stops at the checkout button leaves cross-border traders exposed to physical-world failure modes: warehouse shrinkage, cold-chain thermal excursions, open-account buyer defaults, and agricultural bag-swapping.": {
+    "ko": "결제 버튼(Checkout Button) 단에서 종료되는 기존 전자상거래 소프트웨어는 크로스보더 무역 기업들을 물리적 세계의 치명적 결함 모드—창고 재고 감모(Shrinkage), 콜드체인 온도 이탈(Thermal Excursions), 외상거래 바이어 채무불이행(Default), 농산물 포대 바꿔치기(Bag-swapping) 등—에 무방비로 노출시킵니다."
+  },
+  "Commerce & Trade Engine embeds algorithmic controls into every physical handoff. In Korea and PT. SISTAR Indonesia, our BNPL FCE and Open-Account Sales modules enforce discrete credit tiers backed by K-SURE export insurance; inside warehouses and rural processing mills, multimodal computer vision and standardized Task JSON APIs govern real-time inventory counts and CosmoSeed Inc. RaaS robotics.": {
+    "ko": "Commerce & Trade Engine은 모든 물리적 인계(Physical Handoff) 단계마다 알고리즘적 통제를 내재화합니다. 한국 및 PT. SISTAR Indonesia 현장에서, 당사의 BNPL FCE 및 Open-Account Sales 모듈은 K-SURE 수출보험으로 보증된 이산형(Discrete) 신용 티어를 집행하며, 창고 및 지방 1차 가공 공장 내부에서는 멀티모달 컴퓨터 비전과 표준화된 Task JSON API가 실시간 재고 계수와 CosmoSeed Inc. RaaS 로보틱스를 정밀하게 제어합니다."
+  },
+  "Select any Tier-3 specification below to inspect its algorithmic pricing model, BNPL clearing flow, shared warehousing protocol, or computer-vision robotics architecture:": {
+    "ko": "알고리즘 가격 책정 모델, BNPL 청산 플로우, 공유 창고 프로토콜 또는 컴퓨터 비전 로보틱스 아키텍처를 점검하려면 아래의 Tier-3 상세 규격을 선택하십시오:"
+  },
+  "Conversational buyer matching, reverse-auction Buy4Me demand pooling, and multi-marketplace SKU synchronization.": {
+    "ko": "대화형 바이어 매칭, 역경매 기반 Buy4Me 수요 풀링(Demand Pooling) 및 멀티 마켓플레이스 SKU 동기화."
+  },
+  "10-digit HS-code tariff tunneling (RCEP/IK-CEPA/ATIGA), vessel tracking, and multi-brand FCL consolidation.": {
+    "ko": "10자리 HS 코드 관세 터널링(RCEP/IK-CEPA/ATIGA), 선박 실시간 추적 및 멀티 브랜드 FCL 통합 적재."
+  },
+  "Algorithmic landed-cost, FX spread, and competitor-elasticity pricing safeguarding target B2B and clinic margins.": {
+    "ko": "목표 B2B 및 클리닉 마진을 방어하는 알고리즘 기반 양륙비용(Landed-cost), 환율 스프레드(FX Spread) 및 경쟁사 탄력성 반영 동적 프라이싱."
+  },
+  "Insured export credit underwriting paired with automated 70% buyer reorder credit and 30% net platform fee clearing.": {
+    "ko": "보험 담보 수출신용 인수(Underwriting)와 바이어 재주문 신용 70% 및 플랫폼 순수수료 30% 청산의 자동화된 결합 구조."
+  },
+  "Tiered Bohr-like credit limits and rolling purchase forecast (RPF) scoring for provincial distributors and hospital chains.": {
+    "ko": "지방 유통 벤더 및 병원 네트워크를 위한 양자화된 보어 모형(Bohr-like) 계층형 신용 한도 및 롤링 구매 예측(RPF) 스코어링."
+  },
+  "FEFO batch dispatch, +2°C–8°C cold-chain telemetry alerts, and S-Quick GPS last-mile route optimization.": {
+    "ko": "FEFO 배치 출고, +2°C~8°C 콜드체인 원격측정(Telemetry) 경보 및 S-Quick GPS 라스트마일 경로 최적화."
+  },
+  "Cubic-meter and pallet-slot sharing turning idle warehouse and cold-room bays into offsettable B2B credits.": {
+    "ko": "CBM(입방미터) 및 팔레트 슬롯 공유를 통해 유휴 창고와 저온 저장 베이(Bay)를 상계 가능한 B2B 크레딧으로 유동화."
+  },
+  "Overhead optical camera Stock Opname audits and vendor-neutral warehouse/field robotics dispatch.": {
+    "ko": "오버헤드 광학 카메라 기반 재고실사(Stock Opname) 감사 및 벤더 중립적 창고/필드 로보틱스 디스패치."
+  },
+  "Commodity sensor drift calibration, Field Memory RAG, and mass-locked origin QR verification powering CosmoSeed Inc.": {
+    "ko": "범용 센서 드리프트 보정(Drift Calibration), Field Memory RAG, 그리고 CosmoSeed Inc.를 구동하는 매스 락(Mass-locked) 원산지 QR 검증."
+  },
+  "1. Dynamic Pricing & AI Commerce": {
+    "ko": "1. 다이내믹 프라이싱 및 AI 커머스"
+  },
+  "Static price lists eroded by FX swings, tariff shifts & LCL freight penalties.": {
+    "ko": "환율 변동성, 관세 개편 및 LCL 운임 페널티로 침식되는 고정 가격표 체계."
+  },
+  "Real-time landed-cost FCE + Buy4Me conditional reverse-auction demand pooling.": {
+    "ko": "실시간 도착비용(Landed-cost) FCE + Buy4Me 조건부 역경매 기반 수요 풀링."
+  },
+  "scarlet-ai Volume Deals & 6 ASEAN QRIS marketplaces (modeled target 45–65% GM).": {
+    "ko": "scarlet-ai 볼륨 딜 및 아세안 6개국 QRIS 마켓플레이스 (목표 매출총이익률[GM] 45~65% 모델링)."
+  },
+  "2. BNPL FCE & Open-Account B2B": {
+    "ko": "2. BNPL FCE 및 오픈어카운트(Open-Account) B2B"
+  },
+  "60–120 day supplier cash lock-up & distributor credit default risk.": {
+    "ko": "60~120일 공급사 자금 동결(Cash Lock-up) 및 유통사 신용 디폴트 리스크."
+  },
+  "50% buyer deposit + K-SURE credit underwriting + 70/30 PG fee reorder rebate webhook.": {
+    "ko": "50% 바이어 선수금 + K-SURE 신용 인수(언더라이팅) + 70/30 PG 수수료 재주문 리베이트 웹훅."
+  },
+  "SISTAR Korea FCL exports & hospital/dealer restock wallets.": {
+    "ko": "SISTAR Korea FCL 수출 및 병원/딜러 재고 보충(Restock) 월렛."
+  },
+  "3. Smart Logistics & Space-Share": {
+    "ko": "3. 스마트 물류 및 공간 공유(Space-Share)"
+  },
+  "High fixed warehouse lease burn & tropical biological potency loss.": {
+    "ko": "창고 고정 임대료 소진(Burn Rate) 및 열대 기후 하 바이오 역가(Potency) 손실."
+  },
+  "Shared pallet/cold-room slot credits (Space Bank) + FEFO & +2&deg;C–8&deg;C GPS routing.": {
+    "ko": "공유 팔레트/저온 저장고 슬롯 크레딧(Space Bank) + FEFO 및 +2°C~8°C GPS 라우팅."
+  },
+  "PT. SISTAR Indonesia 5 CDOB hubs (S-Quick) & Busan consolidation.": {
+    "ko": "PT. SISTAR Indonesia 5개 CDOB 허브(S-Quick) 및 부산 콘솔리데이션(통합 집하 거점)."
+  },
+  "4. Physical AI Vision & Field RaaS": {
+    "ko": "4. 피지컬 AI 비전 및 필드 RaaS"
+  },
+  "Manual stock-count shrinkage, costly proprietary sensors & origin laundering.": {
+    "ko": "수작업 재고 실사 감손(Shrinkage), 고비용 독점 센서 및 원산지 세탁 위험."
+  },
+  "Overhead CCTV Vision Stock Opname + sensor Drift-QA + sisFarm Verify Yield-Lock QR.": {
+    "ko": "오버헤드 CCTV 비전 재고실사(Stock Opname) + 센서 Drift-QA + sisFarm 검증 수확량 고정(Yield-Lock) QR."
+  },
+  "Shared 3PL hubs & CosmoSeed Inc. smart-farming / RaaS network.": {
+    "ko": "공유 3PL 허브 및 CosmoSeed Inc. 스마트 파밍 / RaaS 네트워크."
+  },
+  "Technical Engine Layer": {
+    "ko": "기술 엔진 레이어"
+  },
+  "Trade / Logistics Bottleneck Solved": {
+    "ko": "해결된 무역/물류 병목 과제"
+  },
+  "Core Algorithmic & Hardware Mechanism": {
+    "ko": "핵심 알고리즘 및 하드웨어 메커니즘"
+  },
+  "Live Commercial Deployment": {
+    "ko": "상용화 라이브 디플로이먼트"
+  },
+  "Vision-Verified Export Clearing: Automated floor weigh-scales and optical barcode portal arches bind physical pallet mass directly to digital customs and BNPL settlement records.": {
+    "ko": "비전 검증 기반 수출 통관: 자동화 바닥 계근대와 광학 바코드 포털 아치를 통해 실물 팔레트 중량을 디지털 세관 및 BNPL 정산 원장에 직접 바인딩."
+  },
+  "Cold-Chain & FCL Telemetry Dispatch: Real-time container routing, FEFO lot expiry tracking, and reefer thermal monitoring across Korea, Indonesia, and Vietnam.": {
+    "ko": "콜드체인 및 FCL 원격 측정 디스패치: 한국, 인도네시아, 베트남 전역의 실시간 컨테이너 라우팅, FEFO 로트 유효기간 추적, 냉동·냉장 컨테이너(Reefer) 온도 모니터링."
+  },
+  "Physical AI & RaaS Dispatch: Vendor-neutral Task JSON APIs coordinating warehouse and agricultural robotics without hardware CapEx lock-in.": {
+    "ko": "Physical AI 및 RaaS 디스패치: 하드웨어 CapEx 락인 없는 벤더 중립적 Task JSON API를 통해 물류창고 및 농업용 로보틱스 오케스트레이션."
+  },
+  "AI Trade Int'l FCL Corridors: Multi-brand buyer consolidation under RCEP, IK-CEPA, ATIGA, and KORUS preferential tariff rules.": {
+    "ko": "AI 기반 무역 글로벌 FCL 회랑: RCEP, IK-CEPA, ATIGA 및 KORUS 특혜관세 원칙에 입각한 다중 브랜드 바이어 통합 선적."
+  },
+  "70/30 PG Split Settlement: Instant gateway webhook allocating supplier settlement and locked buyer reorder cashback credits.": {
+    "ko": "70/30 PG 분할 정산: 공급업체 정산금과 락업 바이어 재주문 캐시백 크레딧을 즉각 배분하는 게이트웨이 웹훅."
+  },
+  "Next: Agent & Creation Forge →": {
+    "ko": "다음: Agent & Creation Forge →"
+  },
+  "Explore 9 Trade & Physical AI Engines &darr;": {
+    "ko": "9개 무역 및 Physical AI 엔진 살펴보기 ↓"
+  },
+  "Live Storefront: Scarlet-AI →": {
+    "ko": "라이브 스토어프론트: Scarlet-AI →"
+  },
+  "INFOGRAPHIC 01 // END-TO-END TRANSACTIONAL & PHYSICAL AI PIPELINE": {
+    "ko": "인포그래픽 01 // 엔드투엔드 트랜잭션 및 PHYSICAL AI 파이프라인"
+  },
+  "POWERS SCARLET-AI & COSMOSEED": {
+    "ko": "SCARLET-AI 및 COSMOSEED 구동 엔진"
+  },
+  "Dynamic Pricing Engine": {
+    "ko": "동적 가격 책정 엔진"
+  },
+  "Computes live FOB COGS, 0%–5% RCEP/CEPA tariffs, FX spreads, and tiered volume elasticity before quoting.": {
+    "ko": "견적 발행 전 실시간 FOB COGS, 0%~5% RCEP/CEPA 관세율, 외환(FX) 스프레드 및 구간별 물량 탄력성을 연산."
+  },
+  "K-SURE BNPL & 70/30 PG": {
+    "ko": "K-SURE BNPL 및 70/30 PG"
+  },
+  "Pairs 50% Buy4Me deposits with export credit protection and rebates 70% of saved PG spread as reorder credit.": {
+    "ko": "50% Buy4Me 계약금과 수출신용보증을 페어링하고, 절감된 PG 스프레드의 70%를 재주문 크레딧으로 리베이트 지급."
+  },
+  "03 • CONSOLIDATE": {
+    "ko": "03 • 집하 및 통합 (CONSOLIDATE)"
+  },
+  "Space-Share & Smart FCL": {
+    "ko": "스페이스 셰어링 & 스마트 FCL (Space-Share & Smart FCL)"
+  },
+  "Pools multi-brand pallets across shared bonded/CDOB bays and routes +2&deg;C–8&deg;C S-Quick cold-chain fleets.": {
+    "ko": "공유 보세 구역 및 CDOB 베이 전반에서 멀티 브랜드 팔레트를 통합 풀링(Pooling)하고, +2&deg;C–8&deg;C S-Quick 콜드체인 플릿을 최적 라우팅합니다."
+  },
+  "04 • VERIFY": {
+    "ko": "04 • 검증 및 실사 (VERIFY)"
+  },
+  "Vision Opname & Yield-Lock": {
+    "ko": "비전 기반 재고 실사(Vision Opname) 및 수율 확정(Yield-Lock)"
+  },
+  "Overhead CCTV Vision AI reconciles warehouse stock while sisFarm Verify locks origin QR counts to intake weight.": {
+    "ko": "오버헤드 CCTV 비전 AI가 창고 실물 재고를 자동 대사(Reconcile)하며, sisFarm Verify는 원산지 QR 카운트와 입고 중량을 상호 대조하여 확정(Lock)합니다."
+  },
+  "01 // BRIDGING DIGITAL FINTECH WITH PHYSICAL WAREHOUSES & BIO-FIELDS": {
+    "ko": "01 // 디지털 핀테크와 실물 물류 거점 및 바이오 필드의 융합 브리지"
+  },
+  "INFOGRAPHIC 02 // ENGINE SPECIFICATION & COMMERCIAL ARENA BRIDGE": {
+    "ko": "인포그래픽 02 // 엔진 사양 및 커머셜 아레나 연계 브리지"
+  },
+  "ILLUSTRATIVE OPERATING SCOPE": {
+    "ko": "운영 프레임워크 예시 (ILLUSTRATIVE OPERATING SCOPE)"
+  },
+  "02 // TIER-3 TRANSACTIONAL & PHYSICAL AI SUB-ENGINES": {
+    "ko": "02 // TIER-3 트랜잭션 및 피지컬 AI 서브 엔진군"
+  },
+  "MODULE 01 • COMMERCE CORE": {
+    "ko": "모듈 01 • 커머스 코어 (COMMERCE CORE)"
+  },
+  "MODULE 02 • GLOBAL TRADE CORE": {
+    "ko": "모듈 02 • 글로벌 무역 코어 (GLOBAL TRADE CORE)"
+  },
+  "MODULE 03 • DYNAMIC PRICING FCE": {
+    "ko": "모듈 03 • 다이내믹 프라이싱 FCE (DYNAMIC PRICING FCE)"
+  },
+  "MODULE 04 • TRADE FINTECH": {
+    "ko": "모듈 04 • 무역 핀테크 (TRADE FINTECH)"
+  },
+  "MODULE 05 • B2B OPEN ACCOUNT": {
+    "ko": "모듈 05 • B2B 오픈 어카운트 (B2B OPEN ACCOUNT)"
+  },
+  "MODULE 06 • COLD & FCL ROUTING": {
+    "ko": "모듈 06 • 콜드체인 & FCL 라우팅 (COLD & FCL ROUTING)"
+  },
+  "MODULE 07 • SPACE BANK 3PL": {
+    "ko": "모듈 07 • 스페이스 뱅크 3PL (SPACE BANK 3PL)"
+  },
+  "MODULE 08 • VISION & ROBOTICS": {
+    "ko": "모듈 08 • 비전 & 로보틱스 (VISION & ROBOTICS)"
+  },
+  "MODULE 09 • BIO-FIELD VERIFY AI": {
+    "ko": "모듈 09 • 바이오 필드 검증 AI (BIO-FIELD VERIFY AI)"
+  },
+  "Agent & Creation Forge Minting Autonomous Agents, 6-Language Portals & Daily Shoppable Media In-House.": {
+    "ko": "자율 에이전트, 6개 국어 포털 및 일일 쇼퍼블 미디어를 인하우스에서 민팅하는 Agent & Creation Forge."
+  },
+  "Four In-House Forges Replacing External Agency Bottlenecks": {
+    "ko": "외부 에이전시의 병목 현상을 대체하는 4대 인하우스 포지(In-House Forges)"
+  },
+  "Engineering Every Digital Touchpoint for B2B Trust, LLM Discoverability & High Conversion": {
+    "ko": "B2B 신뢰도, LLM 탐색 가능성(Discoverability) 및 고전환율을 위한 모든 디지털 접점 엔지니어링"
+  },
+  "Explore All 6 Agent, Web, Design & Delight Modules": {
+    "ko": "6대 에이전트, 웹, 디자인 및 딜라이트 모듈 전체 탐색"
+  },
+  "Traditional External Agency Outsourcing vs. *SC Agent & Creation Forge": {
+    "ko": "기존 외부 에이전시 아웃소싱 vs. *SC Agent & Creation Forge"
+  },
+  "Autonomous Agent Builder (SISTAR AB)": {
+    "ko": "자율 에이전트 빌더 (SISTAR AB)"
+  },
+  "Multilingual Semantic Web Builder": {
+    "ko": "다국어 시맨틱 웹 빌더"
+  },
+  "Conversion Design & Media Forge": {
+    "ko": "전환 디자인 및 미디어 포지"
+  },
+  "5-Agent Farming Bus & 3D Living Twins": {
+    "ko": "5-에이전트 파밍 버스 & 3D 리빙 트윈"
+  },
+  "Agent & Creation Forge is the generative production factory of *SC Intelligence-Core. Instead of waiting months and paying costly retainers to external web agencies, design shops, and localization vendors, a single validated brief in c.a.n. triggers our in-house builders—deploying role-specific AI employees (Ms. Scarlet), 6-language semantic B2B websites, target 10 daily multilingual video/design packages (SISTAR Studio), and interactive spatial commerce delights.": {
+    "ko": "Agent & Creation Forge는 *SC Intelligence-Core의 생성형 생산 팩토리입니다. 외부 웹 에이전시, 디자인 숍, 현지화 벤더에 수개월을 허비하며 막대한 리테이너 비용을 지불하는 대신, c.a.n. 내 단 하나의 검증된 브리프만으로 인하우스 빌더가 즉각 구동됩니다. 이를 통해 직무 특화형 AI 임직원(Ms. Scarlet), 6개 국어 시맨틱 B2B 웹사이트, 일일 10개 패키지 타깃의 다국어 비디오/디자인 에셋(SISTAR Studio), 그리고 인터랙티브 공간 커머스 딜라이트를 신속하게 전개합니다."
+  },
+  "Most B2B manufacturers lose global buyers because their websites are trapped in static PDFs, single-language images, or generic templates that fail to explain regulatory compliance and unit economics.": {
+    "ko": "대다수 B2B 제조업체는 웹사이트가 정적 PDF, 단일 언어 이미지, 또는 규제 준수(컴플라이언스)와 단위 경제학(Unit Economics)을 제대로 입증하지 못하는 범용 템플릿에 갇혀 있어 글로벌 바이어를 유실하고 있습니다."
+  },
+  "Agent & Creation Forge pairs automated Semantic Web Builders with Money-Making Commercial Design and next-generation interaction modules (Brand New Online & AI Delights). Whether launching a 28-SKU Korean pet-nutrition import portal, embedding 24/7 multilingual RFQ negotiation via Ms. Scarlet, or streaming live R&D crops and aquariums onto 45&deg; IR touch holo-docks at CosmoSeed Inc., our forge ships cohesive commercial experiences in days rather than quarters.": {
+    "ko": "Agent & Creation Forge는 자동화된 시맨틱 웹 빌더와 수익 창출형 상용 디자인, 차세대 인터랙션 모듈(Brand New Online & AI Delights)을 완벽히 결합합니다. 28개 SKU 규모의 한국 펫 영양제 수입 포털 론칭, Ms. Scarlet을 통한 24/7 다국어 RFQ 협상 기능 내장, 혹은 CosmoSeed Inc.의 45° 적외선(IR) 터치 홀로독으로의 실시간 R&D 작물 및 아쿠아리움 스트리밍 등, 본 포지는 수 분기가 걸리던 통합 상용화 익스피리언스를 단 며칠 만에 실전 배포합니다."
+  },
+  "Select any Tier-3 module below to review its technical build pipeline, commercial conversion mechanics, and external B2B licensing structure:": {
+    "ko": "아래 Tier-3 모듈을 선택하여 기술 빌드 파이프라인, 상용 전환 메커니즘 및 외부 B2B 라이선싱 구조를 검토하십시오:"
+  },
+  "Assembles role-specific commercial, clinical, and MCP-callable agents including Ms. Scarlet 24/7 B2B deal closer.": {
+    "ko": "24/7 B2B 딜 클로저인 Ms. Scarlet을 포함하여, 직무별 상용·임상 및 MCP 호출 가능 에이전트를 조립 구축합니다."
+  },
+  "Generates fast, Schema.org GEO-indexed, 6-language static web portals and B2B catalogs within 24–72 hours.": {
+    "ko": "초고속 Schema.org GEO 인덱싱이 적용된 6개 국어 정적 웹 포털 및 B2B 카탈로그를 24~72시간 내에 생성합니다."
+  },
+  "Produces high-converting B2B packaging concepts, clinical detailers, and target 10 daily multilingual video assets.": {
+    "ko": "고전환 B2B 패키징 콘셉트, 임상 디테일러 및 일일 10개 에셋을 타깃으로 하는 다국어 비디오 패키지를 제작합니다."
+  },
+  "Interactive Buy4Me group-buying gauges, shoppable sisTV live overlays, and frictionless QRIS/B2B RFQ trays.": {
+    "ko": "인터랙티브 Buy4Me 공동구매 게이지, 쇼퍼블 sisTV 라이브 오버레이, 마찰 없는 QRIS/B2B RFQ 트레이를 제공합니다."
+  },
+  "Voice-first c.a.n. cockpits, wearable context capture (& I), and spatial tele-presence user experiences.": {
+    "ko": "보이스 퍼스트 c.a.n. 콕핏, 웨어러블 컨텍스트 캡처(& I), 그리고 공간 텔레프레즌스 사용자 경험(UX)을 구현합니다."
+  },
+  "Synchronous 5-agent biological control bus and 5-Tier 3D spatial display relay deployed at CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.에 구축된 동기식 5-에이전트 바이오 컨트롤 버스 및 5-Tier 3D 공간 디스플레이 릴레이입니다."
+  },
+  "In-House Commercial Media & Design Forge: Combining studio product cinematography with AI-automated 6-language subtitling, detailer layouts, and shoppable QR overlays.": {
+    "ko": "인하우스 커머셜 미디어 & 디자인 포지: 스튜디오 제품 시네마토그래피와 AI 자동화 기반 6개 국어 자막, 디테일러 레이아웃, 쇼퍼블 QR 오버레이의 결합."
+  },
+  "6-Language Semantic Web Engineering: Building light-mode institutional portals (such as SISTAR MedIX, sisPet / CA KOREA / Scarlett / FYD, and CosmoSeed Inc.) with clean JSON-LD schemas.": {
+    "ko": "6개 국어 시맨틱 웹 엔지니어링: 무결한 JSON-LD 스키마 기반의 라이트 모드 기관 포털(SISTAR MedIX, sisPet / CA KOREA / Scarlett / FYD 및 CosmoSeed Inc. 등) 구축."
+  },
+  "Shoppable Video Pipeline: Rapid editing and 6-language localization feeding SISTAR Studio and mall.sisTV QR commerce.": {
+    "ko": "쇼퍼블 비디오 파이프라인: SISTAR Studio 및 mall.sisTV QR 커머스로 피딩되는 고속 편집 및 6개 국어 로컬라이제이션."
+  },
+  "Conversion-Engineered Packaging & UI: Cohesive clinical bottle, micro-sachet, and digital storefront design systems.": {
+    "ko": "전환 최적화 패키징 & UI: 일체화된 임상용 보틀, 마이크로 사셰(micro-sachet) 및 디지털 스토어프론트 디자인 시스템."
+  },
+  "Online & Spatial AI Delights: Extending digital commerce into interactive reverse auctions and 5-Tier 3D living-twin displays.": {
+    "ko": "온라인 & 공간 AI 딜라이트: 인터랙티브 역경매 및 5-Tier 3D 리빙 트윈 디스플레이로 디지털 커머스 확장."
+  },
+  "← Pillar 04: Commerce & Trade": {
+    "ko": "← Pillar 04: 커머스 & 무역"
+  },
+  "Next: 9 SISTAR AI Centers →": {
+    "ko": "다음: 9대 SISTAR AI 센터 →"
+  },
+  "Explore 6 Creation Engines &darr;": {
+    "ko": "6대 크리에이션 엔진 탐색 &darr;"
+  },
+  "Live Showcase: SISTAR Media →": {
+    "ko": "라이브 쇼케이스: SISTAR Media →"
+  },
+  "INFOGRAPHIC 01 // GENERATIVE VENTURE & GTM PRODUCTION VELOCITY": {
+    "ko": "인포그래픽 01 // 생성형 벤처 & GTM 프로덕션 속도"
+  },
+  "DAILY LAUNCHING FACTORY": {
+    "ko": "데일리 론칭 팩토리"
+  },
+  "24–72 Hrs": {
+    "ko": "24–72시간"
+  },
+  "6-Lang Semantic Web Clone": {
+    "ko": "6개 국어 시맨틱 웹 클론"
+  },
+  "Schema.org GEO-ready portals (EN, KR, ID, VN, CN, JP) with zero runtime jolt": {
+    "ko": "런타임 지연(Runtime Jolt) 제로의 Schema.org GEO-ready 포털 (EN, KR, ID, VN, CN, JP)"
+  },
+  "10+ / Day": {
+    "ko": "일일 10건 이상"
+  },
+  "Target Media Packages": {
+    "ko": "타깃 미디어 패키지"
+  },
+  "Multilingual product videos, clinic detailers & conversion cards per active venture": {
+    "ko": "활성 벤처별 다국어 제품 영상, 클리닉 디테일러 및 전환 카드"
+  },
+  "Modular Agent Assembly": {
+    "ko": "모듈형 에이전트 어셈블리"
+  },
+  "Deploys B2B closers, Vet CDSS advisors & 5-Agent biological state buses": {
+    "ko": "B2B 클로저, Vet CDSS 어드바이저 및 5-Agent 생체 상태 버스(Biological State Bus) 배포"
+  },
+  "Online & Spatial Delights": {
+    "ko": "온라인 및 공간적 고객 경험(Spatial Delights)"
+  },
+  "SisCart reverse auctions, mall.sisTV live QR & 3D Living-Twin displays": {
+    "ko": "SisCart 역경매, mall.sisTV 라이브 QR 및 3D Living-Twin 디스플레이"
+  },
+  "01 // VIBE CODING, CONVERSION DESIGN & SPATIAL CUSTOMER DELIGHTS": {
+    "ko": "01 // 바이브 코딩, 전환 설계 및 공간적 고객 감동(Spatial Customer Delights)"
+  },
+  "INFOGRAPHIC 02 // GTM SPEED & PRODUCTION COST COMPRESSION": {
+    "ko": "인포그래픽 02 // GTM 속도 극대화 및 제작 원가 압축"
+  },
+  "Multilingual B2B Portal": {
+    "ko": "다국어 B2B 포털"
+  },
+  "External Web Agency: 3–6 Months Lead Time & $50K–$150K Custom Build Cost": {
+    "ko": "외부 웹 에이전시: 3~6개월의 리드타임 및 5만~15만 달러 규모의 커스텀 구축 비용 소요"
+  },
+  "Web Builder Forge: 24–72h 6-Language Static Clone + Schema.org GEO Ready": {
+    "ko": "Web Builder Forge: 24~72시간 내 6개 국어 정적 클론 생성 및 Schema.org GEO 최적화 완비"
+  },
+  "Commercial Video & Copy": {
+    "ko": "커머셜 영상 및 카피라이팅"
+  },
+  "External Creative Shop: $5K–$15K/mo Retainer for Slow Monthly Campaigns": {
+    "ko": "외부 크리에이티브 에이전시: 정체된 월간 캠페인 대비 월 5천~1만 5천 달러 리테이너 비용 발생"
+  },
+  "Money-Making Designs + Studio: Target 10+ Daily Localized Shoppable Assets": {
+    "ko": "Money-Making Designs + Studio: 일일 10개 이상의 현지화된 쇼퍼블 에셋(Shoppable Assets) 산출 목표"
+  },
+  "Custom AI Sales / Bio Agents": {
+    "ko": "커스텀 AI 세일즈 / 바이오 에이전트"
+  },
+  "Custom SI Consulting: Months of Isolated Chatbot Scripting Without ERP Hooks": {
+    "ko": "커스텀 SI 컨설팅: ERP 연계(Hooks) 없는 수개월간의 고립형 챗봇 스크립팅"
+  },
+  "Agent Builder: Pre-Wired to Company RAG, Qubit ERP & 5-Agent State Buses": {
+    "ko": "Agent Builder: 사내 RAG, Qubit ERP 및 5-에이전트 상태 버스(5-Agent State Buses) 사전 연동 완료"
+  },
+  "02 // TIER-3 GENERATIVE FORGE SUB-MODULES": {
+    "ko": "02 // 티어-3 생성형 포지(Tier-3 Generative Forge) 서브모듈"
+  },
+  "MODULE 01 • WORKFORCE FORGE": {
+    "ko": "MODULE 01 • 워크포스 포지 (WORKFORCE FORGE)"
+  },
+  "MODULE 02 • 6-LANG WEB FORGE": {
+    "ko": "MODULE 02 • 6개 국어 웹 포지 (6-LANG WEB FORGE)"
+  },
+  "MODULE 03 • COMMERCIAL MEDIA": {
+    "ko": "MODULE 03 • 커머셜 미디어 (COMMERCIAL MEDIA)"
+  },
+  "MODULE 04 • NEXT-GEN COMMERCE UX": {
+    "ko": "MODULE 04 • 차세대 커머스 UX (NEXT-GEN COMMERCE UX)"
+  },
+  "MODULE 05 • HUMAN-AI INTERACTION": {
+    "ko": "MODULE 05 • 휴먼-AI 인터랙션 (HUMAN-AI INTERACTION)"
+  },
+  "MODULE 06 • 5-AGENT STATE BUS": {
+    "ko": "MODULE 06 • 5-에이전트 상태 버스 (5-AGENT STATE BUS)"
   }
 };
