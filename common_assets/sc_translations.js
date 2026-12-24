@@ -122198,5 +122198,611 @@ window.SC_TRANSLATIONS = {
   },
   "ARENA 04 • 4-WAY OFFSETTING & QUBIT BANKS": {
     "ko": "아레나 04 • 4-WAY 상계 & 큐비트 뱅크"
+  },
+  "On-Demand Global Operators, Daily Multilingual Media & Gamified Loyalty.": {
+    "ko": "온디맨드 글로벌 실행 인재, 일일 다국어 미디어 자동화 및 게이미피케이션 리텐션 엔진.",
+    "id": "Operator Global On-Demand, Media Multibahasa Harian & Loyalitas Ter-gamifikasi.",
+    "vi": "Nhân sự vận hành toàn cầu theo yêu cầu, Truyền thông đa ngữ mỗi ngày & Giữ chân trò chơi hóa.",
+    "zh-CN": "按需全球本地化执行人才、每日多语种商业媒体与游戏化复购留存引擎。",
+    "ja": "オンデマンド・グローバル人材、日次多言語メディア自動化＆ゲーミフィケーション顧客維持。"
+  },
+  "4-Way Cashless B2B Offsetting, Space Bank & Insured Trade Liquidity.": {
+    "ko": "4자간 무현금 B2B 자산 상계, 공유 공간 은행(Space Bank) 및 수출신용 연계 무역 유동성.",
+    "id": "Offsetting B2B Non-Tunai 4-Arah, Space Bank & Likuiditas Dagang Berasuransi.",
+    "vi": "Bù trừ B2B không tiền mặt 4 chiều, Ngân hàng Không gian & Thanh khoản thương mại được bảo hiểm.",
+    "zh-CN": "四方无现金 B2B 资产抵消、共享空间银行（Space Bank）与出口信用贸易流动性。",
+    "ja": "4者間キャッシュレスB2B資産相殺、スペースバンク＆輸出信用連携トレード流動性。"
+  },
+  "Fractional Global Talent Armed with 24/7 AI & TTP Venture Sprints.": {
+    "ko": "24/7 AI 도구와 TTP(Target·Timeline·Process) 스프린트로 무장한 분수형 글로벌 전문 인재.",
+    "id": "Talenta Global Fraksional Bersenjata AI 24/7 & Sprint Ventura TTP.",
+    "vi": "Nhân tài toàn cầu linh hoạt được trang bị AI 24/7 & Các gói dự án TTP.",
+    "zh-CN": "配备 24/7 AI 工具与 TTP 目标冲刺模块的全球共享专业人才网络。",
+    "ja": "24時間AIツールとTTP（目標・期限・手順）スプリントで武装したフラクショナル人材網。"
+  },
+  "Turning Idle Space, Specialist Hours, R&D IP & Surplus Stock into Productive B2B Capital.": {
+    "ko": "유휴 창고·농지 공간, 전문가 시간, R&D 배합 IP 및 잉여 재고를 생산적 B2B 자본으로 전환.",
+    "id": "Mengubah Ruang Menganggur, Jam Spesialis, IP R&D & Stok Surplus Menjadi Modal B2B Produktif.",
+    "vi": "Chuyển hóa không gian nhàn rỗi, giờ chuyên gia, IP R&D & hàng tồn thành nguồn vốn B2B sinh lời.",
+    "zh-CN": "将闲置仓储农地、专家工时、研发配方 IP 与富余库存转化为高产 B2B 商业资本。",
+    "ja": "遊休倉庫・農地、専門家時間、研究開発IP＆余剰在庫を生産的なB2B資本へと転換。"
+  },
+  "Open Solution Spec →": {
+    "ko": "솔루션 명세 열기 →",
+    "id": "Buka Spesifikasi Solusi →",
+    "vi": "Mở thông số giải pháp →",
+    "zh-CN": "打开方案规范 →",
+    "ja": "ソリューション仕様を開く →"
+  },
+  "Inspect FinTech / Bank Spec →": {
+    "ko": "핀테크 / 가치은행 명세 열기 →",
+    "id": "Lihat Spesifikasi FinTech / Bank →",
+    "vi": "Xem thông số FinTech / Ngân hàng →",
+    "zh-CN": "查看金融 / 价值银行规范 →",
+    "ja": "フィンテック／バンク仕様を開く →"
+  },
+  "← 02. Venture Cloning Factory": {
+    "ko": "02. 벤처 클로닝 팩토리"
+  },
+  "Knowledge Networks RAG": {
+    "ko": "지식 네트워크 RAG"
+  },
+  "1. sisFarm Verify SaaS & QR": {
+    "ko": "1. sisFarm Verify SaaS 및 QR"
+  },
+  "02 // TIER-3 VENTURE CLONING & PHYSICAL AI MODULES": {
+    "ko": "02 // TIER-3 벤처 클로닝 및 피지컬 AI 모듈"
+  },
+  "Qubit Star™ Fractional Global Talent Armed with 24/7 AI & TTP Venture Sprints.": {
+    "ko": "24/7 AI 및 TTP 벤처 스프린트로 무장한 Qubit Star™ 프랙셔널 글로벌 인재 네트워크"
+  },
+  "Turning Vague Expansion Goals into Auditable, AI-Assisted Execution Modules": {
+    "ko": "모호한 확장 목표를 감사 가능한 AI 보조 실행 모듈로 전환"
+  },
+  "Packaging Domain Projects so Talent, Brand Owners & Co-Investors Align Immediately": {
+    "ko": "인재, 브랜드 오너 및 공동 투자자의 즉각적인 얼라인먼트를 도출하는 도메인 프로젝트 패키징"
+  },
+  "Conventional Expatriate Branch Payroll vs. Qubit Star™ Fractional Network": {
+    "ko": "전통적 주재원 해외 지사 인건비 vs. Qubit Star™ 프랙셔널 네트워크"
+  },
+  "Expanding into new international markets conventionally fails at the human layer: hiring full-time expatriate branch directors burns fixed capital before revenue arrives, whereas unguided freelancers lack regulatory SOPs and ERP accountability. Qubit Star™ packages cross-border launches into modular TTP (Target, Timeline, Process) sprints executed by vetted domain specialists and S1–S6 SISTAR Challengers—equipped with Ms. Scarlet and compensated via transparent milestone fees or modeled 30% project net-profit sharing.": {
+    "ko": "신규 해외 시장으로의 확장은 통상적으로 휴먼 레이어(Human Layer)에서 실패합니다. 정규직 주재 지사장을 채용하는 것은 실매출 발생 이전에 고정 자본을 소진시키며, 가이드라인이 부재한 프리랜서는 규제 SOP 및 ERP 책무성이 결여되어 있습니다. Qubit Star™는 크로스보더 런칭을 검증된 도메인 전문가와 S1–S6 SISTAR Challengers가 실행하는 모듈형 TTP(목표·타임라인·프로세스) 스프린트로 패키징합니다. 이들은 Ms. Scarlet으로 무장하고 투명한 마일스톤 수수료 또는 모델링된 30% 프로젝트 순이익 배분(Profit-sharing)을 통해 보상받습니다."
+  },
+  "External manufacturers and venture builders use Qubit Star™ not merely as a recruiting board, but as a project-packaging engine. Before onboarding a regional operator in Jakarta, Ho Chi Minh City, Tokyo, or Los Angeles, our Analysis Center and Learning Center package the product line into an actionable TTP dossier—complete with landed-cost margins, competitor benchmarks, and ready-to-use sales detailers.": {
+    "ko": "외부 제조사 및 벤처 빌더는 Qubit Star™를 단순 채용 플랫폼이 아닌 프로젝트 패키징 엔진으로 활용합니다. 자카르타, 호치민, 도쿄 또는 로스앤젤레스의 현지 오퍼레이터를 온보딩하기 전, 당사의 Analysis Center와 Learning Center는 랜디드 코스트(Landed-cost) 마진, 경쟁사 벤치마크, 즉시 투입 가능한 세일즈 디테일러를 완비하여 제품 라인을 즉각 실행 가능한 TTP 도시에(Dossier)로 체계화합니다."
+  },
+  "Every completed milestone logs directly into Intelligence-on-Tap HR inside Qubit ERP, automating performance attribution and monthly 25th profit-share distributions while keeping fixed G&A payroll lean.": {
+    "ko": "완료된 모든 마일스톤은 Qubit ERP 내부의 Intelligence-on-Tap HR에 직접 기록되어, 고정 일반관리비(G&A) 인건비를 린(Lean)하게 유지하면서도 성과 기여도 산정 및 매월 25일의 이익 배분 정산을 자동화합니다."
+  },
+  "Lean Regional Execution: Local BD specialists and Challengers focus on hospital, distributor, and regulatory relationships while Intelligence-Core automates back-office paperwork.": {
+    "ko": "린 리저널 실행(Lean Regional Execution): Intelligence-Core가 백오피스 행정 업무를 자동화하는 동안 현지 BD 전문가와 Challengers는 병원, 유통사 및 규제 당국과의 핵심 네트워크 구축에 집중합니다."
+  },
+  "Turnkey TTP Venture Dossiers: Standardized P&L simulations, regulatory pathways, and operator scope booklets generated from c.a.n. and Analysis Center.": {
+    "ko": "턴키 TTP 벤처 도시에(Turnkey TTP Venture Dossiers): c.a.n. 및 Analysis Center에서 도출되는 표준화된 P&L 시뮬레이션, 규제 인허가 패스웨이 및 오퍼레이터 업무 범위 정의서."
+  },
+  "Fractional Clinical & RA Advisors: On-demand veterinarians, pharmacists, and regulatory specialists validating market entry.": {
+    "ko": "프랙셔널 임상 및 RA 자문단: 시장 진입 타당성을 검증하는 온디맨드 수의사, 약사 및 규제 전문 인력 풀."
+  },
+  "Vibe Working Productivity: Operators spend their hours on high-trust human negotiation rather than manual slide or spreadsheet assembly.": {
+    "ko": "바이브 워킹(Vibe Working) 생산성: 오퍼레이터는 수작업 프레젠테이션이나 스프레드시트 취합 대신 고신뢰 기반의 대면 협상 및 파트너십 구축에 집중합니다."
+  },
+  "Field Exhibition & Clinic Activation: Coordinated regional showcases such as SISTAR Fair executed by local Challenger teams.": {
+    "ko": "현장 전시 및 클리닉 액티베이션: 현지 Challenger 팀에 의해 실행되는 SISTAR Fair 등 고도화된 권역별 쇼케이스."
+  },
+  "← Growth, Talent & Media Hub": {
+    "ko": "← 성장, 인재 및 미디어 허브"
+  },
+  "Challengers Portal (S1–S6) →": {
+    "ko": "Challengers 포털 (S1–S6) →"
+  },
+  "INFOGRAPHIC 01 // TTP (TARGET • TIMELINE • PROCESS) PACKAGING FRAMEWORK": {
+    "ko": "인포그래픽 01 // TTP(목표 • 타임라인 • 프로세스) 패키징 프레임워크"
+  },
+  "QUBIT ERP 25TH SETTLEMENT": {
+    "ko": "QUBIT ERP 제25차 정산"
+  },
+  "T • Target": {
+    "ko": "T • Target (정량 목표)"
+  },
+  "Quantified Deliverable": {
+    "ko": "정량화된 성과 산출물 (Quantified Deliverable)"
+  },
+  "Explicit clinic onboarding count, MAH dossier milestone, or pre-sold pallet target": {
+    "ko": "명시적인 클리닉 온보딩 수치, MAH 도시에 마일스톤 또는 선판매 팔레트 목표"
+  },
+  "T • Timeline": {
+    "ko": "T • Timeline (추진 일정)"
+  },
+  "Bounded Sprint Window": {
+    "ko": "기한 한정형 스프린트 윈도우 (Bounded Sprint Window)"
+  },
+  "Structured 14-day, 30-day, or 90-day validation gates preventing open-ended burn": {
+    "ko": "무기한 자금 소진(Burn)을 방지하는 14일·30일·90일 단위의 구조화된 검증 게이트"
+  },
+  "P • Process": {
+    "ko": "P • Process (실행 프로세스)"
+  },
+  "Pre-Wired AI Playbooks": {
+    "ko": "사전 파이프라인 연동형 AI 플레이북 (Pre-Wired AI Playbooks)"
+  },
+  "Includes 6-lang portal, 10 daily Studio assets, RAG checklists & Qubit ERP hooks": {
+    "ko": "6개 국어 지원 포털, 일일 10종 Studio 에셋, RAG 체크리스트 및 Qubit ERP 연동(Hook) 포함"
+  },
+  "30% Profit-Share Alignment": {
+    "ko": "30% 이익 공유(Profit-Share) 기반 이해관계 얼라인먼트"
+  },
+  "Operators progress from task contributors to regional JV co-founders": {
+    "ko": "단순 태스크 기여자에서 지역 JV 공동 창업자로 단계적 승격하는 오퍼레이터 체계"
+  },
+  "01 // STANDARDIZED VENTURE DOSSIERS & PAYROLL COMPRESSION": {
+    "ko": "01 // 표준화된 벤처 도시에(Venture Dossiers) 구축 및 페이롤(Payroll) 압축"
+  },
+  "INFOGRAPHIC 02 // GLOBAL GTM TALENT ECONOMICS": {
+    "ko": "INFOGRAPHIC 02 // 글로벌 GTM 인재 경제학 (GLOBAL GTM TALENT ECONOMICS)"
+  },
+  "ILLUSTRATIVE GTM MODEL": {
+    "ko": "GTM 실증 모델 (ILLUSTRATIVE GTM MODEL)"
+  },
+  "Fixed Pre-Revenue Burn": {
+    "ko": "매출 발생 전 고정 번(Pre-Revenue Burn)"
+  },
+  "Legacy Branch: $150K–$300K/yr Expat Salary, Office Lease & Admin Staff": {
+    "ko": "기존 지사 체제: 연간 $150K–$300K 규모의 주재원 급여, 오피스 임차료 및 행정 인력 비용"
+  },
+  "Qubit Star™: Bounded TTP Sprint Milestones + 30% Realized Net-Profit Share": {
+    "ko": "Qubit Star™: 확정 기한 TTP 스프린트 마일스톤 + 실현 순이익의 30% 배분"
+  },
+  "Local Market Onboarding": {
+    "ko": "현지 시장 온보딩 (Local Market Onboarding)"
+  },
+  "Legacy Branch: 6–12 Months Cold-Calling Without Local Clinical/Dealer Trust": {
+    "ko": "기존 지사 체제: 현지 임상/딜러 신뢰망이 부재한 상태에서 소모되는 6–12개월간의 콜드콜"
+  },
+  "Qubit Star™: Onshore Veterinarians, BD Directors & Creators with Existing Networks": {
+    "ko": "Qubit Star™: 기구축 네트워크를 보유한 역내(Onshore) 수의사, BD 디렉터 및 크리에이터"
+  },
+  "Operational Support Stack": {
+    "ko": "운영 지원 아키텍처 스택 (Operational Support Stack)"
+  },
+  "Legacy Freelancers: Uncoordinated Solo Reps Without ERP, BNPL, or Media Tools": {
+    "ko": "레거시 프리랜서: ERP, BNPL 또는 미디어 툴셋 부재로 조율되지 않는 단독 영업 대리인"
+  },
+  "Qubit Star™: Armed 24/7 with Ms. Scarlet, Studio Video Forge & Onshore MAH": {
+    "ko": "Qubit Star™: Ms. Scarlet, Studio Video Forge 및 역내 MAH 인프라로 24/7 상시 무장"
+  },
+  "Growth, Talent & Media Engine On-Demand Global Operators, Daily Multilingual Media & Gamified Loyalty.": {
+    "ko": "Growth, Talent & Media Engine: 온디맨드 글로벌 오퍼레이터, 일간 다국어 미디어 및 게이미피케이션 로열티 아키텍처"
+  },
+  "Replacing Fixed Overseas Payroll & Ad-Agency Retainers with Aligned Growth": {
+    "ko": "해외 고정 인건비 및 광고 대행사 리테이너를 성과 연동형(Aligned) 성장 모델로 대체"
+  },
+  "Turning One-Time Trial Buyers into High-Frequency Brand Advocates": {
+    "ko": "1회성 체험 구매자를 고빈도 브랜드 옹호자(Brand Advocate)로 전환"
+  },
+  "Explore All 5 Growth, Talent & Media Specifications": {
+    "ko": "5대 Growth, Talent & Media 세부 규격 전면 탐색"
+  },
+  "01 Package Talent (TTP) -> 02 Forge Daily Media -> 03 Capture Demand -> 04 Gamify Reorders": {
+    "ko": "01 탤런트 패키징 (TTP) -> 02 일간 미디어 포징 -> 03 수요 포착 -> 04 재주문 게이미피케이션"
+  },
+  "Qubit Star™ — Intelligence-on-Tap Talent": {
+    "ko": "Qubit Star™ — 온탭 인텔리전스(Intelligence-on-Tap) 탤런트"
+  },
+  "Programmatic Media & Signal Ad Suite": {
+    "ko": "프로그래매틱 미디어 & 시그널 애드 스위트"
+  },
+  "Qubit Planet — Closed-Loop Voucher Loyalty": {
+    "ko": "Qubit Planet — 폐쇄 루프형(Closed-Loop) 바우처 로열티"
+  },
+  "Even after cloning a world-class 6-language portal, a brand needs two forces to scale: capable local people to open B2B doors and continuous daily content to drive organic buyer discovery. Growth, Talent & Media Engine equips partner enterprises with Qubit Star™ (fractional regional BD specialists and Challengers packaged via TTP sprints), Agency-in-a-Box (modeled target 10 daily multilingual video/card/GEO assets via SISTAR Studio), and Qubit Planet (closed-loop voucher gamification that compounds repeat orders).": {
+    "ko": "세계적 수준의 6개 국어 포털을 복제 구축한 이후에도 브랜드의 스케일업을 위해서는 두 가지 핵심 동력이 필수적입니다. 바로 B2B 판로를 개척할 역량 있는 현지 인력과 오가닉 바이어 디스커버리를 견인할 일간 단위의 지속적인 콘텐츠입니다. Growth, Talent & Media Engine은 파트너 기업에 Qubit Star™(TTP 스프린트로 패키징된 분할 투입형 현지 BD 스페셜리스트 및 챌린저), Agency-in-a-Box(SISTAR Studio를 통해 매일 10건의 다국어 비디오/카드뉴스/GEO 에셋 생성을 모델링한 타깃), 그리고 Qubit Planet(재주문을 복리식으로 증폭시키는 폐쇄 루프형 바우처 게이미피케이션)을 완벽히 제공합니다."
+  },
+  "Paid social advertising suffers from diminishing returns: the moment an enterprise pauses ad spend, traffic drops toward zero. Growth, Talent & Media Engine builds compounding owned distribution instead.": {
+    "ko": "유료 소셜 광고는 한계수익 체감의 법칙에 직면하며, 기업이 광고비 지출을 중단하는 즉시 트래픽은 제로에 수렴합니다. Growth, Talent & Media Engine은 이를 대체하여 복리 효과를 창출하는 독자적 온드 디스트리뷰션(Owned Distribution) 망을 구축합니다."
+  },
+  "Daily 6-language educational clips and Schema.org technical dossiers capture high-intent search and AI-answer traffic; local Qubit Star™ Challengers convert regional clinics and dealers face-to-face; and Qubit Planet rewards buyers with closed-loop product vouchers (never speculative tokens) that lock in repeat consumption across marketplaces like mall.sisTV and SisCart.": {
+    "ko": "일간 6개 국어 교육용 클립과 Schema.org 기반 테크니컬 도큐먼트(Dossier)는 고의도(High-Intent) 검색 및 AI 앤서 트래픽을 선점 포착합니다. 현지 Qubit Star™ 챌린저는 리저널 클리닉 및 딜러와의 대면 접점에서 전환을 성사시키며, Qubit Planet은 투기성 토큰이 아닌 폐쇄 루프형 제품 바우처로 바이어에게 보상을 제공함으로써 mall.sisTV 및 SisCart 등 마켓플레이스 전반에 걸친 반복 소비 락인(Lock-in)을 확립합니다."
+  },
+  "Select any Tier-3 solution below to inspect our fractional talent TTP framework, programmatic Agency-in-a-Box subscription, or gamified voucher loyalty engine:": {
+    "ko": "하단의 Tier-3 솔루션을 선택하여 당사의 프랙셔널 탤런트 TTP 프레임워크, 프로그래매틱 Agency-in-a-Box 구독 모델, 또는 게이미피케이션 바우처 로열티 엔진의 상세 사양을 확인하십시오."
+  },
+  "Matches vetted regional operators, veterinary advisors, and S1–S6 Challengers via bounded TTP sprints and 30% profit-share alignment.": {
+    "ko": "검증된 현지 오퍼레이터, 수의 자문역 및 S1~S6 챌린저를 바운디드(Bounded) TTP 스프린트와 30% 수익 배분(Profit-share) 정렬을 통해 매칭합니다."
+  },
+  "Generates target 10 daily multilingual short-form videos, clinical detailers, and Schema.org GEO assets without external agency retainers.": {
+    "ko": "외부 에이전시 리테이너 비용 없이 일일 목표 10건의 다국어 숏폼 영상, 임상 디테일러 및 Schema.org GEO 에셋 생성."
+  },
+  "Turnkey B2B growth, talent, or value-bank module within *SC Qubit-Biz.": {
+    "ko": "*SC Qubit-Biz 내 턴키(Turnkey) B2B 성장, 탤런트 또는 밸류뱅크 모듈."
+  },
+  "Turns daily buyer check-ins, pet-care routines, and B2B reorder streaks into closed-loop sample and restock credits.": {
+    "ko": "일일 바이어 체크인, 반려동물 케어 루틴, B2B 재주문 스트릭을 폐쇄형 루프(closed-loop) 샘플 및 재입고 크레딧으로 전환."
+  },
+  "Agency-in-a-Box Production Suite: Combining compact tabletop product cinematography with AI-automated 6-language voiceovers, clinical detailers, and shoppable QR overlays.": {
+    "ko": "Agency-in-a-Box 프로덕션 스위트: 컴팩트한 테이블탑 제품 시네마토그래피와 AI 자동화 6개 국어 보이스오버, 임상 디테일러, 쇼퍼블(shoppable) QR 오버레이의 결합."
+  },
+  "Qubit Planet Voucher Gamification: Daily pet-wellness check-ins, QR unboxings, and neighborhood group-buy invites unlock tangible sample sachets and B2B restock vouchers.": {
+    "ko": "Qubit Planet 바우처 게이미피케이션: 일일 반려동물 웰니스 체크인, QR 언박싱, 로컬 공동구매 초대를 통해 실물 샘플 사셰 및 B2B 재입고 바우처 언락."
+  },
+  "6-Language Audio & Script Localization: Adapting clinical and product narratives naturally across EN, KR, ID, VN, CN, and JP.": {
+    "ko": "6개 국어 오디오 & 스크립트 로컬라이제이션: EN, KR, ID, VN, CN, JP 전반에 걸친 임상 및 제품 내러티브의 정밀 현지화."
+  },
+  "High-Trust Visual Detailers: Clean documentary product visuals engineered for veterinary hospitals and B2B buyers.": {
+    "ko": "고신뢰 비주얼 디테일러: 동물병원 및 B2B 바이어를 위해 정밀 엔지니어링된 클린 다큐멘터리 제품 비주얼."
+  },
+  "Closed-Loop Attribution: Tracking every media asset and Challenger sprint directly to settled Qubit ERP revenue.": {
+    "ko": "폐쇄형 루프 기여도(Closed-Loop Attribution): 모든 미디어 에셋 및 Challenger 스프린트를 정산된 Qubit ERP 매출로 직접 추적."
+  },
+  "Explore 5 Growth & Talent Engines &darr;": {
+    "ko": "5대 성장 및 탤런트 엔진 살펴보기 &darr;"
+  },
+  "SISTAR Studio Showcase →": {
+    "ko": "SISTAR Studio 쇼케이스 →"
+  },
+  "INFOGRAPHIC 01 // FULL-FUNNEL ORGANIC GTM & TALENT TELEMETRY": {
+    "ko": "인포그래픽 01 // 풀퍼널 오가닉 GTM 및 탤런트 텔레메트리"
+  },
+  "FP-06 + FP-10 + FP-15 COMMERCIALIZED": {
+    "ko": "FP-06 + FP-10 + FP-15 상용화 완료"
+  },
+  "Target Multilingual Assets": {
+    "ko": "목표 다국어 에셋"
+  },
+  "Short-form videos, B2B cards & GEO articles per subscribed brand": {
+    "ko": "구독 브랜드당 숏폼 영상, B2B 카드 및 GEO 아티클"
+  },
+  "TTP Sprints": {
+    "ko": "TTP 스프린트"
+  },
+  "Qubit Star™ Talent Match": {
+    "ko": "Qubit Star™ 탤런트 매치"
+  },
+  "Target-Timeline-Process scoped operators across 8 international hubs": {
+    "ko": "8개 글로벌 허브 전반에 걸친 Target-Timeline-Process 스코프 오퍼레이터"
+  },
+  "30% Share": {
+    "ko": "30% 셰어"
+  },
+  "Aligned Challenger Upside": {
+    "ko": "얼라인된 Challenger 업사이드"
+  },
+  "Performance-linked project profit sharing settled on the 25th monthly": {
+    "ko": "매월 25일 정산되는 성과 연계형 프로젝트 수익 분배"
+  },
+  "Closed-Loop": {
+    "ko": "클로즈드 루프(Closed-Loop)"
+  },
+  "Qubit Planet Loyalty": {
+    "ko": "Qubit Planet 로열티"
+  },
+  "Interactive habit & reorder missions redeemable strictly for real SKUs": {
+    "ko": "실물 SKU로만 엄격히 교환 가능한 인터랙티브 루틴 및 재주문 미션"
+  },
+  "01 // ORGANIC ATTENTION + GAMIFIED VOUCHER RETENTION": {
+    "ko": "01 // 오가닉 어텐션 + 게이미피케이션 바우처 리텐션"
+  },
+  "INFOGRAPHIC 02 // CLOSED-LOOP GTM EXECUTION PIPELINE": {
+    "ko": "인포그래픽 02 // 클로즈드 루프 GTM 실행 파이프라인"
+  },
+  "01 • PACKAGE & STAFF": {
+    "ko": "01 • 패키징 및 전문 인력 배치"
+  },
+  "Qubit Star™ TTP Match": {
+    "ko": "Qubit Star™ TTP 매칭"
+  },
+  "Packages market-entry KPIs and pairs vetted regional BD specialists or veterinary advisors to the brand.": {
+    "ko": "시장 진입 KPI를 패키징하고 검증된 권역별 BD 전문가 또는 수의학 자문단을 브랜드에 전략적으로 매칭"
+  },
+  "02 • PRODUCE DAILY": {
+    "ko": "02 • 일일 에셋 프로덕션"
+  },
+  "10-Asset/Day Media Forge": {
+    "ko": "일일 10-에셋 미디어 포지(Media Forge)"
+  },
+  "Agency-in-a-Box renders localized short-form videos, clinical detailers, and SEO/GEO landing pages daily.": {
+    "ko": "Agency-in-a-Box를 통해 현지화된 숏폼 영상, 임상 디테일러 및 SEO/GEO 랜딩 페이지를 매일 렌더링"
+  },
+  "03 • CONVERT": {
+    "ko": "03 • 전환 실행(CONVERT)"
+  },
+  "Signal Ads & QR Commerce": {
+    "ko": "Signal Ads 및 QR 커머스"
+  },
+  "Routes high-intent viewers directly into Ms. Scarlet RFQ chats and mall.sisTV QR checkouts.": {
+    "ko": "고의도(High-intent) 고객군을 Ms. Scarlet RFQ 대화창 및 mall.sisTV QR 결제 파이프라인으로 직접 라우팅"
+  },
+  "04 • RETAIN": {
+    "ko": "04 • 리텐션 강화(RETAIN)"
+  },
+  "Qubit Planet Missions": {
+    "ko": "Qubit Planet 미션"
+  },
+  "Rewards repeat usage, reviews, and district group-buy referrals with closed-loop sample & restock credits.": {
+    "ko": "반복 사용, 리뷰, 권역별 공동구매 추천 실적에 대해 클로즈드 루프 샘플 및 재입고 크레딧 제공"
+  },
+  "02 // TIER-3 TALENT, MEDIA & GAMIFICATION SOLUTIONS": {
+    "ko": "02 // 티어-3 탤런트, 미디어 및 게이미피케이션 솔루션"
+  },
+  "ENGINE 01 • FRACTIONAL TALENT & TTP": {
+    "ko": "엔진 01 • 프랙셔널 탤런트 & TTP"
+  },
+  "ENGINE 02 • AGENCY-IN-A-BOX": {
+    "ko": "엔진 02 • 에이전시-인-어-박스(AGENCY-IN-A-BOX)"
+  },
+  "SOLUTION 03": {
+    "ko": "솔루션 03"
+  },
+  "ENGINE 03 • GAMIFIED RETENTION": {
+    "ko": "엔진 03 • 게이미파이드 리텐션(GAMIFIED RETENTION)"
+  },
+  "Multi-Dimensional Qubit Value Banks Turning Idle Space, Specialist Hours, R&D IP & Surplus Stock into Productive B2B Capital.": {
+    "ko": "유휴 공간, 전문 인력 시수, R&D IP 및 잉여 재고를 생산적 B2B 자본으로 전환하는 다차원 큐비트 가치 은행(Multi-Dimensional Qubit Value Banks)."
+  },
+  "How Dormant Enterprise Capacity Converts into Closed-Loop B2B Purchasing Power": {
+    "ko": "기업의 휴면 역량이 폐쇄형(Closed-Loop) B2B 구매력으로 전환되는 메커니즘"
+  },
+  "Protecting Brand Price Integrity While Eliminating Expiry Waste via Petfood & Commodity Bank": {
+    "ko": "Petfood & Commodity Bank를 통한 유통기한 임박 폐기 제로화 및 브랜드 가격 무결성 보호"
+  },
+  "Operational Mechanics Across All Four Closed-Loop Value Banks": {
+    "ko": "4대 폐쇄형 가치 은행(Closed-Loop Value Banks)의 핵심 운용 메커니즘"
+  },
+  "Conventional banking recognizes cash collateral while ignoring millions of dollars in underutilized real-economy capacity—half-empty regional cold rooms, idle rural greenhouses, off-peak specialist hours, uncommercialized lab formulas, and mid-shelf-life nutritional stock. Qubit Value Banks quantify these four tangible asset classes inside Qubit ERP as closed-loop commercial procurement credits, allowing enterprises to trade capacity for AI SaaS, global logistics, and export distribution without cash bottlenecks.": {
+    "ko": "전통 금융권은 현금성 담보만을 인정할 뿐, 절반이 빈 지방 콜드체인 창고, 유휴 상태의 온실, 비수기 전문 인력 시수, 미상용화 연구실 포뮬러, 잔여 유통기한 중간 단계의 기능성 영양 재고 등 수백만 달러 규모의 실물 경제 미활용 역량을 철저히 배제해 왔습니다. Qubit Value Banks는 Qubit ERP 내에서 이 네 가지 유형 자산군을 폐쇄형 상업 조달 크레딧으로 정량화하여, 기업이 현금 유동성 병목 없이 자체 역량을 AI SaaS, 글로벌 물류, 수출 유통 인프라와 상호 교환할 수 있도록 지원합니다."
+  },
+  "In pet nutrition and animal health, overproduction or seasonal container delays often trap factories and importers in a painful dilemma: destroy aging stock at a loss or dump it on public discount sites and damage flagship retail pricing.": {
+    "ko": "반려동물 영양 및 동물 헬스케어 산업에서 생산 과잉이나 계절적 컨테이너 운송 지연은 제조사와 수입사를 치명적인 딜레마에 빠뜨립니다. 유통기한이 다가오는 재고를 손실 처리하여 폐기하거나, 오픈 할인 플랫폼에 덤핑하여 플래그십 리테일 가격 구조를 붕괴시키는 양자택일입니다."
+  },
+  "Petfood & Commodity Bank offers a disciplined third pathway. Qualifying batches with verified analytical COAs can be deposited into Qubit ERP at agreed wholesale transfer values—exchanged for Qubit-Biz AI marketing/SaaS packages, repacked into high-velocity trial sachets, or routed into verified cattery, kennel, and animal-shelter programs across Korea and PT. SISTAR Indonesia.": {
+    "ko": "Petfood & Commodity Bank는 정밀하게 통제된 제3의 경로를 제시합니다. 공인 시험성적서(COA) 분석으로 검증된 적격 배치는 사전 합의된 도매 양도 가액으로 Qubit ERP에 예치되며, 이는 Qubit-Biz AI 마케팅/SaaS 패키지와 교환되거나, 고회전 트라이얼 사셰(Trial Sachet)로 소분 재포장되거나, 한국 및 PT. SISTAR Indonesia 전역의 검증된 캐터리, 켄넬, 동물 보호소 프로그램으로 직배송 배분됩니다."
+  },
+  "*All four Value Banks operate strictly as closed-loop commercial service, lease, or supply procurement contracts among B2B participants (not public deposit-taking banking or speculative crypto tokens); tax and invoice treatment follows local jurisdiction statutes.": {
+    "ko": "*4대 가치 은행(Value Bank)은 일반 공중 대상의 수신 금융업이나 투기성 암호화 토큰이 아닌, B2B 참여사 간의 폐쇄형 상업 서비스·임대·물품 조달 계약으로 엄격히 운용되며, 세무 및 세금계산서 처리는 관할 국가의 법정 규정을 준수합니다."
+  },
+  "1. Space Bank": {
+    "ko": "1. 스페이스 뱅크 (Space Bank)"
+  },
+  "Pallet-month (m&sup3;), cold-room bay, or seasonal greenhouse/mill slot": {
+    "ko": "파렛트-월(m³), 콜드룸 베이(Bay), 또는 계절별 온실/가공 밀(Mill) 슬롯"
+  },
+  "QR bay registration, temperature logger & overhead Vision Stock Opname": {
+    "ko": "QR 구역(Bay) 등록, 온도 로거 및 오버헤드 비전 기반 재고 실사(Vision Stock Opname)"
+  },
+  "Offsets Qubit ERP SaaS fees, 6-lang portal builds, or shared export freight": {
+    "ko": "Qubit ERP SaaS 구독료, 6개 국어 포털 구축, 또는 공동 수출 화물 운임 상쇄"
+  },
+  "2. Time Bank": {
+    "ko": "2. 타임 뱅크 (Time Bank)"
+  },
+  "Verified specialist sprint hours (RA, Vet clinical, BD, Studio)": {
+    "ko": "검증된 전문 인력 스프린트 시수 (RA, 수의 임상, BD, 스튜디오 제작)"
+  },
+  "Completed TTP deliverable sign-off inside Intelligence-on-Tap HR": {
+    "ko": "Intelligence-on-Tap HR 내 완료된 TTP 산출물 최종 승인(Sign-off)"
+  },
+  "Converts into project profit-share carry, SaaS access, or cross-hub BD support": {
+    "ko": "프로젝트 수익 배분 캐리(Profit-Share Carry), SaaS 라이선스 액세스 권한 또는 크로스 허브(Cross-hub) 사업 개발(BD) 지원으로 전환"
+  },
+  "3. Idea Bank": {
+    "ko": "3. 아이디어 뱅크 (Idea Bank)"
+  },
+  "Validated clinical/N.B.S. formula, SOP playbook, or master UI module": {
+    "ko": "임상 및 N.B.S. 검증 완료 포뮬러, 표준운영절차(SOP) 플레이북 또는 마스터 UI 모듈"
+  },
+  "Lab stability / COA audit or production deployment benchmark": {
+    "ko": "연구소 안정성 시험 / COA(시험성적서) 감사 또는 양산 배포 벤치마크"
+  },
+  "Ongoing SKU royalty attribution or equity-like venture carry per cloned portal": {
+    "ko": "복제된 포털별 지속적인 SKU 로열티 귀속 또는 지분 연계형 벤처 캐리(Venture Carry) 배분"
+  },
+  "4. Petfood & Commodity Bank": {
+    "ko": "4. 펫푸드 & 원자재 뱅크 (Petfood & Commodity Bank)"
+  },
+  "COA-verified nutrition, botanical active, or healthcare batch": {
+    "ko": "COA 검증 완료 영양 성분, 보태니컬 액티브 원료 또는 헬스케어 배치(Batch)"
+  },
+  "FEFO remaining shelf-life threshold + channel non-cannibalization rule": {
+    "ko": "FEFO(선유통기한 선출고) 잔존 유통기한 임계치 기준 + 유통 채널 간 잠식 방지(Non-cannibalization) 원칙"
+  },
+  "Exchanged for SISTAR Studio media campaigns, AI DX, or audited CSR tax docs": {
+    "ko": "SISTAR Studio 미디어 캠페인, AI DX 전환 솔루션 또는 감사 인증 CSR 세무 증빙과 교환"
+  },
+  "Value Bank": {
+    "ko": "밸류 뱅크 (Value Bank)"
+  },
+  "Standard Deposit Unit": {
+    "ko": "표준 예치 단위 (Standard Deposit Unit)"
+  },
+  "Verification & Valuation Guardrail": {
+    "ko": "검증 및 가치평가 가드레일 (Verification & Valuation Guardrail)"
+  },
+  "Redeemable Counter-Value in *SC": {
+    "ko": "*SC 기준 상환 가능 반대급부 가치"
+  },
+  "Space Bank Pallet & Cold-Room Indexing: Clearly demarcated cubic-meter warehouse bays audited via QR placards and overhead optical Stock Opname cameras.": {
+    "ko": "스페이스 뱅크 팔레트 및 콜드룸 인덱싱: QR 플래카드와 상부 오버헤드 광학 스톡 옵남(Stock Opname) 재고 실사 카메라로 엄격히 감사·구획된 입방미터(㎥) 단위 물류창고 베이(Bay)"
+  },
+  "Petfood Bank Rotation & Welfare Impact: Structuring mid-shelf-life nutritional batches into B2B barter credits, breeder bundles, and audited shelter allocations rather than brand-eroding discount dumping.": {
+    "ko": "펫푸드 뱅크 로테이션 및 복지 임팩트: 브랜드 가치를 잠식하는 덤핑 할인 대신, 중기 잔여 유통기한의 영양 배치를 B2B 바터 크레딧, 브리더 번들, 공인 감사 보호소 배분 구조로 체계화"
+  },
+  "Monetizing Idle 3PL Capacity: Regional distributors turn vacant warehouse bays into recurring ecosystem credits.": {
+    "ko": "유휴 3PL 캐파(용량) 수익화: 권역별 유통 파트너가 비어 있는 물류 베이를 안정적이고 반복적인 생태계 크레딧으로 전환"
+  },
+  "Idea Bank IP Royalties: Researchers and formulators earn recurring attribution when recipes scale across 8 global hubs.": {
+    "ko": "아이디어 뱅크 지식재산권(IP) 로열티: 연구원 및 배합 전문가가 개발한 레시피가 8대 글로벌 거점으로 스케일업될 때 발생하는 영속적 귀속 로열티"
+  },
+  "Responsible Nutrition Circularity: Keeping quality companion nutrition productive while protecting clinical and retail price tiers.": {
+    "ko": "책임 있는 영양 순환 체계: 임상 처방 및 일반 리테일 가격 정책을 완벽히 방어하면서 고품질 반려동물 영양원의 자원 생산성을 극대화"
+  },
+  "← Quantum FinTech & Banks Hub": {
+    "ko": "← 퀀텀 핀테크 & 뱅크스 허브 (Quantum FinTech & Banks Hub)"
+  },
+  "Farmland Space Bank (CosmoSeed Inc.) ↗": {
+    "ko": "팜랜드 스페이스 뱅크 (CosmoSeed Inc.) ↗"
+  },
+  "INFOGRAPHIC 01 // FOUR TANGIBLE ASSET POOLS": {
+    "ko": "인포그래픽 01 // 4대 유형자산 풀"
+  },
+  "NON-SPECULATIVE COMMERCIAL LEDGER": {
+    "ko": "비투기성 상업 원장"
+  },
+  "3PL Bays & Farmland Slots": {
+    "ko": "3PL 베이 및 농경지 슬롯"
+  },
+  "Idle warehouse/cold-room pallets & contracted rural greenhouse slots (CosmoSeed Inc.)": {
+    "ko": "유휴 물류창고/저온저장고 팔레트 및 계약 기반 영농 온실 슬롯 (CosmoSeed Inc.)"
+  },
+  "Specialist & Lab Hours": {
+    "ko": "전문 인력 및 연구소(Lab) 투입 공수"
+  },
+  "Veterinary, RA compliance, design & engineering hours logged via TTP sprints": {
+    "ko": "TTP 스프린트를 통해 기록된 수의학, RA 규제 컴플라이언스, 디자인 및 엔지니어링 공수"
+  },
+  "Formulas, SOPs & Code IP": {
+    "ko": "처방 포뮬러, 표준운영절차(SOP) 및 코드 IP"
+  },
+  "Validated clinical/N.B.S. recipes & portal templates earning royalty attribution": {
+    "ko": "로열티 귀속 수익을 창출하는 검증된 임상/N.B.S. 레시피 및 포털 템플릿"
+  },
+  "FEFO Rotation & CSR Pool": {
+    "ko": "FEFO(선유통기한 선출) 순환 및 CSR 풀"
+  },
+  "Proactive shelf-life stock clearing, micro-sachet repacking & animal-welfare impact": {
+    "ko": "선제적 유통기한 재고 소진, 마이크로 사셰 소분 재포장 및 동물 복지 임팩트"
+  },
+  "01 // ZERO-WASTAGE COMMODITY ROTATION & MEASURABLE ESG/CSR": {
+    "ko": "01 // 무폐기 원자재 순환 및 정량적 ESG/CSR"
+  },
+  "INFOGRAPHIC 02 // VALUATION, AUDIT & LEGAL RING-FENCING CHARTER": {
+    "ko": "인포그래픽 02 // 밸류에이션, 감사 및 법적 링펜싱(Ring-Fencing) 헌장"
+  },
+  "COMMERCIAL CONTRACT BASIS": {
+    "ko": "상업 계약 기준"
+  },
+  "Quantum FinTech & Value Banks 4-Way Cashless B2B Offsetting, Space Bank & Insured Trade Liquidity.": {
+    "ko": "Quantum FinTech 및 가치 은행 기반 4자간 무현금 B2B 상계, Space Bank 및 부보된 무역 유동성."
+  },
+  "Simulate Converting Idle Factory, Warehouse, or Bio Capacity into AI SaaS & Export Growth": {
+    "ko": "유휴 공장, 창고 또는 바이오 생산 능력을 AI SaaS 및 수출 성장으로 전환하는 시뮬레이션"
+  },
+  "Closed-Loop B2B Procurement Clearing Backed by Audited Commercial Invoices": {
+    "ko": "감사 완료된 상업 송장 기반 폐쇄형(Closed-Loop) B2B 조달 클리어링"
+  },
+  "Explore All 4 Value Bank & Multilateral Clearing Modules": {
+    "ko": "4대 Value Bank 및 다자간 상계 정산 모듈 전체 살펴보기"
+  },
+  "Netting Value Across Goods, AI SaaS, Media IP & Physical Space Inside Qubit ERP": {
+    "ko": "Qubit ERP 기반 실물 재화, AI SaaS, 미디어 IP 및 물리적 공간의 다차원 가치 상계(Netting)"
+  },
+  "Idle Farmland & Rural Facility Space Bank": {
+    "ko": "유휴 농경지 및 농촌 설비 Space Bank"
+  },
+  "Petfood & Commodity Rotation Bank": {
+    "ko": "펫푸드 및 원자재 로테이션 뱅크"
+  },
+  "Capable manufacturers, agricultural cooperatives, and regional distributors often delay AI transformation or overseas expansion due to tight cash flow—even while sitting on valuable surplus factory capacity, vacant warehouse bays, or raw bio-material inventory. Quantum FinTech & Value Banks unlock that dormant balance-sheet value through 4-Way Multilateral Qubit Offsetting, closed-loop Time / Space / Idea / Petfood Banks, and K-SURE export credit-backed B2B BNPL.": {
+    "ko": "우수한 제조사, 농업협동조합, 지역 유통사는 유휴 공장 가동률, 물류창고 공실 베이, 바이오 원자재 재고 등 대차대조표상 가치 있는 잉여 자산을 보유하고 있음에도 현금 흐름 제약으로 인해 AI 트랜스포메이션이나 해외 확장을 지연시키곤 합니다. Quantum FinTech & Value Banks는 4원 다자간 Qubit 상계(4-Way Multilateral Qubit Offsetting), 폐쇄형 Time / Space / Idea / Petfood Banks, 그리고 K-SURE 수출신용보증 기반 B2B BNPL을 결합하여 잠자고 있는 자산 가치를 즉각적인 유동성으로 전환합니다."
+  },
+  "*Illustrative simulation assuming a 2.5% multilateral Qubit ERP clearing spread and closed-loop commercial procurement offset. Realized valuation ratios depend on batch COA audit, location demand, and local VAT invoicing rules.": {
+    "ko": "*2.5%의 다자간 Qubit ERP 정산 스프레드 및 폐쇄형 상업 조달 상계를 가정한 예시 시뮬레이션입니다. 실제 실현 가치 비율은 배치별 COA(시험성적서) 감사, 입지별 수요, 현지 부가가치세(VAT) 인보이스 발행 규정에 따라 달라질 수 있습니다."
+  },
+  "Institutional CFOs and legal counsel rightly reject unregulated crypto tokens or unlicensed deposit schemes. Quantum FinTech & Value Banks operate strictly within established commercial trade law: every transaction is structured as a closed-loop B2B commercial supply, equipment-lease, warehouse-slot, or software-service contract.": {
+    "ko": "기관 CFO 및 법률 자문단이 규제되지 않은 크립토 토큰이나 미인가 수신 구조를 배격하는 것은 지극히 타당합니다. Quantum FinTech & Value Banks는 확립된 상거래법 체계 내에서만 엄격히 운용됩니다. 모든 거래는 폐쇄형 B2B 상업 공급, 장비 리스, 창고 슬롯 또는 소프트웨어 서비스 계약으로 정교하게 구조화됩니다."
+  },
+  "When cash trade finance is required alongside asset offsetting, our Korean trade desk (SISTAR Korea Co., Ltd.) pairs K-SURE state-backed export credit insurance with regional B2B BNPL underwriters—supporting prompt B/L supplier liquidity while granting vetted overseas distributors in PT. SISTAR Indonesia, Vietnam, and global hubs 30-to-60-day working-capital breathing room.": {
+    "ko": "자산 상계와 병행하여 현금성 무역금융이 요구되는 경우, 한국 무역 데스크(SISTAR Korea Co., Ltd.)는 K-SURE의 정부 공인 수출신용보험과 권역별 B2B BNPL 언더라이터를 결합합니다. 이를 통해 선적서류(B/L) 기반의 신속한 공급업체 유동성을 지원하는 동시에 PT. SISTAR Indonesia, 베트남 및 글로벌 거점의 검증된 해외 유통 파트너사에 30~60일의 운전자본 유예 기간을 제공합니다."
+  },
+  "Select any Tier-3 module below to inspect its asset-deposit audit protocol, idle farmland Space Bank contract structure, or 4-Way offsetting ledger mechanics:": {
+    "ko": "아래 Tier-3 모듈을 선택하여 자산 예치 감사 프로토콜, 유휴 농경지 Space Bank 계약 구조, 또는 4원 상계 원장(Ledger) 메커니즘을 확인하십시오:"
+  },
+  "Zero-land-CapEx slot pooling for aging orchards, greenhouses, and regional mills orchestrated with CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.와 연계하여 고령화된 과수원, 온실 및 지역 가공시설을 토지 CapEx 부담 없이 슬롯화하여 풀링(Slot Pooling)"
+  },
+  "FEFO shelf-life inventory clearing, micro-sachet repacking, and audited animal-welfare CSR allocations.": {
+    "ko": "FEFO(선유통기한 선출고) 기반 유통기한 재고 청산, 마이크로 사셰 소포장 리패키징 및 감사를 거친 동물복지 CSR 배분"
+  },
+  "4-Way Multilateral Clearing Desk: Netting physical ODM batches, shared warehouse/farmland slots, AI SaaS subscriptions, and studio media campaigns across 8 corridors with minimal hard-currency drain.": {
+    "ko": "4원 다자간 청산 데스크: 법정 기축통화 유출을 최소화하며 8개 권역 코리도 전반에서 실물 ODM 배치, 공유 창고/농경지 슬롯, AI SaaS 구독, 스튜디오 미디어 캠페인을 다자간 상계"
+  },
+  "Closed-Loop Treasury & Legal Ring-Fencing: Every offset credit represents a bilateral or multilateral commercial supply/service voucher reconciled with proper tax invoices inside Qubit ERP.": {
+    "ko": "폐쇄형 트레저리(Treasury) 및 법적 링펜싱(Ring-Fencing): 모든 상계 크레딧은 Qubit ERP 내에서 정식 세금계산서와 대사·정산되는 양자 및 다자간 상업 공급/서비스 바우처로 기능"
+  },
+  "K-SURE Insured B2B BNPL: Supporting prompt supplier B/L liquidity alongside 30–60 day credit terms for overseas importers.": {
+    "ko": "K-SURE 보증 연계 B2B BNPL: 해외 수입자를 위한 30~60일의 여신 조건을 보장함과 동시에 공급업체에는 B/L 기준의 신속한 유동성 제공"
+  },
+  "Urban & Port Space Bank: Turning vacant cold-room and bonded warehouse bays into offsettable enterprise software credits.": {
+    "ko": "도심 및 항만 Space Bank: 유휴 냉동·냉장 창고 및 보세 창고 베이를 상계 가능한 엔터프라이즈 소프트웨어 크레딧으로 전환"
+  },
+  "Rural Farmland Space Bank: Asset-light greenhouse and orchard slot contracting deployed with CosmoSeed Inc. ↗": {
+    "ko": "농촌 농경지 Space Bank: CosmoSeed Inc.와 전개하는 에셋라이트(Asset-Light) 온실 및 과수원 슬롯 계약 ↗"
+  },
+  "← 03. Growth, Talent & Media": {
+    "ko": "← 03. 성장, 핵심 인재 및 미디어"
+  },
+  "Qubit-Biz Master Hub →": {
+    "ko": "Qubit-Biz 마스터 허브 →"
+  },
+  "Try 4-Way Offset Simulator &darr;": {
+    "ko": "4원 상계 시뮬레이터 실행 &darr;"
+  },
+  "Explore 4 Value Bank Specs": {
+    "ko": "4대 Value Bank 세부 사양 살펴보기"
+  },
+  "INFOGRAPHIC 01 // INTERACTIVE 4-WAY QUBIT OFFSETTING SIMULATOR": {
+    "ko": "인포그래픽 01 // 인터랙티브 4자 큐비트 상계 시뮬레이터"
+  },
+  "ILLUSTRATIVE CLEARING MODEL": {
+    "ko": "예시적 청산 모델"
+  },
+  "Wholesale Transfer Value of Deposited Capacity": {
+    "ko": "예치 캐파(가용 자원)의 도매 이전 가치"
+  },
+  "SIMULATED CASH-PRESERVATION & COUNTER-VALUE ALLOCATION": {
+    "ko": "시뮬레이션 기반 현금 보존 및 등가 가치 배분"
+  },
+  "Net Closed-Loop B2B Credits": {
+    "ko": "순 폐쇄 루프 B2B 크레딧"
+  },
+  "Upfront Cash Outlay Preserved": {
+    "ko": "보존된 선행 현금 지출액"
+  },
+  "Redeemable DX & GTM Package": {
+    "ko": "행사 가능한 DX 및 GTM 패키지"
+  },
+  "6-Lang Portal + 12 Mo ERP/Studio": {
+    "ko": "6개 국어 포털 + 12개월 ERP/Studio"
+  },
+  "2.5% Clearing Fee: $690": {
+    "ko": "2.5% 청산 수수료: $690"
+  },
+  "FX Wire Savings: Avoids Double SWIFT Conversion Drag": {
+    "ko": "외환 송금 비용 절감: 이중 SWIFT 환전 손실(Drag) 방지"
+  },
+  "Propose Barter Offset ↗": {
+    "ko": "바터 상계 제안 ↗"
+  },
+  "01 // REAL-ECONOMY COMMERCIAL CONTRACTS — ZERO SPECULATIVE TOKEN RISK": {
+    "ko": "01 // 실물 경제 상업 계약 — 투기성 토큰 리스크 제로"
+  },
+  "INFOGRAPHIC 02 // 4-WAY MULTILATERAL QUBIT OFFSETTING TOPOLOGY": {
+    "ko": "인포그래픽 02 // 4자 다자간 큐비트 상계 토폴로지"
+  },
+  "1.5%–3.5% CLEARING SPREAD": {
+    "ko": "1.5%–3.5% 청산 스프레드"
+  },
+  "02 // TIER-3 QUANTUM FINTECH & VALUE-BANK SPECIFICATIONS": {
+    "ko": "02 // Tier-3 퀀텀 핀테크 및 밸류 뱅크 세부 사양"
+  },
+  "SOLUTION 01": {
+    "ko": "솔루션 01"
+  },
+  "BANK 02 • AGRICULTURAL SPACE BANK": {
+    "ko": "뱅크 02 • 농업 공간 뱅크"
+  },
+  "BANK 04 • NUTRITION LIQUIDITY & CSR": {
+    "ko": "뱅크 04 • 뉴트리션 유동성 및 CSR"
+  },
+  "Surplus Enterprise Asset Deposited into 4-Way Clearing Pool Off-Peak GMP / HACCP Factory ODM Capacity (92% Credit Valuation Ratio) Vacant 3PL Warehouse, Cold-Room, or Farmland Slots — Space Bank (88% Ratio) COA-Verified Botanical, Bio-Input, or Nutrition Stock — Commodity Bank (90% Ratio) Regional Media Reach or Specialist Engineering/RA Hours — Time Bank (85% Ratio)": {
+    "ko": "4자 청산 풀에 예치된 기업 잉여 자산: 비수기 GMP / HACCP 제조 공장 ODM 캐파 (92% 크레딧 평가 비율), 유휴 3PL 물류창고·저온저장고 또는 농경지 슬롯 — 공간 뱅크 (88% 비율), COA 검증 식물성 원료·바이오 원자재 또는 뉴트리션 재고 — 원자재 뱅크 (90% 비율), 권역별 미디어 리치 또는 전문 엔지니어링/RA 공수 — 타임 뱅크 (85% 비율)"
   }
 };
