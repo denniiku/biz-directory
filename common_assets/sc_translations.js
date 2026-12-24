@@ -118401,5 +118401,41 @@ window.SC_TRANSLATIONS = {
   },
   "TREATY & LICENSE MATRIX": {
     "ko": "조약 및 라이선스 매트릭스"
+  },
+  "SISTAR Korea Co., Ltd.": {
+    "ko": "(주)SISTAR Korea ↗"
+  },
+  "SISTAR MedIX • sisPet • DFU": {
+    "ko": "SISTAR MedIX • SISPet • DFU"
+  },
+  "Qubit ERP, Company RAG, Ms. Scarlet, c.a.n., Exo-Brain & Mind Company (Target 75–85% SaaS GM)": {
+    "ko": "Qubit ERP, Company RAG, Ms. Scarlet, c.a.n., Exo-Brain & Mind Company (목표 SaaS 매출총이익률 75–85%)"
+  },
+  "01 • ORIGINATE": {
+    "ko": "01 • 자산 발굴 (ORIGINATE)"
+  },
+  "02 • POOL": {
+    "ko": "02 • 자산 풀링 (POOL)"
+  },
+  "03 • UNDERWRITE": {
+    "ko": "03 • 인수 심사 (UNDERWRITE)"
+  },
+  "04 • LAND": {
+    "ko": "04 • 실행 및 안착 (LAND)"
+  },
+  "Div 01 Sistar Biopharm • Div 02 Sispharm (Sispharm.id)": {
+    "ko": "사업부 01 Sistar Biopharm • 사업부 02 Sispharm (Sispharm.id)"
+  },
+  "Div 03 SisCart • Div 04 BiOnDi • Div 05 Petcentric Pro / FarmCentric": {
+    "ko": "사업부 03 SisCart • 사업부 04 BiOnDi • 사업부 05 Petcentric Pro / FarmCentric"
+  },
+  "Div 06 S-Quick Cold Fleet • Div 07 Studio Butter (sisTV / mall.sisTV)": {
+    "ko": "사업부 06 S-Quick Cold Fleet • 사업부 07 Studio Butter (sisTV / mall.sisTV)"
+  },
+  "Div 08 Iruka & IPSA Academy (ipsa.id) • Div 09 Sistar Pet World": {
+    "ko": "사업부 08 Iruka & IPSA Academy (ipsa.id) • 사업부 09 Sistar Pet World"
+  },
+  "1,300 m&sup2;": {
+    "ko": "1,300㎡"
   }
 };
