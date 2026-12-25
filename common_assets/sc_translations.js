@@ -127661,5 +127661,19 @@ window.SC_TRANSLATIONS = {
   },
   "BANK 04 • AGRICULTURAL SPACE BANK": {
     "ko": "BANK 04 • 농업 스페이스 뱅크"
+  },
+  "Realized Through Scarlet-AI & Qubit-Biz.": {
+    "ko": "Scarlet-AI와 Qubit-Biz 양대 상업 플랫폼으로 구현됩니다.",
+    "id": "Diwujudkan Melalui Platform Komersial Scarlet-AI & Qubit-Biz.",
+    "vi": "Hiện thực hóa thông qua hai nền tảng thương mại Scarlet-AI & Qubit-Biz.",
+    "zh-CN": "通过 Scarlet-AI 与 Qubit-Biz 两大商业平台全面落地兑现。",
+    "ja": "Scarlet-AIとQubit-Bizの2大商業プラットフォームとして具現化。"
+  },
+  "Structural Time & Cost Compression Across Cross-Border Ventures": {
+    "ko": "크로스보더 벤처 전반의 구조적 시간 및 비용 압축 벤치마크",
+    "id": "Kompresi Waktu & Biaya Struktural Lintas Ventura Global",
+    "vi": "Nén thời gian & chi phí cấu trúc trên toàn bộ chuỗi dự án xuyên biên giới",
+    "zh-CN": "跨境风险项目全链路的结构性时间与成本压缩基准",
+    "ja": "越境ベンチャー全体における構造的な時間・コスト圧縮ベンチマーク"
   }
 };
