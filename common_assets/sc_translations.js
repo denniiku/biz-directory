@@ -126014,5 +126014,1652 @@ window.SC_TRANSLATIONS = {
   },
   "SECTION 02": {
     "ko": "섹션 02"
+  },
+  "20+ Years of 8-Country Physical Infrastructure Meets 24/7 Autonomous AI.": {
+    "ko": "8개국 20년 이상의 실물 무역·제조 인프라와 24/7 무인 자율 AI의 결합.",
+    "id": "Infrastruktur Fisik 8-Negara Selama 20+ Tahun Berpadu dengan AI Otonom 24/7.",
+    "vi": "Hơn 20 năm hạ tầng thực tế tại 8 quốc gia kết hợp cùng AI tự hành 24/7.",
+    "zh-CN": "二十余年八国实体制造贸易基建与 24/7 全天候自主 AI 的深度融合。",
+    "ja": "8カ国20年超の実物貿易・製造インフラと24時間自律型AIの融合。"
+  },
+  "4-Way Cashless B2B Netting & Closed-Loop Commercial Vouchers.": {
+    "ko": "4자간 무현금 B2B 자산 상계 및 폐쇄루프 상업용 조달 바우처 청산.",
+    "id": "Netting B2B Non-Tunai 4-Arah & Voucer Komersial Lingkar-Tertutup.",
+    "vi": "Bù trừ B2B không tiền mặt 4 chiều & Chứng từ thương mại vòng kín.",
+    "zh-CN": "四方无现金 B2B 资产净额结算与闭环商业采购凭证体系。",
+    "ja": "4者間キャッシュレスB2B資産相殺＆クローズドループ商業バウチャー決済。"
+  },
+  "Converting Specialist Hours, Vacant Bays & R&D IP into Productive B2B Capital.": {
+    "ko": "전문가 시간, 유휴 창고·농지 공간 및 R&D 배합 IP를 생산적 B2B 자본으로 전환.",
+    "id": "Mengonversi Jam Spesialis, Ruang Gudang Kosong & IP R&D Menjadi Modal B2B Produktif.",
+    "vi": "Chuyển hóa giờ chuyên gia, kho bãi nhàn rỗi & IP R&D thành nguồn vốn B2B sinh lời.",
+    "zh-CN": "将专家工时、闲置仓储农地与研发配方 IP 转化为高效 B2B 商业资本。",
+    "ja": "専門家時間・遊休倉庫枠・研究開発IPを生産的なB2B資本へと転換。"
+  },
+  "Eliminating Expiry Write-Offs While Protecting Flagship Brand Pricing.": {
+    "ko": "브랜드 정상 가격 체계를 보호하면서 유통기한 재고 손실을 해소하는 FEFO 순환 뱅크.",
+    "id": "Menghapus Kerugian Kedaluwarsa Stok Sambil Melindungi Harga Merek Utama.",
+    "vi": "Xóa bỏ thất thoát hàng cận đát đồng thời bảo vệ mặt bằng giá thương hiệu.",
+    "zh-CN": "在守护主力品牌价格体系的同时消除效期库存减值损失。",
+    "ja": "主力ブランドの価格体系を守りながら賞味期限在庫ロスを解消。"
+  },
+  "Co-Building Ring-Fenced Joint Ventures Atop Shared 8-Country Infrastructure.": {
+    "ko": "8개국 공유 통관·AI 인프라 위에서 법적 방화벽이 완비된 공동 벤처 및 지역 JV 구축.",
+    "id": "Membangun Bersama Usaha Patungan (JV) Ring-Fenced di Atas Infrastruktur 8-Negara.",
+    "vi": "Đồng kiến tạo liên doanh (JV) an toàn pháp lý trên nền tảng hạ tầng chung 8 quốc gia.",
+    "zh-CN": "依托八国共享通关与 AI 基建，共建风险隔离的区域合资与协同风险项目。",
+    "ja": "8カ国共有インフラ上で法的リスクを隔離した共同ベンチャー・地域JVを構築。"
+  },
+  "Pooled Product Cinematography & Localized Live-Commerce for Alliance Brands.": {
+    "ko": "얼라이언스 브랜드를 위한 공동 제품 시네마토그래피 및 현지화 라이브 커머스 스튜디오.",
+    "id": "Sinematografi Produk Kolektif & Live-Commerce Terlokalisasi untuk Merek Aliansi.",
+    "vi": "Quay dựng sản phẩm dùng chung & Live-commerce bản địa hóa cho các thương hiệu liên minh.",
+    "zh-CN": "面向联盟品牌的共享产品影视制作与本地化直播电商工坊。",
+    "ja": "アライアンスブランド向けの共同製品撮影＆ローカライズ・ライブコマース拠点。"
+  },
+  "Medical Analyzers, RaaS Robotics & 3D Spatial Displays.": {
+    "ko": "체외진단 의료 분석기, RaaS 로보틱스 및 5-Tier 3D 공간 디스플레이 크로스보더 무역.",
+    "id": "Alat Analisis Medis IVD, Robotika RaaS & Layar Spasial 3D Lintas-Batas.",
+    "vi": "Thương mại xuyên biên giới máy phân tích y tế IVD, robot RaaS & màn hình không gian 3D.",
+    "zh-CN": "体外诊断医疗分析仪、RaaS 机器人与五级 3D 空间显示硬件跨境贸易。",
+    "ja": "体外診断分析装置・RaaSロボティクス・5段階3D空間ディスプレイの国際取引。"
+  },
+  "Gamified Habit Loops & Closed-Loop Product Voucher Loyalty.": {
+    "ko": "일상 케어 습관 루프와 폐쇄루프 실물 제품 바우처 기반의 게이미피케이션 리텐션.",
+    "id": "Loop Kebiasaan Ter-gamifikasi & Loyalitas Voucer Produk Lingkar-Tertutup.",
+    "vi": "Vòng lặp thói quen trò chơi hóa & Khách hàng thân thiết bằng chứng từ sản phẩm vòng kín.",
+    "zh-CN": "游戏化日常习惯闭环与实物商品凭证复购留存体系。",
+    "ja": "ゲーミフィケーション習慣ループ＆クローズドループ製品バウチャー・ロイヤルティ。"
+  },
+  "100% Pork-Free Korean Synbiotic & Humidity-Sealed Nutrition.": {
+    "ko": "100% 포크프리(Pork-Free) 한국산 신바이오틱스 및 열대 방습 소포장 반려동물 영양.",
+    "id": "Nutrisi Sinbiotik Korea 100% Bebas Babi dengan Kemasan Kedap Kelembapan Tropis.",
+    "vi": "Dinh dưỡng thú cưng Hàn Quốc Synbiotic 100% không thịt heo, đóng gói chống ẩm nhiệt đới.",
+    "zh-CN": "100% 无猪肉韩国合生元配方与热带防潮独立内袋伴侣动物营养。",
+    "ja": "100%ポークフリー韓国製シンバイオティクス＆熱帯防湿個包装ペットニュートリション。"
+  },
+  "6 Korean N.B.S. Feline Longevity Formulas & Turnkey ODM.": {
+    "ko": "6종 한국 휴먼그레이드 N.B.S. 고양이 기능성 포뮬러 및 턴키 프라이빗 라벨 ODM.",
+    "id": "6 Formula Umur Panjang Kucing N.B.S. Korea & Layanan ODM Turnkey.",
+    "vi": "6 công thức dinh dưỡng mèo N.B.S. chuẩn Hàn Quốc & giải pháp ODM trọn gói.",
+    "zh-CN": "六款韩国食品级 N.B.S. 猫咪功能长寿配方与一站式自有品牌 ODM。",
+    "ja": "韓国ヒューマングレードN.B.S.猫用機能性6処方＆ターンキーODM。"
+  },
+  "12 Korean Canine Longevity Formulas (~8mm & ~13mm Bites).": {
+    "ko": "소형견(~8mm)부터 대형견(~13mm)까지 아우르는 12종 한국 기능성 반려견 롱제비티 포뮬러.",
+    "id": "12 Formula Umur Panjang Anjing Fungsional Korea (Ukuran Kibble ~8mm & ~13mm).",
+    "vi": "12 công thức dinh dưỡng chức năng kéo dài tuổi thọ cho chó (~8mm & ~13mm Large Bite).",
+    "zh-CN": "涵盖小型犬(~8mm)与大型犬(~13mm)的十二款韩国犬用功能长寿营养配方。",
+    "ja": "小型犬(~8mm)から大型犬(~13mm)まで対応する韓国製犬用機能性12処方。"
+  },
+  "4-Track, 38-SKU Hospital-Exclusive Clinical Healthcare.": {
+    "ko": "동물병원 처방 전용 4대 트랙 38종 KVGMP 수의 피부·아유르베다·이과·처방정제 헬스케어.",
+    "id": "Kesehatan Klinis Eksklusif Rumah Sakit Hewan: 4 Jalur, 38 SKU KVGMP & Fitogenik.",
+    "vi": "Chăm sóc lâm sàng độc quyền bệnh viện thú y: 4 nhóm chuyên khoa, 38 SKU chuẩn KVGMP.",
+    "zh-CN": "动物医院处方专供四大系列 38 款 KVGMP 兽医皮肤、阿育吠陀与耳科处方产品。",
+    "ja": "動物病院専用4トラック・38種KVGMP臨床皮膚・アーユルヴェーダ・耳科・処方錠剤ライン。"
+  },
+  "Minting Citation-Grounded Sales, RA & ERP Agents.": {
+    "ko": "기업 RAG 근거 인용에 기반한 세일즈·인허가(RA)·ERP 자율 실행 에이전트 팩토리.",
+    "id": "Mencetak Agen Penjualan, Regulasi (RA) & ERP Otonom Berbasis Sitasi Data.",
+    "vi": "Nhà máy kiến tạo tác nhân AI bán hàng, pháp규 (RA) & ERP bám sát trích dẫn dữ liệu.",
+    "zh-CN": "锻造基于企业知识库精准引用的销售、法规注册与 ERP 自主执行智能体。",
+    "ja": "企業RAG根拠引用に基づく営業・薬事(RA)・ERP自律実行エージェント工場。"
+  },
+  "Compiling 6-Language GEO-Indexed Portals in 24–72 Hours.": {
+    "ko": "24~72시간 내에 AI 검색(GEO) 최적화 6개 국어 시맨틱 포털을 구축하는 웹 컴파일러.",
+    "id": "Mengompilasi Portal Semantik 6-Bahasa Terindeks GEO dalam 24–72 Jam.",
+    "vi": "Biên dịch cổng thông tin ngữ nghĩa 6 ngôn ngữ chuẩn GEO chỉ trong 24–72 giờ.",
+    "zh-CN": "在 24 至 72 小时内编译完成六语种 AI 搜索优化（GEO）语义门户。",
+    "ja": "24〜72時間でAI検索(GEO)最適化6言語セマンティックポータルを構築。"
+  },
+  "Replace 6-Month Web Agencies with 72-Hour Global Portals.": {
+    "ko": "6개월 걸리던 외주 웹 개발을 72시간 내 6개 국어 글로벌 상업 포털로 대체하십시오.",
+    "id": "Gantikan Agensi Web 6-Bulan dengan Portal Komersial Global 6-Bahasa dalam 72 Jam.",
+    "vi": "Thay thế 6 tháng thuê ngoài bằng cổng thương mại toàn cầu 6 ngôn ngữ trong 72 giờ.",
+    "zh-CN": "用 72 小时交付的六语种全球商业门户取代耗时半年的传统外包建站。",
+    "ja": "6ヶ月かかる外部Web制作を、72時間構築の6言語グローバル商業ポータルへ。"
+  },
+  "Youth AI Literacy & Living Bio-STEM Classrooms.": {
+    "ko": "청소년 AI 리터러시와 살아있는 스마트팜·아쿠아 생태계를 연결한 바이오 STEM 교육.",
+    "id": "Literasi AI Generasi Muda & Kelas Bio-STEM Kembaran Hidup.",
+    "vi": "Năng lực AI cho thế hệ trẻ & Lớp học Bio-STEM kết nối sinh태 thực.",
+    "zh-CN": "青少年 AI 素养培育与连接真实生命生态的活体生物 STEM 课堂。",
+    "ja": "次世代AIリテラシーと生きたスマート農業・水生生態系を結ぶバイオSTEM教室。"
+  },
+  "Bioactive Peptides & Structural Barrier Care.": {
+    "ko": "저분자 생체활성 펩타이드와 실크 아미노산 기반의 한국형 피부장벽 케어.",
+    "id": "Peptida Bioaktif & Perawatan Pelindung Struktural Kulit Korea.",
+    "vi": "Peptide hoạt tính sinh học & Phục hồi hàng rào cấu trúc da chuẩn Hàn Quốc.",
+    "zh-CN": "低分子生物活性胜肽与蚕丝氨基酸结构屏障修护系列。",
+    "ja": "低分子バイオアクティブペプチド＆シルクアミノ酸による構造バリアケア。"
+  },
+  "Traceable Botanical Clean K-Beauty & Daily Calm.": {
+    "ko": "원산지 추적이 가능한 보태니컬 원료 기반의 저자극 클린 K-뷰티 데일리 케어.",
+    "id": "K-Beauty Bersih Berbahan Botani Terlacak untuk Ketenangan Kulit Harian.",
+    "vi": "Mỹ phẩm thuần khiết K-Beauty từ thảo mộc truy xuất nguồn gốc cho làn da dịu nhẹ.",
+    "zh-CN": "可溯源植物活性成分打造的温和纯净韩系日常护肤系列。",
+    "ja": "トレーサブルな植物由来原料による低刺激クリーンK-ビューティー。"
+  },
+  "Build Real Ventures With 24/7 AI Backing.": {
+    "ko": "24/7 AI 센터의 전폭적인 백오피스 지원과 함께 실제 글로벌 비즈니스를 주도하십시오.",
+    "id": "Bangun Bisnis Nyata dengan Dukungan Penuh Pusat AI 24/7.",
+    "vi": "Kiến tạo dự án kinh doanh thực tế với sự hậu thuẫn 24/7 từ hệ thống AI.",
+    "zh-CN": "在 24/7 AI 中枢的全方位后台支撑下开拓真实的跨境商业版图。",
+    "ja": "24時間AIセンターの全面支援のもとでリアルなグローバル事業を共創。"
+  },
+  "In-House Product Film, Packaging & 6-Language Video Forge.": {
+    "ko": "인하우스 제품 촬영, 패키지 시스템 디자인 및 6개 국어 쇼퍼블 비디오 제작 포지.",
+    "id": "Studio Sinematografi Produk, Desain Kemasan & Video Niaga 6-Bahasa In-House.",
+    "vi": "Xưởng quay dựng sản phẩm, thiết kế bao bì & sản xuất video mua sắm 6 ngôn ngữ nội bộ.",
+    "zh-CN": "内部一体化产品影视拍摄、包装系统设计与六语种可购物视频工坊。",
+    "ja": "インハウス製品撮影・パッケージ設計＆6言語ショッパブル動画制作フォージ。"
+  },
+  "Authority Briefings Grounded in 8-Corridor Field Data.": {
+    "ko": "8개국 통관·임상·스마트팜 현장 데이터에 기반한 권위 있는 B2B 산업 브리핑.",
+    "id": "Briefing Otoritatif Berbasis Data Lapangan Nyata di 8 Koridor Perdagangan.",
+    "vi": "Bản tin chuyên ngành uy tín dựa trên dữ liệu thực địa từ 8 hành lang thương mại.",
+    "zh-CN": "植根于八国通关、临床与智能农业一线数据的权威 B2B 行业简报。",
+    "ja": "8カ国通関・臨床・スマート農業の現場データに裏打ちされたB2B専門ブリーフィング。"
+  },
+  "Executive Summary →": {
+    "ko": "총괄 요약 (Executive Summary)"
+  },
+  "Intelligence On-Tap HR — Autonomous Talent Orchestration & One-Man Unicorn Workforce Engine": {
+    "ko": "인텔리전스 온탭(Intelligence On-Tap) HR ?? 자율적 인재 오케스트레이션 및 1인 유니콘 인력 엔진"
+  },
+  "As a foundational engine in Domain 03 (`intelligence-core`), Intelligence On-Tap HR directly powers the commercial marketplaces of Domain 04 (`scarlet-ai`) and the `Cosmo Seed™ venture launchpad of Domain 05 (`qubit-biz`)?봳urning workforce automation into both a 100% internal cost-saving engine and an external 75-85% gross-margin B2B SaaS product.": {
+    "ko": "Domain 03(`intelligence-core`)의 핵심 엔진인 Intelligence On-Tap HR은 Domain 04(`scarlet-ai`)의 상업 마켓플레이스와 Domain 05(`qubit-biz`)의 `Cosmo Seed™` 벤처 런치패드에 직접 동력을 공급합니다. 이를 통해 인력 자동화를 100% 내부 비용 절감 엔진이자 외부적으로는 75-85%의 매출총이익률을 기록하는 B2B SaaS 제품으로 전환합니다."
+  },
+  "In Project 09 (`SISTAR Challengers Int'l & S1-S6 Franchises`), local entrepreneurs invest from `S1` (Micro-Starter) up to `S6` (Regional Master Hub). Without Intelligence On-Tap HR, a local `S3` or `S4` franchise operator in Indonesia or Vietnam would fail due to the inability to hire qualified veterinary pharmacists, customs brokers, and performance marketers. By bundling Intelligence On-Tap HR into every `Cosmo Seed™ franchise package, `*SC` guarantees that every partner operates with the full institutional brain of HQ from Day 1.": {
+    "ko": "Project 09(`SISTAR Challengers Int'l & S1-S6 Franchises`)에서 현지 기업가들은 `S1`(마이크로 스타터)부터 `S6`(지역 마스터 허브)까지 투자합니다. Intelligence On-Tap HR이 없다면 인도네시아나 베트남의 현지 `S3` 또는 `S4` 프랜차이즈 운영자는 자격을 갖춘 수의사 약사, 관세사, 퍼포먼스 마케터 채용의 어려움으로 실패할 것입니다. 모든 `Cosmo Seed™` 프랜차이즈 패키지에 Intelligence On-Tap HR을 번들로 제공함으로써, `*SC`는 모든 파트너가 첫날부터 본사의 제도적 역량을 온전히 갖추고 운영할 수 있도록 보장합니다."
+  },
+  "Powered by the Qubit Algorithm™/strong>, *SC intelligence-core, Scarlet AI, Qubit Biz, and the Biz Galaxy constellation. Through Intelligence On-Tap HR, `*SC` proves that a global organization spanning 8 nations and 12 semantic domains can scale exponentially with the speed of autonomous AI and the precision of quantum entanglement. Corporate Portal: https://sistarcompany.com ??Domain 03 Vault: https://intelligencecore.sistarcompany.com ??Executive Contact: DennyKu (denniiku@sistarcompany.com)": {
+    "ko": "Qubit Algorithm™, *SC intelligence-core, Scarlet AI, Qubit Biz 및 Biz Galaxy 성좌를 기반으로 합니다. Intelligence On-Tap HR을 통해 `*SC`는 8개국 12개 시맨틱 도메인에 걸친 글로벌 조직이 자율 AI의 속도와 양자 얽힘의 정밀함으로 기하급수적으로 확장될 수 있음을 증명합니다. 기업 포털: https://sistarcompany.com | Domain 03 Vault: https://intelligencecore.sistarcompany.com | 경영진 연락처: DennyKu (denniiku@sistarcompany.com)"
+  },
+  "Team 01 — Strategy & C.A.N. Dispatch": {
+    "ko": "Team 01 ??전략 및 C.A.N. 보내다"
+  },
+  "Team 02 — Global Sourcing & RPF": {
+    "ko": "Team 02 — 글로벌 소싱 및 RPF"
+  },
+  "Team 03 — Marketing & SISTAR Studio": {
+    "ko": "Team 03 — 마케팅 및 SISTAR Studio"
+  },
+  "Team 04 — Sales & Ms. Scarlet CRM": {
+    "ko": "팀 04 ??영업 및 Ms. Scarlet CRM"
+  },
+  "Team 05 — HR, Payroll & Talent On-Tap": {
+    "ko": "팀 05 ??인사, 급여 및 탤런트 온탭(Talent On-Tap)"
+  },
+  "Team 06 — Finance, Tax & 4-Way Bank": {
+    "ko": "팀 06 ??재무, 세무 및 4-Way 뱅킹"
+  },
+  "Team 07 — Legal, RA & IP Firewall": {
+    "ko": "팀 07 ??법무, RA(인허가) 및 IP 방화벽"
+  },
+  "Team 08 — Smart Logistics & CCTV Opname": {
+    "ko": "팀 08 ??스마트 물류 및 CCTV 재고 실사(Opname)"
+  },
+  "CHAPTER I — EXECUTIVE MANIFESTO & WORKFORCE PARADIGM": {
+    "ko": "제1장 경영진 매니페스토 및 워크포스 패러다임"
+  },
+  "DOMAIN 03 ENGINE — INTELLIGENCE ON-TAP HR & QUBIT ERP TEAM 05": {
+    "ko": "도메인 03 엔진: 인텔리전스 온탭 HR 및 QUBIT ERP TEAM 05"
+  },
+  "CHAPTER II — QUANTUM WORKFORCE MATHEMATICS & ALGORITHMIC MODEL": {
+    "ko": "제2장 양자 워크포스 수학 및 알고리즘 모델"
+  },
+  "BELL-STATE ENTANGLEMENT — SUPERPOSITION — DISCRETE QUANTIZATION": {
+    "ko": "벨 상태 얽힘 | 중첩 | 이산 양자화"
+  },
+  "EQUATION 01 — HUMAN-AI BELL-STATE WORKFORCE ENTANGLEMENT": {
+    "ko": "방정식 01 ── 인간-AI 벨 상태(Bell-State) 워크포스 얽힘"
+  },
+  "EQUATION 02 — DETERMINISTIC 25TH PAYOUT & COMMISSION SUPERPOSITION (t = 0)": {
+    "ko": "방정식 02 ── 확정적 25일 정산 및 수수료 중첩 (t = 0)"
+  },
+  "PROJECT 01 QUBIT ERP — PROJECT 02 COMPANY RAG — PROJECT 04 C.A.N.": {
+    "ko": "프로젝트 01 QUBIT ERP | 프로젝트 02 COMPANY RAG | 프로젝트 04 C.A.N."
+  },
+  "CHAPTER V — COMMERCIALIZATION BRIDGE TO SCARLET-AI & QUBIT-BIZ": {
+    "ko": "제5장 ??SCARLET-AI 및 QUBIT-BIZ로의 상용화 가교"
+  },
+  "COMMERCIAL DOSSIER — TRACK I & TRACK II SYNERGY": {
+    "ko": "상업용 도시에 ??TRACK I 및 TRACK II 시너지"
+  },
+  "CHAPTER VI — TECHNICAL TELEMETRY, RBAC SECURITY & ROI BENCHMARKS": {
+    "ko": "제6장 ??기술 텔레메트리, RBAC 보안 및 ROI 벤치마크"
+  },
+  "ZERO-HALLUCINATION RAG — ROLE-BASED ACCESS CONTROL — AUDIT LEDGER": {
+    "ko": "환각 제로 RAG ??역할 기반 액세스 제어 ??감사 원장"
+  },
+  "Project Generator — The Autonomous Cosmo Seed™Venture Synthesizer & One-Spark Galaxifying Engine": {
+    "ko": "프로젝트 생성기 \"The Autonomous Cosmo Seed\" 벤처 합성기 및 One-Spark Galaxifying 엔진"
+  },
+  "At the heart of Domain 03 (intelligence-core), the *SC Project Generator operationalizes our supreme corporate axiom: \"One Spark, Infinite Galaxifying — One Task, Multi Outcomes.\" Whenever a single market anomaly, clinical unmet need, regulatory tariff shift, or founder voice memo (\"One Spark\") enters the Signal Star Universe, the Project Generator autonomously compiles a complete, launch-ready Cosmo Seed™Business Model overnight?봠omplete with Bill of Materials (BOM) unit economics, regulatory pathways (BPOM / FDA / MFDS), multi-agent workflows, Scarlet AI conversion funnels, and Qubit Biz 70/30 clearing rules.": {
+    "ko": "도메인 03(지능-핵심)의 중심에 있는 *SC 프로젝트 생성기는 당사의 최고의 기업 원칙인 \"하나의 불꽃, 무한한 은하화 ??하나의 작업, 다중 결과\"를 운용합니다. 단일 시장 이상 현상, 충족되지 않은 임상 요구 사항, 규제 관세 변경 또는 설립자 음성 메모(\"One Spark\")가 Signal Star Universe에 들어올 때마다 프로젝트 생성기는 BOM(Bill of Materials) 단위 경제성, 규제 경로(BPOM/FDA/MFDS), 다중 에이전트 워크플로우, Scarlet AI 전환 퍼널 및 Qubit Biz 70/30을 갖춘 완전하고 출시 준비가 완료된 Cosmo Seed??비즈니스 모델을 밤새 자동으로 컴파일합니다. 클리어 룰."
+  },
+  "Through Discrete Quantization, the Project Generator never outputs vague, unstructured consulting slides. Every venture is quantized into standardized, modular Cosmo Seed™Energy Levels (E_n)?봲uch as turnkey S1?밪6 Mint Franchise packages or standardized ODM production lots?봳hat can be replicated across 8 countries with zero structural entropy.": {
+    "ko": "Discrete Quantization을 통해 Project Generator는 모호하고 구조화되지 않은 컨설팅 슬라이드를 출력하지 않습니다. 모든 벤처는 표준화된 모듈형 Cosmo Seed??에너지 수준(E_n)?봲턴키 S1?밪6개의 Mint 프랜차이즈 패키지 또는 표준화된 ODM 생산 로트?봳구조적 엔트로피가 없는 8개국에 걸쳐 복제할 수 있습니다."
+  },
+  "Every project synthesized by the Project Generator is automatically classified and compiled into one (or a hybrid combination) of the 5 Canonical Cosmo Seed™Business Model Engines, ensuring immediate compatibility with our legal firewalls and clearing infrastructure.": {
+    "ko": "프로젝트 생성기에 의해 합성된 모든 프로젝트는 5개의 Canonical Cosmo Seed™ 비즈니스 모델 엔진 중 하나(또는 하이브리드 조합)로 자동 분류 및 컴파일되어 법적 방화벽 및 청산 인프라와의 즉각적인 호환성을 보장합니다."
+  },
+  "Project Generator (Module 10 of Biz Intelligence) is the autonomous venture foundry of the Signal Star Universe?봳urning every spark of executive insight into a self-clearing global business at t = 0. Powered by the Qubit Algorithm™/strong>, *SC intelligence-core, Scarlet AI, Qubit Biz, and the Biz Galaxy constellation. Corporate Portal: https://sistarcompany.com ??Domain 03 Vault: https://intelligencecore.sistarcompany.com ??Executive Contact: DennyKu (denniiku@sistarcompany.com)": {
+    "ko": "Project Generator(Biz Intelligence의 모듈 10)는 Signal Star Universe의 자율 벤처 파운드리로, 경영진의 모든 통찰력을 t = 0 시점에 자동 정산되는 글로벌 비즈니스로 전환합니다. Qubit Algorithm™, *SC intelligence-core, Scarlet AI, Qubit Biz 및 Biz Galaxy 성단에 의해 구동됩니다. 기업 포털: https://sistarcompany.com — Domain 03 Vault: https://intelligencecore.sistarcompany.com — 경영진 연락처: DennyKu (denniiku@sistarcompany.com)"
+  },
+  "Seed 01 — WKB Pre-Order Tunneling Venture": {
+    "ko": "Seed 01 ??WKB 프리오더 터널링 벤처"
+  },
+  "Seed 02 — Smart ODM & Auto-Formulator R1": {
+    "ko": "Seed 02 ??스마트 ODM 및 자동 포뮬레이터 R1"
+  },
+  "Seed 03 — B2B Open Account & Clinic Network": {
+    "ko": "Seed 03 - B2B 오픈 어카운트 및 클리닉 네트워크"
+  },
+  "Seed 04 — Quantized S1?밪6 Micro-Franchise": {
+    "ko": "Seed 04 - 양자화된 S1-S6 마이크로 프랜차이즈"
+  },
+  "Seed 05 — Enterprise AI & MCP SaaS Spin-Off": {
+    "ko": "Seed 05 ?? 엔터프라이즈 AI 및 MCP SaaS 스핀오프"
+  },
+  "Project 01 — Track I": {
+    "ko": "Project 01 ?? Track I"
+  },
+  "Project 02 — Track I": {
+    "ko": "프로젝트 02 ??트랙 I"
+  },
+  "Project 03 — Track I": {
+    "ko": "프로젝트 03 ??트랙 I"
+  },
+  "Project 04 — Track I": {
+    "ko": "프로젝트 04 ??트랙 I"
+  },
+  "Project 05 — Track I": {
+    "ko": "프로젝트 05 ??트랙 I"
+  },
+  "Project 06 — Track II": {
+    "ko": "프로젝트 06 ??트랙 II"
+  },
+  "Project 07 — Track II": {
+    "ko": "프로젝트 07 - 트랙 II"
+  },
+  "Project 08 — Track II": {
+    "ko": "프로젝트 08 ??트랙 II"
+  },
+  "Project 09 — Track II": {
+    "ko": "프로젝트 09 ??트랙 II"
+  },
+  "Cosmo Seed™Archetype": {
+    "ko": "Cosmo Seed™ 아키타입"
+  },
+  "Figure 2.1 — The 5-Stage Autonomous Overnight Project Generator Pipeline (22:00 Spark Ingestion -> 08:00 AM Multi-Domain Venture Ignition).": {
+    "ko": "도표 2.1: 5단계 자율 야간 프로젝트 생성 파이프라인 (22:00 Spark Ingestion -> 08:00 AM Multi-Domain Venture Ignition)."
+  },
+  "Figure 5.1 — Programmatic Venture Deployment from Intelligence-Core into Scarlet-AI Storefronts and Qubit-Biz Clearing Pools.": {
+    "ko": "그림 5.1 ?? Intelligence-Core에서 Scarlet-AI Storefronts 및 Qubit-Biz Clearing Pools로의 프로그래매틱 벤처 배포"
+  },
+  "CHAPTER I — EXECUTIVE MANIFESTO & VENTURE SYNTHESIS": {
+    "ko": "제1장 ?? 경영 선언문 및 벤처 통합"
+  },
+  "DOMAIN 03 ENGINE — BIZ INTELLIGENCE MODULE 10": {
+    "ko": "도메인 03 엔진 ?? 비즈니스 인텔리전스 모듈 10"
+  },
+  "01 — SPARK INGESTION & GAP MINING": {
+    "ko": "01 • SPARK 인제스천 및 갭 마이닝"
+  },
+  "02 — AUTO-PRD & P&L COMPILER": {
+    "ko": "02 • 자동 PRD 및 P&L 컴파일러"
+  },
+  "03 — MULTI-DOMAIN DEPLOYMENT": {
+    "ko": "03 • 멀티 도메인 배포"
+  },
+  "CHAPTER II — ARCHITECTURAL TOPOLOGY & OVERNIGHT PIPELINE": {
+    "ko": "제2장 ?? 아키텍처 토폴로지 및 오버나이트 파이프라인"
+  },
+  "SUBSYSTEM A — AUTO-FORMULATOR R1 & LANDED COST SIMULATOR": {
+    "ko": "서브시스템 A • 오토 포뮬레이터 R1 및 도착원가(Landed Cost) 시뮬레이터"
+  },
+  "CHAPTER III — QUANTUM MATHEMATICAL FORMULATION": {
+    "ko": "제3장 ?? 양자 수학적 공식화"
+  },
+  "HEISENBERG SPARK ??20x SUPERPOSITION — DISCRETE QUANTIZATION": {
+    "ko": "HEISENBERG SPARK ?? 20x 중첩 ?? 이산 양자화"
+  },
+  "EQUATION 3.1 — QUANTUM FLUCTUATION IGNITION & 20x VENTURE SUPERPOSITION": {
+    "ko": "수식 3.1 • 양자 요동 점화 및 20배수 벤처 중첩"
+  },
+  "CHAPTER IV — COSMO SEED??VENTURE TAXONOMY": {
+    "ko": "제4장 ?? COSMO SEED ?? 벤처 분류 체계"
+  },
+  "5 STANDARDIZED COSMO SEED??ENGINES — TRACK I & TRACK II PROJECTS": {
+    "ko": "5대 표준화 Cosmo Seed™ 엔진 — Track I 및 Track II 프로젝트"
+  },
+  "ENGINE SPEC — PG-COSMO-COMPILER-10": {
+    "ko": "엔진 사양 — PG-COSMO-COMPILER-10"
+  },
+  "CHAPTER V — COMMERCIAL ENGINE SYNERGY": {
+    "ko": "제5장 ??커머셜 엔진 시너지"
+  },
+  "DEPLOYMENT VECTOR 01 — SCARLET-AI AUTO-MERCHANDISING": {
+    "ko": "배포 벡터 01 • SCARLET-AI 자동 머천다이징"
+  },
+  "DEPLOYMENT VECTOR 02 — QUBIT-BIZ CLEARING & ODM LOCK": {
+    "ko": "배포 벡터 02 • QUBIT-BIZ 클리어링 및 ODM 락인"
+  },
+  "CHAPTER VI — MCP SCHEMA & VENTURE STUDIO ECONOMICS": {
+    "ko": "제6장 — MCP Schema 및 Venture Studio 경제학"
+  },
+  "STANDARDIZED JSON MANIFEST — DUAL-RETURN MONETIZATION": {
+    "ko": "표준화된 JSON Manifest — 이중 수익 창출 모델"
+  },
+  "MCP SERVER PROTOCOL — COMPILED COSMO SEED??VENTURE MANIFEST": {
+    "ko": "MCP 서버 프로토콜 ── 컴파일된 COSMO SEED™ 벤처 매니페스트"
+  },
+  "CHAPTER VII — EMPIRICAL PORTFOLIO OUTPUT": {
+    "ko": "제7장 — 실증적 포트폴리오 성과"
+  },
+  "9 FOUNDER PRIORITY PROJECTS — DUAL-TRACK EXECUTION MATRIX": {
+    "ko": "9대 창업자 우선순위 프로젝트 — 이중 트랙 실행 매트릭스"
+  },
+  "Dynamic Pricing FCE — Algorithmic Price Elasticity, Overnight SKU Telemetry & Quantum Margin Engine": {
+    "ko": "동적 가격 책정 FCE ??알고리즘 가격 탄력성, 오버나이트 SKU 텔레메트리 및 양자 마진 엔진"
+  },
+  "By collapsing middlemen via the Qubit Algorithm™/strong>, Dynamic Pricing FCE links factory production directly to live buyer demand. As pre-order commitments accumulate in a `Cosmo Seed™ pool (`N_orders -> MOQ_threshold`), the FCE automatically steps down unit prices along a mathematically verified cost curve while preserving every stakeholder's net profit split.": {
+    "ko": "Qubit Algorithm™을 통해 중간 단계를 축소함으로써, Dynamic Pricing FCE는 공장 생산을 실시간 구매 수요와 직접 연결합니다. `Cosmo Seed™` 풀에 예약 주문 약정이 누적됨에 따라 (`N_orders -> MOQ_threshold`), FCE는 모든 이해관계자의 순이익 배분을 보존하면서 수학적으로 검증된 비용 곡선을 따라 단위 가격을 자동으로 인하합니다."
+  },
+  "The Dynamic Pricing FCE translates three core laws of the Qubit Algorithm™/strong>??em>Discrete Energy Quantization (`E_n`), WKB Pre-Order Tunneling (`T -> 1`), and Simultaneous Profit Superposition (`t = 0`)?봧nto executable financial microservices running on Supabase and Dify.": {
+    "ko": "Dynamic Pricing FCE는 Qubit Algorithm™의 세 가지 핵심 법칙인 불연속 에너지 양자화(`E_n`), WKB 예약 주문 터널링(`T -> 1`), 동시 이익 중첩(`t = 0`)을 Supabase 및 Dify에서 실행 가능한 금융 마이크로서비스로 변환합니다."
+  },
+  "Powered by the Qubit Algorithm™/strong>, *SC intelligence-core, Scarlet AI, Qubit Biz, and the Biz Galaxy constellation. Through the Dynamic Pricing FCE, `*SC` transforms global price volatility from an operational hazard into a mathematical engine of simultaneous value creation. Corporate Portal: https://sistarcompany.com ??Domain 03 Vault: https://intelligencecore.sistarcompany.com ??Executive Contact: DennyKu (denniiku@sistarcompany.com)": {
+    "ko": "Qubit Algorithm™, *SC 인텔리전스 코어, Scarlet AI, Qubit Biz 및 Biz Galaxy 컨스텔레이션을 기반으로 합니다. Dynamic Pricing FCE를 통해 `*SC`는 글로벌 가격 변동성이라는 운영상의 위험을 가치 창출의 수학적 엔진으로 전환합니다. 기업 포털: https://sistarcompany.com | Domain 03 Vault: https://intelligencecore.sistarcompany.com | 경영진 연락처: DennyKu (denniiku@sistarcompany.com)"
+  },
+  "01 — Raw Material & Auto-Formulator R1 BOM": {
+    "ko": "01 — 원자재 및 자동 포뮬레이터 R1 BOM"
+  },
+  "02 — Cross-Border Tariff, VAT & FX Hedging": {
+    "ko": "02 — 크로스보더 관세, 부가가치세 및 외환 헤징"
+  },
+  "03 — Pre-Order Tunneling Volume Step-Down": {
+    "ko": "03 — 선주문 터널링 볼륨 단계별 할인"
+  },
+  "Live `Cosmo Seed™ group-buying escrow counter on `qubit-biz` and `scarlet-ai`.": {
+    "ko": "`qubit-biz` 및 `scarlet-ai`에서 실시간 `Cosmo Seed™` 공동 구매 에스크로 카운터 운영."
+  },
+  "04 — CCTV Vision Stock Velocity & Shelf-Life": {
+    "ko": "04 — CCTV 비전 기반 재고 회전율 및 유통기한 관리"
+  },
+  "05 — Buyer Tier & BNPL Credit Risk Score": {
+    "ko": "05 바이어 등급 및 BNPL 신용 리스크 스코어"
+  },
+  "CHAPTER I — EXECUTIVE MANIFESTO & ALGORITHMIC MARGIN EQUILIBRIUM": {
+    "ko": "제1장 ??경영 선언문 및 알고리즘 마진 평형"
+  },
+  "DOMAIN 03 ENGINE — DYNAMIC PRICING FCE (FINANCIAL & COMMERCIAL ENGINE)": {
+    "ko": "도메인 03 엔진 ??다이내믹 프라이싱 FCE (금융 및 상업 엔진)"
+  },
+  "CHAPTER II — QUANTUM PRICING MATHEMATICS & ALGORITHMIC FORMULATION": {
+    "ko": "제2장 ??퀀텀 가격 책정 수학 및 알고리즘 공식화"
+  },
+  "DISCRETE QUANTIZATION — WKB PRE-ORDER TUNNELING — T = 0 SUPERPOSITION": {
+    "ko": "이산 양자화 ??WKB 선주문 터널링 ??T = 0 중첩"
+  },
+  "EQUATION 01 — REAL-TIME DYNAMIC EQUILIBRIUM PRICE VECTOR P*(t)": {
+    "ko": "수식 01: 실시간 동적 평형 가격 벡터 P*(t)"
+  },
+  "EQUATION 02 — DISCRETE SACHET QUANTIZATION & VOLUME STEP-DOWN ELASTICITY": {
+    "ko": "수식 02: 이산 사셰 양자화 및 물량 단계별 하향 탄력성"
+  },
+  "PROJECT 06 SMART ODM — AUTO-FORMULATOR R1 — MICRO-QUANTIZED PRICING": {
+    "ko": "프로젝트 06 SMART ODM ??자동 포뮬레이터 R1 ??마이크로 양자 가격 책정"
+  },
+  "CHAPTER IV — PRE-ORDER TUNNELING & B2B TIERED CONVERSION ARCHITECTURE": {
+    "ko": "제4장 ??프리오더 터널링 및 B2B 계층형 전환 아키텍처"
+  },
+  "WKB TUNNELING (T -> 1) ??50% ADVANCE ESCROW — MOQ AGGREGATION": {
+    "ko": "WKB 터널링 (T -> 1) ??50% 선급 에스크로 ??MOQ 집계"
+  },
+  "MS. SCARLET AI CLOSER — SISCART / NEARBUY — COSMO SEED??CLEARING": {
+    "ko": "MS. SCARLET AI 클로저 ??SISCART / NEARBUY ??COSMO SEED??정산"
+  },
+  "CHAPTER VI — ARCHITECTURAL BENCHMARKS & RISK GOVERNANCE": {
+    "ko": "제6장 ??아키텍처 벤치마크 및 리스크 거버넌스"
+  },
+  "TRIPLE CONTROL TOWERS — MARGIN FIREWALL — AUDITABILITY": {
+    "ko": "트리플 컨트롤 타워 ??마진 방화벽 ??감사 가능성"
+  },
+  "Open Accounts Sales — Autonomous B2B Trade Credit, 3-Month RPF & K-SURE Clearing Engine": {
+    "ko": "사후송금 방식 매출채권 매각: 자율형 B2B 무역 신용, 3개월 RPF 및 K-SURE 정산 엔진"
+  },
+  "Fueling the 5 Cosmo Seed™Engines & 4-Way Qubit Bank": {
+    "ko": "5개의 Cosmo Seed™ 엔진 및 4-Way Qubit Bank 가동"
+  },
+  "Open Accounts Sales (Module 09 of Biz Intelligence) transforms trust from a subjective human gamble into an insured, mathematically entangled asset class. Powered by the Qubit Algorithm™/strong>, *SC intelligence-core, Scarlet AI, Qubit Biz, and the Biz Galaxy constellation. Corporate Portal: https://sistarcompany.com ??Domain 03 Vault: https://intelligencecore.sistarcompany.com ??Executive Contact: DennyKu (denniiku@sistarcompany.com)": {
+    "ko": "Open Accounts Sales (Biz Intelligence의 모듈 09)는 신뢰를 주관적인 인간의 도박에서 보험에 가입된 수학적으로 얽힌 자산 클래스로 변모시킵니다. Qubit Algorithm™, *SC intelligence-core, Scarlet AI, Qubit Biz 및 Biz Galaxy 별자리에 의해 구동됩니다. 기업 포털: https://sistarcompany.com 도메인 03 금고: https://intelligencecore.sistarcompany.com 경영진 연락처: DennyKu (denniiku@sistarcompany.com)"
+  },
+  "Tier S — Quantum Anchor O/A": {
+    "ko": "Tier S ?? Quantum Anchor O/A"
+  },
+  "Tier A — Sovereign Growth O/A": {
+    "ko": "Tier A ?? Sovereign Growth O/A"
+  },
+  "Tier B — Hybrid Tunneling O/A": {
+    "ko": "Tier B 하이브리드 터널링 O/A"
+  },
+  "Tier C — Ignition Incubation": {
+    "ko": "Tier C 이그니션 인큐베이션"
+  },
+  "Figure 2.1 — *SC Open Accounts Sales 4-Stage Autonomous Underwriting, K-SURE Sovereign Insurance & 70/30 Split Clearing Pipeline.": {
+    "ko": "그림 2.1 ?? *SC 외상매출채권 4단계 자율 인수, K-SURE 국영 보험 및 70/30 분할 정산 파이프라인"
+  },
+  "Figure 5.1 — Tri-Domain Commercial Synchronization: How Open Accounts Sales in Intelligence-Core Powers Scarlet-AI & Qubit-Biz.": {
+    "ko": "그림 5.1 ?? 3대 도메인 상업 동기화: Intelligence-Core의 외상매출채권이 Scarlet-AI 및 Qubit-Biz를 구동하는 방식"
+  },
+  "CHAPTER I — EXECUTIVE MANIFESTO & SOVEREIGN TRADE CREDIT": {
+    "ko": "제1장 ?? 경영 선언문 및 국영 무역 신용"
+  },
+  "DOMAIN 03 ENGINE — BIZ INTELLIGENCE MODULE 09": {
+    "ko": "도메인 03 엔진 ?? 비즈니스 인텔리전스 모듈 09"
+  },
+  "01 — REAL-TIME CREDIT TELEMETRY": {
+    "ko": "01 ??실시간 신용 텔레메트리"
+  },
+  "02 — SOVEREIGN EXPORT INSURANCE": {
+    "ko": "02 ??소버린 수출보증보험"
+  },
+  "03 — SMART ESCROW & PG LOCK": {
+    "ko": "03 ??스마트 에스크로 & PG 락"
+  },
+  "CHAPTER II — SYSTEM TOPOLOGY & TELEMETRY PIPELINE": {
+    "ko": "제2장 ?? 시스템 토폴로지 및 텔레메트리 파이프라인"
+  },
+  "MECHANISM A — THE 3-MONTH ROLLING PURCHASING FORECAST (RPF)": {
+    "ko": "메커니즘 A ??3개월 롤링 구매 예측 (RPF)"
+  },
+  "MECHANISM B — CCTV VISION STOCK OPNAME & CONSIGNMENT TRIGGERS": {
+    "ko": "메커니즘 B ??CCTV 비전 재고실사(Stock Opname) 및 위탁판매 트리거"
+  },
+  "CHAPTER III — QUANTUM FINANCIAL MATHEMATICS": {
+    "ko": "제3장 ?? 양자 금융 수학"
+  },
+  "WKB TUNNELING — BELL-STATE ENTANGLEMENT ??t = 0 SUPERPOSITION": {
+    "ko": "WKB 터널링 ?? 벨 상태 얽힘 ?? t = 0 중첩"
+  },
+  "EQUATION 3.1 — DYNAMIC CREDIT LIMIT (DCL) & WKB CREDIT TUNNELING": {
+    "ko": "수식 3.1 ??동적 신용 한도(DCL) 및 WKB 신용 터널링"
+  },
+  "CHAPTER IV — RISK UNDERWRITING & CREDIT TIERING": {
+    "ko": "제4장 ??리스크 언더라이팅 및 신용 등급 산정"
+  },
+  "COMPANY RAG ??8-TEAM AI ERP — DYNAMIC CREDIT SCORING": {
+    "ko": "전사 RAG ??8개 팀 통합 AI ERP ??동적 신용 평가"
+  },
+  "ENGINE SPEC — OA-RAG-UW-09": {
+    "ko": "엔진 사양 ??OA-RAG-UW-09"
+  },
+  "BRIDGE 01 — EMPOWERING SCARLET-AI (DOMAIN 04)": {
+    "ko": "BRIDGE 01 : SCARLET-AI 역량 강화 (DOMAIN 04)"
+  },
+  "BRIDGE 02 — EMPOWERING QUBIT-BIZ (DOMAIN 05)": {
+    "ko": "BRIDGE 02 : QUBIT-BIZ 역량 강화 (DOMAIN 05)"
+  },
+  "CHAPTER VI — GOVERNANCE, MCP PAYLOAD & UNIT ECONOMICS": {
+    "ko": "제6장 ??거버넌스, MCP 페이로드 및 유닛 이코노믹스"
+  },
+  "TRIPLE CONTROL TOWERS — DUAL-TRACK FIREWALL — B2B SAAS ROI": {
+    "ko": "트리플 컨트롤 타워 ??듀얼 트랙 방화벽 ??B2B SaaS ROI"
+  },
+  "MCP SERVER PROTOCOL — OPEN ACCOUNTS UNDERWRITING & SPLIT SETTLEMENT PAYLOAD": {
+    "ko": "MCP 서버 프로토콜 : 사후송금방식(Open Accounts) 언더라이팅 및 분할 정산 페이로드"
+  },
+  "OPERATIONAL CASE STUDY — MEDIX & SISPET INDONESIA": {
+    "ko": "운영 사례 연구 : MEDIX & SISPET INDONESIA"
+  },
+  "OPERATIONAL CASE STUDY — SMART ODM Rp 1,320 SACHET ENGINE": {
+    "ko": "운영 사례 연구 : 스마트 ODM Rp 1,320 사셰(Sachet) 엔진"
+  },
+  "*SC Physical AI Robotics — Embodied Vision Telemetry, Auto-Formulator R1 & SR Robotics": {
+    "ko": "*SC 물리적 AI 로봇공학 ??Embodied Vision Telemetry, Auto-Formulator R1 & SR Robotics"
+  },
+  "In the Qubit Algorithm™/strong> (`Domain 02`), physical inventory sitting unverified in an overseas warehouse exists in an uncertain probabilistic state?봯reventing banks and trade insurers from extending instant credit. Physical AI Robotics acts as the Quantum Measurement Operator (M_vision) that continuously observes and collapses physical matter into a verified digital state at t = 0.": {
+    "ko": "Qubit Algorithm??/strong>(`Domain 02`)에서는 해외 창고에 확인되지 않은 채 보관된 실제 재고가 불확실한 확률 상태로 존재하므로 은행과 무역 보험사가 즉시 신용을 제공하지 못하게 됩니다. Physical AI Robotics는 물리적 물질을 t = 0에서 지속적으로 관찰하고 검증된 디지털 상태로 붕괴시키는 양자 측정 연산자(M_vision) 역할을 합니다."
+  },
+  "CHAPTER I — CYBER-PHYSICAL PERCEPTION & EMBODIED ACTUATION": {
+    "ko": "제1장 ??사이버-물리 인지 및 임바디드 액추에이션"
+  },
+  "DOMAIN 03 ENGINE — MODULE 04: PHYSICAL AI & SR ROBOTICS": {
+    "ko": "도메인 03 엔진 ??모듈 04: 피지컬 AI 및 SR 로보틱스"
+  },
+  "PILLAR 01 — PERCEPTION LAYER": {
+    "ko": "PILLAR 01 — 인지 계층"
+  },
+  "PILLAR 02 — FORMULATION LAYER": {
+    "ko": "PILLAR 02 — 정식화 계층"
+  },
+  "PILLAR 03 — ACTUATION LAYER": {
+    "ko": "PILLAR 03 — 구동 계층"
+  },
+  "CHAPTER II — QUANTUM WAVEFUNCTION COLLAPSE IN PHYSICAL LOGISTICS": {
+    "ko": "제2장 ??물리적 물류에서의 양자 파동함수 붕괴"
+  },
+  "QUBIT ALGORITHM??INTEGRATION — T = 0 STATE OBSERVATION": {
+    "ko": "QUBIT ALGORITHM 통합 및 T = 0 상태 관측"
+  },
+  "MATHEMATICAL FORMULATION — CYBER-PHYSICAL ENTANGLEMENT & STATE COLLAPSE": {
+    "ko": "수학적 정식화 — 사이버-물리적 얽힘 및 상태 붕괴"
+  },
+  "CHAPTER III — OPTICAL WAREHOUSE AUDITOR & ZERO-SHRINKAGE LEDGER": {
+    "ko": "제3장 광학 창고 감사 시스템 및 제로 슈링크리지 원장"
+  },
+  "SYSTEM DOSSIER — VISION-OPNAME-V4": {
+    "ko": "시스템 도서: VISION-OPNAME-V4"
+  },
+  "CHAPTER IV — FOUNDER PRIORITY PROJECT 06: SMART ODM & AUTO-FORMULATOR R1": {
+    "ko": "제4장 창립자 우선순위 프로젝트 06: 스마트 ODM 및 AUTO-FORMULATOR R1"
+  },
+  "UNIT ECONOMICS BREAKDOWN — RP 1,320 SACHET": {
+    "ko": "유닛 이코노믹스 상세 분석 — RP 1,320 사셰"
+  },
+  "CHAPTER V — SR ROBOTICS & MINT FRANCHISE PHYSICAL NODES": {
+    "ko": "제5장 SR ROBOTICS 및 MINT 프랜차이즈 물리적 노드"
+  },
+  "AUTONOMOUS DISPENSING — AMR LOGISTICS & EDGE TELEMETRY": {
+    "ko": "자율 분사 ?? AMR 물류 및 엣지 텔레메트리"
+  },
+  "CHAPTER VI — COMMERCIAL ENGINE TRANSMISSION": {
+    "ko": "제6장 ?? 상업용 엔진 트랜스미션"
+  },
+  "TRANSMISSION TO DOMAIN 04 — SCARLET-AI": {
+    "ko": "도메인 04 데이터 전송 — SCARLET-AI"
+  },
+  "TRANSMISSION TO DOMAIN 05 — QUBIT-BIZ": {
+    "ko": "도메인 05 데이터 전송 — QUBIT-BIZ"
+  },
+  "CHAPTER VII — TRIPLE CONTROL TOWERS & COMMERCIAL MONETIZATION": {
+    "ko": "제7장 ?? 트리플 컨트롤 타워 및 상업적 수익화"
+  },
+  "8 GLOBAL BASES — DUAL-RETURN SAAS & HARDWARE LICENSING": {
+    "ko": "8개 글로벌 거점 ?? 듀얼 리턴 SaaS 및 하드웨어 라이선싱"
+  },
+  "INTERNAL ROI — TRACK I & II": {
+    "ko": "내부 ROI — 트랙 I & II"
+  },
+  "EXTERNAL B2B SAAS — SC-EDGEBOX": {
+    "ko": "외부 B2B SaaS — SC-EDGEBOX"
+  },
+  "SMART ODM ROYALTY — R1 LINE": {
+    "ko": "스마트 ODM 로열티 — R1 라인"
+  },
+  "Why do conventional e-commerce sites and B2B trading platforms suffer from 97% cart abandonment and severe working-capital bottlenecks? Because their UX and financial plumbing obey Newtonian linear causality (A -> B -> C): a manufacturer must borrow capital (A), produce inventory at high unit cost (B), and wait months for fragmented retail buyers to purchase and settle (C). Money Making Designs replaces this linear friction by encoding the Qubit Algorithm™/strong> directly into our checkout, pricing, and clearing architecture.": {
+    "ko": "왜 기존의 이커머스 사이트와 B2B 거래 플랫폼은 97%의 장바구니 이탈률과 심각한 운전 자본 병목 현상에 시달릴까요? 그들의 UX와 금융 구조가 뉴턴식 선형 인과관계(A -> B -> C)를 따르기 때문입니다. 즉, 제조업체는 자본을 빌려(A), 높은 단위 원가로 재고를 생산하고(B), 파편화된 소매 구매자가 구매 및 결제하기를 몇 달간 기다려야 합니다(C). Money Making Designs는 Qubit Algorithm??/strong>을 결제, 가격 책정 및 정산 아키텍처에 직접 인코딩함으로써 이러한 선형적 마찰을 대체합니다."
+  },
+  "Protected by the *SC Triple Control Towers, all core AI IP, RAG architectures, and Qubit Algorithm™/code> source code remain safely isolated inside the holding layer, while commercial entities in Biz-Galaxy execute physical trade under ring-fenced SPVs and 3-Month Rolling Purchasing Forecasts (RPF).": {
+    "ko": "*SC Triple Control Towers의 보호 아래, 모든 핵심 AI IP, RAG 아키텍처 및 Qubit Algorithm™ 소스 코드는 지주 레이어 내에 안전하게 격리되어 보호됩니다. 반면 Biz-Galaxy의 상업 법인들은 링펜스(ring-fenced) 구조의 SPV와 3개월 단위 롤링 구매 예측(RPF) 시스템 하에서 실물 거래를 수행합니다."
+  },
+  "Every dollar of gross margin generated by a Cosmo Seed™/code> project funds the training data and vector memory for the next industry vertical?봠reating an unstoppable, self-compounding AI commerce flywheel.": {
+    "ko": "Cosmo Seed™ 프로젝트에서 발생하는 모든 매출 총이익(gross margin)은 다음 산업 수직 계열화를 위한 학습 데이터와 벡터 메모리에 자금을 지원하며, 멈추지 않고 스스로 증식하는 AI 커머스 플라이휠을 구축합니다."
+  },
+  "Money Making Designs is the financial and architectural DNA of Domain 03 (intelligence-core)?봯roving that when 20+ years of international trade mastery is encoded into autonomous AI and the Qubit Algorithm™/strong>, technology transforms from a cash-burning expense into a perpetual, multi-outcome profit engine. Corporate Portal: https://sistarcompany.com ??Executive Contact: DennyKu (denniiku@sistarcompany.com)": {
+    "ko": "Money Making Designs는 Domain 03(인텔리전스 코어)의 재무 및 아키텍처 DNA입니다. 이는 20년 이상의 국제 무역 숙련도가 자율 AI와 Qubit Algorithm™에 인코딩될 때, 기술이 비용 소모적인 지출에서 영구적이고 다각적인 수익 엔진으로 변모함을 증명합니다. 기업 포털: https://sistarcompany.com | 경영진 연락처: DennyKu (denniiku@sistarcompany.com)"
+  },
+  "CHAPTER I — REVENUE-FIRST ARCHITECTURAL PARADIGM": {
+    "ko": "제1장 ??수익 우선 건축 패러다임"
+  },
+  "DOMAIN 03 ASSET 09 — ZERO-BURN MONETIZATION DESIGN": {
+    "ko": "도메인 03 자산 09 ??제로 번(Zero-Burn) 수익화 설계"
+  },
+  "PILLAR 01 — ZERO-COST INTERNAL INFRASTRUCTURE": {
+    "ko": "PILLAR 01 ─ 무비용(Zero-Cost) 내부 인프라스트럭처"
+  },
+  "PILLAR 02 — TRANSACTION-EMBEDDED UI/UX": {
+    "ko": "PILLAR 02 ─ 거래 내장형(Transaction-Embedded) UI/UX"
+  },
+  "PILLAR 03 — PROTOCOL & API MONETIZATION": {
+    "ko": "PILLAR 03 ─ 프로토콜 및 API 수익화"
+  },
+  "CHAPTER II — QUANTUM REVENUE FORMALISM": {
+    "ko": "제2장 ?? 퀀텀 수익 공식 체계 (QUANTUM REVENUE FORMALISM)"
+  },
+  "EQUATION 2.1 — SIMULTANEOUS MULTI-PARTY PROFIT SUPERPOSITION (t = 0) & VOLUME QUANTIZATION": {
+    "ko": "EQUATION 2.1 ─ 동시 다자간 이익 중첩 (t = 0) 및 거래량 양자화"
+  },
+  "|顆_Revenue??= ??c_k |Buyer_Discount_k — Maker_Margin_k — Logistics_Yield_k — SC_Split_k?? where P_unit(N) = P_base 쨌 exp(-貫 쨌 ?둕 / Q_tier??": {
+    "ko": "|顆_Revenue??= ??c_k |Buyer_Discount_k ??Maker_Margin_k ??Logistics_Yield_k ??SC_Split_k?? (단, P_unit(N) = P_base 쨌 exp(-貫 쨌 ?둕 / Q_tier??)"
+  },
+  "MECHANISM A — WKB TUNNELING ESCROW DESIGN": {
+    "ko": "MECHANISM A ─ WKB 터널링 에스크로 설계"
+  },
+  "MECHANISM B — BELL-STATE CROSS-SELL ENTANGLEMENT": {
+    "ko": "MECHANISM B ─ 벨 상태(Bell-State) 크로스셀 얽힘"
+  },
+  "CHAPTER III — SIX PROPRIETARY MONETIZATION BLUEPRINTS": {
+    "ko": "제3장 ?? 6대 독점 수익화 청사진"
+  },
+  "DESIGN PATTERN 01 — THE 70/30 PG WEBHOOK SPLIT & VIRAL CASHBACK ENGINE": {
+    "ko": "디자인 패턴 01 ?? 70/30 PG 웹훅 분할 및 바이럴 캐시백 엔진"
+  },
+  "DESIGN PATTERN 02 — RP 1,320 MICRO-SACHET MASS-VOLUME UNIT ECONOMICS": {
+    "ko": "디자인 패턴 02 ?? RP 1,320 마이크로 사셰 대량 유닛 경제학"
+  },
+  "CHAPTER IV — UNMANNED 24/7 ARBITRAGE ENGINE": {
+    "ko": "제4장 ??24/7 무인 아비트라지 엔진"
+  },
+  "CHAPTER V — ZERO-OVERHEAD ENTERPRISE OS": {
+    "ko": "제5장 ??제로 오버헤드 엔터프라이즈 OS"
+  },
+  "CHAPTER VI — CROSS-DOMAIN COMMERCIALIZATION": {
+    "ko": "제6장 ??크로스 도메인 상용화"
+  },
+  "What creates genuine delight online? Not pop-up discount coupons or manipulative countdown timers, but the tangible thrill of collective empowerment and immediate financial reward. Powered by the Qubit Algorithm™/strong> and intelligence-core real-time WebSockets, our online experiences allow consumers, veterinary clinics, and regional retailers across 8 countries (SCK, SCI, SCV, SG, SCC, SCJ, SCU, IN) to watch unit prices drop live on screen as community demand aggregates, interact with 24/7 multilingual AI hosts, and receive instant 30% PG cashback rewards at t = 0 checkout.": {
+    "ko": "온라인에서 진정한 즐거움을 선사하는 것은 무엇입니까? 팝업 할인 쿠폰이나 조작된 카운트다운 타이머가 아니라 집단적 권한 부여와 즉각적인 금전적 보상이 주는 실질적인 스릴입니다. Qubit Algorithm??/strong> 및 인텔리전스 코어 실시간 WebSocket으로 구동되는 당사의 온라인 경험을 통해 8개국(SCK, SCI, SCV, SG, SCC, SCJ, SCU, IN)의 소비자, 수의과 진료소 및 지역 소매업체는 커뮤니티 수요가 집계됨에 따라 단가가 화면에서 실시간으로 하락하는 것을 확인하고 연중무휴 다국어 AI 호스트와 상호 작용하며 t = 0에서 즉시 30% PG 캐시백 보상을 받을 수 있습니다. 체크아웃."
+  },
+  "Why does shopping on legacy marketplaces feel exhausting? Because isolated buyers face constructive interference of middleman noise?봯aying stacked markups for national importers, regional wholesalers, retail rent, and platform ad tolls. Brand New Online Delights uses the Qubit Algorithm™/strong> to turn fragmented online browsers into a coherent Demand Wavefunction (顆_Demand) that cancels middleman noise via destructive interference.": {
+    "ko": "레거시 마켓플레이스에서 쇼핑하는 것이 왜 피곤하게 느껴지나요? 고립된 구매자는 중개자 소음의 건설적인 간섭에 직면하기 때문입니다. 즉 국내 수입업자, 지역 도매업자, 소매 임대료 및 플랫폼 광고 통행료에 대한 누적 인상폭을 제시하는 것입니다. Brand New Online Delights는 Qubit 알고리즘??/strong>을 사용하여 조각난 온라인 브라우저를 파괴적인 간섭을 통해 중개자 소음을 제거하는 일관된 수요 파동 기능(顆_Demand)으로 전환합니다."
+  },
+  "CHAPTER I — EXPERIENCE ARCHITECTURE MANIFESTO": {
+    "ko": "제1장 ??경험 아키텍처 선언문"
+  },
+  "DOMAIN 03 ASSET 10 — NEXT-GEN ONLINE INTERACTION ENGINE": {
+    "ko": "도메인 03 자산 10 ??차세대 온라인 상호작용 엔진"
+  },
+  "DELIGHT ENGINE 01 — SOCIAL COHORT DOPAMINE": {
+    "ko": "DELIGHT ENGINE 01 ─ 소셜 코호트 도파민"
+  },
+  "DELIGHT ENGINE 02 — IMMERSIVE LIVE VIDEO": {
+    "ko": "DELIGHT ENGINE 02 ─ 몰입형 라이브 비디오"
+  },
+  "DELIGHT ENGINE 03 — ZERO-CAPITAL CO-CREATION": {
+    "ko": "DELIGHT ENGINE 03 ─ 무자본 공동 창작 (Zero-Capital Co-Creation)"
+  },
+  "CHAPTER II — QUANTUM BEHAVIORAL MECHANICS": {
+    "ko": "제2장 ??양자 행동 역학"
+  },
+  "EQUATION 2.1 — COHORT DEMAND WAVE INTERFERENCE & REAL-TIME PRICE STEP QUANTIZATION": {
+    "ko": "EQUATION 2.1 ─ 코호트 수요 파동 간섭 및 실시간 가격 단계 양자화"
+  },
+  "PSYCHOLOGICAL TRIGGER A — DYNAMIC TIER UNLOCKING": {
+    "ko": "심리적 트리거 A — 동적 티어 언락킹 (Dynamic Tier Unlocking)"
+  },
+  "PSYCHOLOGICAL TRIGGER B — RETROACTIVE REBATE PROTECTION": {
+    "ko": "심리적 트리거 B — 소급적 리베이트 보호 (Retroactive Rebate Protection)"
+  },
+  "CHAPTER III — FIVE SIGNATURE ONLINE EXPERIENCES": {
+    "ko": "제3장 ??5대 시그니처 온라인 경험"
+  },
+  "ONLINE DELIGHT 01 — SISCART & BUY4ME GAMIFIED GROUP-BUYING ENGINE": {
+    "ko": "온라인 딜라이트 01 ??SISCART & BUY4ME 게이미피케이션 공동구매 엔진"
+  },
+  "ONLINE DELIGHT 02 — MALL.SISTV 24/7 MULTILINGUAL LIVE VIDEO COMMERCE": {
+    "ko": "ONLINE DELIGHT 02 ??MALL.SISTV 24/7 다국어 라이브 비디오 커머스"
+  },
+  "CHAPTER IV — HYPER-LOCAL O2O DELIGHT": {
+    "ko": "제4장 ??하이퍼 로컬 O2O 딜라이트"
+  },
+  "CONSUMER DELIGHT — ZERO SHIPPING FEE ON MICRO-TICKETS": {
+    "ko": "소비자 만족 — 마이크로 결제 건에 대한 전면 무료 배송"
+  },
+  "MERCHANT DELIGHT — GUARANTEED DAILY FOOT TRAFFIC": {
+    "ko": "가맹점 만족 — 일일 유입 트래픽(Foot Traffic) 보장"
+  },
+  "CHAPTER V — GLOBAL FRONTEND ENGINEERING": {
+    "ko": "제5장 ??글로벌 프론트엔드 엔지니어링"
+  },
+  "Operating as the flagship cross-border B2B and institutional procurement engine of Domain 04 (scarlet-ai), the Intl AI Trading Platform executes the institutional mandate: \"Where Magic Happens with a Spell ??24/7 Multilingual Conversational Commerce & Demand Pooling.\" Powered directly by the *SC intelligence-core and mathematical principles derived from the Qubit Algorithm™/code>, this autonomous infrastructure collapses legacy international trade delays from months into seconds. By replacing fragmented broker layers, rigid 90-day letters of credit, and opaque ocean freight markups with autonomous agentic negotiations, instantaneous landed-tariff computation, and automated escrow split settlements, the platform bridges manufacturers, distributors, clinics, and retail conglomerates across Korea, Indonesia, Vietnam, Singapore, and global commercial corridors.": {
+    "ko": "도메인 04(scarlet-ai)의 주요 국경 간 B2B 및 기관 조달 엔진으로 작동하는 Intl AI Trading Platform은 \"24/7 다국어 대화 상거래 및 수요 풀링을 통해 마법이 일어나는 곳\"이라는 기관의 명령을 실행합니다. *SC 인텔리전스 코어와 Qubit 알고리즘??/코드에서 파생된 수학적 원리로 직접 구동되는 이 자율 인프라는 기존의 국제 무역 지연을 몇 달에서 몇 초로 축소합니다. 단편화된 브로커 계층, 엄격한 90일 신용장, 불투명한 해상 화물 가격 인상을 자율 대리인 협상, 즉각적인 양륙 관세 계산 및 자동화된 에스크로 분할 정산으로 대체함으로써 플랫폼은 한국, 인도네시아, 베트남, 싱가포르 및 글로벌 상업 통로에 걸쳐 제조업체, 유통업체, 병원 및 소매 대기업을 연결합니다."
+  },
+  "CHAPTER I — EXECUTIVE MANIFESTO & COMMAND HUB ARCHITECTURE": {
+    "ko": "제1장 ??경영 선언문 및 커맨드 허브 아키텍처"
+  },
+  "DOMAIN 04 — SCARLET-AI // L2 NODE 01: INTL AI TRADING PLATFORM": {
+    "ko": "도메인 04 ??SCARLET-AI // L2 노드 01: 글로벌 AI 트레이딩 플랫폼"
+  },
+  "CHAPTER II — SYSTEM TOPOLOGY & AUTONOMOUS TRADE PIPELINE": {
+    "ko": "제2장 ??시스템 토폴로지 및 자율 무역 파이프라인"
+  },
+  "ARCHITECTURAL SCHEMATIC — INLINE SVG DIAGRAM 1": {
+    "ko": "아키텍처 도식 ??인라인 SVG 다이어그램 1"
+  },
+  "CHAPTER III — CONVERSATIONAL AGENTIC CLOSER & SPIN SELLING PROTOCOL": {
+    "ko": "제3장 ??대화형 에이전트 클로저 및 SPIN 셀링 프로토콜"
+  },
+  "AI NEGOTIATION MOTOR — MS. SCARLET ENGINE": {
+    "ko": "AI 협상 모터 ??MS. SCARLET ENGINE"
+  },
+  "CHAPTER IV — DEMAND AGGREGATION & REVERSE AUCTIONS": {
+    "ko": "제4장 ??수요 집계 및 역경매"
+  },
+  "SISCART.ID & SHOP NEARBUY — HYPER-LOCAL DEMAND CLUSTERING": {
+    "ko": "SISCART.ID 및 SHOP NEARBUY ??하이퍼 로컬 수요 클러스터링"
+  },
+  "CHAPTER V — SHOOPABLE MEDIA INTEGRATION": {
+    "ko": "제5장 ??쇼퍼블 미디어 통합"
+  },
+  "CHAPTER VI — FINANCIAL CLEARING & SETTLEMENT FIREWALL": {
+    "ko": "제6장 ??금융 청산 및 결제 방화벽"
+  },
+  "ARCHITECTURAL SCHEMATIC — INLINE SVG DIAGRAM 2": {
+    "ko": "건축 설계 도식 ??인라인 SVG 다이어그램 2"
+  },
+  "CHAPTER VII — GLOBAL OPERATING CORRIDORS & MULTI-HUB MATRIX": {
+    "ko": "제7장 ??글로벌 운영 통로 및 멀티 허브 매트릭스"
+  },
+  "8 GLOBAL BASES — INTERNATIONAL PHYSICAL FOOTPRINT": {
+    "ko": "8대 글로벌 거점 ??국제적 물리적 거점 현황"
+  },
+  "CHAPTER VIII — MATHEMATICAL FORMALISM & UNIT ECONOMICS": {
+    "ko": "제8장 ??수학적 형식주의 및 단위 경제학"
+  },
+  "QUANTITATIVE FOUNDATION — LANDED COST & SPLIT EQUILIBRIUM": {
+    "ko": "정량적 기초 ??도착 가격 및 분할 균형"
+  },
+  "Operating as the dedicated wholesale, institutional procurement, and enterprise supply chain gateway of Domain 04 (scarlet-ai), the B2B Commercial Gateway fulfills the institutional mission: \"Where Magic Happens with a Spell ??24/7 Multilingual Conversational Commerce & Demand Pooling.\" Powered by the intelligence engines of the *SC intelligence-core and mathematical principles rooted in the Qubit Algorithm™/code>, the B2B Gateway eliminates the friction of multi-month trade negotiations, expensive trade finance intermediaries, and manual purchase-order cycles for hospital networks, pharmacy chains, commercial retail groups, and industrial distributors across Korea, Indonesia, Vietnam, and global markets.": {
+    "ko": "도메인 04(scarlet-ai)의 전용 도매, 기관 조달 및 기업 공급망 게이트웨이로 운영되는 B2B 커머셜 게이트웨이는 \"24/7 다국어 대화 상거래 및 수요 풀링으로 마법이 일어나는 곳\"이라는 기관의 임무를 수행합니다. *SC 인텔리전스 코어의 인텔리전스 엔진과 Qubit Algorithm??/code>에 기반을 둔 수학적 원리로 구동되는 B2B 게이트웨이는 한국, 인도네시아, 베트남 및 글로벌 시장의 병원 네트워크, 약국 체인, 상업 소매 그룹 및 산업 유통업체에 대한 수개월 간의 무역 협상, 값비싼 무역 금융 중개자 및 수동 구매 주문 주기의 마찰을 제거합니다."
+  },
+  "CHAPTER I — EXECUTIVE MANIFESTO & COMMAND HUB BLUEPRINT": {
+    "ko": "제1장 ??경영 선언문 및 커맨드 허브 청사진"
+  },
+  "DOMAIN 04 — SCARLET-AI // L2 NODE 06: B2B GATEWAY": {
+    "ko": "DOMAIN 04 ??SCARLET-AI // L2 NODE 06: B2B 게이트웨이"
+  },
+  "CHAPTER II — ENTERPRISE PROCUREMENT PIPELINE TOPOLOGY": {
+    "ko": "CHAPTER II 엔터프라이즈 조달 파이프라인 토폴로지"
+  },
+  "CHAPTER III — ENTERPRISE SPIN SELLING & TARIFF INTELLIGENCE": {
+    "ko": "제3장 기업 스핀 판매 및 관세 정보"
+  },
+  "AI NEGOTIATION MOTOR — MS. SCARLET B2B": {
+    "ko": "AI 협상 모터 ??MS. 스칼렛 B2B"
+  },
+  "CHAPTER IV — TRADE CREDIT FINANCING & SOVEREIGN UNDERWRITING": {
+    "ko": "제4장 무역 신용 융자 및 주권 인수"
+  },
+  "CHAPTER V — ENTERPRISE DEMAND POOLING & MULTIMEDIA SYNDICATION": {
+    "ko": "제5장 기업 수요 풀링 및 멀티미디어 신디케이션"
+  },
+  "SISCART & SISTV — WHOLESALE CONSOLIDATION": {
+    "ko": "SISCART & SISTV ??도매 통합"
+  },
+  "CHAPTER VI — TIERED WHOLESALE DISCOUNT STRUCTURE": {
+    "ko": "제6장 계층형 도매 할인 구조"
+  },
+  "ARCHITECTURAL SCHEMATIC — INLINE SVG DIAGRAM 3": {
+    "ko": "아키텍처 도식 ?? 인라인 SVG 다이어그램 3"
+  },
+  "CHAPTER VII — MATHEMATICAL FORMALISM & CONTRACT EQUILIBRIUM": {
+    "ko": "제7장 수학적 형식주의와 계약 균형"
+  },
+  "QUANTITATIVE FOUNDATION — B2B SURPLUS MODEL": {
+    "ko": "정량적 기초 B2B 잉여 모델"
+  },
+  "Operating as the central consumer and retail command center of Domain 04 (scarlet-ai), the AI Commerce Platform realizes the corporate promise: \"Where Magic Happens with a Spell ??24/7 Multilingual Conversational Commerce & Demand Pooling.\" Powered by the cognitive architecture of the *SC intelligence-core and mathematical principles rooted in the Qubit Algorithm™/code>, this platform unifies consumer retail (B2C), hyper-local neighborhood group purchasing (C2B), and independent business procurement (B2B) across Korea, Indonesia, and global markets into an autonomous transaction fabric.": {
+    "ko": "Domain 04(scarlet-ai)의 중앙 소비자 및 소매 지휘 센터로 운영되는 AI 상거래 플랫폼은 \"24/7 다국어 대화 상거래 및 수요 풀링으로 마법이 일어나는 곳\"이라는 기업 약속을 실현합니다. *SC 인텔리전스 코어의 인지 아키텍처와 Qubit 알고리즘??/코드에 기반을 둔 수학적 원리를 기반으로 하는 이 플랫폼은 한국, 인도네시아 및 글로벌 시장의 소비자 소매(B2C), 초지역 이웃 그룹 구매(C2B), 독립 기업 조달(B2B)을 자율 거래 패브릭으로 통합합니다."
+  },
+  "DOMAIN 04 — SCARLET-AI // L2 NODE 02: AI COMMERCE PLATFORM": {
+    "ko": "도메인 04 ??SCARLET-AI // L2 노드 02: AI 커머스 플랫폼"
+  },
+  "CHAPTER II — COMMAND HUB ARCHITECTURE & DATA FABRIC": {
+    "ko": "제2장 ??커맨드 허브 아키텍처 및 데이터 패브릭"
+  },
+  "CHAPTER III — CONVERSATIONAL SALES AGENT & SPIN METHODOLOGY": {
+    "ko": "제3장 ??대화형 판매 에이전트 및 SPIN 방법론"
+  },
+  "COGNITIVE CLOSING MOTOR — MS. SCARLET ENGINE": {
+    "ko": "인지적 클로징 모터 ??MS. SCARLET ENGINE"
+  },
+  "CHAPTER IV — COLLECTIVE PURCHASING & CLUSTER AGGREGATION": {
+    "ko": "제4장 공동구매 및 클러스터 집합"
+  },
+  "SISCART & SHOP NEARBUY — DEMAND CONSOLIDATION MATRIX": {
+    "ko": "SISCART & SHOP NEARBUY 수요 통합 매트릭스"
+  },
+  "CHAPTER V — SHOPPABLE MEDIA & CREATOR SYNDICATION": {
+    "ko": "제5장 쇼퍼블 미디어 및 크리에이터 신디케이션"
+  },
+  "SISTV SHOPPING NEXUS — SISTAR STUDIO ENGINE": {
+    "ko": "SISTV 쇼핑 넥서스 SISTAR STUDIO ENGINE"
+  },
+  "CHAPTER VI — FINANCIAL SETTLEMENT & RISK FIREWALL": {
+    "ko": "제6장 금융결제 및 위험방화벽"
+  },
+  "AT-ONCE 70/30 WEBHOOK SPLIT — ESCROW ENGINE": {
+    "ko": "AT-ONCE 70/30 웹훅 분할 ?? 에스크로 엔진"
+  },
+  "CHAPTER VII — MATHEMATICAL FORMALISM & UNIT DYNAMICS": {
+    "ko": "제7장 수학적 형식주의와 단위 역학"
+  },
+  "QUANTITATIVE FOUNDATION — REVERSE-AUCTION OPTIMIZATION": {
+    "ko": "양적 기초 ??역경매 최적화"
+  },
+  "CHAPTER VIII — STRATEGIC INTEGRATION & GOVERNANCE": {
+    "ko": "제8장 전략적 통합 및 거버넌스"
+  },
+  "SIGNAL STAR UNIVERSE (*SC) — DUAL-TRACK FIREWALL": {
+    "ko": "SIGNAL STAR UNIVERSE(*SC) ??듀얼 트랙 방화벽"
+  },
+  "Under the Qubit Algorithm™/strong> (Domain 02), a live video broadcast is modeled not as a passive linear advertisement, but as a Coherent Multi-Viewer Superposition Field. In classical e-commerce, every redirect step $k \\in \\{1..m\\}$ introduces an exponential attention decay factor $e^{-\\lambda_k \\Delta t_k}$. By embedding checkout directly inside the video frame at $\\Delta t \\to 0$ and coupling all concurrent viewers across $S$ syndicated platforms into a single dynamic price-drop pool, mall.sisTV achieves non-linear conversion amplification.": {
+    "ko": "Qubit Algorithm??/strong>(도메인 02)에 따라 라이브 비디오 방송은 수동적 선형 광고가 아니라 Coherent Multi-Viewer Superposition Field로 모델링됩니다. 고전적인 전자 상거래에서 모든 리디렉션 단계 $k \\in \\{1..m\\}$는 기하급수적인 주의력 감소 요인 $e^{-\\lambda_k \\Delta t_k}$을 도입합니다. $\\Delta t \\to 0$의 비디오 프레임 내부에 체크아웃을 직접 삽입하고 $S$ 신디케이트된 플랫폼의 모든 동시 시청자를 단일 동적 가격 인하 풀로 결합함으로써 mall.sisTV는 비선형 전환 증폭을 달성합니다."
+  },
+  "CHAPTER I — EXECUTIVE MANIFESTO & SHOPPABLE MEDIA ARCHITECTURE": {
+    "ko": "제1장 집행 선언문 및 쇼퍼블 미디어 아키텍처"
+  },
+  "DOMAIN 04 — SCARLET-AI // NODE 03: MALL.SISTV.COM": {
+    "ko": "도메인 04 ??SCARLET-AI // 노드 03: MALL.SISTV.COM"
+  },
+  "PILLAR 01 — AI VIRTUAL ANCHORS": {
+    "ko": "PILLAR 01: AI 버추얼 앵커"
+  },
+  "PILLAR 02 — IN-FRAME SPELL CHECKOUT": {
+    "ko": "PILLAR 02: 인프레임 스펠 체크아웃"
+  },
+  "PILLAR 03 — OMNICHANNEL SYNDICATION": {
+    "ko": "PILLAR 03: 옴니채널 신디케이션"
+  },
+  "CHAPTER II — STRUCTURAL BOTTLENECK DIAGNOSIS": {
+    "ko": "제2장 구조적 병목 진단"
+  },
+  "CHAPTER III — TECHNICAL & OPERATIONAL ARCHITECTURE": {
+    "ko": "III장 • 기술 및 운영 아키텍처"
+  },
+  "SISTAR STUDIO PIPELINE — CLICK-TO-SPELL SDK — OMNICHANNEL RTMP SYNDICATION": {
+    "ko": "씨스타 스튜디오 파이프라인 ??CLICK-TO-SPELL SDK ??옴니채널 RTMP 신디케이션"
+  },
+  "CHAPTER IV — QUANTUM MEDIA MATHEMATICAL FORMALISM": {
+    "ko": "제4장 양자미디어의 수학적 형식주의"
+  },
+  "MATHEMATICAL PROPERTY 01 — ZERO-REDIRECT COHERENCE": {
+    "ko": "수학적 특성 01 — 제로 리다이렉트 코히어런스"
+  },
+  "MATHEMATICAL PROPERTY 02 — SOCIAL ENTANGLEMENT FEEDBACK": {
+    "ko": "수학적 특성 02 — 소셜 얽힘 피드백"
+  },
+  "CHAPTER V — UNIT ECONOMICS & SYNDICATION MATRICES": {
+    "ko": "제5장 단위 경제 및 신디케이션 매트릭스"
+  },
+  "CHAPTER VI — CROSS-DOMAIN ECOSYSTEM ENTANGLEMENT": {
+    "ko": "6장 교차 도메인 생태계 얽힘"
+  },
+  "TRACK I SYNERGY — PROJECTS 01??3": {
+    "ko": "트랙 I 시너지 — 프로젝트 01~03"
+  },
+  "TRACK II SYNERGY — PROJECT 06": {
+    "ko": "트랙 II 시너지 — 프로젝트 06"
+  },
+  "TRACK II SYNERGY — PROJECTS 07??9": {
+    "ko": "트랙 II 시너지 — 프로젝트 07~09"
+  },
+  "CHAPTER VII — PARTNER ONBOARDING, CHALLENGER MONETIZATION & IR VALUATION": {
+    "ko": "제7장 파트너 온보딩, 도전자 수익 창출 및 IR 평가"
+  },
+  "TRIPLE CONTROL TOWERS — RISK FIREWALL — INVESTOR MULTIPLES": {
+    "ko": "삼중 컨트롤 타워, 위험 방화벽, 다수의 투자자"
+  },
+  "*SC — SISTAR COMPANY | One Spark, Infinite Galaxifying (mall.sisTV Institutional Summary)": {
+    "ko": "*SC — SISTAR COMPANY | One Spark, Infinite Galaxifying (mall.sisTV 기관용 요약서)"
+  },
+  "Operating as the hardware-integrated robotics commercialization arm of Domain 04 (scarlet-ai), the Robot Market implements the foundational ethos: \"Where Magic Happens with a Spell ??24/7 Multilingual Conversational Commerce & Demand Pooling.\" Powered by the cognitive coordination of the *SC intelligence-core and mathematical principles from the Qubit Algorithm™/code>, Robot Market serves as an autonomous international clearinghouse for commercial service robots, industrial Autonomous Mobile Robots (AMRs), hospitality service droids, and medical facility disinfection units across Korea, Indonesia, Vietnam, and global markets.": {
+    "ko": "Domain 04(scarlet-ai)의 하드웨어 통합 로봇 상용화 부문으로 운영되는 Robot Market은 \"24/7 다국어 대화 상거래 및 수요 풀링을 통해 마법이 일어나는 곳\"이라는 기본 정신을 구현합니다. *SC 인텔리전스 코어와 Qubit Algorithm??/code>의 수학적 원리의 인지적 조정을 통해 구동되는 Robot Market은 한국, 인도네시아, 베트남 및 글로벌 시장에서 상업용 서비스 로봇, 산업용 자율 이동 로봇(AMR), 호텔 서비스 드로이드 및 의료 시설 소독 장치를 위한 자율적인 국제 정보 교환소 역할을 합니다."
+  },
+  "DOMAIN 04 — SCARLET-AI // L2 NODE 04: ROBOT MARKET": {
+    "ko": "DOMAIN 04 ??SCARLET-AI // L2 노드 04: 로봇 시장"
+  },
+  "CHAPTER II — FLEET PROCUREMENT & RAAS DEPLOYMENT TOPOLOGY": {
+    "ko": "제2장 함대 조달 및 RAAS 배치 토폴로지"
+  },
+  "CHAPTER III — CONVERSATIONAL FLEET ADVISORY & PRODUCT VERTICALS": {
+    "ko": "제3장 대화형 함대 자문 및 제품 분야"
+  },
+  "HARDWARE PORTFOLIO — COMMERCIAL SERVICE VERTICALS": {
+    "ko": "하드웨어 포트폴리오 ??상업 서비스 분야"
+  },
+  "CHAPTER IV — RAAS UNIT ECONOMICS & 70/30 SPLIT ENGINE": {
+    "ko": "CHAPTER IV RAAS 단위 경제 및 70/30 분할 엔진"
+  },
+  "CHAPTER V — COLLECTIVE SOURCING & MULTIMEDIA SHOWCASES": {
+    "ko": "5장 집단 소싱 및 멀티미디어 쇼케이스"
+  },
+  "SISCART & SISTV INTEGRATION — SCALE ADVANTAGE": {
+    "ko": "SISCART 및 SISTV 통합 ??규모의 이점"
+  },
+  "CHAPTER VI — MULTI-SECTOR ROBOTICS DEPLOYMENT MATRIX": {
+    "ko": "CHAPTER VI 다중 섹터 로봇공학 배치 매트릭스"
+  },
+  "CHAPTER VII — MATHEMATICAL FORMALISM & RAAS EQUILIBRIUM": {
+    "ko": "제7장 수학적 형식주의와 RAAS 평형"
+  },
+  "QUANTITATIVE FOUNDATION — TCO & LABOR SAVINGS MODEL": {
+    "ko": "정량적 기초 TCO 및 인건비 절감 모델"
+  },
+  "Operating as the decentralized micro-entrepreneurship and social commerce propulsion engine of Domain 04 (scarlet-ai), the Resell Engine executes the institutional mandate: \"Where Magic Happens with a Spell ??24/7 Multilingual Conversational Commerce & Demand Pooling.\" Powered by the autonomous generative capabilities of the *SC intelligence-core and mathematical principles from the Qubit Algorithm™/code>, the Resell Engine empowers neighborhood shopkeepers, mom-and-pop Warung operators, nano-influencers, and independent sales agents across Korea, Indonesia, Vietnam, and global markets to launch full-scale e-commerce operations with zero upfront inventory capital.": {
+    "ko": "도메인 04(scarlet-ai)의 분산형 소규모 기업가 정신 및 소셜 상거래 추진 엔진으로 작동하는 재판매 엔진은 \"24/7 다국어 대화형 상거래 및 수요 풀링을 통해 마법이 일어나는 곳\"이라는 제도적 명령을 실행합니다. *SC 인텔리전스 코어의 자율 생성 기능과 Qubit 알고리즘??/코드>의 수학적 원리를 기반으로 하는 재판매 엔진은 한국, 인도네시아, 베트남 및 글로벌 시장의 동네 상점 주인, 영세 Warung 운영자, 나노 인플루언서 및 독립 판매 대리점이 사전 재고 자본 없이 본격적인 전자 상거래 운영을 시작할 수 있도록 지원합니다."
+  },
+  "DOMAIN 04 — SCARLET-AI // L2 NODE 07: RESELL ENGINE": {
+    "ko": "DOMAIN 04 ??SCARLET-AI // L2 노드 07: 엔진 재판매"
+  },
+  "CHAPTER II — MICRO-RESELLER PIPELINE & MARKETING SYNTHESIS": {
+    "ko": "CHAPTER II 마이크로 리셀러 파이프라인 및 마케팅 종합"
+  },
+  "CHAPTER III — CONVERSATIONAL SALES COPILOT & CATALOG AUTOMATION": {
+    "ko": "III장 대화형 판매 부조종사 및 카탈로그 자동화"
+  },
+  "AI SALES ACCELERATOR — MS. SCARLET RESELL": {
+    "ko": "AI 판매 가속기 ??MS. 스칼렛 재판매"
+  },
+  "CHAPTER IV — REVENUE WATERFALL & COMMISSIONS CLEARING": {
+    "ko": "제4장 수익폭포 및 수수료 청산"
+  },
+  "CHAPTER V — DROPSHIP AGGREGATION & LOCAL NETWORK EFFECTS": {
+    "ko": "V장. 직송 집합 및 로컬 네트워크 효과"
+  },
+  "SISCART & SHOP NEARBUY — HYPER-LOCAL DROPSHIP": {
+    "ko": "SISCART & SHOP NEARBUY ??하이퍼 로컬 드롭십"
+  },
+  "CHAPTER VI — RESELLER GAMIFICATION & TIERED REWARDS": {
+    "ko": "제6장 리셀러 게임화 및 계층형 보상"
+  },
+  "CHAPTER VII — MATHEMATICAL FORMALISM & RESELLER YIELD": {
+    "ko": "제7장 수학적 형식주의 및 리셀러 수익률"
+  },
+  "QUANTITATIVE FOUNDATION — CAC ELIMINATION & YIELD": {
+    "ko": "정량적 기초 CAC 제거 및 수율"
+  },
+  "Operating as the ecological sustainability, circular resource recovery, and zero-dead-stock clearinghouse of Domain 04 (scarlet-ai), the Zero Wastage Command Hub embodies the core philosophy: \"Where Magic Happens with a Spell ??24/7 Multilingual Conversational Commerce & Demand Pooling.\" Powered by the quantum-inspired prediction engines of the *SC intelligence-core and mathematical principles from the Qubit Algorithm™/code>, Zero Wastage eradicates the massive commercial and environmental disaster of global overproduction?�preventing unsold cosmetics, health supplements, and lifestyle SKUs from entering landfills through algorithmic pre-order demand tunneling and rapid near-expiry reverse liquidation.": {
+    "ko": "도메인 04(scarlet-ai)의 생태적 지속 가능성, 순환 자원 회수 및 재고 제로 교환소로 운영되는 Zero Wastetage Command Hub는 \"24/7 다국어 대화 상거래 및 수요 풀링으로 마법이 일어나는 곳\"이라는 핵심 철학을 구현합니다. *SC 인텔리전스 코어의 양자 영감 예측 엔진과 Qubit Algorithm??/code>의 수학적 원리로 구동되는 Zero Wastetage는 글로벌 과잉 생산으로 인한 대규모 상업 및 환경 재앙을 근절합니다. 알고리즘 사전 주문 수요 터널링 및 빠른 만료 임박 역청산을 통해 판매되지 않은 화장품, 건강 보조 식품 및 라이프스타일 SKU가 매립지로 들어가는 것을 방지합니다."
+  },
+  "In the quantum-inspired framework of the Qubit Algorithm™/code>, inventory obsolescence is treated as thermodynamic entropy accumulation S(t). The WKB Pre-Order Tunneling Probability ensures instantaneous demand transmission:": {
+    "ko": "Qubit Algorithm??/code>의 양자 영감 프레임워크에서 재고 노후화는 열역학적 엔트로피 축적 S(t)로 처리됩니다. WKB 선주문 터널링 확률은 즉각적인 수요 전송을 보장합니다."
+  },
+  "DOMAIN 04 — SCARLET-AI // L2 NODE 09: ZERO WASTAGE": {
+    "ko": "DOMAIN 04 ??SCARLET-AI // L2 노드 09: 낭비 없음"
+  },
+  "CHAPTER II — SUPPLY CHAIN PHYSICS & DEMAND TUNNELING": {
+    "ko": "제2장 공급망 물리학과 수요 터널링"
+  },
+  "CHAPTER III — CIRCULAR TELEMETRY & NEAR-EXPIRY LIQUIDATION": {
+    "ko": "제3장 순환형 원격 측정 및 만료 임박 청산"
+  },
+  "REVERSE LOGISTICS MOTOR — MS. SCARLET ZERO WASTAGE": {
+    "ko": "역물류 모터 ??MS. 스칼렛 제로 낭비"
+  },
+  "CHAPTER IV — CLOSED-LOOP REVERSE LOGISTICS CIRCUIT": {
+    "ko": "제4장 폐루프 역물류 회로"
+  },
+  "CHAPTER V — ZERO-WASTE DEMAND POOLING & MULTIMEDIA CHANNELS": {
+    "ko": "제5장 폐기물 제로 수요 풀링 및 멀티미디어 채널"
+  },
+  "SISCART & SISTV SYNERGY — DEMAND-DRIVEN SOURCING": {
+    "ko": "SISCART와 SISTV의 시너지 효과 수요 중심 소싱"
+  },
+  "CHAPTER VI — ENVIRONMENTAL ESG IMPACT & ABATEMENT METRICS": {
+    "ko": "VI장 환경 ESG 영향 및 감소 지표"
+  },
+  "CHAPTER VII — MATHEMATICAL FORMALISM & ENTROPY REDUCTION": {
+    "ko": "제7장 수학적 형식주의와 엔트로피 감소"
+  },
+  "QUANTITATIVE FOUNDATION — WKB PRE-ORDER TUNNELING": {
+    "ko": "QUANTITATIVE FOUNDATION ??WKB 선주문 터널링"
+  },
+  "Operating as the physical logistics and supply chain execution spine of Domain 04 (scarlet-ai), Fulfillment On Demand embodies the institutional philosophy: \"Where Magic Happens with a Spell ??24/7 Multilingual Conversational Commerce & Demand Pooling.\" Powered by the demand forecasting engines of the *SC intelligence-core and mathematical principles rooted in the Qubit Algorithm™/code>, Fulfillment On Demand replaces speculative overproduction and high-carrying-cost warehousing with real-time pre-order demand tunneling, bonded cross-border clearance, and shared last-mile neighborhood consolidation.": {
+    "ko": "도메인 04(scarlet-ai)의 물리적 물류 및 공급망 실행 척추로 운영되는 Fulfillment On Demand는 \"주문으로 마법이 일어나는 곳 ?? 연중무휴 다국어 대화 상거래 및 수요 풀링\"이라는 제도적 철학을 구현합니다. *SC 인텔리전스 코어의 수요 예측 엔진과 Qubit Algorithm??/code>에 기반을 둔 수학적 원리로 구동되는 Fulfillment On Demand는 투기적 과잉 생산과 높은 운반 비용의 창고를 실시간 사전 주문 수요 터널링, 국경 간 보세 통관 및 공유된 라스트 마일 지역 통합으로 대체합니다."
+  },
+  "DOMAIN 04 — SCARLET-AI // L2 NODE 05: FULFILLMENT ON DEMAND": {
+    "ko": "DOMAIN 04 ??SCARLET-AI // L2 노드 05: 주문형 이행"
+  },
+  "CHAPTER II — SUPPLY CHAIN ARCHITECTURE & TUNNELING TOPOLOGY": {
+    "ko": "2장 공급망 아키텍처 및 터널링 토폴로지"
+  },
+  "CHAPTER III — CONVERSATIONAL LOGISTICS COORDINATION": {
+    "ko": "제3장 대화형 물류 조정"
+  },
+  "INTELLIGENCE-CORE TELEMETRY — MS. SCARLET MOTOR": {
+    "ko": "지능-핵심 원격 측정 ??MS. 스칼렛 모터"
+  },
+  "CHAPTER IV — GLOBAL BONDED LOGISTICS NETWORK": {
+    "ko": "제4장 글로벌 보세물류 네트워크"
+  },
+  "CHAPTER V — LAST-MILE AGGREGATION & CLUSTER ROUTING": {
+    "ko": "5장 라스트 마일 집계 및 클러스터 라우팅"
+  },
+  "SHOP NEARBUY — SHARED LAST-MILE DISPATCH": {
+    "ko": "가까운 곳에서 구매하세요 ??공유된 라스트 마일 배송"
+  },
+  "CHAPTER VI — LAST-MILE CONSOLIDATION TOPOLOGY": {
+    "ko": "CHAPTER VI 라스트 마일 통합 토폴로지"
+  },
+  "CHAPTER VII — MATHEMATICAL FORMALISM & INVENTORY DECAY": {
+    "ko": "제7장 수학적 형식주의와 재고 감소"
+  },
+  "QUANTITATIVE FOUNDATION — LEAD TIME & CARRYING COST MODEL": {
+    "ko": "QUANTITATIVE FOUNDATION 리드 타임 및 유지 비용 모델"
+  },
+  "Edu Institute: Knowledge to Flex": {
+    "ko": "Edu Institute 실증적 역량화 지식"
+  },
+  "Tri-Layer AI": {
+    "ko": "Tri-Layer AI (3계층 AI)"
+  },
+  "ML + DL + Fine-Tuned RAG": {
+    "ko": "ML + DL + 미세조정(Fine-Tuned) RAG"
+  },
+  "6. IT": {
+    "ko": "6. IT (정보기술)"
+  },
+  "1. Commodity & Petfood Bank": {
+    "ko": "1. 원자재 및 펫푸드 뱅크 (Commodity & Petfood Bank)"
+  },
+  "2. Space Bank (3PL & Ag-Slots)": {
+    "ko": "2. 스페이스 뱅크 (3PL 및 애그리 슬롯: Space Bank)"
+  },
+  "3. Time & Idea Banks": {
+    "ko": "3. 타임 및 아이디어 뱅크 (Time & Idea Banks)"
+  },
+  "SISTAR at a Glance 20+ Years of 8-Country Physical Infrastructure Meets 24/7 Autonomous AI.": {
+    "ko": "SISTAR 개요: 20년 이상 구축된 8개국 물리적 인프라와 24/7 자율 AI의 융합."
+  },
+  "Who We Are • How We Work • What We Deliver • Architectural Governance": {
+    "ko": "기업 정체성(Who We Are) • 운영 메커니즘(How We Work) • 창출 가치(What We Deliver) • 아키텍처 거버넌스(Architectural Governance)"
+  },
+  "Master Blueprint Showcase Here; Live Transactions on Dedicated Platforms": {
+    "ko": "본 플랫폼은 마스터 블루프린트 쇼케이스이며, 실시간 트랜잭션은 전용 플랫폼에서 실행됩니다"
+  },
+  "1. Who We Are & Physical Moat": {
+    "ko": "1. 기업 정체성 및 물리적 해자 (Physical Moat)"
+  },
+  "2. How Our 24/7 AI Brain Operates": {
+    "ko": "2. 24/7 AI 브레인의 자율 운영 메커니즘"
+  },
+  "3. Independent Live Execution": {
+    "ko": "3. 독립적 실시간 트랜잭션 실행 (Live Execution)"
+  },
+  "*SC (SISTAR Company — Success In Shared Talent, AI-Driven Relationships) is neither a purely digital startup detached from physical customs nor a legacy trading house weighed down by manual bureaucracy. Built atop more than two decades of lived international business development, TÜV ISO 13485 & KVGMP manufacturing, and licensed onshore cold-chain hubs across 8 strategic bases, *SC pairs real-economy execution with our Qubit Algorithm™ and 24/7 Intelligence-Core.": {
+    "ko": "*SC (SISTAR Company — Success In Shared Talent, AI-Driven Relationships)는 물리적 통관 현장과 단절된 단순 디지털 스타트업도, 수작업 중심의 관료주의에 갇힌 레거시 무역상사도 아닙니다. 20년 이상 축적된 글로벌 사업 개발 실무와 TÜV ISO 13485 및 KVGMP 인증 제조 시설, 8대 전략 거점의 공인 온쇼어(onshore) 콜드체인 허브를 토대로 구축된 *SC는 실물 경제 실행력과 독자적인 Qubit Algorithm™ 및 24/7 인텔리전스 코어를 정밀하게 결합합니다."
+  },
+  "We anchor digital agility in hard regulatory and manufacturing assets: 25+ years of Korean IVD/KVGMP manufacturing (SISTAR BH Korea & DFU Vietnam), 13+ years of Indonesian statutory MAH and 5-hub cold-chain operations (PT. SISTAR Indonesia), and asset-light Korean brand export consolidation (SISTAR Korea).": {
+    "ko": "당사는 디지털 민첩성을 엄격한 규제 준수 및 제조 자산과 연계하여 실물 가치로 전환합니다: 25년 이상의 한국 체외진단(IVD)/KVGMP 제조 역량(SISTAR BH Korea 및 베트남 DFU), 13년 이상의 인도네시아 법정 품목허가권자(MAH) 지위 및 5개 거점 콜드체인 운영 실적(PT. SISTAR Indonesia), 그리고 에셋 라이트(asset-light) 구조의 한국 브랜드 수출 통합 물류(SISTAR Korea)가 그 견고한 토대입니다."
+  },
+  "A concise executive insight (One Spark via c.a.n.) triggers our nocturnal Data Factory (22:00–08:00), citation-grounded Company RAG, Workspace-native Qubit ERP, and SISTAR Studio—compressing routine administrative drag across 15+ active ventures.": {
+    "ko": "경영진의 간결한 통찰(c.a.n. 기반의 One Spark)은 야간 Data Factory(22:00–08:00), 출처 검증형 Company RAG, 워크스페이스 네이티브 Qubit ERP, SISTAR Studio를 즉각 구동하여 15개 이상의 활성 벤처 전반에서 발생하는 관행적 행정 지연을 획기적으로 압축·제거합니다."
+  },
+  "This corporate portal (sistarcompany.com) transparently documents our architecture and governance, while live product ordering, clinical prescriptions, smart-farming SaaS, and B2B deal execution run on dedicated commercial portals (scarlet-ai, qubit-biz, sistar-medix, sispet, cosmoseed, and proposal).": {
+    "ko": "본 기업 포털(sistarcompany.com)은 당사의 아키텍처와 거버넌스를 투명하게 공시하며, 실시간 제품 발주, 임상 처방, 스마트팜 SaaS 및 B2B 거래 체결은 전문 상용 포털(scarlet-ai, qubit-biz, sistar-medix, sispet, cosmoseed, proposal)을 통해 독립적으로 집행됩니다."
+  },
+  "Field-First Execution Across 8 Corridors: Connecting Korean R&D and GMP manufacturing directly with licensed onshore hubs in Indonesia, Vietnam, Singapore, Japan, China, the US, and India.": {
+    "ko": "8대 회랑(Corridor) 중심의 현장 실행력: 한국의 R&D 및 GMP 제조 거점을 인도네시아, 베트남, 싱가포르, 일본, 중국, 미국, 인도의 공인 온쇼어 허브와 직결합니다."
+  },
+  "Audited Bio-Manufacturing Spine: Dual-shore Korean and Saigon Hi-Tech Park cleanrooms backing diagnostic and clinical quality.": {
+    "ko": "검증된 바이오 제조 중추: 한국 및 사이공 하이테크 파크(SHTP) 듀얼쇼어 클린룸을 기반으로 진단 및 임상 품질을 절대적으로 보증합니다."
+  },
+  "8-Corridor Commercial Presence: Direct licensing, customs, and cold-chain execution across Asia-Pacific and North America.": {
+    "ko": "8대 회랑 상업적 입지: 아시아·태평양 및 북미 전역에 걸친 직접 인허가 취득, 통관 및 콜드체인 실행 역량을 보유하고 있습니다."
+  },
+  "EXECUTIVE BRIEFING // FOUR PILLARS AT A GLANCE": {
+    "ko": "경영 브리핑 // 4대 핵심 축(Four Pillars) 개요"
+  },
+  "VERIFIED ASSETS + MODELED TARGETS": {
+    "ko": "검증된 자산 + 모델링된 목표치"
+  },
+  "01 • Identity": {
+    "ko": "01 • 정체성 (Identity)"
+  },
+  "8 Bases & 4 Direct Entities": {
+    "ko": "8대 거점 및 4개 직영 법인"
+  },
+  "KR Trade HQ, KR/VN ISO 13485 Bio-Mfg, ID 5-Hub CDOB MAH & VN 63-Province network": {
+    "ko": "한국 무역 HQ, 한국/베트남 ISO 13485 바이오 제조 시설, 인도네시아 5개 허브 CDOB MAH 및 베트남 63개 성(省) 유통망"
+  },
+  "02 • Engine": {
+    "ko": "02 • 엔진 (Engine)"
+  },
+  "50% advance pooling, K-SURE BNPL & nocturnal Data Factory / RAG / Qubit ERP": {
+    "ko": "50% 선급금 풀링, K-SURE BNPL 및 야간 Data Factory / RAG / Qubit ERP"
+  },
+  "03 • Track A": {
+    "ko": "03 • 트랙 A (Track A)"
+  },
+  "Scarlet-AI Physical Trade": {
+    "ko": "Scarlet-AI 실물 무역"
+  },
+  "Direct B2B FCL consolidation, Buy4Me pooling & 70/30 PG rebates (45%–65% target GM)": {
+    "ko": "직접 B2B FCL 통합 물류, Buy4Me 풀링 및 70/30 PG 리베이트 (목표 매출총이익률[GM] 45%–65%)"
+  },
+  "04 • Track B": {
+    "ko": "04 • 트랙 B (Track B)"
+  },
+  "Qubit-Biz Enterprise SaaS": {
+    "ko": "Qubit-Biz 엔터프라이즈 SaaS"
+  },
+  "Qubit ERP, Private RAG, 24–72h portal cloning & 4-Way Offsetting (75%–85% target GM)": {
+    "ko": "Qubit ERP, Private RAG, 24–72시간 포털 클로닝 및 4자간 상계 정산 (목표 매출총이익률 75%–85%)"
+  },
+  "01 // DUAL COMMERCIAL DELIVERY & MASTER BLUEPRINT SEPARATION": {
+    "ko": "01 // 이원화 상용화 딜리버리 및 마스터 블루프린트 분리"
+  },
+  "SC China": {
+    "ko": "SC 중국"
+  },
+  "SC Japan": {
+    "ko": "SC 일본"
+  },
+  "SC USA": {
+    "ko": "SC 미국"
+  },
+  "SC India": {
+    "ko": "SC 인도"
+  },
+  "Biondi Indonesia": {
+    "ko": "비온디 인도네시아"
+  },
+  "Studio Butter / sisTV": {
+    "ko": "스튜디오 버터 / sisTV"
+  },
+  "Traditional companies spend 3 to 6 months training new hires to memorize product catalogs, pricing rules, and ERP screens—only to suffer high turnover. In `*SC`, employees and franchise partners never memorize static manuals. Instead, Intelligence On-Tap HR injects a context-aware sidecar agent directly into their workspace. Whether a staff member in Jakarta (`SCI`) needs to check veterinary dosage protocols for MedIX or a partner in Ho Chi Minh City (`SCV`) needs to structure a K-SURE BNPL trade credit contract, the exact verified answer, template, and workflow execution button are delivered on tap in their native language.": {
+    "ko": "기존 기업들은 신규 채용 인력이 제품 카탈로그, 가격 책정 규칙, ERP 인터페이스를 암기하도록 3~6개월의 교육 비용을 소모하지만, 결국 높은 이직률이라는 구조적 손실에 직면합니다. 반면 `*SC` 생태계 내 임직원과 프랜차이즈 파트너는 정적 매뉴얼을 암기할 필요가 없습니다. 대신 Intelligence On-Tap HR이 업무 환경에 문맥 인식형(Context-Aware) 사이드카 에이전트를 직접 주입합니다. 자카르타(`SCI`) 현지 직원이 MedIX 수의학 투약 프로토콜을 확인해야 하든, 호치민(`SCV`) 파트너가 K-SURE BNPL 무역신용 계약을 구조화해야 하든, 완벽히 검증된 정밀 해답, 템플릿, 그리고 워크플로우 실행 버튼이 모국어로 온탭(On-Tap) 제공됩니다."
+  },
+  "On `mall.sisTV` and `Nearbuy`, Dynamic Pricing FCE monitors live viewer concurrency and neighborhood delivery density. When 50+ buyers within a 3km radius of an `S2/S3` Space-Share micro-warehouse join a live drop, last-mile delivery cost per order plummets—and the FCE automatically unlocks a community bonus rebate on screen.": {
+    "ko": "`mall.sisTV` 및 `Nearbuy` 플랫폼에서 Dynamic Pricing FCE는 실시간 동시 접속자 수와 인접 배송 밀도를 실시간으로 추적·연산합니다. `S2/S3` Space-Share 마이크로 풀필먼트 센터 반경 3km 이내에서 50인 이상의 구매자가 라이브 드롭(Live Drop)에 결집하는 즉시, 주문 건당 라스트마일 배송 원가가 급격히 절감되며 FCE는 화면상에 커뮤니티 보너스 리베이트를 즉각 자동 실행합니다."
+  },
+  "01 • PRICE (FCE)": {
+    "ko": "01 • 가격 산정 (FCE)"
+  },
+  "02 • UNDERWRITE": {
+    "ko": "02 • 언더라이팅 (인수심사)"
+  },
+  "SISTAR Agent Builder — Minting Citation-Grounded Sales, RA & ERP Agents.": {
+    "ko": "SISTAR Agent Builder — 근거 인용(Citation-Grounded) 기반 세일즈, RA 및 ERP 에이전트 발행 인프라"
+  },
+  "Four Production Layers Inside Every *SC Autonomous Agent": {
+    "ko": "모든 *SC 자율 에이전트 코어에 내재된 4단계 프로덕션 레이어"
+  },
+  "Core Agent Archetypes Deployed Across *SC & Qubit-Biz Clients": {
+    "ko": "*SC 및 Qubit-Biz 클라이언트 전반에 배포된 핵심 에이전트 아키타입(Archetypes)"
+  },
+  "1. Ms. Scarlet (24/7 B2B & Clinic Closer)": {
+    "ko": "1. Ms. Scarlet (24/7 B2B 및 클리닉 전담 클로저)"
+  },
+  "2. Functional Department Team AIs (8 Teams)": {
+    "ko": "2. 기능별 부서 전담 AI (8개 팀)"
+  },
+  "3. External Agent-as-a-Service (AaaS)": {
+    "ko": "3. 외부 에이전트형 서비스 (Agent-as-a-Service, AaaS)"
+  },
+  "Originating as Founder Project 03, Agent Builder is our internal and commercial factory for deploying role-specific autonomous workers that execute real commercial workflows—powering Ms. Scarlet (24/7 6-language WhatsApp/web B2B deal closer), veterinary clinical triage assistants, customs HS-code verifiers, and standardized MCP endpoints.": {
+    "ko": "Founder Project 03에서 태동한 Agent Builder는 실제 상거래 워크플로우를 완결하는 직무 특화 자율 워커를 배포하기 위한 당사의 사내 및 엔터프라이즈용 팩토리입니다. 본 엔진은 Ms. Scarlet(24/7 6개 국어 지원 WhatsApp/웹 B2B 딜 클로저), 동물병원 임상 트리아지(Triage) 어시스턴트, 관세 HS Code 검증기 및 표준화된 MCP 엔드포인트를 구동합니다."
+  },
+  "Verifies hospital/importer credentials, recommends mixed-FCL container assortments, calculates FTA landed duties, and issues gated checkout links.": {
+    "ko": "병원 및 수입사 자격을 검증하고, 혼적 FCL(Mixed-FCL) 컨테이너 구성을 최적화하여 추천하며, FTA 착륙관세(Landed Duties) 산출 및 승인 기반(Gated) 결제 링크를 발행합니다."
+  },
+  "Automates routine Sales, BD, Marketing, SCM, Finance, HR, RA/Legal, and IT ticket workflows under AI Center 01 orchestration.": {
+    "ko": "AI Center 01의 오케스트레이션 하에 영업(Sales), 사업개발(BD), 마케팅, SCM, 재무/회계, 인사(HR), 인허가/법무(RA/Legal) 및 IT 티켓 처리 등 통상적인 엔터프라이즈 워크플로우를 전자동화합니다."
+  },
+  "Packaged via Qubit-Biz so partner manufacturers and hospital groups receive a custom-trained sales and support agent alongside their cloned 6-language portal.": {
+    "ko": "Qubit-Biz 형태로 패키징되어 파트너 제조사 및 병원 그룹에 복제된 6개 국어 포털과 함께 맞춤 미세조정(Custom-trained)된 세일즈 및 테크니컬 서포트 에이전트를 턴키로 공급합니다."
+  },
+  "← Parent Hub": {
+    "ko": "← 상위 허브"
+  },
+  "AGENT ARCHITECTURE // GUARDRAILED EXECUTION": {
+    "ko": "에이전트 아키텍처 // 가드레일 기반 실행"
+  },
+  "DIFY + MCP + COMPANY RAG": {
+    "ko": "DIFY + MCP + 사내 RAG"
+  },
+  "RAG-Bound": {
+    "ko": "RAG 결속형"
+  },
+  "Citation-Only Answers": {
+    "ko": "출처 인용 한정 응답"
+  },
+  "Queries tenant-isolated pgvector vaults (COAs, FOB tiers, statutes) before replying": {
+    "ko": "응답 전 테넌트 격리형 pgvector 볼트(COA, FOB 티어, 법령) 조회 및 검증"
+  },
+  "24/7 Instant Closing": {
+    "ko": "24/7 즉각적 딜 클로징"
+  },
+  "Handles EN, KR, ID, VN, CN & JP B2B buyer negotiations across time zones": {
+    "ko": "전 시차에 대응하는 EN, KR, ID, VN, CN 및 JP B2B 바이어 협상 총괄"
+  },
+  "Webhook Act": {
+    "ko": "웹훅 액션"
+  },
+  "Direct ERP Binding": {
+    "ko": "ERP 직접 바인딩"
+  },
+  "Generates proforma invoices, locks 50% Buy4Me escrows & logs CRM interactions": {
+    "ko": "견적 송장(PI) 발행, 50% Buy4Me 에스크로 락(Lock) 설정 및 CRM 인터랙션 기록"
+  },
+  "Human Gate": {
+    "ko": "휴먼 게이트"
+  },
+  "Exclusion Guardrails": {
+    "ko": "예외 배제 가드레일"
+  },
+  "Enforces hard credit/discount limits and routes exceptions to c.a.n. approval": {
+    "ko": "엄격한 여신/할인 한도 강제 집행 및 예외 사항에 대한 c.a.n. 승인 라우팅"
+  },
+  "Web Builder Engine — Compiling 6-Language GEO-Indexed Portals in 24–72 Hours.": {
+    "ko": "웹 빌더 엔진 — 24~72시간 내 6개 국어 GEO 색인 포털 컴파일."
+  },
+  "Technical Foundations Powering 12 Core Domains & Spin-Off Portals": {
+    "ko": "12대 핵심 도메인 및 스핀오프 포털을 구동하는 기술적 파운데이션"
+  },
+  "Proven Production Deployments Across the Signal Star Universe": {
+    "ko": "Signal Star Universe 전역에서 검증된 프로덕션 배포 성과"
+  },
+  "1. 12-Domain Master Blueprint Matrix": {
+    "ko": "1. 12대 도메인 마스터 블루프린트 매트릭스"
+  },
+  "2. Standalone Brand & Corporate Portals": {
+    "ko": "2. 독립형 브랜드 및 기업 포털"
+  },
+  "3. External Commercialization via Qubit-Biz": {
+    "ko": "3. Qubit-Biz를 통한 대외 상업화"
+  },
+  "Modern heavy SPA frameworks often suffer slow mobile loads in emerging markets, poor AI-crawler indexing, and jarring runtime translation flickers. *SC Web Builder compiles clean, zero-framework semantic HTML5 portals pre-wired with Schema.org JSON-LD, static 6-language translation dictionaries (EN/KR/ID/VN/CN/JP), and serverless RFQ/payment webhooks.": {
+    "ko": "현대식 중량급 SPA 프레임워크는 신흥 시장에서의 모바일 로딩 지연, AI 크롤러 색인화 저하, 런타임 번역 화면 깜빡임 현상이라는 한계를 노출합니다. *SC Web Builder는 Schema.org JSON-LD, 정적 6개 국어 번역 딕셔너리(EN/KR/ID/VN/CN/JP), 서버리스 RFQ/결제 웹훅이 사전 연동된 클린 제로 프레임워크 시맨틱 HTML5 포털을 컴파일합니다."
+  },
+  "Maintains unified navigation, typography, and cross-domain common_assets mirroring across all 12 public *SC domains.": {
+    "ko": "12개 공개 *SC 도메인 전반에 걸쳐 단일화된 내비게이션, 타이포그래피 및 크로스 도메인 common_assets 미러링을 일관되게 유지합니다."
+  },
+  "Powers dedicated commercial portals including SISTAR MedIX (38 SKUs + web slide decks), sisPet (4 sub-brand catalogs), and CosmoSeed Inc.": {
+    "ko": "SISTAR MedIX(38개 SKU 및 웹 슬라이드 덱), sisPet(4개 서브 브랜드 카탈로그), CosmoSeed Inc.를 포함한 전용 커머셜 포털의 엔터프라이즈 구동을 전담합니다."
+  },
+  "Offered externally as Qubit Web Builder / Daily 1 VIP Factory for export SMEs seeking rapid multilingual market entry.": {
+    "ko": "신속한 다국어 글로벌 시장 진입을 추진하는 수출 중소기업을 위해 Qubit Web Builder / Daily 1 VIP Factory 솔루션으로 외부에 제공됩니다."
+  },
+  "COMPILER SPECS // GEO & MOBILE FIRST": {
+    "ko": "컴파일러 제원 // 모바일 및 GEO 우선 (GEO & MOBILE FIRST)"
+  },
+  "STATIC DICT + JSON-LD GEO": {
+    "ko": "정적 딕셔너리 + JSON-LD GEO"
+  },
+  "Master-Clone Velocity": {
+    "ko": "마스터-클론 전개 속도 (Master-Clone Velocity)"
+  },
+  "Spins up complete multi-page B2B brand portals from battle-tested master shells": {
+    "ko": "실전 검증된 마스터 셸을 기반으로 고도화된 다중 페이지 B2B 브랜드 포털을 즉각 빌드 및 배포합니다."
+  },
+  "0ms Jolt": {
+    "ko": "0ms 화면 왜곡 (0ms Jolt)"
+  },
+  "Static 6-Lang Swap": {
+    "ko": "정적 6개 국어 즉각 전환 (Static 6-Lang Swap)"
+  },
+  "Pre-compiled dictionary lookup eliminates runtime machine-translation latency": {
+    "ko": "사전 컴파일된 딕셔너리 룩업 메커니즘을 통해 런타임 기계 번역 레이턴시를 제로화합니다."
+  },
+  "100% GEO": {
+    "ko": "100% GEO 최적화"
+  },
+  "AI-Search Discoverable": {
+    "ko": "AI 검색 탐색성 극대화 (AI-Search Discoverable)"
+  },
+  "Rich Organization, Product & TechArticle JSON-LD schemas for LLM citation": {
+    "ko": "LLM 인용에 최적화된 고밀도 Organization, Product 및 TechArticle JSON-LD 스키마"
+  },
+  "Edge CDN": {
+    "ko": "엣지 CDN (Edge CDN)"
+  },
+  "Global Zero-Server Cost": {
+    "ko": "글로벌 제로 서버 비용 (Global Zero-Server Cost)"
+  },
+  "Deploys across GitHub + Cloudflare Pages with instant global SSL caching": {
+    "ko": "글로벌 즉각 SSL 캐싱을 지원하는 GitHub 및 Cloudflare Pages 전반에 최적화 배포"
+  },
+  "When a buyer sees on screen that \"428 of 500 boxes are locked—only 72 more needed to drop the price for everyone by an additional 18%\", they do not passively abandon their cart. They click our 1-tap WhatsApp/Zalo/LINE share card to invite fellow clinic directors or neighbors?봳urning every shopper into a zero-cost viral promoter.": {
+    "ko": "바이어가 화면상에서 '500박스 중 428박스 락인 완료—전원 18% 추가 단가 인하까지 단 72박스 잔여' 메시지를 직관할 때 결코 장바구니를 수동적으로 이탈하지 않습니다. 원탭(1-tap) WhatsApp/Zalo/LINE 공유 카드를 실행해 동료 병원장 및 지역 바이어를 초대함으로써, 모든 구매자를 한계비용 제로의 바이럴 프로모터로 전환시킵니다."
+  },
+  "Cross-border buyers hesitate to order unfamiliar health, beauty, or veterinary products from static photos. mall.sisTV embeds low-latency HLS/WebRTC video streams directly alongside interactive specification cards. A Korean bio-formulator demonstrating a new pet joint supplement in Seoul is automatically subtitled and voice-translated in real time for viewers in Indonesia, Vietnam, and Japan. Viewers can ask technical questions in the live chat?봞nswered instantaneously by Ms. Scarlet grounded in our Company RAG clinical vault—and claim limited live-stream sample sachets with a single tap.": {
+    "ko": "크로스보더 바이어는 단순 정적 이미지만으로 생소한 헬스케어, 뷰티, 동물용 의약외품을 발주하는 데 상당한 리스크를 느낍니다. mall.sisTV는 인터랙티브 스펙 카드와 함께 초저지연 HLS/WebRTC 비디오 스트림을 인라인으로 임베딩합니다. 서울 현지 바이오 포뮬레이터의 신규 반려동물 관절 보충제 시연 라이브는 인도네시아, 베트남, 일본 시청자를 위해 실시간 자막 및 음성 번역으로 자동 송출됩니다. 시청자가 라이브 채팅으로 고도화된 기술적 질의를 제기하면, 당사 임상 볼트 기반의 Ms. Scarlet이 즉각적으로 전문 답변을 제공하며 바이어는 원탭으로 한정 라이브 샘플 사셰를 즉시 확보할 수 있습니다."
+  },
+  "Tech Trade Int'l — Medical Analyzers, RaaS Robotics & 3D Spatial Displays.": {
+    "ko": "Tech Trade Int'l — 의료용 분석기, RaaS 로보틱스 및 3D 공간 디스플레이."
+  },
+  "Every Hardware Placement Locks Recurring Cartridges, SaaS, or RaaS Revenue": {
+    "ko": "모든 하드웨어 배치는 카트리지 소모품, SaaS 또는 RaaS 기반의 지속적·반복적 수익(Recurring Revenue)을 확고히 락인(Lock-in)합니다."
+  },
+  "Cross-Border Hardware Trade & Post-Sale Calibration Architecture": {
+    "ko": "크로스보더 하드웨어 무역 및 포스트 세일즈 캘리브레이션 아키텍처"
+  },
+  "1. Dual-Shore Tariff & SKD Routing": {
+    "ko": "1. 듀얼 쇼어 관세 최적화 및 SKD 라우팅"
+  },
+  "2. K-SURE Backed Equipment Leasing & RaaS": {
+    "ko": "2. K-SURE 보증 기반 장비 리스 및 RaaS"
+  },
+  "3. Unified Cloud Telemetry & Calibration": {
+    "ko": "3. 통합 클라우드 원격 측정(텔레메트리) 및 캘리브레이션"
+  },
+  "Tech Trade Int'l executes cross-border hardware and deep-tech syndication across *SC's 8 international corridors. Rather than generic commodity electronics, we focus strictly on proprietary and alliance hardware backed by recurring consumable, software, or RaaS subscription pull-through: OPTIBIO™ quantitative fluorescence readers, SafeCell™ zero-formalin-leak biopsy containers, Works-with-sisFarm agri/aqua robotics and sensor kits, 5-Tier 3D Living-Twin spatial displays, and Exo-Brain (& I) wearable capture pins.": {
+    "ko": "Tech Trade Int'l은 *SC의 8대 글로벌 무역 회랑(International Corridors) 전반에 걸쳐 크로스보더 하드웨어 및 딥테크 신디케이션을 실행합니다. 단순 범용 소비재 전자제품을 배제하고, 소모품 반복 구매, 소프트웨어 라이선스 또는 RaaS 구독 연계 매출(Pull-through)이 구조적으로 확보된 독점 및 얼라이언스 하드웨어 파이프라인에 엄격히 집중합니다: OPTIBIO™ 정량 형광 분석기, SafeCell™ 무누출 포르말린 생검 용기, Works-with-sisFarm 농·수산 로보틱스 및 센서 키트, 5-Tier 3D Living-Twin 공간 디스플레이, Exo-Brain (& I) 웨어러블 캡처 핀."
+  },
+  "Review clinical analyzer specifications on SISTAR BH Korea and certified RaaS / 5-Tier 3D display hardware on CosmoSeed Inc.": {
+    "ko": "SISTAR BH Korea에서 임상 분석기 상세 규격을 확인하시고, CosmoSeed Inc.에서 공식 인증된 RaaS 및 5-Tier 3D 디스플레이 하드웨어를 검토하십시오."
+  },
+  "Combines Korean optical/firmware engineering with Saigon Hi-Tech Park (DFU) ISO 13485 cleanroom assembly and ATIGA/RCEP preferential tariff documentation.": {
+    "ko": "대한민국의 첨단 광학/펌웨어 엔지니어링 역량과 사이공 하이테크 파크(DFU)의 ISO 13485 클린룸 조립 공정, 그리고 ATIGA/RCEP 특혜관세 인증 체계를 결합합니다."
+  },
+  "Reduces upfront capex friction for overseas clinics, feed mills, and farms via monthly RaaS leasing, reagent-bundle placements, or 4-Way commodity barter offsetting.": {
+    "ko": "월 단위 RaaS 리스, 시약 번들 플레이스먼트, 또는 4자 간 현물 바터 상계 결제를 통해 해외 클리닉, 사료 공장 및 농가의 초기 Capex(설비투자) 장벽을 획기적으로 완화합니다."
+  },
+  "Every exported device connects natively to Scarlet Vet CDSS, sisFarm the Agentic, or Qubit ERP for automated remote diagnostics and consumable restock alerts.": {
+    "ko": "수출되는 모든 디바이스는 Scarlet Vet CDSS, sisFarm the Agentic 또는 Qubit ERP와 네이티브로 연동되어 원격 자동 진단 및 소모품 자동 재발주 트리거를 실행합니다."
+  },
+  "OPTIBIO & SafeCell Specs ↗": {
+    "ko": "OPTIBIO & SafeCell 세부 규격(Specs) ↗"
+  },
+  "ISO 13485 & RAAS HARDWARE": {
+    "ko": "ISO 13485 및 RaaS 하드웨어"
+  },
+  "HARDWARE-TO-CONSUMABLE MOAT // FOUR CORE DEVICE VERTICALS": {
+    "ko": "하드웨어-소모품 연계 경제적 해자(MOAT) // 4대 핵심 디바이스 버티컬"
+  },
+  "Europium FIA Readers": {
+    "ko": "유로퓸(Europium) FIA(형광면역분석) 리더기"
+  },
+  "Benchtop clinical fluorescence analyzers driving recurring POCT test cartridge reorders": {
+    "ko": "반복적인 POCT 검사 카트리지 재발주를 견인하는 벤치탑 임상 형광 분석기"
+  },
+  "Closed-System Biopsy": {
+    "ko": "밀폐형 생검(Closed-System Biopsy) 시스템"
+  },
+  "Patented pathology containers shielding hospital staff from carcinogenic formalin fumes": {
+    "ko": "발암성 포르말린 유증기로부터 의료진을 격리·보호하는 특허 병리 컨테이너"
+  },
+  "RaaS Kits": {
+    "ko": "RaaS 키트"
+  },
+  "Agri & Warehouse Robots": {
+    "ko": "농업 및 물류 창고 로봇"
+  },
+  "Cheongdo-validated sensor nodes, greenhouse rovers & Vision Stock-Opname camera bars": {
+    "ko": "청도 실증 센서 노드, 온실 로버 및 비전 기반 재고 실사(Stock-Opname) 카메라 바"
+  },
+  "Spatial Display Relay": {
+    "ko": "공간 디스플레이 릴레이"
+  },
+  "Optical Pyramids, Acrylic Orbs, 45° IR Holo-Docks & P3.9 Transparent LEDs": {
+    "ko": "광학 피라미드, 아크릴 오브, 45° IR 홀로독 및 P3.9 투명 LED"
+  },
+  "2. Resell Network": {
+    "ko": "2. 리셀 네트워크"
+  },
+  "3. Zero Wastage (Re:D)": {
+    "ko": "3. 폐기 제로화 (Re:D)"
+  },
+  "Commercial Friction Addressed": {
+    "ko": "해결된 상업적 마찰 요소"
+  },
+  "Core Mechanism & Qubit Law": {
+    "ko": "핵심 메커니즘 및 큐비트 법칙"
+  },
+  "Partner & Buyer Upside": {
+    "ko": "파트너 및 바이어 기대 수익 (Upside)"
+  },
+  "Pre-Sold Regional Demand Allocation: Every pouch and carton entering our consolidation tables is already matched to a pre-funded neighborhood pool or reseller order.": {
+    "ko": "선판매 기반 지역 수요 할당: 집하 테이블로 입고되는 모든 파우치와 카톤은 사전 펀딩이 완료된 인근 풀(Pool) 또는 리셀러 주문과 즉각 매칭됩니다."
+  },
+  "Reseller & FEFO Batch Rotation: Color-coded shelf-life tags and trial sachet assortments let regional resellers restock fast-turning SKUs without dead-stock exposure.": {
+    "ko": "리셀러 및 FEFO 배치 회전: 색상 코딩된 유통기한 태그와 트라이얼 파우치 어쏘트먼트를 통해, 지역 리셀러는 악성 재고 위험 없이 고회전 SKU를 신속히 재발주할 수 있습니다."
+  },
+  "Batch-Consolidated Picking: Grouping neighborhood and reseller orders into synchronized dispatch waves.": {
+    "ko": "배치 통합 피킹: 인근 및 리셀러 단위 주문을 동기화된 출하 웨이브(Wave)로 그룹화하여 처리합니다."
+  },
+  "Asset-Light Micro-Reselling: Empowering groomers and regional dealers to sell full Korean catalogs without warehouse overhead.": {
+    "ko": "에셋 라이트(Asset-Light) 마이크로 리셀링: 그루머 및 지역 딜러가 창고 오버헤드 없이 한국 전 제품 카탈로그를 유통할 수 있도록 지원합니다."
+  },
+  "FEFO Shelf-Life Intelligence: Real-time expiry tracking turning potential slow stock into targeted community time-deals.": {
+    "ko": "FEFO 유통기한 인텔리전스: 실시간 유통기한 추적을 통해 잠재적 저회전 재고를 타깃형 커뮤니티 타임딜로 전환합니다."
+  },
+  "Next: 04. O2O & Fulfillment →": {
+    "ko": "다음: 04. O2O 및 풀필먼트 →"
+  },
+  "Try Live MOQ Pool Simulator &darr;": {
+    "ko": "라이브 MOQ 풀 시뮬레이터 실행 &darr;"
+  },
+  "Explore 3 Venues": {
+    "ko": "3개 베뉴 살펴보기"
+  },
+  "INFOGRAPHIC 01 // INTERACTIVE BUY4ME & SISCART DEMAND-POOLING SIMULATOR": {
+    "ko": "인포그래픽 01 // 인터랙티브 Buy4Me & SISCART 수요 집적(Demand-Pooling) 시뮬레이터"
+  },
+  "ILLUSTRATIVE POOLING MECHANICS": {
+    "ko": "수요 집적(Pooling) 메커니즘 예시 모델"
+  },
+  "42 Participants (84% of MOQ)": {
+    "ko": "참여자 42인 (MOQ의 84% 달성)"
+  },
+  "8 more participants unlock Tier-2 Factory Pallet Price (-22% off single-unit SRP)": {
+    "ko": "8인 추가 유입 시 Tier-2 공장 팔레트 단가 해금 (단품 SRP 대비 -22% 인하)"
+  },
+  "LIVE POOL CLEARING TELEMETRY": {
+    "ko": "실시간 수요 풀 청산 원격측정 데이터(Telemetry)"
+  },
+  "Unlocked Unit Basket Price": {
+    "ko": "해금된 유닛 바스켓 공급 단가"
+  },
+  "Tier 1 (-14% Pool Savings)": {
+    "ko": "Tier 1 (풀 집적 절감률 -14%)"
+  },
+  "50% Pre-Order Escrow Pool": {
+    "ko": "50% 사전 주문 에스크로 풀"
+  },
+  "Funds Pre-Sold Dispatch": {
+    "ko": "사전 판매 기반 출하 집행"
+  },
+  "02 • GROUND": {
+    "ko": "02 • 기반 구축 (GROUND)"
+  },
+  "03 • SETTLE": {
+    "ko": "03 • 정산 및 결제 안착 (SETTLE)"
+  },
+  "Qubit 8-Team AI ERP": {
+    "ko": "Qubit 8-팀 통합 AI ERP"
+  },
+  "Qubit Web Builder — Replace 6-Month Web Agencies with 72-Hour Global Portals.": {
+    "ko": "Qubit Web Builder — 6개월이 소요되던 전통적 웹 에이전시를 72시간 만에 구축되는 글로벌 상용 포털로 대체합니다."
+  },
+  "What Partner Brands Receive Out of the Box": {
+    "ko": "파트너 브랜드 즉각 도입(Out of the Box) 기본 제공 내역"
+  },
+  "Three Commercial Deployment Tiers for Partner Enterprises": {
+    "ko": "파트너 기업을 위한 3단계 상업 배포(Commercial Deployment) 티어"
+  },
+  "1. Export Brand Catalog & RFQ Portal": {
+    "ko": "1. 수출 브랜드 카탈로그 & RFQ 포털"
+  },
+  "2. Group-Buy & O2O Franchise Storefront": {
+    "ko": "2. 공동구매(Group-Buy) & O2O 프랜차이즈 스토어프론트"
+  },
+  "3. Full Spin-Off Corporate Suite": {
+    "ko": "3. 스핀오프 기업 전용 코퍼레이트 풀 스위트"
+  },
+  "Export manufacturers and clinic groups routinely spend $50,000–$150,000 and six months with traditional web agencies—only to receive a single-language brochure site disconnected from B2B quoting or ERP ledgers. Qubit Web Builder delivers a turnkey, 6-language (EN/KR/ID/VN/CN/JP), AI-search-optimized commercial portal in 24 to 72 hours, pre-wired with SKU RFQ trays, WhatsApp/email deal routing, and Qubit ERP webhooks.": {
+    "ko": "수출 제조사 및 클리닉 그룹은 통상 기존 웹 에이전시에 5만~15만 달러와 6개월의 시간을 투입하지만, B2B 견적이나 ERP 원장과 단절된 단일 언어 브로슈어 사이트를 납품받는 데 그칩니다. Qubit Web Builder는 SKU별 RFQ 트레이, WhatsApp/이메일 딜 라우팅, Qubit ERP 웹훅이 사전 통합된 6개국어(EN/KR/ID/VN/CN/JP) 지원 AI 검색 최적화 상용 포털을 24~72시간 내 턴키 방식으로 구축합니다."
+  },
+  "Ideal for GMP/HACCP manufacturers needing an authoritative multilingual B2B catalog with Zero-Public-Price wholesale inquiry desks.": {
+    "ko": "비공개 가격 정책(Zero-Public-Price) 기반의 도매 인콰이어리 데스크를 갖춘 공신력 있는 다국어 B2B 카탈로그가 요구되는 GMP/HACCP 인증 제조사에 최적화되었습니다."
+  },
+  "Integrates Buy4Me 50% pre-order demand gauges, QRIS/PG split checkout hooks, and neighborhood pickup locator maps.": {
+    "ko": "Buy4Me 50% 선주문 수요 예측 게이지, QRIS/PG 분할 결제 훅, 로컬 거점 픽업 로케이터 맵을 네이티브로 통합 연동합니다."
+  },
+  "Multi-page corporate + IR + technology + product architecture tailored for venture spin-offs seeking institutional co-investment.": {
+    "ko": "기관 공동 투자(Co-investment) 유치를 추진하는 벤처 스핀오프 기업에 특화된 다중 페이지 코퍼레이트 + IR + 기술(Technology) + 제품 아키텍처."
+  },
+  "COMMERCIAL DELIVERY // TURNKEY B2B PACKAGE": {
+    "ko": "상용 배포 // 턴키 B2B 패키지"
+  },
+  "CASH OR 4-WAY ODM OFFSET": {
+    "ko": "현금 결제 또는 4자간(4-WAY) ODM 상계 정산"
+  },
+  "Rapid Go-Live": {
+    "ko": "신속한 상용 론칭(Rapid Go-Live)"
+  },
+  "Cloned from proven MedIX, sisPet, and CosmoSeed enterprise master architectures": {
+    "ko": "검증된 MedIX, sisPet, CosmoSeed 엔터프라이즈 마스터 아키텍처 기반 복제 및 이식"
+  },
+  "C-Suite Static Dict": {
+    "ko": "C-Suite 정적 딕셔너리 (C-Suite Static Dict)"
+  },
+  "Accurate domain terminology protecting brand names, formulas & clinical specs": {
+    "ko": "브랜드 고유 명칭, 포뮬러 및 임상 규격을 완벽히 보호하는 정밀 도메인 전문 용어 체계"
+  },
+  "External brands adopting Qubit Web Builder can toggle Qubit Planet mission widgets on their storefront without custom game-studio development fees.": {
+    "ko": "Qubit Web Builder를 도입하는 외부 브랜드는 별도의 게임 스튜디오 개발 비용 지출 없이 자사 스토어프론트에 Qubit Planet 미션 위젯을 즉시 활성화(toggle)할 수 있습니다."
+  },
+  "LEGAL-SHIELD LOYALTY // ZERO SPECULATIVE TOKEN RISK": {
+    "ko": "법적 리스크가 차단된 로열티(LEGAL-SHIELD LOYALTY) // 투기성 토큰 리스크 제로(ZERO SPECULATIVE TOKEN RISK)"
+  },
+  "CLOSED-LOOP SKU VOUCHERS": {
+    "ko": "폐쇄형(Closed-Loop) SKU 바우처"
+  },
+  "QR Check-In": {
+    "ko": "QR 체크인"
+  },
+  "Verify-to-Earn Points": {
+    "ko": "검증 기반 보상(Verify-to-Earn) 포인트"
+  },
+  "Scanning serialized bottle, pouch, or sisFarm Verify QRs unlocks next-order credits": {
+    "ko": "일련번호화된 병, 파우치 또는 sisFarm 검증 QR을 스캔하면 차회 주문 크레딧이 활성화됩니다."
+  },
+  "Sachet Unlock": {
+    "ko": "샤셰(소포장) 언락"
+  },
+  "Rp 1,320 Trial Missions": {
+    "ko": "Rp 1,320 체험 미션"
+  },
+  "Completing pet-health or skin-barrier quizzes earns free single-dose trial sachets": {
+    "ko": "반려동물 건강 또는 피부 장벽 퀴즈를 완료하면 1회분 무료 체험 샤셰를 획득할 수 있습니다."
+  },
+  "Squad Boost": {
+    "ko": "스쿼드 부스트(Squad Boost)"
+  },
+  "SisCart Pool Referrals": {
+    "ko": "SisCart 풀 추천 프로그램"
+  },
+  "Inviting neighbors to complete a 50-unit district MOQ unlocks bonus tier rebates": {
+    "ko": "인접 소비자를 유치하여 50단위 권역 최소주문수량(MOQ)을 달성할 시 상위 티어 보너스 리베이트가 활성화됩니다."
+  },
+  "100% Legal": {
+    "ko": "100% 적법성 보장"
+  },
+  "Commercial Promo Accounting": {
+    "ko": "상업 프로모션 회계 처리"
+  },
+  "Booked cleanly as standard promotional discount vouchers inside Qubit ERP": {
+    "ko": "Qubit ERP 내에서 표준 프로모션 할인 바우처로 투명하게 회계 계상(Booked)됩니다."
+  },
+  "Qubit Banks 4-Way Cashless B2B Netting & Closed-Loop Commercial Vouchers.": {
+    "ko": "Qubit Banks 4자간 무현금 B2B 상계(Netting) 및 폐쇄형 상업 바우처."
+  },
+  "How Enterprises Preserve Cash While Unlocking AI DX & Global Sales Channels": {
+    "ko": "기업이 현금 유동성을 보존하면서 AI DX 및 글로벌 판매 채널을 개척하는 전략"
+  },
+  "High-potential manufacturers and regional distributors frequently face working-capital bottlenecks even while holding valuable off-peak factory shifts, vacant warehouse bays, or verified bio-inventory. Qubit Banks serve as our commercial B2B clearinghouse inside Qubit ERP—netting (1) Physical Goods, (2) Enterprise AI SaaS, (3) Studio Media IP, and (4) Logistics/Farmland Space via audited bilateral and multilateral supply/service contracts without speculative token risk.": {
+    "ko": "성장 잠재력이 높은 제조사 및 지역 유통업체는 유휴 시간대 공장 가동 여력, 공실 물류창고 구역, 혹은 검증된 바이오 재고와 같은 유의미한 자산을 보유하고 있음에도 빈번한 운전자본(Working-Capital) 병목 현상에 직면합니다. Qubit Banks는 Qubit ERP 내에서 상업 B2B 청산소(Clearinghouse)로 기능하여, 투기성 토큰 리스크 없이 감사 검증된 양자 및 다자간 공급/용역 계약을 통해 (1) 실물 자산(Physical Goods), (2) 엔터프라이즈 AI SaaS, (3) 스튜디오 미디어 IP, (4) 물류 및 농지(Farmland) 공간을 상계(Netting) 정산합니다."
+  },
+  "Commercial Contract Legal Shield: Every Qubit Bank credit is structured as a closed-loop B2B procurement voucher backed by statutory tax invoices—never an unregulated deposit or crypto token.": {
+    "ko": "상업 계약 법적 보호 장치(Legal Shield): 모든 Qubit Bank 크레딧은 법정 세금계산서로 뒷받침되는 폐쇄형 B2B 조달 바우처로 구조화되며, 규제받지 않는 예치금이나 암호화폐 토큰이 결코 아닙니다."
+  },
+  "GOOD-CHAIN ARCHITECTURE // 4-ASSET EQUIVALENT CLEARING MATRIX": {
+    "ko": "GOOD-CHAIN 아키텍처 // 4대 자산 등가 청산 매트릭스"
+  },
+  "BOHR CREDIT QUANTIZATION (E_n = n² E_1)": {
+    "ko": "보어 크레딧 양자화 (E_n = n² E_1)"
+  },
+  "Time Bank • Space Bank • Idea Bank Converting Specialist Hours, Vacant Bays & R&D IP into Productive B2B Capital.": {
+    "ko": "타임 뱅크 • 스페이스 뱅크 • 아이디어 뱅크: 전문가 투입 공수, 유휴 베이(Bay) 및 R&D IP를 생산적 B2B 자본으로 전환."
+  },
+  "Deposit Unit, Verification Guardrail & Counter-Value Across Time, Space & Idea Banks": {
+    "ko": "타임, 스페이스, 아이디어 뱅크 전반의 예치 단위, 검증 가드레일 및 반대급부 가치(Counter-Value)"
+  },
+  "Conventional balance sheets ignore three of an enterprise's most valuable underutilized resources: vacant cubic meters in regional warehouses or rural greenhouses (Space Bank), off-peak clinical, regulatory, and engineering hours (Time Bank), and uncommercialized laboratory formulations or software modules (Idea Bank). Inside Qubit ERP, all three are metered as closed-loop commercial service and lease credits—free from speculative token volatility or deposit-taking regulatory friction.": {
+    "ko": "전통적인 대차대조표는 기업의 가장 가치 있는 3대 유휴 자원을 간과합니다. 즉, 지역 물류창고나 농촌 온실의 유휴 입방미터(Space Bank), 비피크 시간대의 임상·인허가(RA)·엔지니어링 공수(Time Bank), 상용화되지 않은 연구실 포뮬레이션 또는 소프트웨어 모듈(Idea Bank)입니다. Qubit ERP 내에서 이 세 가지 자원은 투기성 토큰의 변동성이나 수신 규제 마찰 없이 폐쇄형 상업 서비스 및 임대 크레딧으로 정밀 계량됩니다."
+  },
+  "*All credits represent closed-loop B2B commercial service, facility-slot, or IP-royalty agreements governed by standard tax invoicing in each operating jurisdiction.": {
+    "ko": "*모든 크레딧은 각 운영 관할지의 표준 세금계산서 체계에 따라 관리되는 폐쇄형 B2B 상업 서비스, 시설 슬롯 또는 IP 로열티 계약을 대변합니다."
+  },
+  "Scoped specialist sprint hours (Vet clinical, RA, BD, Studio, Engineering)": {
+    "ko": "범위가 지정된 전문가 스프린트 공수 (수의 임상, RA, BD, 스튜디오, 엔지니어링)"
+  },
+  "Completed TTP deliverable sign-off logged inside Intelligence-on-Tap HR": {
+    "ko": "Intelligence-on-Tap HR 내에 기록된 검증 완료 TTP 인도물 최종 승인(Sign-off)"
+  },
+  "Project profit-share attribution, Qubit-Biz SaaS access, or cross-hub BD support": {
+    "ko": "프로젝트 수익 배분(Profit-share) 귀속, Qubit-Biz SaaS 액세스 또는 크로스 허브 BD 지원"
+  },
+  "Pallet-month (m&sup3;), +2&deg;C–8&deg;C cold bay, or seasonal greenhouse/mill slot": {
+    "ko": "팔레트-월(Pallet-month, m³), +2°C–8°C 콜드 베이 또는 계절별 온실/가공 설비 슬롯"
+  },
+  "Bay QR check-in, continuous thermal logs & Vision Stock Opname": {
+    "ko": "베이 QR 체크인, 연속 온도 로그 및 비전 AI 기반 재고 실사(Vision Stock Opname)"
+  },
+  "Offsets 6-lang portal cloning, Qubit ERP subscriptions, or pooled FCL freight": {
+    "ko": "6개 국어 포털 클로닝 비용 상계, Qubit ERP 구독료 또는 통합 FCL 해상 운임 상계"
+  },
+  "Validated KVGMP/N.B.S. formulation, regulatory playbook, or master code module": {
+    "ko": "검증된 KVGMP/N.B.S. 포뮬레이션, 규제 대응 플레이북 또는 마스터 코드 모듈"
+  },
+  "16-item COA stability verification or live commercial conversion benchmark": {
+    "ko": "16개 항목 COA(시험성적서) 안정성 검증 또는 라이브 상업 전환 벤치마크"
+  },
+  "Per-unit SKU royalty attribution or minority venture carry across cloned portals": {
+    "ko": "단위 SKU당 로열티 귀속 또는 복제 포털 전반에 걸친 소수 지분 벤처 캐리(Carry)"
+  },
+  "N.B.S. Micro-Sachet Run": {
+    "ko": "N.B.S. 마이크로 샤셰 생산 런"
+  },
+  "Converts slow large-bag stock into fast-moving Rp 1,320 / 50g single-meal foil sachets for immediate daily trial.": {
+    "ko": "회전율이 낮은 대포장 재고를 즉각적인 일일 테스팅이 가능한 고회전 Rp 1,320 / 50g 1회 급여분 포일 샤셰로 전환합니다."
+  },
+  "T-120 DAYS • BARTER": {
+    "ko": "T-120 DAYS • 바터"
+  },
+  "4-Way B2B & Kennel Pool": {
+    "ko": "4자 B2B 및 켄넬 풀"
+  },
+  "Exchanges volume cases into private cattery/breeder SisCart pools or offsets against SISTAR Studio media credits.": {
+    "ko": "대량 케이스 물량을 프라이빗 캐터리/브리더 SisCart 풀로 교환 전환하거나 SISTAR Studio 미디어 크레딧과 상계 처리합니다."
+  },
+  "T-75 DAYS • IMPACT": {
+    "ko": "T-75 DAYS • 임팩트"
+  },
+  "Audited Shelter CSR": {
+    "ko": "감사 검증 보호소 CSR"
+  },
+  "Allocates remaining wholesome stock to vetted rescue shelters with traceable receipt logs and statutory CSR documentation.": {
+    "ko": "추적 가능한 수령 로그 및 법정 CSR 증빙 문서를 바탕으로 잔여 안전 재고를 검증된 유기동물 구조 보호소에 배분합니다."
+  },
+  "Qubit Banks & 4-Way Offsetting": {
+    "ko": "Qubit 뱅크 및 4자 상계 정산"
+  },
+  "Time Bank • Space Bank • Idea Bank": {
+    "ko": "타임 뱅크 • 스페이스 뱅크 • 아이디어 뱅크"
+  },
+  "Petfood Bank (Re:D Rotation)": {
+    "ko": "펫푸드 뱅크 (Re:D 로테이션)"
+  },
+  "Cashless multilateral netting across physical goods, Enterprise AI SaaS, media IP, and logistics space under closed-loop commercial invoices.": {
+    "ko": "폐쇄형 상업 송장 체계 하에 실물 재화, 엔터프라이즈 AI SaaS, 미디어 IP 및 물류 공간 전반에 걸친 무현금 다자간 네팅을 수행합니다."
+  },
+  "Meters specialist TTP sprint hours, vacant 3PL warehouse bays, and validated R&D formulas/code into redeemable B2B purchasing credits.": {
+    "ko": "전문 TTP 스프린트 공수, 3PL 창고 유휴 베이(Bay), 검증된 R&D 포뮬러 및 코드를 계량화하여 상환 가능한 B2B 구매 크레딧으로 전환합니다."
+  },
+  "Proactive FEFO shelf-life rotation, Rp 1,320 N.B.S. micro-sachet repacking, breeder pools, and audited animal-welfare allocations.": {
+    "ko": "선제적 FEFO 유통기한 로테이션, Rp 1,320 N.B.S. 마이크로 샤셰 재포장, 브리더 풀 및 감사 검증 동물복지 배분 집행."
+  },
+  "Asset-light greenhouse, aging orchard, and regional mill slot contracting orchestrated with CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.와의 전략적 공조를 통한 자산 경량화(Asset-light) 온실, 노령 과수원 및 권역별 제분 슬롯 계약 체결."
+  },
+  "BANK 01 • MULTILATERAL CLEARING CORE": {
+    "ko": "BANK 01 • 다자간 청산 코어"
+  },
+  "BANK 02 • 3-DIMENSIONAL CAPACITY POOLS": {
+    "ko": "BANK 02 • 3차원 캐파 풀"
+  },
+  "BANK 03 • FEFO LIQUIDITY & CSR": {
+    "ko": "BANK 03 • FEFO 유동성 및 CSR"
+  },
+  "BANK 04 • AGRICULTURAL SPACE BANK": {
+    "ko": "BANK 04 • 농업 스페이스 뱅크"
   }
 };

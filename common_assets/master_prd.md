@@ -1,4 +1,4 @@
-# *SC (SISTAR COMPANY — SIGNAL STAR UNIVERSE) MASTER PRD & SUPREME CONSTITUTIONAL DOCTRINE (v6.1)
+# *SC (SISTAR COMPANY — SIGNAL STAR UNIVERSE) MASTER PRD & SUPREME CONSTITUTIONAL DOCTRINE (v7.0)
 
 > **CANONICAL GOVERNANCE NOTICE FOR ALL DOMAIN & SUBDOMAIN GEMINI LMs, AGY CLI & VS CODE COPILOT:**
 > This document (`common_assets/master_prd.md`), paired with `common_assets/master_skill.md`, is the supreme constitutional bible for the entire `*SC (SISTAR Company)` web ecosystem. Whenever you operate inside a domain-specific or subdomain-specific Gemini LM, read Section 0 first to identify your exact Architectural Tier (Tier A, Tier B, or Tier C), uphold the unified `*SC` narrative and verified business facts, and layer any local folder `prd.md` on top (2-Tier Cascading Rule).
@@ -124,3 +124,25 @@ Whenever a new standalone Tier-C website (`*.sistarcompany.com` or sub-portal) i
 6. **`biz-hub` (`biz-hub.sistarcompany.com`):** Reflect shared R&D testbeds, co-creation alliances, idle resource pooling, hardware venture onboarding, zero-wastage circularity, or local franchise collaboration as an L2/L3 addition or update.
 7. **`sistar company` (`sc-sistarcompany`) & Extended Domains (`challengers`, `partnership`, `ir-pitchdeck`, `media`, `biz-directory`):** Analyze and update corporate architecture/founder-project tables, operating corporation export verticals (`sistar-korea`, `sistar-bh-korea`, `pt-sistar-indonesia`), B2B partner onboarding tracks (`partnership`), local operator task modules (`challengers`), spin-off/SPV investment structures (`ir-pitchdeck`), media showcases (`media`), and B2B directory listings (`biz-directory`).
 <!-- SC_PRD_SUBDOMAIN_RULE_END -->
+
+<!-- SC_PRD_V7_CREDIBILITY_START -->
+---
+
+## PART VI. INSTITUTIONAL DUE-DILIGENCE CREDIBILITY, VERIFIED SPECS & LEGAL-SHIELD CANON (v7.0)
+
+### 6.1 Strict Separation of Verified Physical Assets vs. Modeled Target Economics
+To command immediate conviction from institutional VCs, hospital directors, and multinational B2B partners, every domain must clearly distinguish **Audited Historical/Physical Assets** from **Modeled Target Economics**:
+- **Verified Physical & Regulatory Assets (State as Confirmed Facts):**
+  - **`SISTAR BH Korea Co., Ltd.` & `DFU` (Saigon Hi-Tech Park, Vietnam):** 25+ years of diagnostic/medical manufacturing heritage; TÜV Rheinland **ISO 13485**, **ISO 9001**, **ISO/IEC 17025**, and Korean **KVGMP**; 1,300 m² Class 10,000 dehumidified (`<20% RH`) SHTP cleanroom; 19 Vet/Swine rapid POCT assays, `OPTIBIO™` Europium FIA readers, `SafeCell™` closed-system biopsy containers, and **USDA/FGIS & AOAC PTM #082502** food-safety kits.
+  - **`PT. SISTAR Indonesia` (`[SC.ID]`):** 13+ years onshore execution across 38 provinces; statutory **Kementan RI & BPOM** MAH import licenses; **5 CDOB cold-chain hubs (+2°C to +8°C)** & `S-Quick` fleet; empirical **Rp 3.5 Billion** 90-day inventory cash turn via `Rp 1,320` N.B.S. micro-sachet repacking.
+  - **`SISTAR MedIX` & `CHD Medics`:** **4-Track, 38-SKU** hospital-exclusive portfolio (*Clinical Edition;* 7 medicated washes, *Botanical Edition;* 10 low-irritant washes, *Ayurvedic Therapy;* 7 oral herbal syrups + 3 topical sprays, *Vet Rx;* 5 biofilm/otic solutions + 6 KVGMP tablets) formulated for thin **3–5 layer canine/feline epidermis (pH 6.2–7.5)**, paired with USPTO-patented **`UroScan` (`US8062902B2`)** 5-color urinary screening litter and `CHD Medics` Korean prescription diets.
+  - **`sisPet Inc.` (`https://sispet.sistarcompany.com/`):** 46+ Korean HACCP/ISO 9001 companion nutrition SKUs across four sub-portals—**`/dazzle/`** (100% Pork-Free, 3rd-gen synbiotics, 5mm & Gen-2 Soft inner packs), **`/ca-korea/`** (28 SKUs: *Newell Grain-Free, New Blue Cat 7·15·20kg, Friend & Tom, Special Dog Pro/Royal/Giant, Newell Snacks*), **`/scarletthecat/`** (6 N.B.S. feline formulas `STC-01`–`06`), and **`/foreveryoungdog/`** (12 N.B.S. canine formulas `FYD-01`–`12`, ~8mm & ~13mm Large Bite). *(Never use non-existent 4th-level subdomains such as `dazzle.sispet...`.)*
+  - **`CosmoSeed Inc.` (`https://cosmoseed.sistarcompany.com/`):** Standalone legal corporation for **Smart Farming Agent & AI Farming Intelligence** (`sisFarm the Agentic`, `sisFarm Verify` CCTV + weigh-scale Yield-Lock QR, 5-Tier 3D Living Twins, Cheongdo 4-season testbed & pH 9.5–10.5 Spirulina circular bio-loop)—strictly distinct from the universal `Cosmo Seed™` business-model framework.
+- **Modeled Target Economics & Interactive Simulators (Qualify Cleanly):**
+  - Present gross-margin bands (**`45%–65%`** modeled target GM on physical trade/clinical lines; **`75%–85%`** modeled target GM on Enterprise AI SaaS, 24–72h portal cloning & MCP tolls; **`30%`** Challenger project net-profit share) and interactive calculator outputs with clear inline planning assumptions rather than ungrounded "100% Zero Risk Guaranteed" absolutes.
+
+### 6.2 Closed-Loop Commercial Voucher Legal Shield & Hardware Scope Discipline
+- **Zero Speculative Token / RWA Language:** All value clearing inside `Qubit Banks` (*Time, Space, Idea, Petfood Banks* & *4-Way Qubit Offsetting*) and `Qubit Planet` loyalty missions operates strictly as **closed-loop B2B/D2C commercial supply, facility-slot, IP-royalty, or promotional product vouchers** backed by statutory tax invoices—never unregulated deposit-taking, crypto tokens, or RWA securities.
+- **Hardware Trade Scope (`Tech Trade Int'l`):** Focus strictly on *SC's real hardware-to-consumable ecosystems (`OPTIBIO™` analyzers, `SafeCell™` medical devices, `Works-with-sisFarm` RaaS robotics/sensors, 5-Tier 3D spatial displays, and `& I` edge wearables)—never unrelated commodity semiconductor brokerage.
+<!-- SC_PRD_V7_CREDIBILITY_END -->
+

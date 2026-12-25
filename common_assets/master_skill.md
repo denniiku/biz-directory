@@ -105,3 +105,24 @@ After creating, renaming, or updating any folders/HTMLs across `sc_web`:
 2. Update `common_assets\sc_translations.js` for all newly added English headings, banners, and prose (via `node "C:\projects\sc_web\common_assets\update_translations.js" <domain> ko` and/or structured 5-language static dictionary entries).
 3. Run `C:\projects\sc_web\common_assets\sync_all.ps1` to auto-pin `master_prd.md` & `master_skill.md`, mirror `common_assets` across all 12 public repositories, and commit/push every modified domain repository to GitHub.
 <!-- SC_SKILL_SUBDOMAIN_SOP_END -->
+
+<!-- SC_SKILL_V7_VISUAL_QA_START -->
+---
+
+## 8. CONCEPT A LIGHT EDITORIAL, DIRECT-JUMP `▫️` ICON & ZERO-DUPLICATE PHOTO GOVERNANCE (v7.0)
+
+### 8.1 Concept A Light Editorial Canvas & Contrast Guardrails (`common_new.css`)
+1. **Light Mode Across All L1 / L2 / L3 Monographs:** Every monograph page across the 12 public domains uses the **Concept A Light Editorial** palette (`--sc-canvas: #fafbfd`, crisp `#ffffff` / `#f8fafc` cards with `1px solid #cbd5e1` borders, `#0f172a` headings, `#334155` body prose, and `#0f766e` / `#168765` emerald accents). Never introduce legacy dark-mode `<style>` blocks (`#090d16`, `#0a0b10`) or white text on translucent white backgrounds.
+2. **Intentional Dark Component Protection:** Only designated high-contrast dark components (`.sc-infographic.slate-dark`, `.sc-live-jump-banner`, interactive simulator output panels `[class*="-sim-out"]`, and `.sc-table thead`) use deep slate (`#0f172a`) backgrounds, with explicit `#ffffff` headings and `#cbd5e1` sub-copy. Horizontal comparison bars (`.sc-cmp-fill`) must always use `min-width: fit-content` and `white-space: normal` so white label text never spills onto light tracks.
+3. **Unified 6-Language Enterprise Footer (`sc_translator.js`):** Automatically mounted at the bottom of `main.sc-monograph` across all monograph pages (excluding the compact `biz-directory` database app) and synchronized instantaneously across `en / kr / id / vn / cn / jp`.
+
+### 8.2 Navigator Direct-Site Icon Rule (`build_nav_new.ps1` Single Source of Truth)
+- Standard 2nd-level (`L2`) category folders inside `sc_web` use `🔸` (`\uD83D\uDD38`).
+- Every 3rd-level (`L3`) leaf page AND **every 2nd-level entry with `ext = $true` that jumps directly to a standalone external website/sub-portal in a new tab** (`sistar-korea`, `sistar-bh-korea`, `pt-sistar-indonesia`, `sistar-vietnam`, `02_proposals-for-partnership`) MUST be compiled directly with **`▫️` (`\u25AB\uFE0F`)** inside `common_assets\build_nav_new.ps1`—never via per-page CSS or runtime DOM patches.
+
+### 8.3 Authentic Brand Vault Priority, Watermark Pill Badge & Zero-Duplicate SHA-256 Rule
+1. **Official Brand Vault Priority:** When illustrating `biz-galaxy`, `scarlet-ai`, or `biz-hub` pages featuring *SC brands, always pull authentic product/package/field photography first from `C:\projects\sispet`, `C:\projects\sistar-medix`, `C:\projects\cosmoseed`, and standalone corporate portals before using general documentary imagery.
+2. **Anti-AI-Slop Documentary Standard:** All photographs must be bright, natural-daylight documentary, laboratory, manufacturing, clinical, or architectural photography (`>=28KB`, `>=600px` wide, landscape/studio aspect). Never use glowing AI brains, neon purple/cyan sci-fi graphics, or generic boardroom handshake stock photos.
+3. **Mandatory Watermark & Zero Duplicate Hashes:** Stamp every newly added local image in `./storage/` with the bottom-right navy pill badge (`*sc- sistar company` via `_backups\tools\stamp_sc_watermark.ps1`) and verify **0 duplicate SHA-256 image hashes** across all 12 public domains before pushing to GitHub.
+<!-- SC_SKILL_V7_VISUAL_QA_END -->
+

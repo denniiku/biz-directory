@@ -76,7 +76,7 @@ foreach ($d in $orderedDomains) {
         # SC_CORP_EXT_START
         if ($repoName -eq "sc-sistarcompany" -and $l2.Name -in @("sistar-korea", "sistar-bh-korea", "pt-sistar-indonesia", "sistar-vietnam")) {
             $corpEntry = @{
-                title = $l2Title
+                title = (Format-MenuTitle $l2.Name "\u25AB\uFE0F")
                 path  = $l2.Name
                 ext   = $true
                 items = @()
@@ -108,7 +108,7 @@ foreach ($d in $orderedDomains) {
 
         if ($repoName -eq "partnership" -and $l2.Name -eq "02_proposals-for-partnership") {
             $childrenList += @{
-                title = $l2Title
+                title = (Format-MenuTitle $l2.Name "\u25AB\uFE0F")
                 path  = $l2.Name
                 url   = "https://proposal.sistarcompany.com/"
                 ext   = $true
