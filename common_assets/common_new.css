@@ -584,9 +584,7 @@ main blockquote,
   border-left: none !important;
 }
 
-.sc-action-btns {
-  display: none !important;
-}
+.sc-action-btns:not(:has(.sc-btn-live-jump)) { display: none !important; } .sc-action-btns:has(.sc-btn-live-jump) { display: flex !important; align-items: center; gap: 8px; flex-wrap: wrap; }
 
 /* === TABLE COLUMN BALANCE & PILL WRAP FIX (CENTRAL STANDARD) === */
 .sc-table, main table {
@@ -1288,3 +1286,65 @@ body.sc-nav-folded .sc-nav-bottom-icons {
   .sc-global-footer { margin-top: 36px; page-break-inside: avoid; }
 }
 /* === SC_STAGE20_FINAL_POLISH_END === */
+/* === SC_CENTRAL_CONTRAST_V22_START === */
+/* 1) Fix Horizontal Comparison Bars (.sc-cmp-track / .sc-cmp-fill) so white text never spills onto light track */
+.sc-cmp-track {
+  background: #e2e8f0 !important;
+  border-radius: 10px !important;
+  height: auto !important;
+  min-height: 36px !important;
+  padding: 3px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: stretch !important;
+}
+.sc-cmp-fill {
+  min-width: fit-content !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 30px !important;
+  padding: 6px 14px !important;
+  border-radius: 7px !important;
+  background: linear-gradient(90deg, #0f5132, #168765) !important;
+  color: #ffffff !important;
+  white-space: normal !important;
+  line-height: 1.38 !important;
+}
+.sc-cmp-fill.muted {
+  background: #475569 !important;
+  color: #ffffff !important;
+}
+
+/* 2) Preserve crisp light text inside dark cards, dark takeaway banners, and dark simulators */
+.sc-infographic.slate-dark,
+.sc-bento-card.sc-dark-card,
+[class*="-sim-out"],
+[class*="dark-finale"],
+[class*="takeaway"] {
+  color: #f8fafc;
+}
+.sc-infographic.slate-dark :is(h1, h2, h3, h4, h5, h6),
+.sc-bento-card.sc-dark-card :is(h1, h2, h3, h4, h5, h6),
+[class*="-sim-out"] :is(h1, h2, h3, h4, h5, h6),
+.sc-monograph :is(section, div, aside, article)[style*="#0f172a"] :is(h1, h2, h3, h4, h5, h6),
+.sc-monograph :is(section, div, aside, article)[style*="#090d16"] :is(h1, h2, h3, h4, h5, h6),
+.sc-monograph :is(section, div, aside, article)[style*="#0a0b10"] :is(h1, h2, h3, h4, h5, h6),
+.sc-monograph :is(section, div, aside, article)[style*="#071914"] :is(h1, h2, h3, h4, h5, h6),
+.sc-monograph :is(section, div, aside, article)[style*="#064e3b"] :is(h1, h2, h3, h4, h5, h6),
+.sc-monograph :is(section, div, aside, article)[style*="#062825"] :is(h1, h2, h3, h4, h5, h6),
+.sc-monograph :is(section, div, aside, article)[style*="15, 23, 42"] :is(h1, h2, h3, h4, h5, h6) {
+  color: #ffffff !important;
+}
+.sc-infographic.slate-dark :is(p, li),
+.sc-bento-card.sc-dark-card :is(p, li),
+[class*="-sim-out"] :is(p, li),
+.sc-monograph :is(section, div, aside, article)[style*="#0f172a"] :is(p, li),
+.sc-monograph :is(section, div, aside, article)[style*="#090d16"] :is(p, li),
+.sc-monograph :is(section, div, aside, article)[style*="#0a0b10"] :is(p, li),
+.sc-monograph :is(section, div, aside, article)[style*="#071914"] :is(p, li),
+.sc-monograph :is(section, div, aside, article)[style*="#064e3b"] :is(p, li),
+.sc-monograph :is(section, div, aside, article)[style*="#062825"] :is(p, li),
+.sc-monograph :is(section, div, aside, article)[style*="15, 23, 42"] :is(p, li) {
+  color: #cbd5e1 !important;
+}
+/* === SC_CENTRAL_CONTRAST_V22_END === */
